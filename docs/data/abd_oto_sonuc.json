@@ -1,21 +1,21 @@
 {
- "uretim": "2026-11-28 19:14 UTC",
- "kayitli_kosu": 1926,
- "eslesmeyen_kosu": 1293,
+ "uretim": "2026-11-28 19:28 UTC",
+ "kayitli_kosu": 1930,
+ "eslesmeyen_kosu": 1296,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1045,
- "kosu": 633,
+ "bahis": 1046,
+ "kosu": 634,
  "isabet": 66,
  "roi": 0.866,
  "ga95": [
-  0.625,
-  1.134
+  0.623,
+  1.136
  ],
  "ulke": {
   "abd": {
-   "bahis": 681,
-   "roi": 0.749
+   "bahis": 682,
+   "roi": 0.748
   },
   "birlesik-krallik": {
    "bahis": 176,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 1333,
-  "kosu": 612,
+  "kosu": 613,
   "isabet": 130,
   "roi": 0.626,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-15",
-   "pist": "Gulfstream",
-   "kosu": 9,
-   "at": "FINAL PAYMENT",
-   "q": 0.205,
-   "g": 7.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-15",
    "pist": "Woodbine",
@@ -423,6 +414,15 @@
    "at": "MAD WORLD",
    "q": 0.158,
    "g": 7.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "IMASTARBOY",
+   "q": 0.171,
+   "g": 8.65,
    "kazandi": false
   }
  ]
