@@ -1,21 +1,21 @@
 {
- "uretim": "2026-11-28 19:28 UTC",
- "kayitli_kosu": 1930,
+ "uretim": "2026-11-28 19:47 UTC",
+ "kayitli_kosu": 1932,
  "eslesmeyen_kosu": 1296,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1046,
- "kosu": 634,
- "isabet": 66,
- "roi": 0.866,
+ "bahis": 1051,
+ "kosu": 636,
+ "isabet": 68,
+ "roi": 0.884,
  "ga95": [
-  0.623,
-  1.136
+  0.645,
+  1.157
  ],
  "ulke": {
   "abd": {
-   "bahis": 682,
-   "roi": 0.748
+   "bahis": 687,
+   "roi": 0.777
   },
   "birlesik-krallik": {
    "bahis": 176,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1333,
-  "kosu": 613,
-  "isabet": 130,
-  "roi": 0.626,
+  "bahis": 1336,
+  "kosu": 615,
+  "isabet": 131,
+  "roi": 0.632,
   "ga95": [
-   0.484,
-   0.773
+   0.491,
+   0.788
   ]
  },
  "bahis_t1": {
-  "bahis": 1362,
-  "kosu": 601,
-  "isabet": 138,
-  "roi": 0.671,
+  "bahis": 1365,
+  "kosu": 603,
+  "isabet": 139,
+  "roi": 0.676,
   "ga95": [
-   0.493,
-   0.888
+   0.501,
+   0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 1327,
-  "kosu": 580,
-  "isabet": 147,
-  "roi": 0.671,
+  "bahis": 1333,
+  "kosu": 582,
+  "isabet": 149,
+  "roi": 0.685,
   "ga95": [
-   0.498,
-   0.89
+   0.515,
+   0.901
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-15",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "HOLIDAY WITH AMY",
-   "q": 0.116,
-   "g": 17.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-16",
-   "pist": "Finger Lakes",
-   "kosu": 6,
-   "at": "RACHEL'S ROCK",
-   "q": 0.21,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-16",
-   "pist": "Mountaineer",
-   "kosu": 3,
-   "at": "MISTRESSOFMISCHIEF",
-   "q": 0.05,
-   "g": 33.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-17",
-   "pist": "Finger Lakes",
-   "kosu": 7,
-   "at": "WAR RUNNER",
-   "q": 0.194,
-   "g": 6.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-17",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "WASABI BEACH",
-   "q": 0.06,
-   "g": 23.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-17",
    "pist": "Mahoning Valley",
@@ -414,6 +369,51 @@
    "at": "MAD WORLD",
    "q": 0.158,
    "g": 7.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "PROTECT AND DEFEND",
+   "q": 0.063,
+   "g": 27.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "CHUMMERS",
+   "q": 0.091,
+   "g": 14.05,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "THIRD COAST",
+   "q": 0.148,
+   "g": 11.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "VICTORIOUS SECRET",
+   "q": 0.206,
+   "g": 9.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-11-28",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "SHAMROCK QUEEN",
+   "q": 0.054,
+   "g": 66.35,
    "kazandi": false
   },
   {
