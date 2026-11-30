@@ -4486,5 +4486,185 @@
 "acik_son_dk": -8.8,
 "kapali_ilk_dk": 2.2,
 "n": 2
+},
+"2026-11-29|IZMIR-1": {
+"saat": "14:30",
+"acik_son_dk": -2.2,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-11-29|IZMIR-2": {
+"saat": "15:00",
+"acik_son_dk": -4.2,
+"kapali_ilk_dk": 7.4,
+"n": 2
+},
+"2026-11-29|IZMIR-3": {
+"saat": "15:30",
+"acik_son_dk": 0.5,
+"kapali_ilk_dk": null,
+"n": 2
+},
+"2026-11-29|IZMIR-4": {
+"saat": "16:00",
+"acik_son_dk": -6.2,
+"kapali_ilk_dk": 5.5,
+"n": 2
+},
+"2026-11-29|IZMIR-5": {
+"saat": "16:30",
+"acik_son_dk": -11.8,
+"kapali_ilk_dk": 4.0,
+"n": 2
+},
+"2026-11-29|IZMIR-6": {
+"saat": "17:00",
+"acik_son_dk": -9.9,
+"kapali_ilk_dk": 3.4,
+"n": 2
+},
+"2026-11-29|IZMIR-7": {
+"saat": "17:30",
+"acik_son_dk": 2.4,
+"kapali_ilk_dk": null,
+"n": 2
+},
+"2026-11-29|IZMIR-8": {
+"saat": "18:00",
+"acik_son_dk": -4.1,
+"kapali_ilk_dk": 8.4,
+"n": 2
+},
+"2026-11-29|ADANA-1": {
+"saat": "17:15",
+"acik_son_dk": -11.6,
+"kapali_ilk_dk": 4.7,
+"n": 2
+},
+"2026-11-29|ADANA-2": {
+"saat": "17:45",
+"acik_son_dk": -1.2,
+"kapali_ilk_dk": 10.9,
+"n": 2
+},
+"2026-11-29|ADANA-3": {
+"saat": "18:30",
+"acik_son_dk": 2.2,
+"kapali_ilk_dk": null,
+"n": 2
+},
+"2026-11-29|ADANA-4": {
+"saat": "19:00",
+"acik_son_dk": -10.9,
+"kapali_ilk_dk": 5.2,
+"n": 2
+},
+"2026-11-29|ADANA-5": {
+"saat": "19:45",
+"acik_son_dk": -3.5,
+"kapali_ilk_dk": null,
+"n": 3
+},
+"2026-11-29|ADANA-7": {
+"saat": "20:45",
+"acik_son_dk": -2.6,
+"kapali_ilk_dk": 2.7,
+"n": 17
+},
+"2026-11-29|ADANA-8": {
+"saat": "21:15",
+"acik_son_dk": -0.6,
+"kapali_ilk_dk": 14.0,
+"n": 2
+},
+"2026-11-29|ADANA-9": {
+"saat": "21:45",
+"acik_son_dk": -8.8,
+"kapali_ilk_dk": 2.8,
+"n": 3
+},
+"2026-11-29|DORTMUND-2": {
+"saat": "13:07",
+"acik_son_dk": -3.0,
+"kapali_ilk_dk": 13.2,
+"n": 2
+},
+"2026-11-29|DORTMUND-3": {
+"saat": "13:39",
+"acik_son_dk": -5.6,
+"kapali_ilk_dk": 14.5,
+"n": 2
+},
+"2026-11-29|DORTMUND-4": {
+"saat": "14:15",
+"acik_son_dk": 0.5,
+"kapali_ilk_dk": 12.8,
+"n": 3
+},
+"2026-11-29|DORTMUND-5": {
+"saat": "14:45",
+"acik_son_dk": -0.9,
+"kapali_ilk_dk": 10.8,
+"n": 2
+},
+"2026-11-29|DORTMUND-6": {
+"saat": "15:20",
+"acik_son_dk": -0.5,
+"kapali_ilk_dk": 10.5,
+"n": 2
+},
+"2026-11-29|DORTMUND-7": {
+"saat": "15:50",
+"acik_son_dk": 3.8,
+"kapali_ilk_dk": 15.5,
+"n": 3
+},
+"2026-11-29|WOODBINE-1": {
+"saat": "22:03",
+"acik_son_dk": -3.7,
+"kapali_ilk_dk": 8.1,
+"n": 2
+},
+"2026-11-29|WOODBINE-2": {
+"saat": "22:33",
+"acik_son_dk": -9.1,
+"kapali_ilk_dk": 2.5,
+"n": 2
+},
+"2026-11-29|WOODBINE-3": {
+"saat": "23:03",
+"acik_son_dk": -0.0,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-11-29|WOODBINE-4": {
+"saat": "23:33",
+"acik_son_dk": -1.0,
+"kapali_ilk_dk": 12.0,
+"n": 2
+},
+"2026-11-29|MARONAS-1": {
+"saat": "22:15",
+"acik_son_dk": -3.9,
+"kapali_ilk_dk": 8.9,
+"n": 2
+},
+"2026-11-29|MARONAS-2": {
+"saat": "22:45",
+"acik_son_dk": 2.4,
+"kapali_ilk_dk": null,
+"n": 2
+},
+"2026-11-29|MARONAS-3": {
+"saat": "23:15",
+"acik_son_dk": 5.3,
+"kapali_ilk_dk": 17.0,
+"n": 2
+},
+"2026-11-29|MARONAS-4": {
+"saat": "23:45",
+"acik_son_dk": 0.0,
+"kapali_ilk_dk": null,
+"n": 1
 }
 }
