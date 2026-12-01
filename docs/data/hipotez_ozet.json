@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-11-15T00:31",
+ "guncelleme": "2026-12-01T17:11",
  "sayim": {
   "Geçti": 17,
   "Elendi": 57,
   "Karar belirsiz": 52,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 17,
+  "Sonuç bekleniyor": 18,
   "Karma": 2,
   "Aday / ileri takipte": 16
  },
@@ -860,6 +860,15 @@
    "id": "T143-E",
    "konu": "görüntüde at kimliği: eyer örtüsü numarasını okuma (kullanıcı: \"spiker illa dile getirmez, bunları bizim izle…",
    "tarih": "2026-11-07",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T143-F",
+   "konu": "padok karelerinde eyer örtüsü numarası okuma (kullanıcı: \"atların numarası padokta atların üstünde gözüküyor\"…",
+   "tarih": "2026-12-01",
    "durum": "Sonuç bekleniyor",
    "ozet": "",
    "neden": "",

@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-11-15 00:31 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-01 17:11 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 57 · Karar belirsiz: 52 · Geçti: 17 · Sonuç bekleniyor: 17 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 57 · Karar belirsiz: 52 · Sonuç bekleniyor: 18 · Geçti: 17 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 17
 
@@ -188,7 +188,7 @@ Toplam: Elendi: 57 · Karar belirsiz: 52 · Geçti: 17 · Sonuç bekleniyor: 17 
 | T213 | "ana hipodrom" seçimi (zamana göre ayrık, geriye bakış yanlılığı yok; kullanıcı: "ana hipodromları belirleyel… | Karar belirsiz | (2026-11-15 03:00; t213.json; seçim 2025Q3–2026Q1, doğrulama 2026Q2–Q4; 8 hipodrom, diyarbakir <150 bahis dışarıda): A) seçim-ROI ile doğrulama-ROI Spearman ρ=+0,71, permütasyon p=0,029 → KURAL: "hipodrom farkı kalıcı". UYARI (ön… |  |
 | T214 | (KOŞULLU): hipodrom etkisinin tek modelde ölçümü + ana ölçütlerin hipodrom ayrımlı yeniden ölçümü (kullanıcı:… | Karar belirsiz | (2026-11-15 03:35; t214.json; E kolu 2025Q3→2026Q4, gün-kümeli bootstrap, Bonferroni %99,86): Hiyerarşik kazanan kazancı: μ=+0,0263 nats/koşu, τ²=3,7e-6 (τ=0,0019), τ² GA95 [0; 0,00024] → alt sınır 0 → | KARAR: hipodrom HETEROJENLİĞİ YOK (hipodromlar arası fark gürültü düzeyinde; büzmeli u_h ±0,0007). Hipodrom hücreleri: kazanan kazancı ve 2.–5. sıra kazancı (g25) 8 hipodromda pozitif ve iki yarıda aynı işaretli (dll: istanbul +0,022, ankara +0,027, izmir +0,… |
 
-## Ön kayıtlı, sonucu henüz yok — 17
+## Ön kayıtlı, sonucu henüz yok — 18
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -201,6 +201,7 @@ Toplam: Elendi: 57 · Karar belirsiz: 52 · Geçti: 17 · Sonuç bekleniyor: 17 
 | T143 | (padok pilotu) — kullanıcı: "yarış içi olayları video analizden bulabilirsin, padok taytv canlı yayında var;… | Sonuç bekleniyor |  |  |
 | T143-B | padok yoğun kayıt fizibilitesi (kullanıcı onayı 20:02: "Onaylıdır, yap") | Sonuç bekleniyor |  |  |
 | T143-E | görüntüde at kimliği: eyer örtüsü numarasını okuma (kullanıcı: "spiker illa dile getirmez, bunları bizim izle… | Sonuç bekleniyor |  |  |
+| T143-F | padok karelerinde eyer örtüsü numarası okuma (kullanıcı: "atların numarası padokta atların üstünde gözüküyor"… | Sonuç bekleniyor |  |  |
 | T146 | adaylarının RESMİ TABANDA ( | Sonuç bekleniyor |  |  |
 | T148 | (kullanıcı: "sırayla hepsini yap"; ana hedef aşama 1: piyasasız modeli güçlendirmek, Ρ 0,82 → yukarı) | Sonuç bekleniyor |  |  |
 | T160 | spiker özellikleri (veri gelmeden yazıldı; test penceresi transkript kapsamı ≥%80 olunca koşulur) | Sonuç bekleniyor |  |  |
