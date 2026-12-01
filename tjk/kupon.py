@@ -88,6 +88,31 @@ def birim(hip):
 STRATEJILER = [("favori", 48), ("deger", 48), ("favori", 192), ("deger", 192)]
 
 
+def _ek_birles(sozlukler, ad, at, rep_i=0):
+    """1 Aralık 2026 (Doğan onayı): ekür grubu (atlarda 'ek' aynı sayı) altılı/7'lide TEK giriş sayılır (biri kazanırsa grubun hepsi kazanır;
+    ödeme satırlarında kazanan ayak '1,3,9' gibi). Grup tek birim: tuple'ın her bileşeni üyelerin toplamı, temsilci = sozlukler[rep_i]'de en yüksek olan,
+    ad = 'A + B (ekür 2/5)'. sozlukler: [{no: tuple}] (birden fazla olabilir, aynı anahtarlarla); ad: {no: isim}."""
+    g = {}
+    for a in at:
+        if a.get("ek") and a["no"] in sozlukler[0]:
+            g.setdefault(a["ek"], []).append(a["no"])
+    for uy in g.values():
+        if len(uy) < 2:
+            continue
+        rep = max(uy, key=lambda n: sozlukler[rep_i][n][0])
+        nolar = "/".join(str(n) for n in sorted(uy))
+        isim = " + ".join(str(ad[n]) for n in sorted(uy, key=lambda n: -sozlukler[rep_i][n][0])) + f" (ekür {nolar})"
+        for d in sozlukler:
+            d[rep] = tuple(sum(d[n][i] for n in uy) for i in range(len(d[rep])))
+            for n in uy:
+                if n != rep:
+                    del d[n]
+        for n in uy:
+            if n != rep:
+                ad.pop(n, None)
+        ad[rep] = isim
+
+
 def _ayaklar_obj(h, son, w0, jason=None):
     """Bir hipodromun altılısı (son koşu = son) için [{no: (pm, pa)}] ve at adları; AGF eksikse None."""
     k = {x["kosu"]: x for x in h["kosular"]}
@@ -106,8 +131,10 @@ def _ayaklar_obj(h, son, w0, jason=None):
         else:
             ham = {a["no"]: math.exp(w0 * math.log(max(pp[a["no"]], 1e-6)) + (a.get("z") or 0.0)) for a in at}
         Z = sum(ham.values())
-        ay.append({no: (ham[no] / Z, pp[no]) for no in pp})
-        ad.append({a["no"]: a["at"] for a in at})
+        d_ = {no: (ham[no] / Z, pp[no]) for no in pp}; n_ = {a["no"]: a["at"] for a in at}
+        _ek_birles([d_], n_, at)
+        ay.append(d_)
+        ad.append(n_)
     return ay, ad
 
 
@@ -261,7 +288,9 @@ def _ayaklar_pm0(h, son, w=W_PM0):
         tot = sum(a["agf"] for a in at); pa = {a["no"]: max(a["agf"] / tot, 1e-4) for a in at}
         zs = {a["no"]: a["z7"] for a in at}; mz = max(zs.values()); e = {no: math.exp(v - mz) for no, v in zs.items()}; ez = sum(e.values())
         raw = {no: math.exp((1 - w) * math.log(pa[no]) + w * math.log(max(e[no] / ez, 1e-9))) for no in pa}; rz = sum(raw.values())
-        ay_a.append({no: (pa[no], pa[no]) for no in pa}); ay_b.append({no: (raw[no] / rz, pa[no]) for no in pa}); ad.append({a["no"]: a["at"] for a in at})
+        da_ = {no: (pa[no], pa[no]) for no in pa}; db_ = {no: (raw[no] / rz, pa[no]) for no in pa}; n_ = {a["no"]: a["at"] for a in at}
+        _ek_birles([da_, db_], n_, at, rep_i=1)
+        ay_a.append(da_); ay_b.append(db_); ad.append(n_)
     return ay_a, ay_b, ad
 
 
@@ -490,7 +519,7 @@ def _kuponlar7(ay, ad):
     return out
 
 
-def _ayaklar_obj7(h, son, w0):
+def _ayaklar_obj7(h, son, w0, jason=None):
     """_ayaklar_obj'in 7 ayaklı hali: son-6 .. son. AGF eksikse None."""
     k = {x["kosu"]: x for x in h["kosular"]}
     ay, ad = [], []
@@ -508,8 +537,10 @@ def _ayaklar_obj7(h, son, w0):
         else:
             ham = {a["no"]: math.exp(w0 * math.log(max(pp[a["no"]], 1e-6)) + (a.get("z") or 0.0)) for a in at}
         Z = sum(ham.values())
-        ay.append({no: (ham[no] / Z, pp[no]) for no in pp})
-        ad.append({a["no"]: a["at"] for a in at})
+        d_ = {no: (ham[no] / Z, pp[no]) for no in pp}; n_ = {a["no"]: a["at"] for a in at}
+        _ek_birles([d_], n_, at)
+        ay.append(d_)
+        ad.append(n_)
     return ay, ad
 
 

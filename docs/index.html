@@ -813,24 +813,29 @@ function renderKupon(){
   $('kSur').checked=!!KUP.sur; if($('kFiyat')!==document.activeElement) $('kFiyat').value=KUP.fiyat||''; if(KUP.kap) $('kKap').value=String(KUP.kap); $('kOto').checked=!!KUP.oto;
   let s='<div class="card">',combos=1,pm=1,pp=1,tam=true; const SM=[],SP=[];
   const HED=parseFloat(KUP.kap||0.65)||0.65, TAU=[1,1,0.95,0.9,0.85,0.8]; let ayakNo=0;
+  // 1 Aralık 2026 (Doğan onayı): ekür grubu altılıda TEK giriş (biri kazanırsa grubun hepsi kazanır) -> grup tek birim, olasılık = üyelerin toplamı
+  const unitler=(out,k)=>{ const J0=i=>out.map[i].pj!=null?out.map[i].pj:out.map[i].pp; const g={},us=[];
+    Object.keys(out.map).map(Number).forEach(i=>{ const e=k.atlar[i].ek; if(e>0){(g[e]=g[e]||[]).push(i);} else us.push({u:[i]}); });
+    Object.values(g).forEach(v=>us.push({u:v}));
+    us.forEach(x=>{ x.j=x.u.reduce((a,i)=>a+J0(i),0); x.pp=x.u.reduce((a,i)=>a+out.map[i].pp,0); x.u.sort((a,b)=>J0(b)-J0(a)); x.rep=x.u[0]; }); return us; };
   if(KUP.oto) s+=`<div class="note" style="color:#15803d;font-weight:600;margin-bottom:6px">● Otomatik genişlik AÇIK · kapsama %${Math.round(HED*100)} — at sayısını her ayağın zorluğuna göre sistem seçiyor (elle seçim kapalı).</div>`;
   h.kosular.filter(k=>k.kosu>=KUP.bas&&k.kosu<=KUP.son).forEach(k=>{
     const out=hesapla(h,k); let kk=KUP.k[h.id+'|'+k.kosu]||2;
-    if(out&&KUP.oto){ const J_=i=>out.map[i].pj!=null?out.map[i].pj:out.map[i].pp; const ix=Object.keys(out.map).map(Number).sort((a,b)=>J_(b)-J_(a)); const t=TAU[Math.min(ayakNo,5)];
-      const w=ix.map(i=>Math.pow(Math.max(J_(i),1e-9),t)), z=w.reduce((a,b)=>a+b,0); let c=0,n=0; while(n<Math.min(10,w.length)&&c<HED){ c+=w[n]/z; n++; } kk=Math.max(1,n); }
+    if(out&&KUP.oto){ const ix=unitler(out,k).sort((a,b)=>b.j-a.j); const t=TAU[Math.min(ayakNo,5)];
+      const w=ix.map(x=>Math.pow(Math.max(x.j,1e-9),t)), z=w.reduce((a,b)=>a+b,0); let c=0,n=0; while(n<Math.min(10,w.length)&&c<HED){ c+=w[n]/z; n++; } kk=Math.max(1,n); }
     if(out) ayakNo++;
     if(!out){tam=false; s+=`<div class="leg"><div class="hd">${k.kosu}. koşu</div><div class="note">Bu koşuda henüz piyasa verisi yok.</div></div>`; return}
-    const J=i=>out.map[i].pj!=null?out.map[i].pj:out.map[i].pp;              // çekirdek ve sürprizi Jason seçer (2 Kasım 2026, Doğan); Jason verisi yoksa piyasa (6 Kasım: Bolton kaldırıldı)
-    const idx=Object.keys(out.map).map(Number).sort((a,b)=>J(b)-J(a));
+    // çekirdek ve sürprizi Jason seçer (2 Kasım 2026, Doğan); Jason verisi yoksa piyasa (6 Kasım: Bolton kaldırıldı)
+    const idx=unitler(out,k).sort((a,b)=>b.j-a.j);
     const pick=idx.slice(0,Math.min(kk,idx.length)), extra=[];
-    if(KUP.sur){ const rest=idx.filter(i=>!pick.includes(i)&&J(i)>=0.03&&J(i)/out.map[i].pp>=1.10).sort((a,b)=>J(b)/out.map[b].pp-J(a)/out.map[a].pp); if(rest.length) extra.push(rest[0]); }
-    const all=pick.concat(extra), sp=all.reduce((x,i)=>x+J(i),0), spp=all.reduce((x,i)=>x+out.map[i].pp,0);
+    if(KUP.sur){ const rest=idx.filter(x=>!pick.includes(x)&&x.j>=0.03&&x.j/x.pp>=1.10).sort((a,b)=>b.j/b.pp-a.j/a.pp); if(rest.length) extra.push(rest[0]); }
+    const all=pick.concat(extra), sp=all.reduce((t,x)=>t+x.j,0), spp=all.reduce((t,x)=>t+x.pp,0);
     combos*=all.length; pm*=sp; pp*=spp; SM.push(sp); SP.push(spp);
     const kaz=k.sonuc&&Object.entries(k.sonuc).find(([n,v])=>v.sira===1);
-    const tuttu=kaz?all.some(i=>String(k.atlar[i].no)===kaz[0]):null;
+    const tuttu=kaz?all.some(x=>x.u.some(i=>String(k.atlar[i].no)===kaz[0])):null;
     s+=`<div class="leg"><div class="hd"><span>${k.kosu}. koşu <span class="note">model ${pct(sp)}% · piyasa ${pct(spp)}%${kaz?` · kazanan ${kaz[0]} ${tuttu?'✓':'✗'}`:''}</span></span>
       <label>${KUP.oto?'<span style="color:#15803d">otomatik</span> ':''}çekirdek <select data-k="${k.kosu}"${KUP.oto?' disabled':''}>${[1,2,3,4,5,6,7,8,9,10].map(n=>`<option${n===kk?' selected':''}>${n}</option>`).join('')}</select></label></div>
-      <div class="chips">${all.map(i=>`<span class="rk${extra.includes(i)?' sur':''}"><b class="c${(k.atlar[i].no-1)%16+1}">${k.atlar[i].no}</b>${esc(k.atlar[i].at)} · ${pct(J(i))}%${extra.includes(i)?' · sürpriz (Jason)':''}</span>`).join('')}</div></div>`;
+      <div class="chips">${all.map(x=>`<span class="rk${extra.includes(x)?' sur':''}"><b class="c${(k.atlar[x.rep].no-1)%16+1}">${x.u.map(i=>k.atlar[i].no).sort((a,b)=>a-b).join('/')}</b>${esc(x.u.map(i=>k.atlar[i].at).join(' + '))}${x.u.length>1?' (ekür: tek sütun)':''} · ${pct(x.j)}%${extra.includes(x)?' · sürpriz (Jason)':''}</span>`).join('')}</div></div>`;
   });
   s+='</div>';
   if(tam){
