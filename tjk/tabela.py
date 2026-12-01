@@ -107,7 +107,7 @@ def gec_guncelle(obj):
     for h in obj["hipodromlar"]:
         for k in h["kosular"]:
             c = kay.get(f"{h['id']}|{k['kosu']}")
-            if not c or "sonuc" in c or k.get("sonuc") or len(k.get("atlar", [])) < 6:
+            if not c or "sonuc" in c or k.get("sonuc") or len(k.get("atlar", [])) < 6 or k.get("tabela") is False:
                 continue
             r = _B.gec_p(obj, h, k, ort)
             if not r:
@@ -142,6 +142,10 @@ def guncelle(obj, simdi=None):
         for k in h["kosular"]:
             anahtar = f"{h['id']}|{k['kosu']}"; saat = k.get("saat") or "99:99"
             c = kay.get(anahtar)
+            if k.get("tabela") is False:      # 1 Aralık 2026 (Doğan): tabela bahsi oynanmayan koşuda kupon üretilmez; başlamamış eski kayıt silinir
+                if c and "sonuc" not in c and not k.get("sonuc"):
+                    kay.pop(anahtar, None)
+                continue
             yen = False
             if c and "sonuc" not in c and not k.get("sonuc") and (simdi is None or simdi < saat) and obj.get("g1_surum"):
                 if any(q["model"] == "G1-S" and q.get("g1v") != obj["g1_surum"] for q in c["kuponlar"]):
