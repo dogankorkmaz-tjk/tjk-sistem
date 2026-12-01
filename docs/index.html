@@ -1311,7 +1311,9 @@ async function kanitYukle(){
     s+='<div class="card"><b>Jason</b><div class="sub">Sürpriz (değerli at) avı için eğitildi: Tüyo takibi ve egzotik çiplerinde kalır, arşivlenmedi. Sıra tahmini odağı Benter v3 modelinde; Jason ayrı bir amaçla ölçülür.</div></div><div class="card"><b>Yapmayacaklarımız</b><ul style="margin:6px 0 0 18px">'+g.yapmayacaklar.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
   }
   s+='<h2 style="margin-top:14px">Canlı kâğıt üstü (Benter)</h2><div id="knCanli" class="card"><div class="sub">Yükleniyor…</div></div>';
-  el.innerHTML=s;
+  s+='<h2 style="margin-top:14px">Değer kuponları · ileriye dönük kayıt (gölge)</h2><div class="card"><div class="sub" id="dgIc">Yükleniyor…</div></div>';
+  s+='<h2 style="margin-top:14px">Değer odaklı vs kapsama (sıralı üçlü)</h2><div class="card"><div class="sub" id="ucDegerIc">Yükleniyor…</div></div>';
+  el.innerHTML=s; dgYukle(); ucDegerYukle();
   try{
     const [e,t,b]=await Promise.all([getJSON('data/egzotik.json'),getJSON('data/tabela.json'),getJSON('data/besli.json')]);
     const fr=x=>x==null?'–':String(x).replace('.',',');
@@ -1580,10 +1582,9 @@ function canliCiz(){
   { const dvb=devirBilgi(h.id,k.kosu); if(dvb) s+=`<div class="card" style="border-left:4px solid #b45309">${devirKutu(dvb,k)}</div>`; }
   if(k.besli===false) s+='<div class="sub" style="margin-top:8px">Bu koşuda sıralı 5’li bahis oynanmıyor: kupon üretilmedi.</div>'; else s+=kupKart('Sıralı 5’li kupon',5,1.25,[150,190,400],5,'Birim 1,25 TL. Sırasız kombine 5 at = 120 komb. Tutma olasılığı küçüktür; “piyasa” = aynı kuponun piyasa ganyanına göre olasılığı.',0.01);
   s+=dkKart('Sıralı 5’li · değer kuponu',5,500,'Geçmiş koşularda (havuz paylaşımı dahil, 500 TL bütçe): virgüllü +%31 [−43; +131] (T167), kombine +%126 [−21; +315] (T170; yalnız 16 isabet, çok oynak); kâr kanıtlanmadı. Birim 1,25 TL. Tahmini getiri havuz paylaşımını içermez.',true);
-  DET.push(`<div id="dgKart"><b>İleriye dönük kâğıt kaydı · değer kuponları (gölge)</b><div class="sub" id="dgIc">Yükleniyor…</div></div>`,`<div id="ucDegerKart"><b>İleriye dönük takip: değer odaklı vs kapsama (sıralı üçlü)</b><div class="sub" id="ucDegerIc">Yükleniyor…</div></div>`,atlarJ,modelNotH);
-  s+=`<details class="kb" style="margin-top:16px"><summary>Ayrıntılar (tablolar, takip kaydı, atlar)</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:14px">${DET.join('')}</div></details>`;
-  el.innerHTML=s; $('canliSel').onchange=e=>{CANLI_SEC=e.target.value;canliCiz();}; ucDegerYukle(); dgYukle();
-}
+  DET.push(atlarJ,modelNotH);
+  s+=`<details class="kb" style="margin-top:16px"><summary>Ayrıntılar (tablolar, atlar)</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:14px">${DET.join('')}</div></details>`;
+  el.innerHTML=s; $('canliSel').onchange=e=>{CANLI_SEC=e.target.value;canliCiz();}; }
 async function dgYukle(){ const el=$('dgIc'); if(!el) return;
   try{ const d=await getJSON('data/deger_golge.json'); const T=d.toplam||[], f=x=>x==null?'–':String(x).replace('.',',');
     el.innerHTML=T.length?`<div style="margin:2px 0 4px">${esc(d.baslangic)} tarihinden beri · ${d.gun} gün</div><table class="t" style="margin-top:4px"><tr><th>Kupon</th><th class="n">Koşu</th><th class="n">Tuttu</th><th class="n">Harcanan</th><th class="n">Kazanç</th><th class="n">Geri dönüş</th></tr>${T.map(t=>`<tr><td>${esc(t.ad)}</td><td class="n">${t.kosu}</td><td class="n">${t.isabet}${t.devir?' ('+t.devir+' devir)':''}</td><td class="n">${f(t.harcama)}</td><td class="n">${f(t.kazanc)}</td><td class="n">${t.geri_donus==null?'–':'×'+f(t.geri_donus)}</td></tr>`).join('')}</table><div style="margin-top:4px;font-size:11px">${esc(d.not||'')} Az koşuda sonuç gürültüdür.</div><div style="margin-top:6px;font-size:11px"><b>Değer işareti satırları (T188, 8 Kasım’dan itibaren):</b> sıralı ikili çiftlerinden modelin olasılığı piyasanınkinin ≥1,3 / ≥1,5 / ≥2,0 katı olanlara 1 TL (çift başına). Geriye test (2025–26): ≥1,5 ROI −5% [−19; +10], ≥2,0 +65% [−11; +149] (yalnız 21 isabet); kâr kanıtlanmadı, ileriye dönük doğrulama. Ana kol ≥1,5; karar 28 Şubat 2027.</div>`:'Henüz sonuçlanmış koşu yok (kayıt 7 Kasım 2026 başladı).';
