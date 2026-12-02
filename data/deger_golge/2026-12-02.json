@@ -1,1 +1,1 @@
-{}
+{"istanbul|1":{"hipodrom":"istanbul","ad":"İstanbul","kosu":1,"saat":"14:30","uretim":"14:26","goruntu":"14:26:40","dk":3.3,"ikili_liste_dk":3.3,"at_sayisi":10,"cins":"ŞARTLI 4/DHÖ","kuponlar":[{"tur":"si_e13","pairs":[[4,6],[6,4],[6,2],[2,6]],"n":4,"misli":1,"p_model":0.2643,"p_piyasa":0.162,"bedel":4.0},{"tur":"si_e15","pairs":[[4,6],[6,4],[6,2]],"n":3,"misli":1,"p_model":0.2365,"p_piyasa":0.1411,"bedel":3.0}]}}
