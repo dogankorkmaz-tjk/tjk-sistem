@@ -1,0 +1,90 @@
+2026-12-03 26924 İzmir IZMIR yurtici toplam 7 aktifTote False
+2026-12-03 26926 Karma KARMA yurtici toplam 0 aktifTote False
+2026-12-03 26925 Antalya ANTALYA yurtici toplam 7 aktifTote False
+2026-12-03 26949 Vaal Guney Afrika VAAL yabanci toplam 0 aktifTote False
+2026-12-03 26946 Chantilly Fransa CHANTILLY yabanci toplam 0 aktifTote False
+2026-12-03 26947 Southwell Birleşik Krallık SOUTHWELL yabanci toplam 0 aktifTote True
+2026-12-03 26943 Gulfstream Park ABD GULFSTREAM yabanci toplam 0 aktifTote True
+2026-12-03 26944 Belmont Park ABD BELMONT yabanci toplam 0 aktifTote True
+2026-12-03 26948 Fair Grounds ABD FAIRGROUND yabanci toplam 0 aktifTote True
+2026-12-03 26945 Woodbine Kanada WOODBINE yabanci toplam 0 aktifTote True
+2026-12-03 26942 Penn National ABD PENN yabanci toplam 0 aktifTote True
+2026-12-03 26940 Turfway Park ABD TURFWAY yabanci toplam 0 aktifTote True
+2026-12-03 26941 Charles Town ABD CHARLES yabanci toplam 0 aktifTote True
+2026-12-02 26911 İstanbul ISTANBUL yurtici toplam 5 aktifTote False
+2026-12-02 26913 Karma KARMA yurtici toplam 0 aktifTote False
+2026-12-02 26912 Şanlıurfa SANLIURFA yurtici toplam 4 aktifTote True
+2026-12-02 26936 Launceston Avustralya LAUNCESTON yabanci toplam 0 aktifTote False
+2026-12-02 26930 Kenilworth Guney Afrika KENILWORTH yabanci toplam 0 aktifTote False
+2026-12-02 26932 Deauville Fransa DEAUVILLE yabanci toplam 0 aktifTote False
+2026-12-02 26928 Southwell Birleşik Krallık SOUTHWELL yabanci toplam 0 aktifTote False
+2026-12-02 26929 Newcastle Birleşik Krallık NEWCASTLE yabanci toplam 0 aktifTote False
+2026-12-02 26933 Tampa Bay Downs ABD TAMPABAY yabanci toplam 0 aktifTote False
+2026-12-02 26934 San Isidro Arjantin SANISIDRO yabanci toplam 0 aktifTote False
+2026-12-02 26935 Turf Paradise ABD PARADISE yabanci toplam 0 aktifTote False
+2026-12-02 26931 Turfway Park ABD TURFWAY yabanci toplam 0 aktifTote False
+2026-12-02 26927 Mountaineer ABD MOUNTAIN yabanci toplam 0 aktifTote False
+2026-12-01 26900 Adana ADANA yurtici toplam 7 aktifTote False
+2026-12-01 26901 Karma KARMA yurtici toplam 0 aktifTote False
+2026-12-01 26899 Antalya ANTALYA yurtici toplam 6 aktifTote False
+2026-12-01 26922 Lyon la Soie Fransa LYON yabanci toplam 0 aktifTote False
+2026-12-01 26919 Kempton Park Birleşik Krallık KEMPTON yabanci toplam 0 aktifTote True
+2026-12-01 26923 Deauville Fransa DEAUVILLE yabanci toplam 0 aktifTote True
+2026-12-01 26920 Wolverhampton Birleşik Krallık WHAMPTON yabanci toplam 0 aktifTote False
+2026-12-01 26915 Mahoning Valley ABD MAHONING yabanci toplam 0 aktifTote False
+2026-12-01 26916 Philadelphia ABD PHILADELPH yabanci toplam 0 aktifTote True
+2026-12-01 26921 Club Hipico de Concepcion Şili CONCEPCION yabanci toplam 0 aktifTote False
+2026-12-01 26917 Zia Park ABD ZIAPARK yabanci toplam 0 aktifTote False
+2026-12-01 26918 Turf Paradise ABD PARADISE yabanci toplam 0 aktifTote True
+2026-12-01 26914 Mountaineer ABD MOUNTAIN yabanci toplam 0 aktifTote False
+2026-11-30 26887 Bursa BURSA yurtici toplam 4 aktifTote False
+2026-11-30 26888 Karma KARMA yurtici toplam 0 aktifTote False
+2026-11-30 26886 Şanlıurfa SANLIURFA yurtici toplam 3 aktifTote False
+2026-11-30 26905 Kempton Park Birleşik Krallık KEMPTON yabanci toplam 0 aktifTote True
+2026-11-30 26909 Pont De Vivaux Fransa MARSEILLE yabanci toplam 0 aktifTote False
+2026-11-30 26910 Wolverhampton Birleşik Krallık WHAMPTON yabanci toplam 0 aktifTote False
+2026-11-30 26903 Mahoning Valley ABD MAHONING yabanci toplam 0 aktifTote False
+2026-11-30 26906 Philadelphia ABD PHILADELPH yabanci toplam 0 aktifTote False
+2026-11-30 26907 Palermo Arjantin PALERMO yabanci toplam 0 aktifTote False
+2026-11-30 26908 Zia Park ABD ZIAPARK yabanci toplam 0 aktifTote False
+2026-11-30 26904 Gavea Brezilya GAVEA yabanci toplam 0 aktifTote False
+2026-11-30 26902 Mountaineer ABD MOUNTAIN yabanci toplam 0 aktifTote False
+2026-11-29 26875 İzmir IZMIR yurtici toplam 6 aktifTote False
+2026-11-29 26876 Karma KARMA yurtici toplam 0 aktifTote False
+2026-11-29 26874 Adana ADANA yurtici toplam 6 aktifTote False
+2026-11-29 26898 Dortmund Almanya DORTMUND yabanci toplam 0 aktifTote False
+2026-11-29 26889 Kenilworth Guney Afrika KENILWORTH yabanci toplam 0 aktifTote False
+2026-11-29 26897 Toulouse Fransa TOULOUSE yabanci toplam 0 aktifTote False
+2026-11-29 26895 Belmont Park ABD BELMONT yabanci toplam 0 aktifTote False
+2026-11-29 26890 Gulfstream Park ABD GULFSTREAM yabanci toplam 0 aktifTote False
+2026-11-29 26891 Woodbine Kanada WOODBINE yabanci toplam 0 aktifTote False
+2026-11-29 26894 Maronas Uruguay MARONAS yabanci toplam 0 aktifTote True
+2026-11-29 26896 ClubHipico Santiago Şili SANTIAGO yabanci toplam 0 aktifTote False
+2026-11-29 26892 Del Mar ABD DELMAR yabanci toplam 0 aktifTote False
+2026-11-29 26893 Mountaineer ABD MOUNTAIN yabanci toplam 0 aktifTote True
+2026-11-28 26862 Adana ADANA yurtici toplam 5 aktifTote False
+2026-11-28 26864 Karma KARMA yurtici toplam 0 aktifTote False
+2026-11-28 26863 İstanbul ISTANBUL yurtici toplam 4 aktifTote False
+2026-11-28 26885 Toowoomba Avustralya TOOWOOMBA yabanci toplam 0 aktifTote False
+2026-11-28 26880 Lyon Parilly Fransa PARILLY yabanci toplam 0 aktifTote False
+2026-11-28 26873 Turffontein Guney Afrika TURFFONTEI yabanci toplam 0 aktifTote False
+2026-11-28 26881 Deauville Fransa DEAUVILLE yabanci toplam 0 aktifTote False
+2026-11-28 26878 Laurel Park ABD LAUREL yabanci toplam 0 aktifTote False
+2026-11-28 26882 Belmont Park ABD BELMONT yabanci toplam 0 aktifTote False
+2026-11-28 26883 Gulfstream Park ABD GULFSTREAM yabanci toplam 0 aktifTote False
+2026-11-28 26884 Woodbine Kanada WOODBINE yabanci toplam 0 aktifTote False
+2026-11-28 26879 Del Mar ABD DELMAR yabanci toplam 0 aktifTote False
+2026-11-28 26877 Charles Town ABD CHARLES yabanci toplam 0 aktifTote False
+yabanci program sayisi: 59
+==  2026-12-03 Vaal Guney Afrika 26949
+ProgramDetails koşu: 8 anahtarlar: ['races']
+ilk koşu anahtarları: ['bestGrade', 'bestGradeDescription', 'bets', 'bonuses', 'currency', 'distance', 'distanceChanged', 'gender', 'groupName', 'groupNameAbbreviation', 'hour', 'isSelected', 'kg', 'name', 'nameAbbreviation', 'number', 'prizes', 'raceCode', 'raceCourseChanged', 'raceCourseType', 'typeDescription'] | bets: 1. ÇİFTE, 1. 6'LI GANYAN bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ | at sayısı: 17
+FobProbables koşu: 8 betTypeId/satır sayıları: {"(1001, 'tek')": 92, "(1002, 'tek')": 92, "(1008, 'cift')": 1034, "(1010, 'cift')": 517, "(1100, 'tek')": 92, "(1101, 'tek')": 92, "(1104, 'tek')": 75}
+Probables koşu: 8 betTypeId/satır sayıları: {"(10, 'cift')": 358, "(14, 'cift')": 522, "(8, 'cift')": 716}
+RaceResult uzunluk: 202719 | {"races": [{"fotoFinish": "", "video": "https://video-cdn.tjk.org/videoftp/2026/12/261203641_m.mp4", "raceMoneys": [{"betTypeId": 1, "betTypeName": "GANYAN", "result": "2", "prize": 26.5, "prizeText": "26,50", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 10193.0, "groupId": 1}, {"betTypeId": 10, "betTypeName": "İKİLİ", "result": "2/7", "prize": 87.85, "prizeText": "87,85", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 72686.0, "groupId": 2}, {"betTypeId": 8, "betTypeName": "SIRALI İKİLİ", "result": "2/7", "prize": 187.1, "prizeText": "187,10", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 1
+==  2026-12-03 Chantilly Fransa 26946
+ProgramDetails koşu: 8 anahtarlar: ['races']
+ilk koşu anahtarları: ['bestGrade', 'bestGradeDescription', 'bets', 'bonuses', 'currency', 'distance', 'distanceChanged', 'gender', 'groupName', 'groupNameAbbreviation', 'hour', 'isSelected', 'kg', 'name', 'nameAbbreviation', 'number', 'prizes', 'raceCode', 'raceCourseChanged', 'raceCourseType', 'typeDescription'] | bets: 1. ÇİFTE, 1. 6'LI GANYAN bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ | at sayısı: 7
+FobProbables koşu: 8 betTypeId/satır sayıları: {"(1001, 'tek')": 92, "(1002, 'tek')": 92, "(1008, 'cift')": 998, "(1010, 'cift')": 499, "(1100, 'tek')": 92, "(1101, 'tek')": 85, "(1104, 'tek')": 85}
+Probables koşu: 8 betTypeId/satır sayıları: {"(10, 'cift')": 477, "(14, 'cift')": 888, "(8, 'cift')": 954}
+RaceResult uzunluk: 203863 | {"races": [{"fotoFinish": "", "video": "https://video-cdn.tjk.org/videoftp/2026/12/261203541_m.mp4", "raceMoneys": [{"betTypeId": 1, "betTypeName": "GANYAN", "result": "4", "prize": 4.75, "prizeText": "4,75", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 4304.0, "groupId": 1}, {"betTypeId": 10, "betTypeName": "İKİLİ", "result": "3/4", "prize": 17.85, "prizeText": "17,85", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 32487.0, "groupId": 2}, {"betTypeId": 8, "betTypeName": "SIRALI İKİLİ", "result": "4/3", "prize": 34.05, "prizeText": "34,05", "description": "", "withdrawnPrize": "", "withdrawnPrizes": [], "totalBonuses": 1043
