@@ -45,7 +45,7 @@ jobs:
         if: always()
         run: |
           git config user.name tjk-bot; git config user.email tjk-bot@users.noreply.github.com
-          git add -A data/yabanci_at data/yabanci_piyasa data/yabanci_piyasa_cift; git diff --cached --quiet && exit 0
+          git add -A data; git diff --cached --quiet && exit 0
           git commit -qm "yabancı atyarisi $(date -u '+%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 25 + 5)); done
       - name: Zincir (geri doldurma bitmediyse sıradaki partiyi başlat)
