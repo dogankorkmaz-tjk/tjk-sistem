@@ -16,7 +16,7 @@ on:
       max:
         default: "80"
 concurrency:
-  group: yabanci-at
+  group: yabanci-at-${{ inputs.mod == 'geri' && 'geri' || 'piyasa' }}
   cancel-in-progress: false
 permissions:
   contents: write
