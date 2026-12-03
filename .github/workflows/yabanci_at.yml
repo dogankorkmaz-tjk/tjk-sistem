@@ -53,10 +53,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          HEDEF="${{ inputs.bas }}"
-          ILK=$(ls data/yabanci_at | sed 's/.json.gz//' | sort | head -1)
-          echo "en eski yabancı arşiv günü: $ILK, hedef: $HEDEF"
-          if [ -n "$ILK" ] && [ -n "$HEDEF" ] && [[ "$ILK" > "$HEDEF" ]]; then
-            SON=$(date -u -d "$ILK - 1 day" +%F)
-            gh workflow run yabanci_at.yml -f mod=geri -f bas="$HEDEF" -f bit="$SON" -f max=80
+          HEDEF="2023-06-01"   # yurtiçi arşivle aynı derinlik (2023-06); 3 Aralık 2026 kullanıcı: "yurtiçinde ne yapıyorsak aynısı"
+          BIT="${{ inputs.bit }}"; MAX="${{ inputs.max }}"
+          SON=$(date -u -d "$BIT - $MAX days" +%F)   # her parti en az MAX gün ilerler (boş günlerde sonsuz döngü olmasın)
+          echo "parti bitti: bit=$BIT; sıradaki bit=$SON; hedef=$HEDEF"
+          if [[ "$SON" > "$HEDEF" ]]; then
+            gh workflow run yabanci_at.yml -f mod=geri -f bas="$HEDEF" -f bit="$SON" -f max="$MAX"
           fi
