@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-01T17:11",
+ "guncelleme": "2026-12-03T18:42",
  "sayim": {
   "Geçti": 17,
   "Elendi": 57,
-  "Karar belirsiz": 52,
+  "Karar belirsiz": 53,
   "Tanımlayıcı / keşif": 9,
   "Sonuç bekleniyor": 18,
   "Karma": 2,
@@ -1548,6 +1548,15 @@
    "ozet": "(2026-11-15 03:35; t214.json; E kolu 2025Q3→2026Q4, gün-kümeli bootstrap, Bonferroni %99,86): Hiyerarşik kazanan kazancı: μ=+0,0263 nats/koşu, τ²=3,7e-6 (τ=0,0019), τ² GA95 [0; 0,00024] → alt sınır 0 →",
    "neden": "KARAR: hipodrom HETEROJENLİĞİ YOK (hipodromlar arası fark gürültü düzeyinde; büzmeli u_h ±0,0007). Hipodrom hücreleri: kazanan kazancı ve 2.–5. sıra kazancı (g25) 8 hipodromda pozitif ve iki yarıda aynı işaretli (dll: istanbul +0,022, ankara +0,027, izmir +0,…",
    "satir": 2882
+  },
+  {
+   "id": "T216",
+   "konu": "\"kısa mesafede sürpriz çok, uzun mesafede favori tutar\" iddiasının doğrulanması (kullanıcı: \"önce gerçekten b…",
+   "tarih": "2026-12-03",
+   "durum": "Karar belirsiz",
+   "ozet": "(2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22…",
+   "neden": "KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor.",
+   "satir": 2919
   }
  ]
 }

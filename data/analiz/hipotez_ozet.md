@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-01 17:11 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-03 18:42 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 57 · Karar belirsiz: 52 · Sonuç bekleniyor: 18 · Geçti: 17 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 57 · Karar belirsiz: 53 · Sonuç bekleniyor: 18 · Geçti: 17 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 17
 
@@ -131,7 +131,7 @@ Toplam: Elendi: 57 · Karar belirsiz: 52 · Sonuç bekleniyor: 18 · Geçti: 17 
 | T199 | AGF'den hesaplanan 'ilk3 sürpriz' etiketi (kullanıcı: "Yap"; gerekçe: altılıda ilk ayağa kadar yalnız en yakı… | Tanımlayıcı / keşif (karar yok) | (2026-11-10 23:50; t199_sonuc.txt; 18 gün, 307 koşu, 2.874 at; AGF-etiketli 568, kapanış-etiketli 748, ortak 541; Bonf. %97,5 GA): ANA (son AGF'den etiket): kazanma %16,4 vs AGF beklentisi %16,0 → +0,4 pp [−1,7; +2,6]; vs kapanış… | KARAR: işaret (nokta>0, alt ≤0; ilk-3 de alt<0) → 'AGF etiketi çalışıyor' DEĞİL. Bilgi: ilk görülen (sabah) AGF'den etiket: kazanma +2,1 pp [−0,2; +4,5], ilk-3 +4,3 pp [+1,5; +7,3], ROI −%12,9 [−26,3; +1,9]. Kapanış etiketi (T197) +3,9 pp [+2,5; +5,3]. Koşuda… |
 | T206 | oran dilimi → | Tanımlayıcı / keşif (karar yok) ~ | (2026-11-12 03:20; t206.json; 236.480 at, 2023-06→2026-11; ödeme dosyasıyla çapraz kontrol tutarlı: 2025 0,641, 2026 0,607): kör 1 TL ganyan ROI (büyük ödemeler dahil) oran diliminde: <1,5 0,651 [0,631; 0,672]; 1,5–2 0,653; 2–3 0… | (açık karar satırı yok, son cümlelerden çıkarıldı) ) T196'daki model kuralı ROI 0,89 (−%10,9) kör tabanın (0,62) çok üstünde: modelin seçimi ~+0,27 ROI puanı değer katıyor, ama kalan fark (1,0'a ulaşmak için ~+0,11) kapanmadı. Betimleyici; karar yok. |
 
-## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 52
+## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 53
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -187,6 +187,7 @@ Toplam: Elendi: 57 · Karar belirsiz: 52 · Sonuç bekleniyor: 18 · Geçti: 17 
 | T209 | (geri test %6,3 isabet ↔ ileri kayıt 1/128: gerçekten uyumsuz mu?) | Karar belirsiz | (test 2026Q1–Q4, katman başına ≤800 koşu) Geri test tam isabet oranı / model beklentisi (B=48 \| 96 \| 150): 7–11 atlı %7,6/%7,1 \| %13,5/%11,1 \| %15,8/%13,7 (oran 1,07\|1,21\|1,15); 12–13: %2,3/%1,6 \| %3,6/%2,7 \| %5,1/%3,6 (1,39\|1,33… | KARAR 3: ileri kayıt model başına hüküm için yeterli değil (≥100 koşu ve ≥10 beklenen isabet gerekir; G1-S-G B=150 5/3,6). Sonuç: ileri kayıttaki düşük isabet sayısı şans+büyük alan; model kalibre görünüyor; düzeltme gereksiz. |
 | T213 | "ana hipodrom" seçimi (zamana göre ayrık, geriye bakış yanlılığı yok; kullanıcı: "ana hipodromları belirleyel… | Karar belirsiz | (2026-11-15 03:00; t213.json; seçim 2025Q3–2026Q1, doğrulama 2026Q2–Q4; 8 hipodrom, diyarbakir <150 bahis dışarıda): A) seçim-ROI ile doğrulama-ROI Spearman ρ=+0,71, permütasyon p=0,029 → KURAL: "hipodrom farkı kalıcı". UYARI (ön… |  |
 | T214 | (KOŞULLU): hipodrom etkisinin tek modelde ölçümü + ana ölçütlerin hipodrom ayrımlı yeniden ölçümü (kullanıcı:… | Karar belirsiz | (2026-11-15 03:35; t214.json; E kolu 2025Q3→2026Q4, gün-kümeli bootstrap, Bonferroni %99,86): Hiyerarşik kazanan kazancı: μ=+0,0263 nats/koşu, τ²=3,7e-6 (τ=0,0019), τ² GA95 [0; 0,00024] → alt sınır 0 → | KARAR: hipodrom HETEROJENLİĞİ YOK (hipodromlar arası fark gürültü düzeyinde; büzmeli u_h ±0,0007). Hipodrom hücreleri: kazanan kazancı ve 2.–5. sıra kazancı (g25) 8 hipodromda pozitif ve iki yarıda aynı işaretli (dll: istanbul +0,022, ankara +0,027, izmir +0,… |
+| T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 
 ## Ön kayıtlı, sonucu henüz yok — 18
 
