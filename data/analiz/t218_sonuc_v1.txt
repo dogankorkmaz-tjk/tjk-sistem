@@ -1,0 +1,5 @@
+havuz-günü 559 kazananlı 493 kazanansız 66 devirli 215 eşleşmeyen (atıldı) 225
+devirsiz  n=188  kazanan oranı 0.777  ort Q 0.506 [0.403;0.623]  medyan Q 0.277  en büyük 3 çıkarılınca ort 0.429
+devirli   n=146  kazanan oranı 0.836  ort Q 0.231 [0.157;0.313]  medyan Q 0.070  en büyük 3 çıkarılınca ort 0.179
+fark (devirli−devirsiz) ort Q: -0.276  %95 GA [-0.415;-0.138]
+B=2 tutarlılık: devirsiz ort Q 0.506 (0,55–0,85 aralığında mı: False)

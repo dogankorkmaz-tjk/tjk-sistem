@@ -1,0 +1,7 @@
+at 209964 koşu 21976 2023-06-02 2026-12-02 last20 sıfır oranı 0.00
+test koşu 11719 ay 24
+G1_last20      kazanç -0.00004 nats/koşu  %95 GA [-0.00008;+0.00001]  Bonferroni %98,75 GA [-0.00009;+0.00002]  -> KAPALI
+G2_bestGrade   kazanç -0.00015 nats/koşu  %95 GA [-0.00037;+0.00007]  Bonferroni %98,75 GA [-0.00044;+0.00013]  -> KAPALI
+G3_foal        kazanç +0.00005 nats/koşu  %95 GA [-0.00023;+0.00034]  Bonferroni %98,75 GA [-0.00032;+0.00042]  -> KAPALI
+G4_kilo        kazanç +0.00004 nats/koşu  %95 GA [-0.00063;+0.00071]  Bonferroni %98,75 GA [-0.00081;+0.00089]  -> KAPALI
+HEPSI          kazanç -0.00009 nats/koşu  %95 GA [-0.00082;+0.00070]  Bonferroni %98,75 GA [-0.00101;+0.00089]  -> (birleşik) kapalı
