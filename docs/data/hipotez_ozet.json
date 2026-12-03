@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-03T18:42",
+ "guncelleme": "2026-12-03T18:51",
  "sayim": {
   "Geçti": 17,
-  "Elendi": 57,
+  "Elendi": 59,
   "Karar belirsiz": 53,
   "Tanımlayıcı / keşif": 9,
   "Sonuç bekleniyor": 18,
@@ -1557,6 +1557,24 @@
    "ozet": "(2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22…",
    "neden": "KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor.",
    "satir": 2919
+  },
+  {
+   "id": "T217",
+   "konu": "(kullanıcı: \"2 ve 3'ü test et\")",
+   "tarih": "2026-12-03",
+   "durum": "Elendi",
+   "ozet": "/ T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban…",
+   "neden": "KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap…",
+   "satir": 2936
+  },
+  {
+   "id": "T218",
+   "konu": "(kullanıcı: \"2 ve 3'ü test et\")",
+   "tarih": "2026-12-03",
+   "durum": "Elendi",
+   "ozet": "/ T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban…",
+   "neden": "KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap…",
+   "satir": 2936
   }
  ]
 }
