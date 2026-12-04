@@ -3037,3 +3037,6 @@ Soru: ABD/İngiltere/İrlanda (+ 18 Ekim'den beri abd_oto'daki diğer ülkeler) 
 - ANA (sınama yarısı, 3.122 koşu): blend − p1 = +0,0333 nat/koşu, %97,5 GA [+0,0235; +0,0422]; ortalama log-olasılık −1,7908 → −1,7575.
 - İkincil "yalnız yerel q (c=50)" satırı HATALI kurulmuş (c=50 ile p1'i de hâlâ içeriyor, anlamsız −24,9): yorumlanmaz, karara girmez. (Kod hatası notu; ana ölçütü etkilemiyor.)
 - KARAR (ön kayıtlı): GA alt sınırı > 0 → canlıda yerel oranı olan koşularda z6 += 0,376·ln(q). Yalnız Yabancı canlı olasılıklarını etkiler; altılı/sabit kupon yolu aynı kaldı. KÂR İDDİASI YOK: yerel orana dayalı kâr kuralı ileriye dönük testte kaybettirdi (ROI 0,88; bahis anı 0,63).
+
+### SİTE/OPERASYON · yabancı zincirleme (2026-12-05 02:40)
+Bulgu: yabanci_kupon ve abd_canli iş akışlarının cron çalışmaları GitHub tarafından ~günde 1–2'ye düşürülmüş (yabanci_kupon'un son 12 çalışmasının hepsi elle tetiklemeydi; abd.json 17:57 UTC'den beri güncellenmiyordu → yerel oran sütunu boş kaldı). Çözüm: iki iş akışı da bitince (07–09 TR dışında, data/log/zincir_dur yoksa, sırada/çalışan başka tur yoksa) bir sonrakini workflow_dispatch ile başlatıyor (tjk.yml zinciri gibi). Kural/model değişmedi.
