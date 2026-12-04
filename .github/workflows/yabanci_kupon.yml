@@ -32,7 +32,7 @@ jobs:
           OLAY: ${{ github.event_name }}
         run: |
           git config user.name tjk-bot; git config user.email tjk-bot@users.noreply.github.com
-          if [ "$OLAY" = "schedule" ]; then N=7; else N=1; fi
+          N=7
           for i in $(seq 1 $N); do
             BAS=$(date +%s)
             python -u -m tjk.muhtemeller || true          # havuz ganyanı (başlamasına ≤12 dk kalan yabancı koşular)
