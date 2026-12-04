@@ -3031,3 +3031,9 @@ Soru: ABD/İngiltere/İrlanda (+ 18 Ekim'den beri abd_oto'daki diğer ülkeler) 
 - Model: s_i = ln p1_i + c · ln q_i (q = yerel oranın marjsız olasılığı); koşuda softmax. TEK parametre c, yalnız ayar yarısında (eşleşen koşuların tarihe göre ilk yarısı) log-olabilirlikle uydurulur.
 - ANA ölçüt (SINAMA yarısı, c sabit): ort. [log P_blend(kazanan) − log p1(kazanan)], gün kümeli bootstrap %97,5 GA (2000). İkincil: yalnız q (c=∞) − p1; c değeri; ülke dökümü (betimsel).
 - Karar: ana ölçütün GA alt sınırı > 0 → canlıda yerel oranı olan koşularda z6 += c·ln(q) eklenir (olasılık kalitesi); aksi halde yalnız gösterim sütunu kalır. Eşik/yarı değiştirilmez.
+
+### T224 SONUÇ (2026-12-05 02:34) — data/analiz/t224_sonuc.txt
+- Eşleşen koşu 6.221 (SL csv 5.560 + abd_oto 661; 48.917 at). Bölme 23 Haziran 2026. Ayar yarısında c = 0,376.
+- ANA (sınama yarısı, 3.122 koşu): blend − p1 = +0,0333 nat/koşu, %97,5 GA [+0,0235; +0,0422]; ortalama log-olasılık −1,7908 → −1,7575.
+- İkincil "yalnız yerel q (c=50)" satırı HATALI kurulmuş (c=50 ile p1'i de hâlâ içeriyor, anlamsız −24,9): yorumlanmaz, karara girmez. (Kod hatası notu; ana ölçütü etkilemiyor.)
+- KARAR (ön kayıtlı): GA alt sınırı > 0 → canlıda yerel oranı olan koşularda z6 += 0,376·ln(q). Yalnız Yabancı canlı olasılıklarını etkiler; altılı/sabit kupon yolu aynı kaldı. KÂR İDDİASI YOK: yerel orana dayalı kâr kuralı ileriye dönük testte kaybettirdi (ROI 0,88; bahis anı 0,63).

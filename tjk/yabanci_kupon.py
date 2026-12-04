@@ -12,6 +12,7 @@ CIK = os.path.join(KOK, "docs", "data", "yabanci_kupon.json")
 LOG = os.path.join(KOK, "data", "yabanci_kupon_log")
 COLS = ['at_n', 'at_res', 'at_pct', 'gap', 'jk_res', 'ba_res', 'kilo_r', 'hnd_r', 'st_r']
 K = 20.0
+C_YEREL = 0.376   # T224 (ayar yarısında uydurulan; sınama yarısında +0,033 nat [+0,024; +0,042])
 
 
 def _fit(X, gg, y, lam=1.0):
@@ -95,6 +96,38 @@ def kuponlar(X, M8=None, M10=None):
     return gan, sirali, ikili
 
 
+def _yerel_yukle():
+    """docs/data/abd.json (abd_canli, ~4 dk): yerel piyasa (Sporting Life/PMU) oranları; 20 dk'dan eskiyse kullanılmaz."""
+    try:
+        d = json.load(open(os.path.join(KOK, 'docs', 'data', 'abd.json')))
+        g = dt.datetime.strptime(d['guncel'].replace(' UTC', ''), '%Y-%m-%d %H:%M:%S')
+        if (dt.datetime.utcnow() - g).total_seconds() > 1200: return []
+        return d.get('kosular') or []
+    except Exception: return []
+
+
+def _ad(n): 
+    import re
+    return re.sub(r'\s*\([A-Za-z]{2,3}\)\s*$', '', str(n or '')).upper().strip()
+
+
+def _yerel_q(prog, YL):
+    """prog: {no:{ad,...}} -> {no: (q, oran)} yerel koşu bulunursa (TJK atlarının ≥%90'ı örtüşür ve hepsinin oranı var)."""
+    A = {n: _ad(v['ad']) for n, v in prog.items()}
+    if len(A) < 5: return {}
+    best = None
+    for k in YL:
+        B = {_ad(a.get('ad')): a.get('oran') for a in k.get('atlar', [])}
+        ov = len(set(A.values()) & set(B)) / len(A)
+        if ov >= 0.9 and (best is None or ov > best[0]): best = (ov, B)
+    if not best: return {}
+    B = best[1]
+    try: o = {n: float(B[a]) for n, a in A.items() if B.get(a)}
+    except Exception: return {}
+    if len(o) != len(A) or any(v <= 1 for v in o.values()): return {}
+    z = sum(1 / v for v in o.values()); return {n: (round((1 / v) / z, 4), v) for n, v in o.items()}
+
+
 def _bt(txt):
     """programdaki bahis metninden (üçlü, tabela, sıralı 5'li) oynanıyor mu. Metin boşsa None (bilinmiyor → kupon gösterilir); metin varsa anahtar sözcük aranır."""
     if not (txt or '').strip(): return None, None, None
@@ -113,7 +146,7 @@ def tahmin():
     try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
     except Exception: pass
     cikti = []; log = []; RX = {}; STARTS = {}; YER = {}
-    YB = {}; YLIVE = {}; YBETS = {}
+    YB = {}; YLIVE = {}; YBETS = {}; YL = _yerel_yukle()
     try:
         from .muhtemeller import yurtdisi_saatleri
         YSAAT = yurtdisi_saatleri(TJK_GUN) or {}
@@ -145,12 +178,14 @@ def tahmin():
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
                 saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr')
-                bt = _bt(k.get('bets') or '')
+                bt = _bt(k.get('bets') or ''); YQ = _yerel_q(prog, YL) if YL else {}
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
+                    if YQ:   # T224: yerel piyasa oranı olasılığa katılır (s += c·ln q)
+                        for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(zz.get(int(n_), 0.0) + C_YEREL * float(np.log(q_)), 4)
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
                         kosu=kn, saat=saat, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
-                        atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
+                        atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
                     YBETS[f'{hid}|{kn}'] = (k.get('bets') or '')[:300]
                 if m and g and Xz is not None:
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
