@@ -4948,5 +4948,119 @@
 "acik_son_dk": -0.7,
 "kapali_ilk_dk": 10.4,
 "n": 2
+},
+"2026-12-03|IZMIR-1": {
+"saat": "14:30",
+"acik_son_dk": 2.2,
+"kapali_ilk_dk": null,
+"n": 7
+},
+"2026-12-03|IZMIR-2": {
+"saat": "15:00",
+"acik_son_dk": -4.0,
+"kapali_ilk_dk": 9.3,
+"n": 2
+},
+"2026-12-03|IZMIR-3": {
+"saat": "15:30",
+"acik_son_dk": -9.0,
+"kapali_ilk_dk": 3.4,
+"n": 2
+},
+"2026-12-03|IZMIR-4": {
+"saat": "16:00",
+"acik_son_dk": -0.6,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-12-03|IZMIR-5": {
+"saat": "16:30",
+"acik_son_dk": -0.1,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-12-03|IZMIR-6": {
+"saat": "17:00",
+"acik_son_dk": -5.4,
+"kapali_ilk_dk": 7.6,
+"n": 2
+},
+"2026-12-03|IZMIR-7": {
+"saat": "17:30",
+"acik_son_dk": -9.9,
+"kapali_ilk_dk": 5.4,
+"n": 2
+},
+"2026-12-03|IZMIR-8": {
+"saat": "18:00",
+"acik_son_dk": 0.5,
+"kapali_ilk_dk": 13.0,
+"n": 2
+},
+"2026-12-03|ANTALYA-1": {
+"saat": "17:15",
+"acik_son_dk": -7.4,
+"kapali_ilk_dk": 5.1,
+"n": 2
+},
+"2026-12-03|ANTALYA-2": {
+"saat": "17:45",
+"acik_son_dk": -9.6,
+"kapali_ilk_dk": 2.5,
+"n": 2
+},
+"2026-12-03|ANTALYA-3": {
+"saat": "18:30",
+"acik_son_dk": -0.0,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-12-03|ANTALYA-4": {
+"saat": "19:00",
+"acik_son_dk": -4.0,
+"kapali_ilk_dk": 8.4,
+"n": 2
+},
+"2026-12-03|ANTALYA-5": {
+"saat": "19:30",
+"acik_son_dk": 2.1,
+"kapali_ilk_dk": 10.6,
+"n": 3
+},
+"2026-12-03|ANTALYA-6": {
+"saat": "20:00",
+"acik_son_dk": -7.0,
+"kapali_ilk_dk": 7.1,
+"n": 3
+},
+"2026-12-03|ANTALYA-7": {
+"saat": "20:30",
+"acik_son_dk": -10.3,
+"kapali_ilk_dk": 2.5,
+"n": 2
+},
+"2026-12-03|ANTALYA-8": {
+"saat": "21:00",
+"acik_son_dk": -6.5,
+"kapali_ilk_dk": 11.1,
+"n": 2
+},
+"2026-12-03|ANTALYA-9": {
+"saat": "21:30",
+"acik_son_dk": -6.3,
+"kapali_ilk_dk": 5.7,
+"n": 2
+},
+"2026-12-03|WOODBINE-1": {
+"saat": "23:05",
+"acik_son_dk": -3.5,
+"kapali_ilk_dk": null,
+"n": 1
+},
+"2026-12-03|WOODBINE-2": {
+"saat": "23:34",
+"acik_son_dk": -9.7,
+"kapali_ilk_dk": null,
+"n": 1
 }
 }
