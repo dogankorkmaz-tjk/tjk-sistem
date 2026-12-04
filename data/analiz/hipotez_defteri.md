@@ -3011,3 +3011,10 @@ Soru: yabancıda Türk "değer kuralı" (model × canlı havuz ödemesi × 0,96 
 - SINAMA (16 Kas–5 Ara, 19 gün), kural EV≥1,2: sıralı ikili ROI 0,671 [0,444; 0,919] (1.258 bahis, 35 isabet); ikili ROI 1,002 [0,720; 1,319] (1.742 bahis, 90 isabet). Ayar döneminde 1,061 ve 0,856 (GA'lar 1'i kapsıyor).
 - Kalibrasyon: model, kuralın seçtiği kombinasyonlarda isabeti ~1,5–1,8 kat fazla bekliyor (Σmodel 63 vs gerçek 35; 107 vs 90) → seçilenlerde kazanan-laneti; kural gerçek değer bulmuyor. Listenin tamamı (referans) ROI 0,75.
 - KARAR (ön kayıtlı): GA alt sınırı > 1 değil → yabancıda ikili değer kuponları KAPALI. Yalnız site değişikliği: Yabancı canlıda a_g1 üstelleri 0,765/0,638 olarak güncellendi (olasılık kalibrasyonu, adım 1).
+
+### T223 · Yabancı piyasasız model (oransız pistlerde altılı) (ÖN KAYIT, 2026-12-05 01:57)
+Soru: oranı olmayan yabancı pistlerde (ör. Turfway) yalnız at/jokey/baba geçmişi + kilo/handikap/start ile altılı kuponu kurulabilir mi? Onay: Doğan 5 Aralık 2026 01:57 ("evet öyle yap").
+- Model: T219 ile aynı özellikler ve yürüyen aylık eğitim (2025-01…), ama ln(piyasa) ÇIKARILMIŞ (yalnız 9 özellik; koşul-logit, λ=1). Kod: data/analiz/t223_piyasasiz.py (T219 başlığını çalıştırır).
+- Ölçüt 1 (olasılık): ortalama log-olasılık(kazanan) − log(1/n), 2026 aylarında (yürüyen, görülmemiş); gün kümeli bootstrap %97,5 GA. Kalibrasyon bilgisi: en yüksek p'li atın isabeti.
+- Ölçüt 2 (altılı, T221 ile aynı 6'lı ödeme kayıtları): her altılıyı tüm ayaklarda p_np ile, kur(…, 48 kombinasyon, 'favori') ile kur; isabet. Kıyas: aynı kombinasyon sayısında rastgele seçimin beklenen isabeti Π(k_i/n_i). Ana fark = isabet − rastgele beklenti, gün kümeli bootstrap %97,5 GA. ROI (büyük ödemeler dahil, Σödeme/Σkombinasyon) yalnız bilgi.
+- Karar: Ölçüt 2 ana farkın GA alt sınırı > 0 → oransız pistlerde altılı kuponu "deneysel, piyasasız" etiketiyle gösterilir (yalnız sıra kuvveti; değer iddiası yok). Aksi halde gösterilmez. Eşik/kombinasyon sayısı sonuçlara bakılarak değiştirilmez.
