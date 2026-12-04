@@ -1,0 +1,130 @@
+"""Yabancı koşular: kâğıt üstü kupon üretici (hipotez defteri T219/T220). KANIT DEĞİL, bahis önerisi DEĞİL.
+durum  : python -m tjk.yabanci_kupon durum   -> arşivden geçmiş durumu + model katsayıları (data/yabanci_model/durum.pkl, commit EDİLMEZ; Actions cache)
+tahmin : python -m tjk.yabanci_kupon tahmin  -> bugünün yabancı koşuları için docs/data/yabanci_kupon.json + data/yabanci_kupon_log/<gün>.csv.gz
+Özellik/formül t219_yabanci_model.py ile BİREBİR aynı (K=20, aynı sütunlar, lam=1)."""
+import os, sys, json, gzip, pickle, datetime as dt, itertools
+import numpy as np, pandas as pd
+from scipy.optimize import minimize
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DURUM = os.path.join(KOK, "data", "yabanci_model", "durum.pkl")
+CIK = os.path.join(KOK, "docs", "data", "yabanci_kupon.json")
+LOG = os.path.join(KOK, "data", "yabanci_kupon_log")
+COLS = ['at_n', 'at_res', 'at_pct', 'gap', 'jk_res', 'ba_res', 'kilo_r', 'hnd_r', 'st_r']
+K = 20.0
+
+
+def _fit(X, gg, y, lam=1.0):
+    st = np.r_[0, np.flatnonzero(np.diff(gg)) + 1]; cnt = np.diff(np.r_[st, len(gg)])
+    mu = X.mean(0); sd = X.std(0) + 1e-9; mu[0] = 0; sd[0] = 1; Z = (X - mu) / sd
+    def nll(b):
+        s = Z @ b; m = np.maximum.reduceat(s, st); e = np.exp(s - np.repeat(m, cnt)); p = e / np.repeat(np.add.reduceat(e, st), cnt)
+        return -(np.log(p[y == 1] + 1e-15)).sum() + lam * (b[1:] ** 2).sum(), -(Z[y == 1].sum(0)) + (Z * p[:, None]).sum(0) + 2 * lam * np.r_[0, b[1:]]
+    r = minimize(nll, np.r_[1.0, np.zeros(X.shape[1] - 1)], jac=True, method='L-BFGS-B')
+    return r.x, mu, sd
+
+
+def durum_kur():
+    from . import yabanci_temiz as YT
+    D = YT.yap()   # arşiv her gün büyür: her kuruluşta taze oku
+    D = D[(~D.kosmadi.astype(bool)) & D.ganyan.notna() & (D.ganyan > 1)].copy()
+    D['g'] = D.groupby(['tarih', 'hid', 'kosu']).ngroup(); n = D.groupby('g').no.transform('size'); D['kazandi'] = (D.sira == 1).astype(int); w = D.groupby('g').kazandi.transform('sum')
+    D = D[(n >= 5) & (w == 1)].copy()
+    D['pm'] = (1 / D.ganyan) / D.groupby('g').ganyan.transform(lambda s: (1 / s).sum()); D['lp'] = np.log(D.pm)
+    D = D.sort_values(['tarih', 'hid', 'kosu', 'no']).reset_index(drop=True); D['gi'] = D.groupby(['tarih', 'hid', 'kosu']).ngroup(); D['nf'] = D.groupby('gi').no.transform('size')
+    at, jk, ba = {}, {}, {}
+    F = {c: np.zeros(len(D)) for c in ['at_n', 'at_res', 'at_pct', 'gap', 'jk_res', 'ba_res']}
+    for t, S in D.groupby('tarih', sort=True):
+        for i, r in zip(S.index, S.itertuples()):
+            a = at.get(r.at); j = jk.get(r.jokey); b = ba.get(r.baba)
+            if a: F['at_n'][i] = np.log1p(a[0]); F['at_res'][i] = a[1] / (a[0] + K); F['at_pct'][i] = (a[2] + 0.5 * K) / (a[0] + K) - 0.5; F['gap'][i] = min((pd.Timestamp(r.tarih) - pd.Timestamp(a[3])).days, 180) / 30
+            else: F['gap'][i] = 6.0
+            if j: F['jk_res'][i] = j[1] / (j[0] + K)
+            if b and r.baba: F['ba_res'][i] = b[1] / (b[0] + K)
+        for r in S.itertuples():
+            res = r.kazandi - r.pm; pct = (r.sira - 1) / (r.nf - 1) if r.sira > 0 else 0.5
+            for dct, key in ((at, r.at), (jk, r.jokey), (ba, r.baba)):
+                if not key: continue
+                v = dct.setdefault(key, [0, 0.0, 0.0, r.tarih]); v[0] += 1; v[1] += res; v[2] += pct; v[3] = r.tarih
+    for c, v in F.items(): D[c] = v
+    D['kilo_r'] = D.kilo - D.groupby('gi').kilo.transform('mean'); D['hnd_r'] = D.hnd - D.groupby('gi').hnd.transform('mean'); D['st_r'] = (D.start / D.nf).fillna(0.5) - 0.5
+    D[['kilo_r', 'hnd_r']] = D[['kilo_r', 'hnd_r']].fillna(0)
+    b, mu, sd = _fit(D[['lp'] + COLS].values.copy(), D.gi.values, D.kazandi.values.astype(float))
+    d = {'at': at, 'jk': jk, 'ba': ba, 'b': b, 'mu': mu, 'sd': sd, 'son_gun': D.tarih.max(), 'koşu': int(D.gi.nunique()), 'kuruldu': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}
+    os.makedirs(os.path.dirname(DURUM), exist_ok=True); pickle.dump(d, open(DURUM, 'wb'))
+    print('durum kuruldu: koşu', d['koşu'], 'son gün', d['son_gun'], 'katsayılar', np.round(b, 3)); return d
+
+
+def oyun(ST, t, kosu_prog, g):
+    """kosu_prog: {no:{ad,jokey,baba,kilo,hnd,start}}, g: {no:ganyan}. -> DataFrame (no, g, pm, p1)"""
+    nos = [n for n in kosu_prog if g.get(n) and g[n] > 1]
+    if len(nos) < 5: return None
+    nf = len(nos); R = []
+    for n in nos:
+        h = kosu_prog[n]; a = ST['at'].get(h['ad']); j = ST['jk'].get(h['jokey']); b = ST['ba'].get(h['baba'])
+        R.append(dict(no=n, ad=h['ad'], jokey=h['jokey'], g=g[n],
+                      at_n=np.log1p(a[0]) if a else 0.0, at_res=a[1] / (a[0] + K) if a else 0.0, at_pct=(a[2] + 0.5 * K) / (a[0] + K) - 0.5 if a else 0.0,
+                      gap=min((pd.Timestamp(t) - pd.Timestamp(a[3])).days, 180) / 30 if a else 6.0, jk_res=j[1] / (j[0] + K) if j else 0.0, ba_res=b[1] / (b[0] + K) if (b and h['baba']) else 0.0,
+                      kilo=h['kilo'], hnd=h['hnd'], st=h['start']))
+    X = pd.DataFrame(R); X['pm'] = (1 / X.g) / (1 / X.g).sum(); X['lp'] = np.log(X.pm)
+    X['kilo_r'] = (X.kilo - X.kilo.mean()).fillna(0); X['hnd_r'] = (X.hnd - X.hnd.mean()).fillna(0); X['st_r'] = (X.st / nf).fillna(0.5) - 0.5
+    s = ((X[['lp'] + COLS].values - ST['mu']) / ST['sd']) @ ST['b']; e = np.exp(s - s.max()); X['p1'] = e / e.sum()
+    return X
+
+
+def kuponlar(X, f1008=None):
+    p = dict(zip(X.no, X.p1)); g = dict(zip(X.no, X.g)); nos = list(X.no)
+    gan = [dict(no=int(r.no), ad=r.ad, g=float(r.g), p=round(float(r.p1), 4), pm=round(float(r.pm), 4), deger=round(float(r.p1 * r.g), 2), oyna=bool(r.p1 * r.g > 1.10 and r.g < 100)) for r in X.itertuples()]
+    gan.sort(key=lambda x: -x['p'])
+    S = sorted(((i, j, p[i] * p[j] / (1 - p[i])) for i in nos for j in nos if i != j), key=lambda z: -z[2])[:4]
+    sirali = [dict(a=int(i), b=int(j), p=round(float(q), 4), oran=(f1008 or {}).get((int(i), int(j))), ev=(round(float(q * f1008[(int(i), int(j))]), 2) if f1008 and (int(i), int(j)) in f1008 else None)) for i, j, q in S]
+    U = {}
+    for i, j in itertools.combinations(nos, 2): U[(i, j)] = p[i] * p[j] / (1 - p[i]) + p[j] * p[i] / (1 - p[j])
+    ikili = [dict(a=int(i), b=int(j), p=round(float(q), 4)) for (i, j), q in sorted(U.items(), key=lambda z: -z[1])[:4]]
+    return gan, sirali, ikili
+
+
+def tahmin():
+    from . import yabanci_at as YA, atyapi as A
+    ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else durum_kur()
+    t = dt.datetime.utcnow().strftime('%Y-%m-%d')
+    muh = {}
+    try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
+    except Exception: pass
+    cikti = []; log = []
+    for h in YA.yabancilar(t, 1.5):
+        hid = YA._hid(h)
+        try: yar = (YA._get(A.DETAY, 1.5, params={"programId": h["id"]}).get("d") or {}).get("races") or []
+        except Exception as ex: print('program hata', hid, repr(ex)[:80]); continue
+        for k in yar:
+            kn = int(k['number']); m = muh.get(f"{hid.upper()}-{kn}") or {}
+            prog = {}
+            for a in k.get('horses') or []:
+                if not a.get('status', True): continue
+                prog[str(a['number'])] = dict(ad=(a.get('name') or '').strip(), jokey=((a.get('jockey') or {}).get('name') or '').strip(),
+                                              baba=(((a.get('parents') or {}).get('father') or {}).get('name') or ''), kilo=float(a.get('weight') or np.nan) if a.get('weight') else np.nan,
+                                              hnd=float(a.get('handicap') or 0) if str(a.get('handicap') or '').replace('.', '', 1).isdigit() else np.nan, start=float(a.get('start') or np.nan) if a.get('start') else np.nan)
+            g = {n: v for n, v in (m.get('g') or {}).items() if v}
+            X = oyun(ST, t, prog, g) if m and g else None
+            e = dict(yer=h['hippodrome'].get('place'), kosu=kn, saat_tr=m.get('saat_tr'), dk=m.get('dk'), mesafe=k.get('distance'), pist=k.get('raceCourseType'), ad=k.get('groupName') or k.get('typeDescription'))
+            if X is None: e['durum'] = 'oran bekleniyor (havuz ganyanı başlamasına ≤12 dk kala gelir)'
+            else:
+                e['durum'] = 'hazır'; e['gan'], e['sirali'], e['ikili'] = kuponlar(X)
+                if m.get('dk') is not None and m['dk'] > -3:
+                    for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1)))
+            cikti.append(e)
+    hazir = sum(1 for e in cikti if e['durum'] == 'hazır')
+    os.makedirs(os.path.dirname(CIK), exist_ok=True)
+    json.dump(dict(guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), tarih=t, model_gunu=ST['son_gun'], kosular=cikti,
+                   not_='KÂĞIT ÜSTÜ gözlem: kanıt değildir, bahis önerisi değildir (hipotez defteri T219/T220).'), open(CIK, 'w'), ensure_ascii=False, separators=(',', ':'))
+    if log:
+        os.makedirs(LOG, exist_ok=True); y = os.path.join(LOG, t + '.csv.gz')
+        N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1'])
+        if os.path.exists(y):
+            E = pd.read_csv(y); k = set(zip(N.hid, N.kosu)); E = E[[(a, b) not in k for a, b in zip(E.hid, E.kosu)]]; N = pd.concat([E, N])   # yarış başına SON görüntü
+        N.to_csv(y, index=False)
+    print('koşu', len(cikti), 'kupon hazır', hazir, 'log satır', len(log))
+
+
+if __name__ == '__main__':
+    {'durum': durum_kur, 'tahmin': tahmin}[sys.argv[1]]()

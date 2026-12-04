@@ -294,6 +294,7 @@ input[type=file]::file-selector-button{font:600 13.5px var(--f-body);margin-righ
     <button data-s="kanit"><b>Kanıt</b><span>Kanıt durumu</span></button>
     <button data-s="skor"><b>Test</b><span>Canlı model testi</span></button>
     <button data-s="abd"><b>Yabancı</b><span>Yurt dışı yarışlar</span></button>
+    <button data-s="ykupon"><b>Yabancı kupon</b><span>Kâğıt üstü, her koşu (T219/T220)</span></button>
     <button data-href="etiket.html"><b>Video etiketle</b><span>Pilot: 40 koşu, olay işaretleme</span></button>
     <button data-s="saglik"><b>Sistem sağlığı</b><span>Veri, model ve puan denetimi</span></button>
     <button data-s="arsiv"><b>Arşiv</b><span>Kanıt dışı kâğıt testler</span></button>
@@ -374,6 +375,10 @@ input[type=file]::file-selector-button{font:600 13.5px var(--f-body);margin-righ
     <div class="bolum"><h2>Değer filtresi: ikili ve üçlü</h2><div id="otoDeger"><div class="card empty">Yükleniyor…</div></div></div>
     <div class="bolum"><h2>Altılı kupon testi</h2><div class="bolum-not">Sistemin her gün kurduğu altılı kuponlar; kâğıt üstü.</div><div id="otoKupon"><div class="card empty">Yükleniyor…</div></div></div>
     <div class="bolum"><h2>Altılı kupon: AGF + piyasasız model (gölge)</h2><div class="bolum-not">T200 (11 Kasım 2026): AGF'nin %85'i + piyasasız modelin %15'i; yalnız AGF'li kontrol kuponuyla yan yana. Kâğıt üstü, kâr kanıtı yok; kural dondurulmuş. Asıl ölçü: kupon başına tutan ayak sayısı.</div><div id="pm0Kupon"><div class="card empty">Yükleniyor…</div></div></div>
+  </section>
+  <section id="ykupon" class="sec" hidden>
+    <div class="bolum-not">Kâğıt üstü gözlem. Yurtdışı model (T219) kapanış piyasasına karşı küçük bir olasılık üstünlüğü gösterdi ama kâr kanıtlanmadı; bu kuponlar bahis önerisi değildir ve kanıt hesabına girmez. Kupon yalnız havuz ganyanı gelen (başlamasına ≤12 dk) koşular için çıkar; ileriye dönük kayıt T220(B) için tutulur.</div>
+    <div id="ykIc"><div class="card empty">Yükleniyor…</div></div>
   </section>
   <section id="abd" class="sec" hidden>
     <div class="card">
@@ -1108,6 +1113,25 @@ function abdMuhEsle(r){   // SL koşusunu TJK muhtemel ganyan koşusuyla at adla
   return {g:mine.map(m=>{ const t=en.th.find(t=>t[1]===m); const v=t?en.k.g[t[0]]:null; return v?String(v).replace('.',','):''; }), yas:Math.round(yas), saat:en.k.saat_tr};
 }
 function abdOndalik(v){ v=String(v||'').trim().replace(',','.'); if(v.includes('/')){const[a,b]=v.split('/').map(Number); return b?a/b+1:NaN;} return parseFloat(v); }
+async function ykuponYukle(){
+  const ic=$('ykIc'); const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  try{
+    const d=await getJSON('data/yabanci_kupon.json'); const K=d.kosular||[];
+    const hz=K.filter(k=>k.durum==='hazır').sort((a,b)=>(a.dk==null?99:a.dk)-(b.dk==null?99:b.dk)), bk=K.filter(k=>k.durum!=='hazır');
+    let s=`<div class="sub" style="margin:0 0 10px">Güncelleme: ${esc(d.guncel)} · model verisi: ${esc(d.model_gunu)} · hazır ${hz.length} / toplam ${K.length} koşu</div>`;
+    if(!hz.length) s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. Kuponlar başlamasına ≤12 dk kala çıkar.</div>';
+    hz.forEach(k=>{
+      const dk=k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı');
+      const g=k.gan||[], oy=g.filter(x=>x.oyna);
+      s+=`<div class="card" style="margin-bottom:12px"><b>${esc(k.yer)} · ${esc(k.kosu)}. koşu</b><div class="sub">${esc(k.saat_tr||'')} TR · ${esc(dk)} · ${esc(k.mesafe||'')} m ${esc(k.pist||'')}</div>
+      <div style="margin:8px 0 4px"><b>Ganyan:</b> ${oy.length?oy.map(x=>`<b>${x.no}</b> ${esc(x.ad)} (ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger})`).join('; '):'değerli at yok'} <span class="sub">· en olası: ${g[0]?`${g[0].no} ${esc(g[0].ad)} %${(g[0].p*100).toFixed(1)}`:''}</span></div>
+      <div style="margin:4px 0"><b>Sıralı ikili:</b> ${(k.sirali||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div>
+      <div style="margin:4px 0"><b>İkili:</b> ${(k.ikili||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div></div>`;
+    });
+    if(bk.length) s+=`<details class="kb"><summary>Oran bekleyen koşular (${bk.length})</summary><div class="sub">${bk.map(k=>esc(k.yer)+' '+k.kosu+'.').join(' · ')}</div></details>`;
+    ic.innerHTML=s;
+  }catch(e){ ic.innerHTML='<div class="card empty">Henüz veri yok. İlk çalışma birkaç dakika sürer.</div>'; }
+}
 async function abdYukle(){
   try{ ABD=await (await fetch('data/abd.json?'+Date.now())).json(); }catch(e){ ABD={kosular:[]}; }
   try{ MUHC=await (await fetch('data/muh_canli.json?'+Date.now())).json(); }catch(e){ MUHC={}; }
@@ -1281,7 +1305,7 @@ $('abdYenile').onclick=async()=>{
     $('abdGuncel').textContent=r.ok?'İstek gitti. 1–2 dakika sonra sekmeyi yeniden aç.':'Hata '+r.status;
   }catch(e){ $('abdGuncel').textContent='Hata'; }
 };
-const TABS={canli:'tabCanli',s5:'tabKupon',kanit:'tabDiger',uyum:'tabDiger',abd:'tabDiger',bugun:'tabBugun',kosu:'tabKosu',egz:'tabKupon',ikili:'tabKupon',kupon2:'tabKupon',tegz:'tabKupon',skor:'tabDiger',bolton:'tabDiger',jason:'tabJason',sabit:'tabSabit',arsiv:'tabDiger',dosya:'tabDiger',saglik:'tabDiger'};
+const TABS={canli:'tabCanli',s5:'tabKupon',kanit:'tabDiger',uyum:'tabDiger',abd:'tabDiger',ykupon:'tabDiger',bugun:'tabBugun',kosu:'tabKosu',egz:'tabKupon',ikili:'tabKupon',kupon2:'tabKupon',tegz:'tabKupon',skor:'tabDiger',bolton:'tabDiger',jason:'tabJason',sabit:'tabSabit',arsiv:'tabDiger',dosya:'tabDiger',saglik:'tabDiger'};
 let SON_KUPON=ld('gm2_kupsek','kupon2'); if(['egz','ikili','tegz'].includes(SON_KUPON)) SON_KUPON='kupon2';   // 7 Kas 2026: Egzotik/İkili/Tüyo egz. alt sekmeleri kaldırıldı (Canlı'da daha iyi hâli var); kayıtları arka planda sürüyor
 
 async function uyumYukle(){
@@ -1339,6 +1363,7 @@ function sekme(ad){if(ad==='s5'){ EGT='S5'; sv('gm2_egt',EGT); ad='egz'; }
   if(ad==='ikili') degerYukle();
   if(ad==='tegz') tegzYukle();
   if(ad==='abd'&&!ABD) abdYukle();
+  if(ad==='ykupon') ykuponYukle();
   if(ad==='kanit'){ kanitYukle(); eskiKupKanit(); }
   if(ad==='saglik') saglikYukle();
   if(ad==='uyum') uyumYukle();
