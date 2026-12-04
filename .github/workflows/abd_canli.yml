@@ -13,6 +13,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   calis:
@@ -31,7 +32,7 @@ jobs:
         run: |
           git config user.name "tjk-bot"
           git config user.email "tjk-bot@users.noreply.github.com"
-          if [ "$OLAY" = "schedule" ]; then N=8; else N=1; fi
+          if [ "$OLAY" = "schedule" ] || [ "$OLAY" = "workflow_dispatch" ]; then N=8; else N=1; fi
           for i in $(seq 1 $N); do
             BAS=$(date +%s)
             python -m tjk.calistir abdcanli || true
@@ -44,3 +45,15 @@ jobs:
             [ "$i" -lt "$N" ] || break
             GEC=$(( $(date +%s) - BAS )); BEK=$(( 225 - GEC )); if [ "$BEK" -gt 20 ]; then python -m tjk.muhtemeller yakin $(( BEK - 8 )) || sleep $BEK; fi
           done
+      - name: Zincir (cron geciktiği için bir sonraki turu kendisi başlatır)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(date -u +%H); H=$((10#$H))
+          if [ -f data/log/zincir_dur ]; then echo "zincir_dur var"; exit 0; fi
+          if [ $H -ge 4 ] && [ $H -le 5 ]; then echo "pencere dışı (07:00–09:00 TR): zincir bekler, cron başlatır"; exit 0; fi
+          W="$GITHUB_REPOSITORY/actions/workflows/abd_canli.yml"
+          Q=$(gh api "repos/$W/runs?status=queued" --jq '.total_count' || echo 0)
+          P=$(gh api "repos/$W/runs?status=in_progress" --jq '.total_count' || echo 1)
+          if [ "$Q" -eq 0 ] && [ "$P" -le 1 ]; then gh api -X POST "repos/$W/dispatches" -f ref=main && echo "sonraki tur başlatıldı"; else echo "zaten sırada/çalışıyor: başlatılmadı (Q=$Q P=$P)"; fi
