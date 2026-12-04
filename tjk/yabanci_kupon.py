@@ -94,7 +94,7 @@ def kuponlar(X, M8=None, M10=None):
 def _bt(txt):
     """programdaki bahis metninden (üçlü, tabela, sıralı 5'li) oynanıyor mu. Metin boşsa None (bilinmiyor → kupon gösterilir); metin varsa anahtar sözcük aranır."""
     if not (txt or '').strip(): return None, None, None
-    u = txt.replace('İ', 'I').replace('ı', 'I').replace('Ü', 'U').replace('ü', 'U').upper()
+    u = txt.replace('İ', 'I').replace('ı', 'I').replace('Ü', 'U').replace('ü', 'U').replace('Ç', 'C').replace('ç', 'C').upper()
     return ('UCLU' in u), ('TABELA' in u), ("5'LI" in u)
 
 
