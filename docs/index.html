@@ -285,6 +285,7 @@ input[type=file]::file-selector-button{font:600 13.5px var(--f-body);margin-righ
     <button role="tab" id="tabJason" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>Jason</button>
     <button role="tab" id="tabSabit" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="10" rx="2"/><path d="M8 9V6a4 4 0 018 0v3"/></svg>Sabit</button>
     <button role="tab" id="tabCanli" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 000 11.4M17.7 6.3a8 8 0 010 11.4"/></svg>Canlı</button>
+    <button role="tab" id="tabYab" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5z"/></svg>Yabancı</button>
     <button role="tab" id="tabDiger" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>Diğer</button>
   </div>
   <div id="digerOrtu" hidden></div>
@@ -294,7 +295,6 @@ input[type=file]::file-selector-button{font:600 13.5px var(--f-body);margin-righ
     <button data-s="kanit"><b>Kanıt</b><span>Kanıt durumu</span></button>
     <button data-s="skor"><b>Test</b><span>Canlı model testi</span></button>
     <button data-s="abd"><b>Yabancı</b><span>Yurt dışı yarışlar</span></button>
-    <button data-s="ykupon"><b>Yabancı kupon</b><span>Kâğıt üstü, her koşu (T219/T220)</span></button>
     <button data-href="etiket.html"><b>Video etiketle</b><span>Pilot: 40 koşu, olay işaretleme</span></button>
     <button data-s="saglik"><b>Sistem sağlığı</b><span>Veri, model ve puan denetimi</span></button>
     <button data-s="arsiv"><b>Arşiv</b><span>Kanıt dışı kâğıt testler</span></button>
@@ -1305,7 +1305,7 @@ $('abdYenile').onclick=async()=>{
     $('abdGuncel').textContent=r.ok?'İstek gitti. 1–2 dakika sonra sekmeyi yeniden aç.':'Hata '+r.status;
   }catch(e){ $('abdGuncel').textContent='Hata'; }
 };
-const TABS={canli:'tabCanli',s5:'tabKupon',kanit:'tabDiger',uyum:'tabDiger',abd:'tabDiger',ykupon:'tabDiger',bugun:'tabBugun',kosu:'tabKosu',egz:'tabKupon',ikili:'tabKupon',kupon2:'tabKupon',tegz:'tabKupon',skor:'tabDiger',bolton:'tabDiger',jason:'tabJason',sabit:'tabSabit',arsiv:'tabDiger',dosya:'tabDiger',saglik:'tabDiger'};
+const TABS={canli:'tabCanli',s5:'tabKupon',kanit:'tabDiger',uyum:'tabDiger',abd:'tabDiger',ykupon:'tabYab',bugun:'tabBugun',kosu:'tabKosu',egz:'tabKupon',ikili:'tabKupon',kupon2:'tabKupon',tegz:'tabKupon',skor:'tabDiger',bolton:'tabDiger',jason:'tabJason',sabit:'tabSabit',arsiv:'tabDiger',dosya:'tabDiger',saglik:'tabDiger'};
 let SON_KUPON=ld('gm2_kupsek','kupon2'); if(['egz','ikili','tegz'].includes(SON_KUPON)) SON_KUPON='kupon2';   // 7 Kas 2026: Egzotik/İkili/Tüyo egz. alt sekmeleri kaldırıldı (Canlı'da daha iyi hâli var); kayıtları arka planda sürüyor
 
 async function uyumYukle(){
@@ -1355,7 +1355,7 @@ function sekme(ad){if(ad==='s5'){ EGT='S5'; sv('gm2_egt',EGT); ad='egz'; }
   if(arguments[0]==='dosya'){ accDurum(); yfDurum(); }
   digerAc(false);
   const btn=TABS[ad];
-  ['tabBugun','tabKosu','tabKupon','tabJason','tabSabit','tabCanli','tabDiger'].forEach(b=>$(b).setAttribute('aria-selected',b===btn));
+  ['tabBugun','tabKosu','tabKupon','tabJason','tabSabit','tabCanli','tabYab','tabDiger'].forEach(b=>$(b).setAttribute('aria-selected',b===btn));
   Object.keys(TABS).forEach(k=>{ $(k).hidden=k!==ad; });
   if(btn==='tabKupon'){ SON_KUPON=ad; sv('gm2_kupsek',ad); document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===ad)); }
   if(ad==='canli') canliCiz();
@@ -1374,7 +1374,7 @@ function sekme(ad){if(ad==='s5'){ EGT='S5'; sv('gm2_egt',EGT); ad='egz'; }
 }
 $('tabBugun').onclick=()=>sekme('bugun'); $('tabKosu').onclick=()=>sekme('kosu');
 $('tabKupon').onclick=()=>sekme(['kupon2','s5'].includes(SON_KUPON)?SON_KUPON:'kupon2'); $('tabJason').onclick=()=>sekme('jason'); $('tabSabit').onclick=()=>sekme('sabit');
-$('tabCanli').onclick=()=>sekme('canli'); $('tabDiger').onclick=()=>digerAc($('digerPanel').hidden); $('digerOrtu').onclick=()=>digerAc(false);
+$('tabCanli').onclick=()=>sekme('canli'); $('tabYab').onclick=()=>sekme('ykupon'); $('tabDiger').onclick=()=>digerAc($('digerPanel').hidden); $('digerOrtu').onclick=()=>digerAc(false);
 {const kg=$('knGit'); if(kg) kg.onclick=()=>sekme('kanit');}
 /* Sistem sağlığı (tjk/saglik.py → data/saglik.json) */
 let SAGLIK=null;
