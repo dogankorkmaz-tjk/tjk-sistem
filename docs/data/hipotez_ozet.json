@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-04T19:20",
+ "guncelleme": "2026-12-04T19:22",
  "sayim": {
   "Geçti": 18,
   "Elendi": 59,
-  "Karar belirsiz": 53,
+  "Karar belirsiz": 54,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 19,
+  "Sonuç bekleniyor": 18,
   "Karma": 2,
   "Aday / ileri takipte": 16
  },
@@ -1589,10 +1589,10 @@
    "id": "T220",
    "konu": "(kullanıcı onayı: \"onaylıdır\"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban…",
    "tarih": "2026-12-04",
-   "durum": "Sonuç bekleniyor",
-   "ozet": "",
+   "durum": "Karar belirsiz",
+   "ozet": "(A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 […",
    "neden": "",
-   "satir": 0
+   "satir": 2977
   }
  ]
 }

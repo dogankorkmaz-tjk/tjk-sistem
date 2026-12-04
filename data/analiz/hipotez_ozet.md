@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-04 19:20 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-04 19:22 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 18 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 18 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 18
 
@@ -134,7 +134,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 18 
 | T199 | AGF'den hesaplanan 'ilk3 sürpriz' etiketi (kullanıcı: "Yap"; gerekçe: altılıda ilk ayağa kadar yalnız en yakı… | Tanımlayıcı / keşif (karar yok) | (2026-11-10 23:50; t199_sonuc.txt; 18 gün, 307 koşu, 2.874 at; AGF-etiketli 568, kapanış-etiketli 748, ortak 541; Bonf. %97,5 GA): ANA (son AGF'den etiket): kazanma %16,4 vs AGF beklentisi %16,0 → +0,4 pp [−1,7; +2,6]; vs kapanış… | KARAR: işaret (nokta>0, alt ≤0; ilk-3 de alt<0) → 'AGF etiketi çalışıyor' DEĞİL. Bilgi: ilk görülen (sabah) AGF'den etiket: kazanma +2,1 pp [−0,2; +4,5], ilk-3 +4,3 pp [+1,5; +7,3], ROI −%12,9 [−26,3; +1,9]. Kapanış etiketi (T197) +3,9 pp [+2,5; +5,3]. Koşuda… |
 | T206 | oran dilimi → | Tanımlayıcı / keşif (karar yok) ~ | (2026-11-12 03:20; t206.json; 236.480 at, 2023-06→2026-11; ödeme dosyasıyla çapraz kontrol tutarlı: 2025 0,641, 2026 0,607): kör 1 TL ganyan ROI (büyük ödemeler dahil) oran diliminde: <1,5 0,651 [0,631; 0,672]; 1,5–2 0,653; 2–3 0… | (açık karar satırı yok, son cümlelerden çıkarıldı) ) T196'daki model kuralı ROI 0,89 (−%10,9) kör tabanın (0,62) çok üstünde: modelin seçimi ~+0,27 ROI puanı değer katıyor, ama kalan fark (1,0'a ulaşmak için ~+0,11) kapanmadı. Betimleyici; karar yok. |
 
-## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 53
+## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 54
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -191,8 +191,9 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 18 
 | T213 | "ana hipodrom" seçimi (zamana göre ayrık, geriye bakış yanlılığı yok; kullanıcı: "ana hipodromları belirleyel… | Karar belirsiz | (2026-11-15 03:00; t213.json; seçim 2025Q3–2026Q1, doğrulama 2026Q2–Q4; 8 hipodrom, diyarbakir <150 bahis dışarıda): A) seçim-ROI ile doğrulama-ROI Spearman ρ=+0,71, permütasyon p=0,029 → KURAL: "hipodrom farkı kalıcı". UYARI (ön… |  |
 | T214 | (KOŞULLU): hipodrom etkisinin tek modelde ölçümü + ana ölçütlerin hipodrom ayrımlı yeniden ölçümü (kullanıcı:… | Karar belirsiz | (2026-11-15 03:35; t214.json; E kolu 2025Q3→2026Q4, gün-kümeli bootstrap, Bonferroni %99,86): Hiyerarşik kazanan kazancı: μ=+0,0263 nats/koşu, τ²=3,7e-6 (τ=0,0019), τ² GA95 [0; 0,00024] → alt sınır 0 → | KARAR: hipodrom HETEROJENLİĞİ YOK (hipodromlar arası fark gürültü düzeyinde; büzmeli u_h ±0,0007). Hipodrom hücreleri: kazanan kazancı ve 2.–5. sıra kazancı (g25) 8 hipodromda pozitif ve iki yarıda aynı işaretli (dll: istanbul +0,022, ankara +0,027, izmir +0,… |
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
+| T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Karar belirsiz | (A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 [… |  |
 
-## Ön kayıtlı, sonucu henüz yok — 19
+## Ön kayıtlı, sonucu henüz yok — 18
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -214,4 +215,3 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 18 
 | T188 | sıralı ikili 'yüksek eşik' ileriye dönük kâğıt kaydı (kullanıcı: "o kuponları da canlı sekmesine ekle" | Sonuç bekleniyor |  |  |
 | T190 | kamçı gözlemi (kullanıcı: "Tamam test edelim"; fikir: yorumcunun "2 numaralı at 7 kamçı yedi" şüphesi, Bursa… | Sonuç bekleniyor |  |  |
 | T205 | pist gecikmesi → | Sonuç bekleniyor |  |  |
-| T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Sonuç bekleniyor |  |  |
