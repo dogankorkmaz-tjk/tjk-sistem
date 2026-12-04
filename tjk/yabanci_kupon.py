@@ -101,7 +101,9 @@ def _bt(txt):
 def tahmin():
     from . import yabanci_at as YA, atyapi as A
     ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else durum_kur()
-    t = dt.datetime.utcnow().strftime('%Y-%m-%d')
+    _tr = dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=3)))
+    TJK_GUN = (_tr - dt.timedelta(days=1) if _tr.hour < 6 else _tr).strftime('%Y-%m-%d')   # gece yarısından sonraki ABD koşuları önceki TJK gününe aittir
+    t = TJK_GUN
     muh = {}
     try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
     except Exception: pass
@@ -109,7 +111,7 @@ def tahmin():
     YB = {}; YLIVE = {}; YBETS = {}
     try:
         from .muhtemeller import yurtdisi_saatleri
-        YSAAT = yurtdisi_saatleri(dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=3))).strftime('%Y-%m-%d')) or {}
+        YSAAT = yurtdisi_saatleri(TJK_GUN) or {}
     except Exception as ex:
         YSAAT = {}; print('saat hata', repr(ex)[:80])
     F1 = {}
