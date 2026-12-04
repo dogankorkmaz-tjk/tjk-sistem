@@ -1493,7 +1493,7 @@ function canliCiz(){
   const el=$('canliIc'); if(!el||!VERI) return;
   const sig=s=>1/(1+Math.exp(-s));
   const liste=[]; (VERI.hipodromlar||[]).forEach(h=>h.kosular.forEach(k=>{ if(k.saat&&!k.sonuc){ const L=LIVE[h.id+'|'+k.kosu]; const sd=saatDuz(h,k); if(!sd) return; liste.push({h,k:{...k,saat:sd},key:h.id+'|'+k.kosu,dk:trDk(sd),L}); } }));
-  if(GUN!==trBugun()||!liste.length){ el.innerHTML='<div class="card empty">Bugün için bitmemiş koşu yok. Canlı sekme yalnız bugünün koşularında çalışır.</div>'; return; }
+  if(GUN!==trBugun()||!liste.length){ el.innerHTML='<div class="card empty">Bugün için bitmemiş koşu yok. Canlı sekme yalnız bugünün koşularında çalışır.</div>'+(GUN===trBugun()?'<details class="kb" style="margin-top:16px" open><summary>Yabancı (kâğıt üstü, kanıtsız)</summary><div class="sub" style="padding:8px 12px 0;color:var(--hot)">Kanıt değil, bahis önerisi değil: yurtdışı model henüz ileriye dönük doğrulanmadı (T220).</div><div id="ykCanliIc" style="padding:8px 12px 12px"><div class="sub">Yükleniyor…</div></div></details>':''); if(GUN===trBugun()) ykuponYukle('ykCanliIc'); return; }
   liste.sort((a,b)=>Math.abs(a.dk)-Math.abs(b.dk));
   const canlilar=liste.filter(x=>x.L&&Date.now()-x.L.ts<150000);
   if(!CANLI_SEC||!liste.some(x=>x.key===CANLI_SEC)) CANLI_SEC=(canlilar[0]||liste[0]).key;
