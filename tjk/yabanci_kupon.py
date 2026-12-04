@@ -50,7 +50,9 @@ def durum_kur():
     D['kilo_r'] = D.kilo - D.groupby('gi').kilo.transform('mean'); D['hnd_r'] = D.hnd - D.groupby('gi').hnd.transform('mean'); D['st_r'] = (D.start / D.nf).fillna(0.5) - 0.5
     D[['kilo_r', 'hnd_r']] = D[['kilo_r', 'hnd_r']].fillna(0)
     b, mu, sd = _fit(D[['lp'] + COLS].values.copy(), D.gi.values, D.kazandi.values.astype(float))
-    d = {'at': at, 'jk': jk, 'ba': ba, 'b': b, 'mu': mu, 'sd': sd, 'son_gun': D.tarih.max(), 'koşu': int(D.gi.nunique()), 'kuruldu': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}
+    X0 = D[['lp'] + COLS].values.copy(); X0[:, 0] = 0.0   # piyasasız model (T223): ln(piyasa) çıkarıldı
+    bn, mun, sdn = _fit(X0, D.gi.values, D.kazandi.values.astype(float))
+    d = {'at': at, 'jk': jk, 'ba': ba, 'b': b, 'mu': mu, 'sd': sd, 'b_np': bn, 'mu_np': mun, 'sd_np': sdn, 'son_gun': D.tarih.max(), 'koşu': int(D.gi.nunique()), 'kuruldu': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}
     os.makedirs(os.path.dirname(DURUM), exist_ok=True); pickle.dump(d, open(DURUM, 'wb'))
     print('durum kuruldu: koşu', d['koşu'], 'son gün', d['son_gun'], 'katsayılar', np.round(b, 3)); return d
 
@@ -70,6 +72,8 @@ def oyun(ST, t, kosu_prog, g):
     X['kilo_r'] = (X.kilo - X.kilo.mean()).fillna(0); X['hnd_r'] = (X.hnd - X.hnd.mean()).fillna(0); X['st_r'] = (X.st / nf).fillna(0.5) - 0.5
     Z = (X[['lp'] + COLS].values - ST['mu']) / ST['sd']; X['z6'] = Z[:, 1:] @ ST['b'][1:]   # piyasa dışı doğrusal puan (Türk Canlı'daki z6 ile aynı rol)
     s = Z @ ST['b']; e = np.exp(s - s.max()); X['p1'] = e / e.sum()
+    if 'b_np' in ST:
+        X0 = X[['lp'] + COLS].values.copy(); X0[:, 0] = 0.0; sn = ((X0 - ST['mu_np']) / ST['sd_np']) @ ST['b_np']; en = np.exp(sn - sn.max()); X['pn'] = en / en.sum()
     return X
 
 
@@ -100,7 +104,8 @@ def _bt(txt):
 
 def tahmin():
     from . import yabanci_at as YA, atyapi as A
-    ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else durum_kur()
+    ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else None
+    if ST is None or 'b_np' not in ST: ST = durum_kur()
     _tr = dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=3)))
     TJK_GUN = (_tr - dt.timedelta(days=1) if _tr.hour < 6 else _tr).strftime('%Y-%m-%d')   # gece yarısından sonraki ABD koşuları önceki TJK gününe aittir
     t = TJK_GUN
@@ -151,7 +156,13 @@ def tahmin():
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
             except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80])
             Xf = oyun(ST, t, prog, F1.get((hid, kn), {})) if X is None else None
-            RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else None)
+            Xn = None
+            if X is None and Xf is None:   # oran yok: piyasasız model (T223) — yalnız altılı bacağı için
+                try:
+                    Xn = oyun(ST, t, prog, {n: 2.0 for n in prog})
+                    if Xn is not None: Xn['p1'] = Xn['pn']; Xn['pm'] = Xn['pn']
+                except Exception: Xn = None
+            RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xn, 'piyasasız') if Xn is not None else None))
             YER[hid] = h['hippodrome'].get('place')
             import re as _re
             for mm in _re.finditer(r"(\d+)\. 6'LI GANYAN bu ko", k.get('bets') or ''): STARTS.setdefault(hid, set()).add(int(mm.group(1)))
@@ -191,12 +202,13 @@ def tahmin():
                 X, kay = v; ay.append(dict(kosu=kn, kaynak=kay, X=X))
             e = dict(yer=YER.get(hid), basla=b0, durum='hazır' if ok and kur else 'oran bekleniyor')
             if ok and kur:
-                sec = kur([{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a['X'].itertuples()} for a in ay], 48, 'deger')
+                vs = any(a['kaynak'] == 'piyasasız' for a in ay)   # piyasasız bacak varsa tüm kupon 'favori' modunda (T223 sınamasındaki gibi)
+                sec = kur([{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a['X'].itertuples()} for a in ay], 48, 'favori' if vs else 'deger')
                 tut = 1.0; leg = []
                 for a, ss in zip(ay, sec):
                     X = a['X'].set_index(X_NO := a['X'].no.astype(str)); q = float(sum(X.loc[n, 'p1'] for n in ss)); tut *= q
                     leg.append(dict(kosu=a['kosu'], kaynak=a['kaynak'], sec=[dict(no=int(n), ad=X.loc[n, 'ad'], p=round(float(X.loc[n, 'p1']), 3)) for n in ss]))
-                e.update(ayaklar=leg, kombin=int(np.prod([len(x) for x in sec])), tutma=round(tut, 4))
+                e.update(ayaklar=leg, kombin=int(np.prod([len(x) for x in sec])), tutma=round(tut, 4), piyasasiz=vs)
             else:
                 e['ayaklar'] = [dict(kosu=a['kosu'], kaynak=a['kaynak'], sec=[]) for a in ay]
             altili.append(e)

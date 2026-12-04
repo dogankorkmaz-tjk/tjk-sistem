@@ -3018,3 +3018,9 @@ Soru: oranı olmayan yabancı pistlerde (ör. Turfway) yalnız at/jokey/baba ge�
 - Ölçüt 1 (olasılık): ortalama log-olasılık(kazanan) − log(1/n), 2026 aylarında (yürüyen, görülmemiş); gün kümeli bootstrap %97,5 GA. Kalibrasyon bilgisi: en yüksek p'li atın isabeti.
 - Ölçüt 2 (altılı, T221 ile aynı 6'lı ödeme kayıtları): her altılıyı tüm ayaklarda p_np ile, kur(…, 48 kombinasyon, 'favori') ile kur; isabet. Kıyas: aynı kombinasyon sayısında rastgele seçimin beklenen isabeti Π(k_i/n_i). Ana fark = isabet − rastgele beklenti, gün kümeli bootstrap %97,5 GA. ROI (büyük ödemeler dahil, Σödeme/Σkombinasyon) yalnız bilgi.
 - Karar: Ölçüt 2 ana farkın GA alt sınırı > 0 → oransız pistlerde altılı kuponu "deneysel, piyasasız" etiketiyle gösterilir (yalnız sıra kuvveti; değer iddiası yok). Aksi halde gösterilmez. Eşik/kombinasyon sayısı sonuçlara bakılarak değiştirilmez.
+
+### T223 SONUÇ (2026-12-05 02:00) — data/analiz/t223_sonuc.txt
+- Ölçüt 1 (2026, 15.597 koşu): kazanan log(p_np·n) ort +0,0715 %97,5 GA [+0,0641; +0,0788] (rastgeleden iyi); en yüksek p'li at isabeti %21,3 (rastgele %12,5).
+- Ölçüt 2 (4.645 altılı, 48 komb. 'favori'): isabet 22, rastgele beklenen 1,1; ana fark +0,00449 [+0,00237; +0,00707] → ön kayıtlı koşul sağlandı. ROI (bilgi) 0,772 [0,167; 1,736] (çok geniş; en büyük ödeme 2,89 milyon).
+- BAĞLAM (dürüst not): aynı altılılarda T221'de piyasa favorileri (C1) 102 isabet yaptı; piyasasız model 22 → piyasa bilgisi olmadan kupon ~4–5 kat daha az tutuyor. Karar gereği oransız pistlerde altılı "deneysel, piyasasız" etiketiyle gösterilir; değer iddiası yok. Piyasasız bacak içeren altılı 'favori' modunda kurulur (karma kuponun kendisi ayrıca sınanmadı).
+- SİTE/SUNUCU: yabanci_kupon.durum_kur piyasasız katsayıları (b_np) da kuruyor; oran olmayan bacak 'piyasasız' kaynağıyla kupona giriyor.

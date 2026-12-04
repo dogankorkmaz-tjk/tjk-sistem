@@ -1,0 +1,31 @@
+at 377111 koşu 42001 2023-06-01 2026-12-03
+2025-01 7145 ok
+2025-02 6706 ok
+2025-03 6694 ok
+2025-04 7024 ok
+2025-05 7893 ok
+2025-06 7317 ok
+2025-07 7979 ok
+2025-08 7774 ok
+2025-09 7829 ok
+2025-10 10325 ok
+2025-11 9635 ok
+2025-12 9832 ok
+2026-01 10276 ok
+2026-02 9188 ok
+2026-03 9922 ok
+2026-04 9437 ok
+2026-05 9832 ok
+2026-06 9452 ok
+2026-07 12290 ok
+2026-08 13908 ok
+2026-09 14682 ok
+2026-10 16289 ok
+2026-11 18221 ok
+2026-12 1964 ok
+(1) 2026: kazanan log(p_np·n) ort +0.0715 %97,5 GA [+0.0641;+0.0788] (0 = rastgele); koşu 15597
+    en yüksek p_np atın isabeti 0.213 (rastgele 0.125)
+(2) altılı 4645 atlanan 3255 isabet 22 rastgele beklenen 1.1
+(2) ANA: isabet − rastgele beklenti (altılı başına) = +0.00449 %97,5 GA [+0.00237;+0.00707]; oran isabet/beklenen = 19.19
+    ROI (bilgi) 0.772 %97,5 GA [0.167;1.736]  ort kombinasyon 47.7  en büyük ödeme 2890311
+(2) KARAR: altılı kuponu piyasasız etiketiyle gösterilir
