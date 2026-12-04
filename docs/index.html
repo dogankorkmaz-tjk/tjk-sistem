@@ -1114,23 +1114,26 @@ function abdMuhEsle(r){   // SL koşusunu TJK muhtemel ganyan koşusuyla at adla
 }
 function abdOndalik(v){ v=String(v||'').trim().replace(',','.'); if(v.includes('/')){const[a,b]=v.split('/').map(Number); return b?a/b+1:NaN;} return parseFloat(v); }
 async function ykuponYukle(hedef){
-  const ic=$(hedef||'ykIc'); const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const ic=$(hedef||'ykIc'); const canli=hedef==='ykCanliIc'; const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   try{
     const d=await getJSON('data/yabanci_kupon.json'); const K=d.kosular||[];
-    const hz=K.filter(k=>k.durum==='hazır').sort((a,b)=>(a.dk==null?99:a.dk)-(b.dk==null?99:b.dk)), bk=K.filter(k=>k.durum!=='hazır');
-    let s=`<div class="sub" style="margin:0 0 10px">Güncelleme: ${esc(d.guncel)} · model verisi: ${esc(d.model_gunu)} · hazır ${hz.length} / toplam ${K.length} koşu</div>`;
-    { const P=[]; hz.forEach(k=>(k.gan||[]).filter(x=>x.oyna).forEach(x=>P.push({k,x})));
-      s+=`<div class="card" style="margin-bottom:12px;border-left:3px solid var(--accent)"><b>Değer / süpriz seçimleri (yabancı model)</b><div class="sub" style="margin:2px 0 6px">Ön kayıtlı kural (T220): model olasılığı × ganyan >1,10 ve ganyan <100. Jason değil: Jason Türk atlarıyla eğitildi, yabancıda çalışmaz; bunu T219 yabancı modeli üretiyor. Kâğıt üstü, kanıtsız.</div>`+(P.length?P.sort((p,q)=>q.x.deger-p.x.deger).map(({k,x})=>`<div style="margin:4px 0"><b>${esc(k.yer)} ${esc(k.kosu)}. koşu · ${x.no} ${esc(x.ad)}</b> — ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger} <span class="sub">(${k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı')})</span></div>`).join(''):'<div class="sub">Şu an değer seçimi yok.</div>')+'</div>'; }
-    if(!hz.length) s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. Kuponlar başlamasına ≤12 dk kala çıkar.</div>';
-    hz.forEach(k=>{
-      const dk=k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı');
-      const g=k.gan||[], oy=g.filter(x=>x.oyna);
-      s+=`<div class="card" style="margin-bottom:12px"><b>${esc(k.yer)} · ${esc(k.kosu)}. koşu</b><div class="sub">${esc(k.saat_tr||'')} TR · ${esc(dk)} · ${esc(k.mesafe||'')} m ${esc(k.pist||'')}</div>
-      <div style="margin:8px 0 4px"><b>Ganyan:</b> ${oy.length?oy.map(x=>`<b>${x.no}</b> ${esc(x.ad)} (ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger})`).join('; '):'değerli at yok'} <span class="sub">· en olası: ${g[0]?`${g[0].no} ${esc(g[0].ad)} %${(g[0].p*100).toFixed(1)}`:''}</span></div>
-      <div style="margin:4px 0"><b>Sıralı ikili:</b> ${(k.sirali||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div>
-      <div style="margin:4px 0"><b>İkili:</b> ${(k.ikili||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div></div>`;
-    });
-    if(bk.length) s+=`<details class="kb"><summary>Oran bekleyen koşular (${bk.length})</summary><div class="sub">${bk.map(k=>esc(k.yer)+' '+k.kosu+'.').join(' · ')}</div></details>`;
+    const hz=K.filter(k=>k.durum==='hazır').sort((a,b)=>(a.dk==null?99:a.dk)-(b.dk==null?99:b.dk));
+    const dkS=k=>k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı');
+    let s=`<div class="sub" style="margin:0 0 10px">Güncelleme: ${esc(d.guncel)} · hazır ${hz.length} / ${K.length} koşu</div>`;
+    if(canli){
+      if(!hz.length) s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. Sıralı bahisler başlamasına ≤12 dk kala çıkar.</div>';
+      hz.forEach(k=>{ s+=`<div class="card" style="margin-bottom:12px"><b>${esc(k.yer)} · ${esc(k.kosu)}. koşu</b><div class="sub">${esc(k.saat_tr||'')} TR · ${esc(dkS(k))}</div>
+        <div style="margin:6px 0 4px"><b>Sıralı ikili:</b> ${(k.sirali||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div>
+        <div style="margin:4px 0"><b>İkili:</b> ${(k.ikili||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div></div>`; });
+    } else {
+      const P=[]; hz.forEach(k=>(k.gan||[]).filter(x=>x.oyna).forEach(x=>P.push({k,x})));
+      s+=`<div class="card" style="margin-bottom:12px;border-left:3px solid var(--accent)"><b>Değerli atlar (yabancı model)</b><div class="sub" style="margin:2px 0 6px">Ön kayıtlı kural (T220): model olasılığı × ganyan >1,10 ve ganyan <100. Jason değil: Jason Türk atlarıyla eğitildi, yabancıda çalışmaz; bunu T219 yabancı modeli üretiyor.</div>`+(P.length?P.sort((p,q)=>q.x.deger-p.x.deger).map(({k,x})=>`<div style="margin:4px 0"><b>${esc(k.yer)} ${esc(k.kosu)}. koşu · ${x.no} ${esc(x.ad)}</b> — ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger} <span class="sub">(${esc(dkS(k))})</span></div>`).join(''):'<div class="sub">Şu an değerli at yok.</div>')+'</div>';
+      const A=(d.altili||[]); const ah=A.filter(a=>a.durum==='hazır');
+      s+=`<div class="card"><b>Altılı ganyan kuponları</b><div class="sub" style="margin:2px 0 6px">Her ayakta model olasılığı / piyasa oranına göre seçim, en çok 48 kombinasyon. Altılı için ayrı bir test YAPILMADI; kâğıt üstü. Bir ayağın oranı henüz yoksa kupon bekler; havuz ganyanı gelmeyen ayakta sabit ihtimalli oran kullanılır (sabit etiketi).</div>`;
+      if(!ah.length) s+=`<div class="sub">Şu an tamamlanmış altılı yok${A.length?' ('+A.length+' altılı oran bekliyor)':''}.</div>`;
+      ah.forEach(a=>{ s+=`<div style="margin:10px 0;padding-top:8px;border-top:1px solid var(--line)"><b>${esc(a.yer)} · ${esc(a.basla)}. koşudan başlayan altılı</b><div class="sub">${a.kombin} kombinasyon · tutma tahmini %${(a.tutma*100).toFixed(2)}</div>`+a.ayaklar.map((y,i)=>`<div style="margin:2px 0">${i+1}. ayak (${y.kosu}. koşu${y.kaynak==='sabit'?', sabit oran':''}): <b>${y.sec.map(z=>z.no).join('-')}</b> <span class="sub">${y.sec.map(z=>esc(z.ad)).join(', ')}</span></div>`).join('')+'</div>'; });
+      s+='</div>';
+    }
     ic.innerHTML=s;
   }catch(e){ ic.innerHTML='<div class="card empty">Henüz veri yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }

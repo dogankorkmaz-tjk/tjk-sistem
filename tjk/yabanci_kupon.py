@@ -91,7 +91,12 @@ def tahmin():
     muh = {}
     try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
     except Exception: pass
-    cikti = []; log = []
+    cikti = []; log = []; RX = {}; STARTS = {}; YER = {}
+    F1 = {}
+    fy = os.path.join(KOK, 'data', 'yabanci_piyasa', t + '.csv.gz')
+    if os.path.exists(fy):
+        E = pd.read_csv(fy); E = E[(E.kaynak == 'F') & (E.tip == 1001)].drop_duplicates(['prog', 'kosu', 'no'], keep='last')
+        for r in E.itertuples(): F1.setdefault((r.prog, int(r.kosu)), {})[str(int(r.no))] = float(r.oran)
     for h in YA.yabancilar(t, 1.5):
         hid = YA._hid(h)
         try: yar = (YA._get(A.DETAY, 1.5, params={"programId": h["id"]}).get("d") or {}).get("races") or []
@@ -106,6 +111,11 @@ def tahmin():
                                               hnd=float(a.get('handicap') or 0) if str(a.get('handicap') or '').replace('.', '', 1).isdigit() else np.nan, start=float(a.get('start') or np.nan) if a.get('start') else np.nan)
             g = {n: v for n, v in (m.get('g') or {}).items() if v}
             X = oyun(ST, t, prog, g) if m and g else None
+            Xf = oyun(ST, t, prog, F1.get((hid, kn), {})) if X is None else None
+            RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else None)
+            YER[hid] = h['hippodrome'].get('place')
+            import re as _re
+            for mm in _re.finditer(r"(\d+)\. 6'LI GANYAN bu ko", k.get('bets') or ''): STARTS.setdefault(hid, set()).add(int(mm.group(1)))
             e = dict(yer=h['hippodrome'].get('place'), kosu=kn, saat_tr=m.get('saat_tr'), dk=m.get('dk'), mesafe=k.get('distance'), pist=k.get('raceCourseType'), ad=k.get('groupName') or k.get('typeDescription'))
             if X is None: e['durum'] = 'oran bekleniyor (havuz ganyanı başlamasına ≤12 dk kala gelir)'
             else:
@@ -113,9 +123,32 @@ def tahmin():
                 if m.get('dk') is not None and m['dk'] > -3:
                     for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1)))
             cikti.append(e)
+    altili = []
+    try:
+        from .kupon import kur
+    except Exception as ex:
+        kur = None; print('kupon.kur yok', repr(ex)[:80])
+    for hid, bs in STARTS.items():
+        for b0 in sorted(bs):
+            ay = []; ok = True
+            for kn in range(b0, b0 + 6):
+                v = (RX.get(hid) or {}).get(kn)
+                if v is None: ok = False; ay.append(dict(kosu=kn, kaynak=None, sec=[])); continue
+                X, kay = v; ay.append(dict(kosu=kn, kaynak=kay, X=X))
+            e = dict(yer=YER.get(hid), basla=b0, durum='hazır' if ok and kur else 'oran bekleniyor')
+            if ok and kur:
+                sec = kur([{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a['X'].itertuples()} for a in ay], 48, 'deger')
+                tut = 1.0; leg = []
+                for a, ss in zip(ay, sec):
+                    X = a['X'].set_index(X_NO := a['X'].no.astype(str)); q = float(sum(X.loc[n, 'p1'] for n in ss)); tut *= q
+                    leg.append(dict(kosu=a['kosu'], kaynak=a['kaynak'], sec=[dict(no=int(n), ad=X.loc[n, 'ad'], p=round(float(X.loc[n, 'p1']), 3)) for n in ss]))
+                e.update(ayaklar=leg, kombin=int(np.prod([len(x) for x in sec])), tutma=round(tut, 4))
+            else:
+                e['ayaklar'] = [dict(kosu=a['kosu'], kaynak=a['kaynak'], sec=[]) for a in ay]
+            altili.append(e)
     hazir = sum(1 for e in cikti if e['durum'] == 'hazır')
     os.makedirs(os.path.dirname(CIK), exist_ok=True)
-    json.dump(dict(guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), tarih=t, model_gunu=ST['son_gun'], kosular=cikti,
+    json.dump(dict(guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), tarih=t, model_gunu=ST['son_gun'], kosular=cikti, altili=altili,
                    not_='KÂĞIT ÜSTÜ gözlem: kanıt değildir, bahis önerisi değildir (hipotez defteri T219/T220).'), open(CIK, 'w'), ensure_ascii=False, separators=(',', ':'))
     if log:
         os.makedirs(LOG, exist_ok=True); y = os.path.join(LOG, t + '.csv.gz')
