@@ -2995,3 +2995,12 @@ Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu gi
 - Yabancı sekmesi "Yabancı canlı" artık Türk Canlı'nın canliCiz() fonksiyonunun kendisini çalıştırıyor (koşu seçici, atlar, sıralı/sırasız ikili + canlı ödeme, bütçeli kupon kartları, üçlü, tabela, sıralı 5'li, değer kuponu, ayrıntılar). Veri: docs/data/yabanci_bugun.json (sunucu: model puanı z6, koşu saati, canlı havuz ganyan + ikili havuz ödemeleri).
 - Yabancıya uyarlanan: Harville üsleri 1 (T221 ile aynı); Benter/Jason = tek yabancı model (T219). Kapalı: fiyat modeli gerektiren "değer kuponu" kartları (üçlü/5'li; FM Türk havuzlarından kalibre). Açık ama uyarılı: ikili "Birleşik" kalibrasyonu (CB Türk kalibrasyonu, yabancıda doğrulanmadı).
 - Kural/model değişmedi (yalnız gösterim). Test kanıtı değişmedi: T221 sıralı ikili ROI 0,785, kâr yok.
+
+### T222 · Yabancı ikili havuzu: Harville üstelleri + değer kuralı (ÖN KAYIT, 2026-12-05 01:44)
+Soru: yabancıda Türk "değer kuralı" (model × canlı havuz ödemesi × 0,96 ≥ 1,2; sıralı ikili ve ikili, birim 1) kâr eder mi? Onay: Doğan 5 Aralık 2026 01:43.
+- Veri: data/muh/*.json yabancı koşular (hid = KEY küçük harf), 15 Ekim 2026–; her koşunun son havuz görüntüsü (dk 0–15 arası), resmî ödeme (data/yabanci_at, betTypeId 8 ve 10, prize = birim ödeme), sıra. Model olasılığı: T219 yürüyen p1 (kapanış ganyanı tabanlı; canlıda canlı ganyan kullanılır — sapma not edilir).
+- Adım 1 (olasılık uydurma, ROI'ye bakmadan): Harville γ2 (2. sıra üsteli) T219 yürüyen tahmin dosyasındaki 2025-01…2026-10-14 koşularından, log-olabilirlik ile. γ3 ayrıca (üçlü kupon için).
+- Adım 2 (DONMUŞ kural, sonuca bakıp değişmez): her koşuda havuz görüntüsünde listelenen sıralı ikili ve ikili kombinasyonlardan model_olasılığı × ödeme × 0,96 ≥ 1,2 olanların her birine 1 birim. Sıralı ikili modeli: Harville(γ1=1, γ2 adım 1). İkili = iki sıranın toplamı.
+- Dönemler: ayar/gözlem 15 Ekim–15 Kasım, SINAMA 16 Kasım 2026–bugün. Karar yalnız sınama döneminde.
+- Metrik: ROI = Σ ödeme / Σ bahis (büyük ödemeler dahil), gün kümeli bootstrap %97,5 GA (2000 çekiliş); ayrıca isabet, bahis sayısı, en büyük ödeme, kalibrasyon (Σ model olasılığı vs gerçek isabet).
+- Karar: sınama ROI GA alt sınırı > 1 → aday (forward gerekir); aksi → yabancıda ikili değer kuponları kapalı kalır. Betimsel not: eşiği 1,2 dışında hiçbir değere oynamayacağım (aranan eşik yok).
