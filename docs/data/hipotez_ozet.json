@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-04T19:44",
+ "guncelleme": "2026-12-04T19:53",
  "sayim": {
-  "Geçti": 18,
+  "Geçti": 19,
   "Elendi": 59,
   "Karar belirsiz": 54,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 19,
+  "Sonuç bekleniyor": 18,
   "Karma": 2,
   "Aday / ileri takipte": 16
  },
@@ -1598,10 +1598,10 @@
    "id": "T221",
    "konu": "(kullanıcı: \"test et geriye dönük\"): yurtdışı ALTILI ve SIRALI İKİLİ kuponları, resmî ödemelerle",
    "tarih": "2026-12-04",
-   "durum": "Sonuç bekleniyor",
-   "ozet": "",
-   "neden": "",
-   "satir": 0
+   "durum": "Geçti",
+   "ozet": "(yurtdışı altılı + sıralı ikili, resmî ödemeli; data/analiz/t221_altili_sirali.py, çıktı t221_sonuc.txt; Bonferroni %97,5 GA) Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu git pull ile silinmişti → yen…",
+   "neden": "KARAR: 'fark kanıtlanmadı' (M daha kötü); ROI adayı YOK. Yurtdışı altılı konusu KAPANDI (ileriye dönük izleme para olmadan sürer; sitedeki altılı kuponu kâğıt üstü ve geriye testte işe yaramadı). Teşhis: prize / Π(kazanan ganyanı) medyan 3,26 → ödeme birimi 1…",
+   "satir": 2989
   }
  ]
 }
