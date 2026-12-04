@@ -1131,7 +1131,7 @@ async function ykCanliYukle(){
       const g={}; Object.entries(v.g||{}).forEach(([a,b])=>{ g[parseInt(a)]=b; });
       LIVE[key]={g,hv:v.hv||{si:[],ik:[]},durum:v.durum||'AÇIK',ts:n,t:new Date(yas).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul'})+' · '+Math.max(0,Math.round((n-yas)/60000))+' dk önce'}; });
     YTS=n; canliCizY();
-  }catch(e){ ic.innerHTML='<div class="card empty">Yabancı canlı veri henüz yok. İlk çalışma birkaç dakika sürer.</div>'; }
+  }catch(e){ console.log('YERR',e.stack); ic.innerHTML='<div class="card empty">Yabancı canlı veri henüz yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }
 setInterval(()=>{ try{ if(YK_MOD==='canli'&&!$('ykupon').hidden&&!document.hidden) ykCanliYukle(); }catch(e){} },60000);
 async function ykuponYukle(){
@@ -1553,7 +1553,8 @@ function canliCiz(){
   if(gYok){ s+=`<div class="card empty">Benter puanı bu koşu için henüz hesaplanmadı; kuponlar o gelince çıkar.</div><details class="kb"><summary>Ayrıntılar</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:10px">${modelNotH}${atlarJ}</div></details>`; el.innerHTML=s; $(ID).onchange=SELH; return; }
   // değer bahisleri (gölge, T163 kuralı + T168 kayma): listelenen her kombinasyon için Benter p × canlı oran × 0,96 ≥ 1,2
   const KAY=(FM&&FM.kayma)||0.96;
-  const degerIk=(tur,sirali)=>{ const L2=((L.hv||{})[tur]||[]); if(!L2.length) return ''; if(Yb) return '<div class="sub" style="margin-bottom:6px"><b>En olası 10 kombinasyon</b> (model, canlı ödeme 1 TL başına, birleşik olasılık; EV gri, yalnız bilgi):</div>'+satir(havuzSatir(tur,sirali),true)+'<div class="sub" style="border:1px dashed var(--line);border-radius:8px;padding:6px 8px;margin-top:8px"><b>Değer kuponu yabancıda kapalı.</b> T222 sınamasında (yabancı havuz, 16 Kas–5 Ara) kural kâr göstermedi: '+(sirali?'sıralı ikili ROI 0,67 [0,44; 0,92]':'ikili ROI 1,00 [0,72; 1,32], kanıt yok')+'. Kural seçtiği kombinasyonları olduğundan değerli sanıyor (model beklentisi gerçekleşenin ~1,8 katı).</div>';
+  const tabSatir=satir;
+  const degerIk=(tur,sirali)=>{ const L2=((L.hv||{})[tur]||[]); if(!L2.length) return ''; if(Yb) return '<div class="sub" style="margin-bottom:6px"><b>En olası 10 kombinasyon</b> (model, canlı ödeme 1 TL başına, birleşik olasılık; EV gri, yalnız bilgi):</div>'+tabSatir(havuzSatir(tur,sirali),true)+'<div class="sub" style="border:1px dashed var(--line);border-radius:8px;padding:6px 8px;margin-top:8px"><b>Değer kuponu yabancıda kapalı.</b> T222 sınamasında (yabancı havuz, 16 Kas–5 Ara) kural kâr göstermedi: '+(sirali?'sıralı ikili ROI 0,67 [0,44; 0,92]':'ikili ROI 1,00 [0,72; 1,32], kanıt yok')+'. Kural seçtiği kombinasyonları olduğundan değerli sanıyor (model beklentisi gerçekleşenin ~1,8 katı).</div>';
     // T169 (7 Kas 2026): tek kupon — sıralı ikili virgüllü (1. sıra kümesi / 2. sıra kümesi), ikili kombine (n at); listede olmayan çiftin oranı 0,75 sayılır; ≤100 komb.; <20 TL → misli
     const Q={}; L2.forEach(([a,b,G])=>{ const ja=noj[a], jb=noj[b]; if(ja==null||jb==null||!(G>1)) return; Q[sirali?ja+'-'+jb:Math.min(ja,jb)+'-'+Math.max(ja,jb)]=G; });
     const MXG=Math.max(...L2.map(x=>x[2]).filter(v=>v>1),1);   // T169-B (7 Kas 2026): liste dışı sıralı ikili çiftinin oranı listedeki en yüksek orandan yüksektir → taban
