@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-03T18:51",
+ "guncelleme": "2026-12-04T19:11",
  "sayim": {
   "Geçti": 17,
   "Elendi": 59,
   "Karar belirsiz": 53,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 18,
+  "Sonuç bekleniyor": 19,
   "Karma": 2,
   "Aday / ileri takipte": 16
  },
@@ -1575,6 +1575,15 @@
    "ozet": "/ T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban…",
    "neden": "KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap…",
    "satir": 2936
+  },
+  {
+   "id": "T219",
+   "konu": "yurtdışı atlar için ayrı model (piyasaya karşı, kapanış ganyanıyla, yürüyen test)",
+   "tarih": "2026-12-04",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
   }
  ]
 }
