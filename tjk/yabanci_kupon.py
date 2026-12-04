@@ -117,6 +117,9 @@ def tahmin():
                                               baba=(((a.get('parents') or {}).get('father') or {}).get('name') or ''), kilo=float(a.get('weight') or np.nan) if a.get('weight') else np.nan,
                                               hnd=float(a.get('handicap') or 0) if str(a.get('handicap') or '').replace('.', '', 1).isdigit() else np.nan, start=float(a.get('start') or np.nan) if a.get('start') else np.nan)
             g = {n: v for n, v in (m.get('g') or {}).items() if v}
+            try:   # bayat muhtemel (15 dk'dan eski) kullanılmaz: biten koşular listede kalmasın
+                if m and (dt.datetime.utcnow() - dt.datetime.strptime(m['utc'], '%Y-%m-%dT%H:%M:%SZ')).total_seconds() > 900: g = {}
+            except Exception: pass
             X = oyun(ST, t, prog, g) if m and g else None
             Xf = oyun(ST, t, prog, F1.get((hid, kn), {})) if X is None else None
             RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else None)
