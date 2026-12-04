@@ -1114,34 +1114,34 @@ function abdMuhEsle(r){   // SL koşusunu TJK muhtemel ganyan koşusuyla at adla
   return {g:mine.map(m=>{ const t=en.th.find(t=>t[1]===m); const v=t?en.k.g[t[0]]:null; return v?String(v).replace('.',','):''; }), yas:Math.round(yas), saat:en.k.saat_tr};
 }
 function abdOndalik(v){ v=String(v||'').trim().replace(',','.'); if(v.includes('/')){const[a,b]=v.split('/').map(Number); return b?a/b+1:NaN;} return parseFloat(v); }
-let YK_MOD='canli', YK_SEC=null;
+let YK_MOD='canli', YK_SEC=null, YVERI=null, YSEC=null, YTS=0;
+// Yabancı canlı: Türk Canlı sekmesiyle AYNI canliCiz() (4 Aralık 2026); veri docs/data/yabanci_bugun.json (sunucu: tjk/yabanci_kupon.py)
+function canliCizY(){
+  if(!YVERI) return; const V=VERI, G=GUN, C=CANLI_SEC, Z=CZ;
+  VERI=YVERI; GUN=trBugun(); CANLI_SEC=YSEC; CZ={ic:'ykIc',sel:'ykSel2',y:true};
+  try{ canliCiz(); } finally{ YSEC=CANLI_SEC; VERI=V; GUN=G; CANLI_SEC=C; CZ=Z; } }
+async function ykCanliYukle(){
+  const ic=$('ykIc');
+  try{
+    const d=await getJSON('data/yabanci_bugun.json'); const n=Date.now();
+    const hip=(d.hipodromlar||[]).map(h=>({id:h.id,ad:h.ad,kosular:h.kosular.filter(k=>trDk(k.saat)>-25).map(k=>({...k,atlar:k.atlar.map(a=>({...a,z:a.z6,z2:a.z6}))}))})).filter(h=>h.kosular.length);
+    YVERI={tarih:trBugun(),hipodromlar:hip,w0:d.w0,w0_aday:d.w0,lp2_aday:0,w0_g1:d.w0,lp2_g1:0,a_g1:[1,1,1,1,1]};
+    Object.entries(d.live||{}).forEach(([key,v])=>{
+      const yas=Date.parse(String(v.utc||'').replace(' ','T')); if(!(n-yas<900000)) return;   // 15 dk'dan eski görüntü kullanılmaz
+      const g={}; Object.entries(v.g||{}).forEach(([a,b])=>{ g[parseInt(a)]=b; });
+      LIVE[key]={g,hv:v.hv||{si:[],ik:[]},durum:v.durum||'AÇIK',ts:n,t:new Date(yas).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul'})+' · '+Math.max(0,Math.round((n-yas)/60000))+' dk önce'}; });
+    YTS=n; canliCizY();
+  }catch(e){ ic.innerHTML='<div class="card empty">Yabancı canlı veri henüz yok. İlk çalışma birkaç dakika sürer.</div>'; }
+}
+setInterval(()=>{ try{ if(YK_MOD==='canli'&&!$('ykupon').hidden&&!document.hidden) ykCanliYukle(); }catch(e){} },60000);
 async function ykuponYukle(){
   const ic=$('ykIc'); const canli=YK_MOD==='canli'; document.querySelectorAll('#ykSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===YK_MOD)); const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  if(canli){ await ykCanliYukle(); return; }
   try{
     const d=await getJSON('data/yabanci_kupon.json'); const K=d.kosular||[];
     const hz=K.filter(k=>k.durum==='hazır').sort((a,b)=>(a.dk==null?99:a.dk)-(b.dk==null?99:b.dk));
     const dkS=k=>k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı');
     let s=`<div class="sub" style="margin:0 0 10px">Güncelleme: ${esc(d.guncel)} · hazır ${hz.length} / ${K.length} koşu</div>`;
-    if(canli){
-      if(!hz.length){ s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. TJK havuz oranları koşuya ~12 dk kala akmaya başlar; bu sayfa kendiliğinden dolar.</div>'; }
-      else {
-        const key=k=>k.yer+'|'+k.kosu;
-        if(!YK_SEC||!hz.some(k=>key(k)===YK_SEC)) YK_SEC=key(hz[0]);
-        const k=hz.find(x=>key(x)===YK_SEC);
-        const opt=hz.map(x=>`<option value="${esc(key(x))}"${key(x)===YK_SEC?' selected':''}>● ${esc(x.yer)} ${x.kosu}. koşu · ${esc(x.saat_tr||'')} · ${esc(dkS(x))}</option>`).join('');
-        s+=`<div class="card"><label class="sub" for="ykSel">Koşu seç (● = canlı havuz oranı geliyor)</label><select id="ykSel" class="alan" style="width:100%">${opt}</select></div>`;
-        const roz=n=>`<span class="no c${(n-1)%16+1}" style="display:inline-flex">${n}</span>`;
-        const f=x=>String(x).replace('.',',');
-        const at=k.atlar||[];
-        s+=`<div class="card"><b>Atlar · ganyan (yabancı model)</b><div class="sub" style="display:flex;gap:8px;color:var(--muted);font-size:11px;margin-top:4px"><span style="width:26px"></span><span style="flex:1">At</span><span style="width:44px;text-align:right">Gny</span><span style="width:48px;text-align:right">Piyasa</span><span style="width:48px;text-align:right">Model</span></div>`+
-          at.map(a=>`<div style="display:flex;gap:8px;align-items:center;margin:4px 0;font-size:13px"><span style="width:26px">${roz(a.no)}</span><span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(a.ad)}</span><span style="width:44px;text-align:right">${f(a.g)}</span><span style="width:48px;text-align:right">%${f((a.pm*100).toFixed(1))}</span><span style="width:48px;text-align:right"><b>%${f((a.p*100).toFixed(1))}</b></span></div>`).join('')+'</div>';
-        const tab=(rows,sr)=>`<div class="tablo"><table style="width:100%;border-collapse:collapse;font-size:13px"><tr style="text-align:left;color:var(--muted)"><th>Kombinasyon</th><th>Model</th><th>Canlı ödeme</th><th style="font-size:11px;font-weight:400">EV</th></tr>${rows.map(x=>`<tr><td>${roz(x.a)}<span style="color:var(--muted);margin:0 3px">${sr?'›':'+'}</span>${roz(x.b)}</td><td>%${f((x.p*100).toFixed(1))}</td><td>${x.oran?f(x.oran):'–'}</td><td>${x.ev!=null?`<b${x.ev>1?' style="color:var(--accent)"':''}>${f(x.ev)}</b>`:'–'}</td></tr>`).join('')}</table></div>`;
-        s+=`<div class="card"><b>Sıralı ikili</b><div class="sub" style="margin:2px 0 6px">En olası 6 kombinasyon (Harville). Canlı ödeme = TJK havuz muhtemeli (ödeme ile birebir doğrulandı); EV = model × ödeme (ham, kalibre edilmemiş). Geriye testte ROI ≈ 0,79: kâr kanıtı yok.</div>${tab(k.sirali||[],true)}</div>`;
-        s+=`<div class="card"><b>İkili</b><div class="sub" style="margin:2px 0 6px">En olası 6 sırasız kombinasyon.</div>${tab(k.ikili||[],false)}</div>`;
-        const oy=(k.gan||[]).filter(x=>x.oyna);
-        s+=`<div class="card"><b>Ganyan · değerli atlar</b><div class="sub" style="margin:2px 0 6px">T220 kuralı: model × ganyan >1,10 ve ganyan <100. Kâğıt üstü.</div>${oy.length?oy.map(x=>`<div style="margin:4px 0">${roz(x.no)} ${esc(x.ad)} — ganyan ${f(x.g)}, model %${f((x.p*100).toFixed(1))}, değer ${f(x.deger)}</div>`).join(''):'<div class="sub">Bu koşuda değerli at yok.</div>'}</div>`;
-      }
-    } else {
       const P=[]; hz.forEach(k=>(k.gan||[]).filter(x=>x.oyna).forEach(x=>P.push({k,x})));
       s+=`<div class="card" style="margin-bottom:12px;border-left:3px solid var(--accent)"><b>Değerli atlar (yabancı model)</b><div class="sub" style="margin:2px 0 6px">Ön kayıtlı kural (T220): model olasılığı × ganyan >1,10 ve ganyan <100. Jason değil: Jason Türk atlarıyla eğitildi, yabancıda çalışmaz; bunu T219 yabancı modeli üretiyor.</div>`+(P.length?P.sort((p,q)=>q.x.deger-p.x.deger).map(({k,x})=>`<div style="margin:4px 0"><b>${esc(k.yer)} ${esc(k.kosu)}. koşu · ${x.no} ${esc(x.ad)}</b> — ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger} <span class="sub">(${esc(dkS(k))})</span></div>`).join(''):'<div class="sub">Şu an değerli at yok.</div>')+'</div>';
       const A=(d.altili||[]); const ah=A.filter(a=>a.durum==='hazır');
@@ -1149,7 +1149,6 @@ async function ykuponYukle(){
       if(!ah.length) s+=`<div class="sub">Şu an tamamlanmış altılı yok${A.length?' ('+A.length+' altılı oran bekliyor)':''}.</div>`;
       ah.forEach(a=>{ s+=`<div style="margin:10px 0;padding-top:8px;border-top:1px solid var(--line)"><b>${esc(a.yer)} · ${esc(a.basla)}. koşudan başlayan altılı</b><div class="sub">${a.kombin} kombinasyon · tutma tahmini %${(a.tutma*100).toFixed(2)}</div>`+a.ayaklar.map((y,i)=>`<div style="margin:2px 0">${i+1}. ayak (${y.kosu}. koşu${y.kaynak==='sabit'?', sabit oran':''}): <b>${y.sec.map(z=>z.no).join('-')}</b> <span class="sub">${y.sec.map(z=>esc(z.ad)).join(', ')}</span></div>`).join('')+'</div>'; });
       s+='</div>';
-    }
     ic.innerHTML=s; const sel=$('ykSel'); if(sel) sel.onchange=e=>{ YK_SEC=e.target.value; ykuponYukle(); };
   }catch(e){ ic.innerHTML='<div class="card empty">Henüz veri yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }
@@ -1426,7 +1425,7 @@ const HIPKEY={diyarbakir:'DBAKIR'};
 function canliOran(h,k){ const L=LIVE[h.id+'|'+k.kosu]; if(!L||Date.now()-L.ts>150000) return null; let gerek=k.atlar.filter(a=>!a.kosmaz&&a.agf>0); if(gerek.length<5) gerek=k.atlar.filter(a=>!a.kosmaz);   // AGF'si olmayan koşu (altılının dışında kalan, örn. 1. koşu) da canlı oranla çalışır
   const eksik=gerek.filter(a=>!(L.g[a.no]>0)).length;   // TJK'nın muhtemelinde olmayan at = son dakika koşmaz (program henüz yenilenmemiş olabilir); en çok 2'ye tolerans
   if(gerek.length-eksik<5||eksik>2) return null; return L; }
-function trDk(saat){ const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Istanbul'})); return parseInt(saat.slice(0,2))*60+parseInt(saat.slice(3,5))-(n.getHours()*60+n.getMinutes()+n.getSeconds()/60); }
+function trDk(saat){ const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Istanbul'})); const t=parseInt(saat.slice(0,2))*60+parseInt(saat.slice(3,5)), s=n.getHours()*60+n.getMinutes()+n.getSeconds()/60; let d=t-s; if(t<360&&s>=720) d+=1440; else if(t>=720&&s<360) d-=1440; return d; }   // yabancı koşular gece yarısını aşar (4 Aralık 2026)
 function canliPill(){ let el=document.getElementById('canliPill'); if(!el){ el=document.createElement('div'); el.id='canliPill'; el.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:50;white-space:nowrap;background:#14532d;color:#fff;border-radius:999px;padding:5px 11px;font-size:12px;opacity:.93;cursor:pointer'; el.onclick=()=>{ if(LIVES.t) { CANLI_SEC=LIVES.hedef||CANLI_SEC; sekme('canli'); } }; document.body.appendChild(el); }
   if(!LIVES.t){ el.style.display=LIVES.hata?'block':'none'; el.style.background='#7f1d1d'; el.textContent=LIVES.hata?'Canlı oran alınamadı':''; return; }
   el.style.display='block'; el.style.background='#14532d'; el.textContent='● CANLI '+LIVES.t+(LIVES.kosu?' · '+LIVES.kosu:''); }
@@ -1509,19 +1508,21 @@ function degerKupon(p,qd,K,gm,GP,th,B,kip){
   let evT=0,pT=0,dIn=0; for(let i=0;i<N;i++) if(miss[i]===0){ evT+=ev[i]; pT+=pmA[i]; if(oran[i]>=th) dIn++; }
   const cost=cnt*bi, misli=cost<20?Math.ceil(20/cost):1;
   const r={sets:S.map(x=>[...x].sort((a,b)=>p[b]-p[a])),n:cnt,cost,misli,toplam:cost*misli,beklenen:evT/cost-1,tutma:pT,nDeger,dIn}; DK_MEMO.set(mk,r); return r; }
+let CZ={ic:'canliIc',sel:'canliSel',y:false};
 function canliCiz(){
-  const el=$('canliIc'); if(!el||!VERI) return;
+  const Yb=CZ.y, ID=CZ.sel, el=$(CZ.ic); if(!el||!VERI) return;
+  const SELH=e=>{ if(Yb){ YSEC=e.target.value; canliCizY(); } else { CANLI_SEC=e.target.value; canliCiz(); } };
   const sig=s=>1/(1+Math.exp(-s));
   const liste=[]; (VERI.hipodromlar||[]).forEach(h=>h.kosular.forEach(k=>{ if(k.saat&&!k.sonuc){ const L=LIVE[h.id+'|'+k.kosu]; const sd=saatDuz(h,k); if(!sd) return; liste.push({h,k:{...k,saat:sd},key:h.id+'|'+k.kosu,dk:trDk(sd),L}); } }));
-  if(GUN!==trBugun()||!liste.length){ el.innerHTML='<div class="card empty">Bugün için bitmemiş koşu yok. Canlı sekme yalnız bugünün koşularında çalışır.</div>'; return; }
+  if(GUN!==trBugun()||!liste.length){ el.innerHTML=Yb?'<div class="card empty">Şu an listede yabancı koşu yok (program henüz gelmedi ya da günün koşuları bitti).</div>':'<div class="card empty">Bugün için bitmemiş koşu yok. Canlı sekme yalnız bugünün koşularında çalışır.</div>'; return; }
   liste.sort((a,b)=>Math.abs(a.dk)-Math.abs(b.dk));
   const canlilar=liste.filter(x=>x.L&&Date.now()-x.L.ts<150000);
   if(!CANLI_SEC||!liste.some(x=>x.key===CANLI_SEC)) CANLI_SEC=(canlilar[0]||liste[0]).key;
   const cs=liste.find(x=>x.key===CANLI_SEC), {h,k,L}=cs;
   const opt=liste.slice().sort((a,b)=>a.dk-b.dk).map(x=>`<option value="${esc(x.key)}"${x.key===CANLI_SEC?' selected':''}>${x.L&&Date.now()-x.L.ts<150000?'● ':''}${esc(x.h.ad)} ${x.k.kosu}. koşu · ${esc(x.k.saat)}${devirBilgi(x.h.id,x.k.kosu)?' · DEVİR':''}</option>`).join('');
-  let s=`<div class="card"><label class="sub" for="canliSel">Koşu seç (● = canlı oran geliyor)</label><select id="canliSel" class="alan" style="width:100%">${opt}</select></div>`;
+  let s=`<div class="card"><label class="sub" for="${ID}">Koşu seç (● = canlı oran geliyor)</label><select id="${ID}" class="alan" style="width:100%">${opt}</select></div>`;
   const live=L&&Date.now()-L.ts<150000, hs=live?hesapla(h,k):null;
-  if(!hs||hs.kaynak!=='canli'){ s+=`<div class="card empty">${esc(h.ad)} ${k.kosu}. koşu için canlı muhtemel ganyan henüz yok (TJK oranları koşuya ~15 dk kala akmaya başlar). Koşuya yaklaşınca bu sayfa kendiliğinden dolar.</div>`; el.innerHTML=s; $('canliSel').onchange=e=>{CANLI_SEC=e.target.value;canliCiz();}; return; }
+  if(!hs||hs.kaynak!=='canli'){ s+=`<div class="card empty">${esc(h.ad)} ${k.kosu}. koşu için canlı muhtemel ganyan henüz yok (TJK oranları koşuya ~15 dk kala akmaya başlar). Koşuya yaklaşınca bu sayfa kendiliğinden dolar.</div>`; el.innerHTML=s; $(ID).onchange=SELH; return; }
   const mx=i=>hs.map[i].pg, gYok=Object.keys(hs.map).some(i=>hs.map[i].pg==null);   // sıralı bahisler yalnız Benter (6 Kasım 2026 Doğan: Jason/Bolton yedeği kaldırıldı)
   const ji=Object.keys(hs.map).map(Number).filter(i=>hs.map[i].pj!=null).sort((a,b)=>hs.map[b].pj-hs.map[a].pj);   // ganyan listesi Jason (6 Kasım 2026)
   const atlarJ=`<div class="card"><b>Atlar · ganyan (Jason)</b><div class="sub" style="display:flex;gap:8px;color:var(--muted);font-size:11px"><span style="width:26px"></span><span style="flex:1">At</span><span style="width:40px;text-align:right">Gny</span><span style="width:48px;text-align:right">Jason</span><span style="width:36px;text-align:right">EV</span><span style="width:48px;text-align:right">Benter</span></div>${ji.length?ji.map(i=>{ const a=k.atlar[i], m=hs.map[i]; return `<div class="sub" style="display:flex;gap:8px;align-items:center"><span class="no c${(a.no-1)%16+1}">${a.no}</span><span style="flex:1">${esc(a.at)}</span><span style="width:40px;text-align:right">${(L.g[a.no]||0).toFixed(1)}</span><b style="width:48px;text-align:right">${(m.pj*100).toFixed(1)}%</b><span style="width:36px;text-align:right${m.ejg!=null&&m.ejg>=1?';color:var(--good);font-weight:700':''}">${m.ejg!=null?f2(m.ejg):'–'}</span><span style="width:48px;text-align:right;color:var(--muted)">${m.pg!=null?(m.pg*100).toFixed(1)+'%':'–'}</span></div>`; }).join(''):'<div class="sub">Jason olasılıkları henüz yok.</div>'}</div>`;
@@ -1546,8 +1547,9 @@ function canliCiz(){
     rows.sort((a,b)=>(b.c??b.p)-(a.c??a.p)); return rows.slice(0,10); };
   const havVar=((L.hv||{}).si||[]).length>0;
   s+=`<div class="card yk"><div class="ykbas"><div class="ykno"><small>Koşu</small><b>${k.kosu}</b></div><div class="ykb"><b>${esc(h.ad)}</b><span class="ykt">${esc(k.saat)} · güncelleme ${esc(L.t||'')} · ${esc(String(L.durum||'').toLocaleLowerCase('tr'))}</span>${(k.degisiklik||[]).map(x=>`<span class="note" style="color:var(--hot);font-weight:600">⚠ ${esc(x)}</span>`).join('')}</div></div></div>`;
+  if(Yb) s+=`<div class="card" style="border-left:4px solid #b45309"><b>Yabancı koşu · deneysel</b><div class="sub">Model: yabancı veriyle kurulmuş (T219), sıra üstelleri 1 (Harville). Geçmişte yabancıda kâr kanıtı yok (T220/T221). Sıralı/sırasız ikili “Birleşik” sütunu ile Türk havuzlarından kalibre değer-kuponu fiyat modeli yabancıda doğrulanmadı: değer kuponları (fiyat modeli gerektirenler) bu sekmede kapalı. Kart notlarındaki geçmiş sınama rakamları (T23, T166, T169…) Türk koşularına aittir; yabancı için geçerli sayılmaz.</div></div>`;
   const modelNotH=`<div class="sub">Model: ${gYok?'<b>Benter puanı bu koşu için henüz hesaplanmadı</b>, sıralı kuponlar o gelince çıkar; ganyan listesi Jason':'sıralı bahisler Benter, ganyan listesi Jason'} olasılıkları, canlı ganyanla her 10 sn yenilenir. Bilgi amaçlıdır, bahis tavsiyesi değildir; hiçbir kural henüz kâr kanıtlamadı.</div>`;
-  if(gYok){ s+=`<div class="card empty">Benter puanı bu koşu için henüz hesaplanmadı; kuponlar o gelince çıkar.</div><details class="kb"><summary>Ayrıntılar</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:10px">${modelNotH}${atlarJ}</div></details>`; el.innerHTML=s; $('canliSel').onchange=e=>{CANLI_SEC=e.target.value;canliCiz();}; return; }
+  if(gYok){ s+=`<div class="card empty">Benter puanı bu koşu için henüz hesaplanmadı; kuponlar o gelince çıkar.</div><details class="kb"><summary>Ayrıntılar</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:10px">${modelNotH}${atlarJ}</div></details>`; el.innerHTML=s; $(ID).onchange=SELH; return; }
   // değer bahisleri (gölge, T163 kuralı + T168 kayma): listelenen her kombinasyon için Benter p × canlı oran × 0,96 ≥ 1,2
   const KAY=(FM&&FM.kayma)||0.96;
   const degerIk=(tur,sirali)=>{ const L2=((L.hv||{})[tur]||[]); if(!L2.length) return '';
@@ -1576,7 +1578,7 @@ function canliCiz(){
     let g='';
     if(sirali) g+=satir('Virgüllü: '+srt(A).map(no).join(',')+' / '+srt(Bs).map(no).join(','),`<div style="display:flex;align-items:center;gap:6px;margin-top:4px"><span class="sub" style="width:44px">1. at</span>${chips(A)}</div><div style="display:flex;align-items:center;gap:6px;margin-top:3px"><span class="sub" style="width:44px">2. at</span>${chips(Bs)}</div>`,cV(A,Bs).length);
     g+=satir('Kombine: '+srt(K1).map(no).join(','),`<div style="display:flex;align-items:center;gap:6px;margin-top:4px"><span class="sub" style="width:44px">Atlar</span>${chips(K1)}</div>`,cK(K1).length);
-    return kutu(`<b style="color:#15803d">Değer kuponu (gölge)</b>${g}<div class="sub" style="margin-top:4px;font-size:11px">Geçmiş ~5.000 koşu: ${sirali?'kombine +%20 [+3; +38], virgüllü +%15 [−1; +31] (T169-B)':'kombine +%17 [−2; +37]'}; ${sirali?'kural sonuçlara bakılarak adım adım seçildi, ileriye dönük doğrulanmalı':'kâr kanıtlanmadı'}. Oran yarış öncesine göre ~%4 düşük alınır (T168). Her gün kâğıt üstünde kaydedilir.</div>`,true); };
+    return kutu(`<b style="color:#15803d">Değer kuponu (gölge)</b>${g}<div class="sub" style="margin-top:4px;font-size:11px">${Yb?'Yabancıda bu kural sınanmadı (T221: yabancı sıralı ikilide model isabeti piyasadan çok az iyi, ROI 0,785). Türk koşularında geçmiş ~5.000 koşu: ':'Geçmiş ~5.000 koşu: '}${sirali?'kombine +%20 [+3; +38], virgüllü +%15 [−1; +31] (T169-B)':'kombine +%17 [−2; +37]'}; ${sirali?'kural sonuçlara bakılarak adım adım seçildi, ileriye dönük doğrulanmalı':'kâr kanıtlanmadı'}. Oran yarış öncesine göre ~%4 düşük alınır (T168). Her gün kâğıt üstünde kaydedilir.</div>`,true); };
   const dkKart=(baslik,K,Bt,not,kombineDe)=>{ const qn=ppAll.map(v=>Math.max(v||0,1e-9)), qs=qn.reduce((a,b)=>a+b,0), qd=qn.map(v=>v/qs);
     const chip=j=>`<span class="no c${(no(j)-1)%16+1}" style="display:inline-flex">${no(j)}</span>`;
     const tut=r=>`${r.n} komb. · ${f2(r.cost)} TL${r.misli>1?` · ${r.misli} misli = ${f2(r.toplam)} TL`:''}`;
@@ -1592,7 +1594,7 @@ function canliCiz(){
   if(havVar){ s+=bas('Sıralı ikili'); s+=kart('Değer kuponu','Canlı ödemeye göre seçilir.',degerIk('si',true)); DET.push('<b>Sıralı ikili · en olası 10 kombinasyon</b><div class="sub">Canlı ödeme (1 TL başına) + model×havuz birleşimi (T22, yaklaşık). Gri EV yalnız bilgi: kâr kanıtı yok.</div>'+satir(havuzSatir('si',true),true)); }
   if(((L.hv||{}).ik||[]).length){ s+=bas('Sırasız ikili'); s+=kart('Değer kuponu','Canlı ödemeye göre seçilir.',degerIk('ik',false)); DET.push('<b>Sırasız ikili · en olası 10 kombinasyon</b>'+satir(havuzSatir('ik',false),true)); }
   // kombine kuponlar: her sıraya birden fazla at; bütçeye göre genişletilir (besliKupon), tutma olasılığı model ve piyasa için
-  const ppAll=idxs.map(i=>hs.map[i].pp), GP=G5_P;
+  const ppAll=idxs.map(i=>hs.map[i].pp), GP=Yb?[1,1,1,1,1]:G5_P;
   const kupSatir=(sets,L,birim,etiket)=>{ const n=kombSay(sets), pW=a5.slice(0,L).map(g=>p.map(v=>Math.pow(Math.max(v,1e-9),g))), pT=pW.map(w=>w.reduce((a,b)=>a+b,0));
     const mW=GP.slice(0,L).map(g=>ppAll.map(v=>Math.pow(Math.max(v,1e-9),g))), mT=mW.map(w=>w.reduce((a,b)=>a+b,0));
     const prM=besliProb(pW,pT,sets), prP=besliProb(mW,mT,sets), fx=(v)=>(v*100).toFixed(v<0.1?2:1).replace('.',',');
@@ -1622,16 +1624,16 @@ function canliCiz(){
     else g='<div class="sub">Bu koşuda kupon çıkarılamadı (at sayısı az).</div>';
     s+=kart('Sıralı üçlü · değer odaklı kupon (ayrı)','Model 4 atı yalnız tutma olasılığına değil “olasılık / piyasa fiyatı”na bakarak seçer: favorileri bırakmadan piyasadan değerli gördüğü atlar öne çıkar. Geçmişte (1.429 koşu) kapsama kuponundan +0,06–0,10 ROI (T24); yine de ROI 1’in altında, kâr kanıtı yok.',g);
   }
-  if(k.uclu!==false) s+=dkKart('Sıralı üçlü · değer kuponu',3,500,'Geçmiş koşularda (havuz paylaşımı dahil): virgüllü +%17 [−26; +66] (T167), kombine +%18 [−25; +69] (T170); kâr kanıtlanmadı. Birim 2 TL, bütçe ≤500 TL. Tahmini getiri havuz paylaşımını içermez. Her gün kâğıt üstünde kaydedilir.',true);
+  if(k.uclu!==false&&!Yb) s+=dkKart('Sıralı üçlü · değer kuponu',3,500,'Geçmiş koşularda (havuz paylaşımı dahil): virgüllü +%17 [−26; +66] (T167), kombine +%18 [−25; +69] (T170); kâr kanıtlanmadı. Birim 2 TL, bütçe ≤500 TL. Tahmini getiri havuz paylaşımını içermez. Her gün kâğıt üstünde kaydedilir.',true);
   s+=bas('Tabela (ilk 4)');
   if(k.tabela===false) s+='<div class="sub" style="margin-top:8px">Bu koşuda tabela bahsi oynanmıyor: kupon üretilmedi.</div>'; else s+=kupKart('Tabela kupon (ilk 4)',4,1.5,[150],5,'⚠ Testte zararlı (T166: −%95) — yalnız ileriye dönük takip. Birim 1,5 TL. Sıralı: sıra başına çok at. Sırasız kombine: 5 at (6. at 250 kombinasyonu aştığı için eklenmez).',0.05);
   s+=bas('Sıralı 5’li'+(devirBilgi(h.id,k.kosu)?' '+devirRozet(devirBilgi(h.id,k.kosu)):''));
   { const dvb=devirBilgi(h.id,k.kosu); if(dvb) s+=`<div class="card" style="border-left:4px solid #b45309">${devirKutu(dvb,k)}</div>`; }
   if(k.besli===false) s+='<div class="sub" style="margin-top:8px">Bu koşuda sıralı 5’li bahis oynanmıyor: kupon üretilmedi.</div>'; else s+=kupKart('Sıralı 5’li kupon',5,1.25,[150,190,400],5,'Birim 1,25 TL. Sırasız kombine 5 at = 120 komb. Tutma olasılığı küçüktür; “piyasa” = aynı kuponun piyasa ganyanına göre olasılığı.',0.01);
-  if(k.besli!==false) s+=dkKart('Sıralı 5’li · değer kuponu',5,500,'Geçmiş koşularda (havuz paylaşımı dahil, 500 TL bütçe): virgüllü +%31 [−43; +131] (T167), kombine +%126 [−21; +315] (T170; yalnız 16 isabet, çok oynak); kâr kanıtlanmadı. Birim 1,25 TL. Tahmini getiri havuz paylaşımını içermez.',true);
+  if(k.besli!==false&&!Yb) s+=dkKart('Sıralı 5’li · değer kuponu',5,500,'Geçmiş koşularda (havuz paylaşımı dahil, 500 TL bütçe): virgüllü +%31 [−43; +131] (T167), kombine +%126 [−21; +315] (T170; yalnız 16 isabet, çok oynak); kâr kanıtlanmadı. Birim 1,25 TL. Tahmini getiri havuz paylaşımını içermez.',true);
   DET.push(atlarJ,modelNotH);
   s+=`<details class="kb" style="margin-top:16px"><summary>Ayrıntılar (tablolar, atlar)</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:14px">${DET.join('')}</div></details>`;
-  el.innerHTML=s; $('canliSel').onchange=e=>{CANLI_SEC=e.target.value;canliCiz();}; }
+  el.innerHTML=s; $(ID).onchange=SELH; }
 async function dgYukle(){ const el=$('dgIc'); if(!el) return;
   try{ const d=await getJSON('data/deger_golge.json'); const T=d.toplam||[], f=x=>x==null?'–':String(x).replace('.',',');
     el.innerHTML=T.length?`<div style="margin:2px 0 4px">${esc(d.baslangic)} tarihinden beri · ${d.gun} gün</div><table class="t" style="margin-top:4px"><tr><th>Kupon</th><th class="n">Koşu</th><th class="n">Tuttu</th><th class="n">Harcanan</th><th class="n">Kazanç</th><th class="n">Geri dönüş</th></tr>${T.map(t=>`<tr><td>${esc(t.ad)}</td><td class="n">${t.kosu}</td><td class="n">${t.isabet}${t.devir?' ('+t.devir+' devir)':''}</td><td class="n">${f(t.harcama)}</td><td class="n">${f(t.kazanc)}</td><td class="n">${t.geri_donus==null?'–':'×'+f(t.geri_donus)}</td></tr>`).join('')}</table><div style="margin-top:4px;font-size:11px">${esc(d.not||'')} Az koşuda sonuç gürültüdür.</div><div style="margin-top:6px;font-size:11px"><b>Değer işareti satırları (T188, 8 Kasım’dan itibaren):</b> sıralı ikili çiftlerinden modelin olasılığı piyasanınkinin ≥1,3 / ≥1,5 / ≥2,0 katı olanlara 1 TL (çift başına). Geriye test (2025–26): ≥1,5 ROI −5% [−19; +10], ≥2,0 +65% [−11; +149] (yalnız 21 isabet); kâr kanıtlanmadı, ileriye dönük doğrulama. Ana kol ≥1,5; karar 28 Şubat 2027.</div>`:'Henüz sonuçlanmış koşu yok (kayıt 7 Kasım 2026 başladı).';

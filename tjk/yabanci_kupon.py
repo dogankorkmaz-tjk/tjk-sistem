@@ -68,7 +68,8 @@ def oyun(ST, t, kosu_prog, g):
                       kilo=h['kilo'], hnd=h['hnd'], st=h['start']))
     X = pd.DataFrame(R); X['pm'] = (1 / X.g) / (1 / X.g).sum(); X['lp'] = np.log(X.pm)
     X['kilo_r'] = (X.kilo - X.kilo.mean()).fillna(0); X['hnd_r'] = (X.hnd - X.hnd.mean()).fillna(0); X['st_r'] = (X.st / nf).fillna(0.5) - 0.5
-    s = ((X[['lp'] + COLS].values - ST['mu']) / ST['sd']) @ ST['b']; e = np.exp(s - s.max()); X['p1'] = e / e.sum()
+    Z = (X[['lp'] + COLS].values - ST['mu']) / ST['sd']; X['z6'] = Z[:, 1:] @ ST['b'][1:]   # piyasa dışı doğrusal puan (Türk Canlı'daki z6 ile aynı rol)
+    s = Z @ ST['b']; e = np.exp(s - s.max()); X['p1'] = e / e.sum()
     return X
 
 
@@ -90,6 +91,13 @@ def kuponlar(X, M8=None, M10=None):
     return gan, sirali, ikili
 
 
+def _bt(txt):
+    """programdaki bahis metninden (üçlü, tabela, sıralı 5'li) oynanıyor mu. Metin boşsa None (bilinmiyor → kupon gösterilir); metin varsa anahtar sözcük aranır."""
+    if not (txt or '').strip(): return None, None, None
+    u = txt.replace('İ', 'I').replace('ı', 'I').replace('Ü', 'U').replace('ü', 'U').upper()
+    return ('UCLU' in u), ('TABELA' in u), ("5'LI" in u)
+
+
 def tahmin():
     from . import yabanci_at as YA, atyapi as A
     ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else durum_kur()
@@ -98,6 +106,12 @@ def tahmin():
     try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
     except Exception: pass
     cikti = []; log = []; RX = {}; STARTS = {}; YER = {}
+    YB = {}; YLIVE = {}; YBETS = {}
+    try:
+        from .muhtemeller import yurtdisi_saatleri
+        YSAAT = yurtdisi_saatleri(dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=3))).strftime('%Y-%m-%d')) or {}
+    except Exception as ex:
+        YSAAT = {}; print('saat hata', repr(ex)[:80])
     F1 = {}
     fy = os.path.join(KOK, 'data', 'yabanci_piyasa', t + '.csv.gz')
     if os.path.exists(fy):
@@ -121,6 +135,19 @@ def tahmin():
                 if m and (dt.datetime.utcnow() - dt.datetime.strptime(m['utc'], '%Y-%m-%dT%H:%M:%SZ')).total_seconds() > 900: g = {}
             except Exception: pass
             X = oyun(ST, t, prog, g) if m and g else None
+            try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
+                Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
+                saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr')
+                bt = _bt(k.get('bets') or '')
+                if Xz is not None and saat:
+                    zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
+                    YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
+                        kosu=kn, saat=saat, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
+                        atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
+                    YBETS[f'{hid}|{kn}'] = (k.get('bets') or '')[:300]
+                if m and g and Xz is not None:
+                    YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
+            except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80])
             Xf = oyun(ST, t, prog, F1.get((hid, kn), {})) if X is None else None
             RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else None)
             YER[hid] = h['hippodrome'].get('place')
@@ -140,6 +167,8 @@ def tahmin():
                                     except Exception: continue
                                     if o: PM.setdefault((int(y["raceNo"]), int(bb["betTypeId"])), {})[(n1, n2) if int(bb["betTypeId"]) == 8 else (min(n1, n2), max(n1, n2))] = o
                     except Exception as ex: print('Probables hata', hid, repr(ex)[:80])
+                if f'{hid}|{kn}' in YLIVE:
+                    YLIVE[f'{hid}|{kn}']['hv'] = dict(si=[[a, b, o] for (a, b), o in (PM.get((kn, 8)) or {}).items()], ik=[[a, b, o] for (a, b), o in (PM.get((kn, 10)) or {}).items()])
                 e['durum'] = 'hazır'; e['gan'], e['sirali'], e['ikili'] = kuponlar(X, PM.get((kn, 8)), PM.get((kn, 10)))
                 e['atlar'] = [dict(no=int(r.no), ad=r.ad, jokey=r.jokey, g=float(r.g), pm=round(float(r.pm), 4), p=round(float(r.p1), 4)) for r in X.sort_values('no').itertuples()]
                 e['havuz_cift'] = bool(PM.get((kn, 8)))
@@ -173,6 +202,11 @@ def tahmin():
     os.makedirs(os.path.dirname(CIK), exist_ok=True)
     json.dump(dict(guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), tarih=t, model_gunu=ST['son_gun'], kosular=cikti, altili=altili,
                    not_='KÂĞIT ÜSTÜ gözlem: kanıt değildir, bahis önerisi değildir (hipotez defteri T219/T220).'), open(CIK, 'w'), ensure_ascii=False, separators=(',', ':'))
+    try:
+        b0 = float(ST['b'][0] / ST['sd'][0])
+        json.dump(dict(tarih=t, guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), w0=round(b0, 4), hipodromlar=[dict(v, kosular=sorted(v['kosular'], key=lambda z: z['kosu'])) for v in YB.values()], live=YLIVE, bets=YBETS),
+                  open(os.path.join(os.path.dirname(CIK), 'yabanci_bugun.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    except Exception as ex: print('yabanci_bugun yazılamadı', repr(ex)[:100])
     if log:
         os.makedirs(LOG, exist_ok=True); y = os.path.join(LOG, t + '.csv.gz')
         N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1'])

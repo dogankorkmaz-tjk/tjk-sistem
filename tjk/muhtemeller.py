@@ -194,6 +194,18 @@ def program_saatleri(tarih):
     return out
 
 
+def yurtdisi_saatleri(tarih):
+    """Gün dosyasından yalnız yabancı koşular: {KEY(büyük harf): {koşu_no: 'SS:DD'}} (Yabancı Canlı sekmesi, 4 Aralık 2026)."""
+    yol = tarih.replace("-", "/")
+    ck = _json(f"{HOST}{yol}/checksum.json")
+    if not ck or not ck.get("day"):
+        return {}
+    gj = _json(f"{CDN}{yol}/day-{ck['day']}.json")
+    if not gj or not gj.get("success"):
+        return {}
+    return {str(y["KEY"]).upper(): {int(k["NO"]): k["SAAT"] for k in y.get("kosular", []) if k.get("SAAT")} for y in gj["data"]["yarislar"] if y.get("YURTDISI")}
+
+
 def _dk(saat, simdi):
     bas = datetime.datetime.combine(simdi.date(), datetime.time.fromisoformat(saat))
     if bas.hour < 6 and simdi.hour >= 12:
