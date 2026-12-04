@@ -1,0 +1,33 @@
+at 377111 koşu 42001 2023-06-01 2026-12-03
+2025-01 7145 ok
+2025-02 6706 ok
+2025-03 6694 ok
+2025-04 7024 ok
+2025-05 7893 ok
+2025-06 7317 ok
+2025-07 7979 ok
+2025-08 7774 ok
+2025-09 7829 ok
+2025-10 10325 ok
+2025-11 9635 ok
+2025-12 9832 ok
+2026-01 10276 ok
+2026-02 9188 ok
+2026-03 9922 ok
+2026-04 9437 ok
+2026-05 9832 ok
+2026-06 9452 ok
+2026-07 12290 ok
+2026-08 13908 ok
+2026-09 14682 ok
+2026-10 16289 ok
+2026-11 18221 ok
+2026-12 1964 ok
+TOPLAM   koşu 26391  M1−M0 kazanan +0.00586 nats/koşu  %95 GA [+0.00465;+0.00700]
+A        koşu 13195  M1−M0 kazanan +0.00508 nats/koşu  %95 GA [+0.00342;+0.00667]
+B        koşu 13196  M1−M0 kazanan +0.00663 nats/koşu  %95 GA [+0.00496;+0.00837]
+ikincil sıralı-ikili(Harville) kazanç +0.01307 [+0.01138;+0.01478] (26390 koşu)
+M0 kayıp 1.8704  M1 kayıp 1.8645  eşit 2.1318
+ROI(model p×ganyan>1.10) bahis 608 ROI 6.888 %95 GA [1.694;14.453] (büyük ödemeler dahil)
+ROI(model p×ganyan>1.25) bahis 150 ROI 22.880 %95 GA [1.720;50.974] (büyük ödemeler dahil)
+KARAR: SAĞLANDI (A ve B alt sınır>0)

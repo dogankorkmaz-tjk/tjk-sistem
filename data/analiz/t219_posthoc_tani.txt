@@ -1,0 +1,27 @@
+at 377111 koşu 42001 2023-06-01 2026-12-03
+337 bahis 33 kazanan; beklenen kazanan(p1): 17.2 (piyasa pm): 11.3
+         n   w   roi
+tarih               
+2025   101  13  3.41
+2026   236  20  2.08
+             tarih                             yer                    at  ganyan        pm        p1         S  nf
+183670  2025-06-12        Newbury Birleşik Krallık       A BIT OF SPIRIT   48.80  0.016940  0.022855  1.209693   9
+343872  2026-10-07      Horseshoe Indianapolis ABD                MOWINS   48.75  0.017795  0.023189  1.152730   6
+163385  2025-03-17             Mahoning Valley ABD    SHEZA SAID GOODBYE   41.90  0.021077  0.026769  1.132350   7
+368546  2026-11-20        ClubHipico Santiago Şili                KORPER   38.80  0.017870  0.028354  1.442299  12
+319522  2026-08-18  Club Hipico de Concepcion Şili       MILENARIA (CHI)   37.75  0.019705  0.030038  1.344357  10
+267316  2026-03-20           Launceston Avustralya  STAR PERFORMER (AUS)   35.10  0.023740  0.031746  1.200096   7
+251296  2026-01-30                    Meydan Dubai          TAIFUU (DEN)   33.75  0.024562  0.032890  1.206344  14
+237679  2025-12-18             Mahoning Valley ABD       PANTHERA'S FATE   33.75  0.020500  0.037224  1.445352  10
+357755  2026-11-02                 Mountaineer ABD    A LITTLE BIT CRAZY   33.30  0.027646  0.040439  1.086216   6
+291154  2026-06-03      Horseshoe Indianapolis ABD               HAWKEYE   33.10  0.026411  0.035393  1.143892   9
+373222  2026-11-28                Belmont Park ABD    WHITE SMOKE RISING   31.20  0.027493  0.036944  1.165783   7
+203801  2025-08-31                Longchamp Fransa               BAD BOY   30.60  0.024385  0.037460  1.340173  16
+yer
+Saratoga ABD                  12
+Deauville Fransa              14
+Finger Lakes ABD              15
+Horseshoe Indianapolis ABD    16
+Woodbine Kanada               20
+dtype: int64
+at_n==0 oranı bahislerde 0.4 tümünde 0.26

@@ -1,0 +1,10 @@
+src=open('data/analiz/t219_yabanci_model.py').read().split("rows=[]")[0]
+exec(src)
+exec("rows=[]"+open('data/analiz/t219_yabanci_model.py').read().split("rows=[]")[1].split("W=T[T.kz]")[0])
+T['S']=T.groupby('gi').ganyan.transform(lambda s:(1/s).sum())
+B=T[(T.p1*T.ganyan>1.10)&(T.ganyan<50)].copy();B['getiri']=np.where(B.kz,B.ganyan,0)
+print(len(B),'bahis',B.kz.sum(),'kazanan; beklenen kazanan(p1):',round(B.p1.sum(),1),'(piyasa pm):',round(B.pm.sum(),1))
+print(B.groupby(B.tarih.str[:4]).agg(n=('kz','size'),w=('kz','sum'),roi=('getiri','mean')).round(2))
+print(B[B.kz].sort_values('ganyan',ascending=False)[['tarih','yer','at','ganyan','pm','p1','S','nf']].head(12).to_string())
+print(B.groupby('yer').size().sort_values().tail(5))
+print('at_n==0 oranı bahislerde',(B.at_n==0).mean().round(2),'tümünde',(T.at_n==0).mean().round(2))
