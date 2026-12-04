@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-04T19:17",
+ "guncelleme": "2026-12-04T19:20",
  "sayim": {
   "Geçti": 18,
   "Elendi": 59,
   "Karar belirsiz": 53,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 18,
+  "Sonuç bekleniyor": 19,
   "Karma": 2,
   "Aday / ileri takipte": 16
  },
@@ -1584,6 +1584,15 @@
    "ozet": "(yurtdışı atlar, kapanış ganyanına karşı; ön kayıt + düzeltmeye göre, tek koşu; data/analiz/t219_yabanci_model.py, çıktı t219_sonuc.txt) Veri: 42.001 koşu / 377.111 at (2023-06-01..2026-12-03; 1.276 gün); yürüyen test 2025-01..20…",
    "neden": "KARAR (ön kayıtlı kural: A ve B'nin ikisinde alt sınır > 0): SAĞLANDI. Etki küçük (yurtiçi Benter +0,016'nın ~üçte biri); kaynak: jokey/baba geçmiş artığı (+), handikap (+), at geçmişi (hafif −), son eğitim katsayıları standartlaştırılmış: lp 0,865; hnd_r 0,0…",
    "satir": 2962
+  },
+  {
+   "id": "T220",
+   "konu": "(kullanıcı onayı: \"onaylıdır\"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban…",
+   "tarih": "2026-12-04",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
   }
  ]
 }
