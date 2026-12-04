@@ -1125,7 +1125,7 @@ async function ykCanliYukle(){
   try{
     const d=await getJSON('data/yabanci_bugun.json'); const n=Date.now();
     const hip=(d.hipodromlar||[]).map(h=>({id:h.id,ad:h.ad,kosular:h.kosular.filter(k=>trDk(k.saat)>-25).map(k=>({...k,atlar:k.atlar.map(a=>({...a,z:a.z6,z2:a.z6}))}))})).filter(h=>h.kosular.length);
-    YVERI={tarih:trBugun(),hipodromlar:hip,w0:d.w0,w0_aday:d.w0,lp2_aday:0,w0_g1:d.w0,lp2_g1:0,a_g1:[1,1,1,1,1]};
+    YVERI={tarih:trBugun(),hipodromlar:hip,w0:d.w0,w0_aday:d.w0,lp2_aday:0,w0_g1:d.w0,lp2_g1:0,a_g1:[1,0.765,0.638,0.638,0.638]};
     Object.entries(d.live||{}).forEach(([key,v])=>{
       const yas=Date.parse(String(v.utc||'').replace(' ','T')); if(!(n-yas<900000)) return;   // 15 dk'dan eski görüntü kullanılmaz
       const g={}; Object.entries(v.g||{}).forEach(([a,b])=>{ g[parseInt(a)]=b; });
@@ -1547,12 +1547,12 @@ function canliCiz(){
     rows.sort((a,b)=>(b.c??b.p)-(a.c??a.p)); return rows.slice(0,10); };
   const havVar=((L.hv||{}).si||[]).length>0;
   s+=`<div class="card yk"><div class="ykbas"><div class="ykno"><small>Koşu</small><b>${k.kosu}</b></div><div class="ykb"><b>${esc(h.ad)}</b><span class="ykt">${esc(k.saat)} · güncelleme ${esc(L.t||'')} · ${esc(String(L.durum||'').toLocaleLowerCase('tr'))}</span>${(k.degisiklik||[]).map(x=>`<span class="note" style="color:var(--hot);font-weight:600">⚠ ${esc(x)}</span>`).join('')}</div></div></div>`;
-  if(Yb) s+=`<div class="card" style="border-left:4px solid #b45309"><b>Yabancı koşu · deneysel</b><div class="sub">Model: yabancı veriyle kurulmuş (T219), sıra üstelleri 1 (Harville). Geçmişte yabancıda kâr kanıtı yok (T220/T221). Sıralı/sırasız ikili “Birleşik” sütunu ile Türk havuzlarından kalibre değer-kuponu fiyat modeli yabancıda doğrulanmadı: değer kuponları (fiyat modeli gerektirenler) bu sekmede kapalı. Kart notlarındaki geçmiş sınama rakamları (T23, T166, T169…) Türk koşularına aittir; yabancı için geçerli sayılmaz.</div></div>`;
+  if(Yb) s+=`<div class="card" style="border-left:4px solid #b45309"><b>Yabancı koşu · deneysel</b><div class="sub">Model: yabancı veriyle kurulmuş (T219), sıra üstelleri yabancı sonuçlardan uydurulmuş (0,77 / 0,64; T222). Geçmişte yabancıda kâr kanıtı yok (T220/T221). Sıralı/sırasız ikili “Birleşik” sütunu ile Türk havuzlarından kalibre değer-kuponu fiyat modeli yabancıda doğrulanmadı: değer kuponları (fiyat modeli gerektirenler) bu sekmede kapalı. Kart notlarındaki geçmiş sınama rakamları (T23, T166, T169…) Türk koşularına aittir; yabancı için geçerli sayılmaz.</div></div>`;
   const modelNotH=`<div class="sub">Model: ${gYok?'<b>Benter puanı bu koşu için henüz hesaplanmadı</b>, sıralı kuponlar o gelince çıkar; ganyan listesi Jason':'sıralı bahisler Benter, ganyan listesi Jason'} olasılıkları, canlı ganyanla her 10 sn yenilenir. Bilgi amaçlıdır, bahis tavsiyesi değildir; hiçbir kural henüz kâr kanıtlamadı.</div>`;
   if(gYok){ s+=`<div class="card empty">Benter puanı bu koşu için henüz hesaplanmadı; kuponlar o gelince çıkar.</div><details class="kb"><summary>Ayrıntılar</summary><div style="padding:0 12px 12px;display:flex;flex-direction:column;gap:10px">${modelNotH}${atlarJ}</div></details>`; el.innerHTML=s; $(ID).onchange=SELH; return; }
   // değer bahisleri (gölge, T163 kuralı + T168 kayma): listelenen her kombinasyon için Benter p × canlı oran × 0,96 ≥ 1,2
   const KAY=(FM&&FM.kayma)||0.96;
-  const degerIk=(tur,sirali)=>{ const L2=((L.hv||{})[tur]||[]); if(!L2.length) return '';
+  const degerIk=(tur,sirali)=>{ const L2=((L.hv||{})[tur]||[]); if(!L2.length) return ''; if(Yb) return '<div class="sub" style="border:1px dashed var(--line);border-radius:8px;padding:6px 8px"><b>Değer kuponu yabancıda kapalı.</b> T222 sınamasında (yabancı havuz, 16 Kas–5 Ara) kural kâr göstermedi: '+(sirali?'sıralı ikili ROI 0,67 [0,44; 0,92]':'ikili ROI 1,00 [0,72; 1,32], kanıt yok')+'. Kural seçtiği kombinasyonları olduğundan değerli sanıyor (model beklentisi gerçekleşenin ~1,8 katı).</div>';
     // T169 (7 Kas 2026): tek kupon — sıralı ikili virgüllü (1. sıra kümesi / 2. sıra kümesi), ikili kombine (n at); listede olmayan çiftin oranı 0,75 sayılır; ≤100 komb.; <20 TL → misli
     const Q={}; L2.forEach(([a,b,G])=>{ const ja=noj[a], jb=noj[b]; if(ja==null||jb==null||!(G>1)) return; Q[sirali?ja+'-'+jb:Math.min(ja,jb)+'-'+Math.max(ja,jb)]=G; });
     const MXG=Math.max(...L2.map(x=>x[2]).filter(v=>v>1),1);   // T169-B (7 Kas 2026): liste dışı sıralı ikili çiftinin oranı listedeki en yüksek orandan yüksektir → taban

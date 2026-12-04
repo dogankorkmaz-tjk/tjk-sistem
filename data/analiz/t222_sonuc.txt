@@ -1,0 +1,43 @@
+at 377111 koşu 42001 2023-06-01 2026-12-03
+2025-01 7145 ok
+2025-02 6706 ok
+2025-03 6694 ok
+2025-04 7024 ok
+2025-05 7893 ok
+2025-06 7317 ok
+2025-07 7979 ok
+2025-08 7774 ok
+2025-09 7829 ok
+2025-10 10325 ok
+2025-11 9635 ok
+2025-12 9832 ok
+2026-01 10276 ok
+2026-02 9188 ok
+2026-03 9922 ok
+2026-04 9437 ok
+2026-05 9832 ok
+2026-06 9452 ok
+2026-07 12290 ok
+2026-08 13908 ok
+2026-09 14682 ok
+2026-10 16289 ok
+2026-11 18221 ok
+2026-12 1964 ok
+Harville γ2=0.765 γ3=0.638 (ayar koşu 23012); γ=1 için nll2=42653.5, uydurulan=42347.4
+ödeme kaydı sıralı 43199 ikili 39030
+{'muh_koşu': 4341, 'havuzsuz': 3314, 'T yok': 300, 'kazanan uyuşmuyor': 12, 'ödeme yok': 0, 'kullanılan': 715}
+Sıralı ikili — listelenen tüm kombinasyonlar (referans) ve kural (EV≥1,2):
+  hepsi · tümü                       bahis  15556 gün  29 isabet  483  ROI 0.746 %97,5 GA [0.682;0.803]  en büyük ödeme 99  Σmodel 429.5 gerçek 483
+  KURAL ev≥1,2 · tümü                bahis   1756 gün  29 isabet   57  ROI 0.781 %97,5 GA [0.575;1.012]  en büyük ödeme 96  Σmodel 91.3 gerçek 57
+  hepsi · ayar 15 Eki–15 Kas         bahis   3877 gün  10 isabet  126  ROI 0.688 %97,5 GA [0.597;0.771]  en büyük ödeme 96  Σmodel 116.4 gerçek 126
+  KURAL ev≥1,2 · ayar 15 Eki–15 Kas  bahis    498 gün  10 isabet   22  ROI 1.061 %97,5 GA [0.615;1.556]  en büyük ödeme 96  Σmodel 28.0 gerçek 22
+  hepsi · SINAMA 16 Kas–             bahis  11679 gün  19 isabet  357  ROI 0.765 %97,5 GA [0.689;0.843]  en büyük ödeme 99  Σmodel 313.1 gerçek 357
+  KURAL ev≥1,2 · SINAMA 16 Kas–      bahis   1258 gün  19 isabet   35  ROI 0.671 %97,5 GA [0.444;0.919]  en büyük ödeme 86  Σmodel 63.2 gerçek 35
+İkili — listelenen tüm kombinasyonlar (referans) ve kural (EV≥1,2):
+  hepsi · tümü                       bahis  14833 gün  29 isabet  615  ROI 0.719 %97,5 GA [0.666;0.771]  en büyük ödeme 137  Σmodel 574.8 gerçek 615
+  KURAL ev≥1,2 · tümü                bahis   2389 gün  29 isabet  125  ROI 0.962 %97,5 GA [0.728;1.205]  en büyük ödeme 137  Σmodel 153.3 gerçek 125
+  hepsi · ayar 15 Eki–15 Kas         bahis   3594 gün  10 isabet  153  ROI 0.625 %97,5 GA [0.539;0.714]  en büyük ödeme 76  Σmodel 152.4 gerçek 153
+  KURAL ev≥1,2 · ayar 15 Eki–15 Kas  bahis    647 gün  10 isabet   35  ROI 0.856 %97,5 GA [0.506;1.129]  en büyük ödeme 49  Σmodel 46.4 gerçek 35
+  hepsi · SINAMA 16 Kas–             bahis  11239 gün  19 isabet  462  ROI 0.750 %97,5 GA [0.688;0.810]  en büyük ödeme 137  Σmodel 422.4 gerçek 462
+  KURAL ev≥1,2 · SINAMA 16 Kas–      bahis   1742 gün  19 isabet   90  ROI 1.002 %97,5 GA [0.720;1.319]  en büyük ödeme 137  Σmodel 106.9 gerçek 90
+KARAR: yalnız SINAMA satırlarında KURAL ROI GA alt sınırı > 1 ise aday; aksi halde kapalı kalır.

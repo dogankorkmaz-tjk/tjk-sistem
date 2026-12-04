@@ -3004,3 +3004,10 @@ Soru: yabancıda Türk "değer kuralı" (model × canlı havuz ödemesi × 0,96 
 - Dönemler: ayar/gözlem 15 Ekim–15 Kasım, SINAMA 16 Kasım 2026–bugün. Karar yalnız sınama döneminde.
 - Metrik: ROI = Σ ödeme / Σ bahis (büyük ödemeler dahil), gün kümeli bootstrap %97,5 GA (2000 çekiliş); ayrıca isabet, bahis sayısı, en büyük ödeme, kalibrasyon (Σ model olasılığı vs gerçek isabet).
 - Karar: sınama ROI GA alt sınırı > 1 → aday (forward gerekir); aksi → yabancıda ikili değer kuponları kapalı kalır. Betimsel not: eşiği 1,2 dışında hiçbir değere oynamayacağım (aranan eşik yok).
+
+### T222 SONUÇ (2026-12-05 01:53) — data/analiz/t222_sonuc.txt
+- Harville üstelleri (yabancı, 23.012 ayar koşusu): γ2=0,765, γ3=0,638 (Türkiye 0,80/0,69'a yakın; γ=1'e göre log-olabilirlik 306 daha iyi).
+- Kullanılabilen koşu 715 (muh'ta son AÇIK havuz görüntüsü + T219 tahmini + ödeme; 3.314 koşuda açık havuz görüntüsü yok, 300'ünde T tahmini yok). Önceki "2.333 havuzlu" sayımım gevşekti (kapalı havuz dahil).
+- SINAMA (16 Kas–5 Ara, 19 gün), kural EV≥1,2: sıralı ikili ROI 0,671 [0,444; 0,919] (1.258 bahis, 35 isabet); ikili ROI 1,002 [0,720; 1,319] (1.742 bahis, 90 isabet). Ayar döneminde 1,061 ve 0,856 (GA'lar 1'i kapsıyor).
+- Kalibrasyon: model, kuralın seçtiği kombinasyonlarda isabeti ~1,5–1,8 kat fazla bekliyor (Σmodel 63 vs gerçek 35; 107 vs 90) → seçilenlerde kazanan-laneti; kural gerçek değer bulmuyor. Listenin tamamı (referans) ROI 0,75.
+- KARAR (ön kayıtlı): GA alt sınırı > 1 değil → yabancıda ikili değer kuponları KAPALI. Yalnız site değişikliği: Yabancı canlıda a_g1 üstelleri 0,765/0,638 olarak güncellendi (olasılık kalibrasyonu, adım 1).
