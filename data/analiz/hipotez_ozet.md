@@ -1,11 +1,11 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-04 19:11 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-04 19:17 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 17 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 59 · Karar belirsiz: 53 · Geçti: 18 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
 
-## Geçenler (kural sağlandı) — 17
+## Geçenler (kural sağlandı) — 18
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 17 
 | T175 | koşu türü (kullanıcı: "Maiden mesela genelde süprize açıktır"; "tüm koşu tipleri için… hem sıralı bahisler he… | Geçti | (data/analiz/t175_kosu_turu.py → t175_sonuc.txt; 6.363 koşu, tür bilinmeyen 357) A) İlk 3'te favori-dışı at: Handikap %92,6, Satış %91,8, Maiden %89,6, Şartlı %88,0, KV %85,9; favori kazanma: Handikap %31,6 (en düşük), KV %39,7 (… | KARAR: filtre/özellik yok. İLERİ PENCERE ÖN KAYDI (şimdi): deger_golge kayıtlarına koşu türü eklenir; 2027-02'de (i) Handikap vs Şartlı, (ii) Maiden vs diğer ROI farkı ileri veride test edilir (2 karşılaştırma, %97,5). |
 | T183 | görüntü pilotu: tüm koşu boyunca kamera kapsamı (kullanıcı: "bu videoları bize faydalı hale getirecek bir şey… | Geçti ~ | (cv_tum.yml 42425744816; data/cv_tum/ozet.txt; 20 koşu): ≥5 at görülen kare payı medyan %66 (ort. %68) → eşik %40 GEÇİLDİ. Segment: start (ilk %20) ve orta %70–95; son %20 çoğunlukla %0–35 (bitişe doğru yakın/önden plan). Yan kon… | (açık karar satırı yok, son cümlelerden çıkarıldı) %66 (ort. %68) → eşik %40 GEÇİLDİ. Segment: start (ilk %20) ve orta %70–95; son %20 çoğunlukla %0–35 (bitişe doğru yakın/önden plan). Yan konum koşunun büyük kısmında ölçülebilir, bitiş bölümü hariç. |
 | T184-C | yan konumun sıra/perspektif etkisinden arındırılması (kullanıcı: "Yap") | Geçti | (t184c_sonuc.txt; 562 koşu) Birincil LAT (x'e göre artık log h) ~ FM: −0,048 [−0,076; −0,021]; kapı kontrollü −0,047; taban konumu artığı −0,037 [−0,067; −0,005]; öndelik kontrollü −0,039. | KARAR: ÖLÇÜLEMEDİ. Sıra/perspektif etkisi çıkarılınca kutu ölçülerinde yan konum bilgisi kalmıyor (\|r\| < 0,05). SONUÇ (T184/B/C birlikte): Bu yayın görüntüsünden 2B at kutularıyla (tek kamera, sürekli zoom/pan, kamera konumu bilinmiyor) fazladan mesafe ölçüle… |
+| T219 | yurtdışı atlar için ayrı model (piyasaya karşı, kapanış ganyanıyla, yürüyen test) | Geçti | (yurtdışı atlar, kapanış ganyanına karşı; ön kayıt + düzeltmeye göre, tek koşu; data/analiz/t219_yabanci_model.py, çıktı t219_sonuc.txt) Veri: 42.001 koşu / 377.111 at (2023-06-01..2026-12-03; 1.276 gün); yürüyen test 2025-01..20… | KARAR (ön kayıtlı kural: A ve B'nin ikisinde alt sınır > 0): SAĞLANDI. Etki küçük (yurtiçi Benter +0,016'nın ~üçte biri); kaynak: jokey/baba geçmiş artığı (+), handikap (+), at geçmişi (hafif −), son eğitim katsayıları standartlaştırılmış: lp 0,865; hnd_r 0,0… |
 
 ## Elenenler (modele eklenmedi / kural sağlanmadı) — 59
 
@@ -191,7 +192,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 17 
 | T214 | (KOŞULLU): hipodrom etkisinin tek modelde ölçümü + ana ölçütlerin hipodrom ayrımlı yeniden ölçümü (kullanıcı:… | Karar belirsiz | (2026-11-15 03:35; t214.json; E kolu 2025Q3→2026Q4, gün-kümeli bootstrap, Bonferroni %99,86): Hiyerarşik kazanan kazancı: μ=+0,0263 nats/koşu, τ²=3,7e-6 (τ=0,0019), τ² GA95 [0; 0,00024] → alt sınır 0 → | KARAR: hipodrom HETEROJENLİĞİ YOK (hipodromlar arası fark gürültü düzeyinde; büzmeli u_h ±0,0007). Hipodrom hücreleri: kazanan kazancı ve 2.–5. sıra kazancı (g25) 8 hipodromda pozitif ve iki yarıda aynı işaretli (dll: istanbul +0,022, ankara +0,027, izmir +0,… |
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 
-## Ön kayıtlı, sonucu henüz yok — 19
+## Ön kayıtlı, sonucu henüz yok — 18
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -213,4 +214,3 @@ Toplam: Elendi: 59 · Karar belirsiz: 53 · Sonuç bekleniyor: 19 · Geçti: 17 
 | T188 | sıralı ikili 'yüksek eşik' ileriye dönük kâğıt kaydı (kullanıcı: "o kuponları da canlı sekmesine ekle" | Sonuç bekleniyor |  |  |
 | T190 | kamçı gözlemi (kullanıcı: "Tamam test edelim"; fikir: yorumcunun "2 numaralı at 7 kamçı yedi" şüphesi, Bursa… | Sonuç bekleniyor |  |  |
 | T205 | pist gecikmesi → | Sonuç bekleniyor |  |  |
-| T219 | yurtdışı atlar için ayrı model (piyasaya karşı, kapanış ganyanıyla, yürüyen test) | Sonuç bekleniyor |  |  |
