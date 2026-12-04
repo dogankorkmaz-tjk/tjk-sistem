@@ -72,15 +72,21 @@ def oyun(ST, t, kosu_prog, g):
     return X
 
 
-def kuponlar(X, f1008=None):
-    p = dict(zip(X.no, X.p1)); g = dict(zip(X.no, X.g)); nos = list(X.no)
+def kuponlar(X, M8=None, M10=None):
+    """M8: {(a,b): canlı sıralı ikili ödemesi}; M10: {(min,max): canlı ikili ödemesi} (havuz/muhtemel; 12 Aralık'ta kontrol: ödeme = M oranı birebir)."""
+    M8 = M8 or {}; M10 = M10 or {}
+    p = dict(zip(X.no, X.p1)); nos = list(X.no)
     gan = [dict(no=int(r.no), ad=r.ad, g=float(r.g), p=round(float(r.p1), 4), pm=round(float(r.pm), 4), deger=round(float(r.p1 * r.g), 2), oyna=bool(r.p1 * r.g > 1.10 and r.g < 100)) for r in X.itertuples()]
     gan.sort(key=lambda x: -x['p'])
-    S = sorted(((i, j, p[i] * p[j] / (1 - p[i])) for i in nos for j in nos if i != j), key=lambda z: -z[2])[:4]
-    sirali = [dict(a=int(i), b=int(j), p=round(float(q), 4), oran=(f1008 or {}).get((int(i), int(j))), ev=(round(float(q * f1008[(int(i), int(j))]), 2) if f1008 and (int(i), int(j)) in f1008 else None)) for i, j, q in S]
+    S = sorted(((i, j, p[i] * p[j] / (1 - p[i])) for i in nos for j in nos if i != j), key=lambda z: -z[2])[:6]
+    sirali = []
+    for i, j, q in S:
+        o = M8.get((int(i), int(j))); sirali.append(dict(a=int(i), b=int(j), p=round(float(q), 4), oran=o, ev=round(float(q * o), 2) if o else None))
     U = {}
     for i, j in itertools.combinations(nos, 2): U[(i, j)] = p[i] * p[j] / (1 - p[i]) + p[j] * p[i] / (1 - p[j])
-    ikili = [dict(a=int(i), b=int(j), p=round(float(q), 4)) for (i, j), q in sorted(U.items(), key=lambda z: -z[1])[:4]]
+    ikili = []
+    for (i, j), q in sorted(U.items(), key=lambda z: -z[1])[:6]:
+        o = M10.get((min(int(i), int(j)), max(int(i), int(j)))); ikili.append(dict(a=int(i), b=int(j), p=round(float(q), 4), oran=o, ev=round(float(q * o), 2) if o else None))
     return gan, sirali, ikili
 
 
@@ -99,6 +105,7 @@ def tahmin():
         for r in E.itertuples(): F1.setdefault((r.prog, int(r.kosu)), {})[str(int(r.no))] = float(r.oran)
     for h in YA.yabancilar(t, 1.5):
         hid = YA._hid(h)
+        PM = {}; PM_ok = False
         try: yar = (YA._get(A.DETAY, 1.5, params={"programId": h["id"]}).get("d") or {}).get("races") or []
         except Exception as ex: print('program hata', hid, repr(ex)[:80]); continue
         for k in yar:
@@ -119,7 +126,20 @@ def tahmin():
             e = dict(yer=h['hippodrome'].get('place'), kosu=kn, saat_tr=m.get('saat_tr'), dk=m.get('dk'), mesafe=k.get('distance'), pist=k.get('raceCourseType'), ad=k.get('groupName') or k.get('typeDescription'))
             if X is None: e['durum'] = 'oran bekleniyor (havuz ganyanı başlamasına ≤12 dk kala gelir)'
             else:
-                e['durum'] = 'hazır'; e['gan'], e['sirali'], e['ikili'] = kuponlar(X)
+                if not PM_ok:
+                    PM_ok = True
+                    try:
+                        for y in ((YA._get(YA.B1 + 'Probables', 1.5, params={"programId": h["id"]}).get("d") or {}).get("races")) or []:
+                            for bb in y.get("bets", []):
+                                if int(bb["betTypeId"]) not in (8, 10): continue
+                                for pp in bb.get("probables", []):
+                                    try: o = float(pp["ganyan"]); n1 = int(pp["runner1"]); n2 = int(pp["runner2"])
+                                    except Exception: continue
+                                    if o: PM.setdefault((int(y["raceNo"]), int(bb["betTypeId"])), {})[(n1, n2) if int(bb["betTypeId"]) == 8 else (min(n1, n2), max(n1, n2))] = o
+                    except Exception as ex: print('Probables hata', hid, repr(ex)[:80])
+                e['durum'] = 'hazır'; e['gan'], e['sirali'], e['ikili'] = kuponlar(X, PM.get((kn, 8)), PM.get((kn, 10)))
+                e['atlar'] = [dict(no=int(r.no), ad=r.ad, jokey=r.jokey, g=float(r.g), pm=round(float(r.pm), 4), p=round(float(r.p1), 4)) for r in X.sort_values('no').itertuples()]
+                e['havuz_cift'] = bool(PM.get((kn, 8)))
                 if m.get('dk') is not None and m['dk'] > -3:
                     for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1)))
             cikti.append(e)

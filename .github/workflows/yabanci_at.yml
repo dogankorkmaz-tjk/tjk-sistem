@@ -2,7 +2,7 @@ name: yabanci_at
 # Yurtdışı koşular (atyarisi, isForeign): arşiv (program+sonuç+ödeme+havuz tutarı), sabit ihtimalli/havuz oranları. Yurtiçi akışa DOKUNMAZ.
 on:
   schedule:
-    - cron: "7,27,47 * * * *"     # piyasa (oran) toplama, 20 dk'da bir
+    - cron: "0,30 * * * *"        # piyasa (oran) toplama: iş 29 dk boyunca ~4 dk'da bir kendini yeniler (GitHub cron gecikmesi: 4 Aralık'ta 20 dk'lık cron saatlerde bir çalıştı)
     - cron: "35 6 * * *"          # dünün ve evvelsi günün tam sonuçları (09:35 TR)
   workflow_dispatch:
     inputs:
@@ -38,7 +38,7 @@ jobs:
           case "${{ github.event.schedule }}" in
             "35 6 * * *") python -u -m tjk.yabanci_at geri $(date -u -d '2 days ago' +%F) $(date -u -d 'yesterday' +%F) 3 ;;
             "") if [ "${{ inputs.mod }}" = "geri" ]; then python -u -m tjk.yabanci_at geri "${{ inputs.bas }}" "${{ inputs.bit }}" "${{ inputs.max }}"; else python -u -m tjk.yabanci_at piyasa; fi ;;
-            *) python -u -m tjk.yabanci_at piyasa ;;
+            *) for i in 1 2 3 4 5 6 7; do B=$(date +%s); python -u -m tjk.yabanci_at piyasa; git config user.name tjk-bot; git config user.email tjk-bot@users.noreply.github.com; git add -A data/yabanci_piyasa data/yabanci_piyasa_cift 2>/dev/null; if ! git diff --cached --quiet; then git commit -qm "yabancı piyasa $(date -u +%H:%M) UTC"; for k in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 8; done; fi; [ $i -lt 7 ] || break; G=$(( $(date +%s) - B )); W=$(( 230 - G )); [ $W -gt 10 ] && sleep $W; done ;;
           esac
           exit 0
       - name: Kaydet

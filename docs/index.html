@@ -1114,7 +1114,7 @@ function abdMuhEsle(r){   // SL koşusunu TJK muhtemel ganyan koşusuyla at adla
   return {g:mine.map(m=>{ const t=en.th.find(t=>t[1]===m); const v=t?en.k.g[t[0]]:null; return v?String(v).replace('.',','):''; }), yas:Math.round(yas), saat:en.k.saat_tr};
 }
 function abdOndalik(v){ v=String(v||'').trim().replace(',','.'); if(v.includes('/')){const[a,b]=v.split('/').map(Number); return b?a/b+1:NaN;} return parseFloat(v); }
-let YK_MOD='canli';
+let YK_MOD='canli', YK_SEC=null;
 async function ykuponYukle(){
   const ic=$('ykIc'); const canli=YK_MOD==='canli'; document.querySelectorAll('#ykSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===YK_MOD)); const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   try{
@@ -1123,10 +1123,24 @@ async function ykuponYukle(){
     const dkS=k=>k.dk==null?'':(k.dk>0?k.dk.toFixed(0)+' dk kaldı':'başladı');
     let s=`<div class="sub" style="margin:0 0 10px">Güncelleme: ${esc(d.guncel)} · hazır ${hz.length} / ${K.length} koşu</div>`;
     if(canli){
-      if(!hz.length) s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. Sıralı bahisler başlamasına ≤12 dk kala çıkar.</div>';
-      hz.forEach(k=>{ s+=`<div class="card" style="margin-bottom:12px"><b>${esc(k.yer)} · ${esc(k.kosu)}. koşu</b><div class="sub">${esc(k.saat_tr||'')} TR · ${esc(dkS(k))}</div>
-        <div style="margin:6px 0 4px"><b>Sıralı ikili:</b> ${(k.sirali||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div>
-        <div style="margin:4px 0"><b>İkili:</b> ${(k.ikili||[]).map(x=>`${x.a}-${x.b} (%${(x.p*100).toFixed(1)})`).join(' · ')}</div></div>`; });
+      if(!hz.length){ s+='<div class="card empty">Şu an havuz ganyanı gelen yabancı koşu yok. TJK havuz oranları koşuya ~12 dk kala akmaya başlar; bu sayfa kendiliğinden dolar.</div>'; }
+      else {
+        const key=k=>k.yer+'|'+k.kosu;
+        if(!YK_SEC||!hz.some(k=>key(k)===YK_SEC)) YK_SEC=key(hz[0]);
+        const k=hz.find(x=>key(x)===YK_SEC);
+        const opt=hz.map(x=>`<option value="${esc(key(x))}"${key(x)===YK_SEC?' selected':''}>● ${esc(x.yer)} ${x.kosu}. koşu · ${esc(x.saat_tr||'')} · ${esc(dkS(x))}</option>`).join('');
+        s+=`<div class="card"><label class="sub" for="ykSel">Koşu seç (● = canlı havuz oranı geliyor)</label><select id="ykSel" class="alan" style="width:100%">${opt}</select></div>`;
+        const roz=n=>`<span class="no c${(n-1)%16+1}" style="display:inline-flex">${n}</span>`;
+        const f=x=>String(x).replace('.',',');
+        const at=k.atlar||[];
+        s+=`<div class="card"><b>Atlar · ganyan (yabancı model)</b><div class="sub" style="display:flex;gap:8px;color:var(--muted);font-size:11px;margin-top:4px"><span style="width:26px"></span><span style="flex:1">At</span><span style="width:44px;text-align:right">Gny</span><span style="width:48px;text-align:right">Piyasa</span><span style="width:48px;text-align:right">Model</span></div>`+
+          at.map(a=>`<div style="display:flex;gap:8px;align-items:center;margin:4px 0;font-size:13px"><span style="width:26px">${roz(a.no)}</span><span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(a.ad)}</span><span style="width:44px;text-align:right">${f(a.g)}</span><span style="width:48px;text-align:right">%${f((a.pm*100).toFixed(1))}</span><span style="width:48px;text-align:right"><b>%${f((a.p*100).toFixed(1))}</b></span></div>`).join('')+'</div>';
+        const tab=(rows,sr)=>`<div class="tablo"><table style="width:100%;border-collapse:collapse;font-size:13px"><tr style="text-align:left;color:var(--muted)"><th>Kombinasyon</th><th>Model</th><th>Canlı ödeme</th><th style="font-size:11px;font-weight:400">EV</th></tr>${rows.map(x=>`<tr><td>${roz(x.a)}<span style="color:var(--muted);margin:0 3px">${sr?'›':'+'}</span>${roz(x.b)}</td><td>%${f((x.p*100).toFixed(1))}</td><td>${x.oran?f(x.oran):'–'}</td><td>${x.ev!=null?`<b${x.ev>1?' style="color:var(--accent)"':''}>${f(x.ev)}</b>`:'–'}</td></tr>`).join('')}</table></div>`;
+        s+=`<div class="card"><b>Sıralı ikili</b><div class="sub" style="margin:2px 0 6px">En olası 6 kombinasyon (Harville). Canlı ödeme = TJK havuz muhtemeli (ödeme ile birebir doğrulandı); EV = model × ödeme (ham, kalibre edilmemiş). Geriye testte ROI ≈ 0,79: kâr kanıtı yok.</div>${tab(k.sirali||[],true)}</div>`;
+        s+=`<div class="card"><b>İkili</b><div class="sub" style="margin:2px 0 6px">En olası 6 sırasız kombinasyon.</div>${tab(k.ikili||[],false)}</div>`;
+        const oy=(k.gan||[]).filter(x=>x.oyna);
+        s+=`<div class="card"><b>Ganyan · değerli atlar</b><div class="sub" style="margin:2px 0 6px">T220 kuralı: model × ganyan >1,10 ve ganyan <100. Kâğıt üstü.</div>${oy.length?oy.map(x=>`<div style="margin:4px 0">${roz(x.no)} ${esc(x.ad)} — ganyan ${f(x.g)}, model %${f((x.p*100).toFixed(1))}, değer ${f(x.deger)}</div>`).join(''):'<div class="sub">Bu koşuda değerli at yok.</div>'}</div>`;
+      }
     } else {
       const P=[]; hz.forEach(k=>(k.gan||[]).filter(x=>x.oyna).forEach(x=>P.push({k,x})));
       s+=`<div class="card" style="margin-bottom:12px;border-left:3px solid var(--accent)"><b>Değerli atlar (yabancı model)</b><div class="sub" style="margin:2px 0 6px">Ön kayıtlı kural (T220): model olasılığı × ganyan >1,10 ve ganyan <100. Jason değil: Jason Türk atlarıyla eğitildi, yabancıda çalışmaz; bunu T219 yabancı modeli üretiyor.</div>`+(P.length?P.sort((p,q)=>q.x.deger-p.x.deger).map(({k,x})=>`<div style="margin:4px 0"><b>${esc(k.yer)} ${esc(k.kosu)}. koşu · ${x.no} ${esc(x.ad)}</b> — ganyan ${x.g}, model %${(x.p*100).toFixed(1)}, değer ${x.deger} <span class="sub">(${esc(dkS(k))})</span></div>`).join(''):'<div class="sub">Şu an değerli at yok.</div>')+'</div>';
@@ -1136,7 +1150,7 @@ async function ykuponYukle(){
       ah.forEach(a=>{ s+=`<div style="margin:10px 0;padding-top:8px;border-top:1px solid var(--line)"><b>${esc(a.yer)} · ${esc(a.basla)}. koşudan başlayan altılı</b><div class="sub">${a.kombin} kombinasyon · tutma tahmini %${(a.tutma*100).toFixed(2)}</div>`+a.ayaklar.map((y,i)=>`<div style="margin:2px 0">${i+1}. ayak (${y.kosu}. koşu${y.kaynak==='sabit'?', sabit oran':''}): <b>${y.sec.map(z=>z.no).join('-')}</b> <span class="sub">${y.sec.map(z=>esc(z.ad)).join(', ')}</span></div>`).join('')+'</div>'; });
       s+='</div>';
     }
-    ic.innerHTML=s;
+    ic.innerHTML=s; const sel=$('ykSel'); if(sel) sel.onchange=e=>{ YK_SEC=e.target.value; ykuponYukle(); };
   }catch(e){ ic.innerHTML='<div class="card empty">Henüz veri yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }
 async function abdYukle(){
