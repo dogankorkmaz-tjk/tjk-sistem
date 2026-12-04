@@ -1,18 +1,19 @@
 name: yabanci_kupon
 # Yabancı koşular kâğıt üstü kupon (T219/T220): KANIT DEĞİL. Yurtiçi üretime dokunmaz.
+# GitHub'ın sık cron'u saatlerce gecikiyor (4 Aralık'ta görüldü): iş 29 dk boyunca ~4 dk'da bir kendisi yeniler (abd_canli ile aynı yöntem).
 on:
   schedule:
-    - cron: "4,14,24,34,44,54 * * * *"
+    - cron: "0,30 9-23,0-3 * * *"
   workflow_dispatch:
 concurrency:
-  group: yabanci-kupon
+  group: yabanci-kupon-${{ github.event_name }}
   cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   a:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 34
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,12 +27,21 @@ jobs:
         with:
           path: data/yabanci_model/durum.pkl
           key: yabanci-durum-${{ steps.gun.outputs.d }}
-      - name: Tahmin
-        run: python -u -m tjk.yabanci_kupon tahmin
-      - name: Kaydet
-        if: always()
+      - name: Döngü
+        env:
+          OLAY: ${{ github.event_name }}
         run: |
           git config user.name tjk-bot; git config user.email tjk-bot@users.noreply.github.com
-          git add -A docs/data/yabanci_kupon.json data/yabanci_kupon_log; git diff --cached --quiet && exit 0
-          git commit -qm "yabancı kupon $(date -u '+%Y-%m-%d %H:%M') UTC"
-          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 25 + 5)); done
+          if [ "$OLAY" = "schedule" ]; then N=7; else N=1; fi
+          for i in $(seq 1 $N); do
+            BAS=$(date +%s)
+            python -u -m tjk.muhtemeller || true          # havuz ganyanı (başlamasına ≤12 dk kalan yabancı koşular)
+            python -u -m tjk.yabanci_kupon tahmin || true
+            git add -A docs/data/yabanci_kupon.json data/yabanci_kupon_log docs/data/muh_canli.json data/muh
+            if ! git diff --cached --quiet; then
+              git commit -q -m "yabancı kupon $(date -u '+%H:%M') UTC"
+              for k in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 8; done
+            fi
+            [ "$i" -lt "$N" ] || break
+            GEC=$(( $(date +%s) - BAS )); BEK=$(( 220 - GEC )); [ "$BEK" -gt 10 ] && sleep $BEK
+          done
