@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-05 17:26 UTC",
- "kayitli_kosu": 2058,
- "eslesmeyen_kosu": 1410,
+ "uretim": "2026-12-05 17:41 UTC",
+ "kayitli_kosu": 2061,
+ "eslesmeyen_kosu": 1412,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1082,
- "kosu": 648,
+ "bahis": 1087,
+ "kosu": 649,
  "isabet": 70,
- "roi": 0.87,
+ "roi": 0.866,
  "ga95": [
-  0.639,
-  1.143
+  0.635,
+  1.136
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.765
   },
   "birlesik-krallik": {
-   "bahis": 189,
-   "roi": 1.399
+   "bahis": 194,
+   "roi": 1.363
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1367,
-  "kosu": 627,
+  "bahis": 1369,
+  "kosu": 628,
   "isabet": 135,
-  "roi": 0.632,
+  "roi": 0.631,
   "ga95": [
-   0.492,
+   0.491,
    0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 1399,
-  "kosu": 615,
+  "bahis": 1401,
+  "kosu": 616,
   "isabet": 144,
-  "roi": 0.675,
+  "roi": 0.674,
   "ga95": [
    0.503,
-   0.877
+   0.876
   ]
  },
  "bahis_t3": {
-  "bahis": 1364,
-  "kosu": 594,
+  "bahis": 1365,
+  "kosu": 595,
   "isabet": 153,
-  "roi": 0.684,
+  "roi": 0.683,
   "ga95": [
    0.52,
-   0.884
+   0.883
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-27",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "ITS IN THE CARDS",
-   "q": 0.226,
-   "g": 9.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-27",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "DEVIL'S TONGUE",
-   "q": 0.088,
-   "g": 14.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-27",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "MAD WORLD",
-   "q": 0.158,
-   "g": 7.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-28",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "PROTECT AND DEFEND",
-   "q": 0.063,
-   "g": 27.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-28",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "CHUMMERS",
-   "q": 0.091,
-   "g": 14.05,
-   "kazandi": true
-  },
   {
    "gun": "2026-11-28",
    "pist": "Belmont Park",
@@ -423,6 +378,51 @@
    "at": "SEETHINGSASTHEYARE",
    "q": 0.059,
    "g": 27.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "MARCHING MAC",
+   "q": 0.065,
+   "g": 28.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "THE CALTONIAN",
+   "q": 0.065,
+   "g": 26.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "ANOTHER ABBOT",
+   "q": 0.169,
+   "g": 23.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "KINETIC FORCE",
+   "q": 0.211,
+   "g": 7.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "RIKKI TIKI TAVI",
+   "q": 0.056,
+   "g": 42.95,
    "kazandi": false
   }
  ]
