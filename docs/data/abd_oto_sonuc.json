@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-05 18:28 UTC",
- "kayitli_kosu": 2072,
- "eslesmeyen_kosu": 1419,
+ "uretim": "2026-12-05 18:44 UTC",
+ "kayitli_kosu": 2077,
+ "eslesmeyen_kosu": 1422,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1094,
- "kosu": 653,
+ "bahis": 1098,
+ "kosu": 655,
  "isabet": 71,
- "roi": 0.871,
+ "roi": 0.867,
  "ga95": [
-  0.644,
-  1.139
+  0.64,
+  1.133
  ],
  "ulke": {
   "abd": {
-   "bahis": 710,
-   "roi": 0.759
+   "bahis": 712,
+   "roi": 0.757
   },
   "birlesik-krallik": {
-   "bahis": 196,
-   "roi": 1.405
+   "bahis": 198,
+   "roi": 1.391
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1380,
-  "kosu": 632,
-  "isabet": 139,
-  "roi": 0.648,
+  "bahis": 1384,
+  "kosu": 634,
+  "isabet": 138,
+  "roi": 0.645,
   "ga95": [
-   0.507,
-   0.807
+   0.505,
+   0.801
   ]
  },
  "bahis_t1": {
-  "bahis": 1410,
-  "kosu": 620,
-  "isabet": 147,
-  "roi": 0.685,
+  "bahis": 1418,
+  "kosu": 622,
+  "isabet": 148,
+  "roi": 0.691,
   "ga95": [
-   0.514,
-   0.884
+   0.52,
+   0.892
   ]
  },
  "bahis_t3": {
-  "bahis": 1382,
-  "kosu": 599,
+  "bahis": 1387,
+  "kosu": 601,
   "isabet": 156,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
-   0.528,
+   0.529,
    0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-04",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "GUS SWAYZE",
-   "q": 0.298,
-   "g": 5.45,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "VALIANT WINTER",
-   "q": 0.129,
-   "g": 48.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "SKY MASTERSON",
-   "q": 0.172,
-   "g": 17.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "EMERGING LEADER",
-   "q": 0.07,
-   "g": 25.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-04",
    "pist": "Newcastle",
@@ -283,6 +247,24 @@
   },
   {
    "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "BOLD N BREEZY",
+   "q": 0.037,
+   "g": 43.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "KAZOOZA",
+   "q": 0.049,
+   "g": 103.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "ROI DE COEUR",
@@ -423,6 +405,24 @@
    "at": "STORM ESME",
    "q": 0.149,
    "g": 9.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "KING'S CROWN",
+   "q": 0.208,
+   "g": 8.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "BONITO CAVALO",
+   "q": 0.055,
+   "g": 37.45,
    "kazandi": false
   }
  ]
