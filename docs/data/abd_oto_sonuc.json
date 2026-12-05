@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-05 15:39 UTC",
- "kayitli_kosu": 2040,
- "eslesmeyen_kosu": 1398,
+ "uretim": "2026-12-05 15:59 UTC",
+ "kayitli_kosu": 2045,
+ "eslesmeyen_kosu": 1402,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1070,
- "kosu": 642,
- "isabet": 69,
- "roi": 0.873,
+ "bahis": 1072,
+ "kosu": 643,
+ "isabet": 70,
+ "roi": 0.878,
  "ga95": [
-  0.637,
-  1.139
+  0.647,
+  1.154
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.768
   },
   "birlesik-krallik": {
-   "bahis": 180,
-   "roi": 1.428
+   "bahis": 182,
+   "roi": 1.452
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1354,
-  "kosu": 621,
-  "isabet": 134,
-  "roi": 0.632,
+  "bahis": 1355,
+  "kosu": 622,
+  "isabet": 135,
+  "roi": 0.637,
   "ga95": [
-   0.496,
-   0.784
+   0.497,
+   0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 1383,
-  "kosu": 609,
-  "isabet": 142,
-  "roi": 0.676,
+  "bahis": 1386,
+  "kosu": 610,
+  "isabet": 143,
+  "roi": 0.68,
   "ga95": [
-   0.5,
-   0.887
+   0.508,
+   0.884
   ]
  },
  "bahis_t3": {
-  "bahis": 1351,
-  "kosu": 588,
-  "isabet": 152,
-  "roi": 0.685,
+  "bahis": 1354,
+  "kosu": 589,
+  "isabet": 153,
+  "roi": 0.689,
   "ga95": [
-   0.514,
-   0.903
+   0.524,
+   0.89
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-22",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "WEMBLEY AVENUE",
-   "q": 0.036,
-   "g": 36.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-22",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "BUIUM",
-   "q": 0.109,
-   "g": 12.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-22",
    "pist": "Woodbine",
@@ -423,6 +405,24 @@
    "at": "MY HONEY CHILD",
    "q": 0.06,
    "g": 50.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "ROI DE COEUR",
+   "q": 0.218,
+   "g": 7.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "JUJUBELLA",
+   "q": 0.074,
+   "g": 19.4,
    "kazandi": false
   }
  ]
