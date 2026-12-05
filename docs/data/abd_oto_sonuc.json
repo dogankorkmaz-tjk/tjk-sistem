@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 21:14 UTC",
- "kayitli_kosu": 2123,
+ "uretim": "2026-12-05 21:18 UTC",
+ "kayitli_kosu": 2124,
  "eslesmeyen_kosu": 1450,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1125,
- "kosu": 673,
+ "bahis": 1127,
+ "kosu": 674,
  "isabet": 73,
- "roi": 0.879,
+ "roi": 0.877,
  "ga95": [
-  0.657,
-  1.141
+  0.656,
+  1.137
  ],
  "ulke": {
   "abd": {
-   "bahis": 738,
-   "roi": 0.78
+   "bahis": 740,
+   "roi": 0.778
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1426,
-  "kosu": 652,
-  "isabet": 143,
-  "roi": 0.653,
+  "bahis": 1432,
+  "kosu": 653,
+  "isabet": 146,
+  "roi": 0.658,
   "ga95": [
-   0.513,
-   0.807
+   0.516,
+   0.812
   ]
  },
  "bahis_t1": {
-  "bahis": 1466,
-  "kosu": 640,
-  "isabet": 154,
-  "roi": 0.695,
+  "bahis": 1462,
+  "kosu": 641,
+  "isabet": 153,
+  "roi": 0.692,
   "ga95": [
-   0.527,
-   0.887
+   0.523,
+   0.884
   ]
  },
  "bahis_t3": {
-  "bahis": 1430,
-  "kosu": 619,
-  "isabet": 163,
-  "roi": 0.701,
+  "bahis": 1434,
+  "kosu": 620,
+  "isabet": 162,
+  "roi": 0.697,
   "ga95": [
-   0.538,
-   0.892
+   0.536,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "MY DAD'S GUITAR",
-   "q": 0.11,
-   "g": 76.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "A G'S CHARLIE",
-   "q": 0.071,
-   "g": 62.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Fair Grounds",
@@ -423,6 +405,24 @@
    "at": "BOTE",
    "q": 0.036,
    "g": 39.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "DAWSON JAMES",
+   "q": 0.217,
+   "g": 8.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "MIRI A ROCKET",
+   "q": 0.036,
+   "g": 50.1,
    "kazandi": false
   }
  ]
