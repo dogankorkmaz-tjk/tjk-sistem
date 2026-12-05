@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-04 22:05 UTC",
- "kayitli_kosu": 1949,
- "eslesmeyen_kosu": 1309,
+ "uretim": "2026-12-05 01:40 UTC",
+ "kayitli_kosu": 1963,
+ "eslesmeyen_kosu": 1321,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1062,
- "kosu": 640,
+ "bahis": 1070,
+ "kosu": 642,
  "isabet": 69,
- "roi": 0.88,
+ "roi": 0.873,
  "ga95": [
-  0.643,
-  1.15
+  0.637,
+  1.139
  ],
  "ulke": {
   "abd": {
-   "bahis": 694,
-   "roi": 0.777
+   "bahis": 702,
+   "roi": 0.768
   },
   "birlesik-krallik": {
    "bahis": 180,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1346,
-  "kosu": 619,
-  "isabet": 133,
+  "bahis": 1354,
+  "kosu": 621,
+  "isabet": 134,
   "roi": 0.632,
   "ga95": [
-   0.495,
-   0.785
+   0.496,
+   0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 1375,
-  "kosu": 607,
-  "isabet": 141,
-  "roi": 0.677,
+  "bahis": 1383,
+  "kosu": 609,
+  "isabet": 142,
+  "roi": 0.676,
   "ga95": [
-   0.499,
-   0.889
+   0.5,
+   0.887
   ]
  },
  "bahis_t3": {
-  "bahis": 1343,
-  "kosu": 586,
-  "isabet": 151,
+  "bahis": 1351,
+  "kosu": 588,
+  "isabet": 152,
   "roi": 0.685,
   "ga95": [
    0.514,
-   0.905
+   0.903
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-19",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "FOZZIE",
-   "q": 0.103,
-   "g": 18.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-19",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "WE DARE TO DREAM",
-   "q": 0.129,
-   "g": 11.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-19",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "HILLTOP",
-   "q": 0.086,
-   "g": 26.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-20",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "GRITTINESS",
-   "q": 0.287,
-   "g": 4.95,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-11-21",
-   "pist": "Del Mar",
-   "kosu": 4,
-   "at": "PRO PAYNE",
-   "q": 0.09,
-   "g": 20.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-21",
-   "pist": "Gulfstream",
-   "kosu": 11,
-   "at": "SOUPER POWER TAPIT",
-   "q": 0.115,
-   "g": 11.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-21",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "FLATTER EFFECT",
-   "q": 0.044,
-   "g": 30.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-22",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "SERENIQUE",
-   "q": 0.087,
-   "g": 15.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-22",
    "pist": "Woodbine",
@@ -423,6 +351,78 @@
    "at": "TEN SIXTY SIX",
    "q": 0.03,
    "g": 41.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Penn National",
+   "kosu": 3,
+   "at": "EIMEAR",
+   "q": 0.148,
+   "g": 9.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "CATNIP HILL",
+   "q": 0.037,
+   "g": 58.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "TOTAL FABRICATION",
+   "q": 0.049,
+   "g": 101.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "PIOUS",
+   "q": 0.071,
+   "g": 19.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MY SECRET DREAMS",
+   "q": 0.06,
+   "g": 56.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "LADY RIDGE STREET",
+   "q": 0.06,
+   "g": 65.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MARIPOSA MOON",
+   "q": 0.112,
+   "g": 12.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-04",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MY HONEY CHILD",
+   "q": 0.06,
+   "g": 50.55,
    "kazandi": false
   }
  ]
