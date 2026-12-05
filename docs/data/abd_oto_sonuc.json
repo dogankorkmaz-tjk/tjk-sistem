@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-05 15:59 UTC",
- "kayitli_kosu": 2045,
+ "uretim": "2026-12-05 16:14 UTC",
+ "kayitli_kosu": 2046,
  "eslesmeyen_kosu": 1402,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1072,
- "kosu": 643,
+ "bahis": 1073,
+ "kosu": 644,
  "isabet": 70,
- "roi": 0.878,
+ "roi": 0.877,
  "ga95": [
-  0.647,
+  0.646,
   1.154
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 0.768
   },
   "birlesik-krallik": {
-   "bahis": 182,
-   "roi": 1.452
+   "bahis": 183,
+   "roi": 1.445
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1355,
-  "kosu": 622,
+  "bahis": 1356,
+  "kosu": 623,
   "isabet": 135,
   "roi": 0.637,
   "ga95": [
-   0.497,
+   0.496,
    0.793
   ]
  },
  "bahis_t1": {
   "bahis": 1386,
-  "kosu": 610,
-  "isabet": 143,
-  "roi": 0.68,
+  "kosu": 611,
+  "isabet": 144,
+  "roi": 0.681,
   "ga95": [
-   0.508,
+   0.509,
    0.884
   ]
  },
  "bahis_t3": {
-  "bahis": 1354,
-  "kosu": 589,
+  "bahis": 1355,
+  "kosu": 590,
   "isabet": 153,
-  "roi": 0.689,
+  "roi": 0.688,
   "ga95": [
    0.524,
-   0.89
+   0.889
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-22",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "GUERRA",
-   "q": 0.059,
-   "g": 25.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-22",
    "pist": "Woodbine",
@@ -423,6 +414,15 @@
    "at": "JUJUBELLA",
    "q": 0.074,
    "g": 19.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "EZENLI",
+   "q": 0.315,
+   "g": 10.35,
    "kazandi": false
   }
  ]
