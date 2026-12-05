@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-05 19:04 UTC",
- "kayitli_kosu": 2081,
- "eslesmeyen_kosu": 1425,
+ "uretim": "2026-12-05 19:12 UTC",
+ "kayitli_kosu": 2086,
+ "eslesmeyen_kosu": 1428,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1103,
- "kosu": 656,
+ "bahis": 1106,
+ "kosu": 658,
  "isabet": 71,
- "roi": 0.863,
+ "roi": 0.861,
  "ga95": [
-  0.636,
+  0.634,
   1.13
  ],
  "ulke": {
   "abd": {
-   "bahis": 717,
-   "roi": 0.752
+   "bahis": 719,
+   "roi": 0.75
   },
   "birlesik-krallik": {
-   "bahis": 198,
-   "roi": 1.391
+   "bahis": 199,
+   "roi": 1.384
   },
   "fransa": {
    "bahis": 99,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1387,
-  "kosu": 635,
-  "isabet": 138,
-  "roi": 0.644,
+  "bahis": 1393,
+  "kosu": 637,
+  "isabet": 140,
+  "roi": 0.647,
   "ga95": [
-   0.504,
-   0.799
+   0.507,
+   0.802
   ]
  },
  "bahis_t1": {
   "bahis": 1423,
-  "kosu": 623,
+  "kosu": 625,
   "isabet": 148,
-  "roi": 0.689,
+  "roi": 0.683,
   "ga95": [
-   0.519,
-   0.886
+   0.514,
+   0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 1390,
-  "kosu": 602,
-  "isabet": 156,
+  "bahis": 1394,
+  "kosu": 604,
+  "isabet": 157,
   "roi": 0.689,
   "ga95": [
    0.528,
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-04",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "CATNIP HILL",
-   "q": 0.037,
-   "g": 58.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "TOTAL FABRICATION",
-   "q": 0.049,
-   "g": 101.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "PIOUS",
-   "q": 0.071,
-   "g": 19.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-04",
    "pist": "Turfway Park",
@@ -265,6 +238,24 @@
   },
   {
    "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "DON'T TELL BERT",
+   "q": 0.049,
+   "g": 42.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "STONE AGED",
+   "q": 0.087,
+   "g": 16.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "ROI DE COEUR",
@@ -423,6 +414,15 @@
    "at": "BONITO CAVALO",
    "q": 0.055,
    "g": 37.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "PROFIT STREET",
+   "q": 0.095,
+   "g": 16.9,
    "kazandi": false
   }
  ]
