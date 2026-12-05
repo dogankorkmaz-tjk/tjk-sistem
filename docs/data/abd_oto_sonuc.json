@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 17:41 UTC",
- "kayitli_kosu": 2061,
- "eslesmeyen_kosu": 1412,
+ "uretim": "2026-12-05 18:00 UTC",
+ "kayitli_kosu": 2064,
+ "eslesmeyen_kosu": 1414,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1087,
- "kosu": 649,
+ "bahis": 1088,
+ "kosu": 650,
  "isabet": 70,
- "roi": 0.866,
+ "roi": 0.865,
  "ga95": [
   0.635,
-  1.136
+  1.133
  ],
  "ulke": {
   "abd": {
-   "bahis": 705,
-   "roi": 0.765
+   "bahis": 706,
+   "roi": 0.764
   },
   "birlesik-krallik": {
    "bahis": 194,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1369,
-  "kosu": 628,
-  "isabet": 135,
-  "roi": 0.631,
+  "bahis": 1372,
+  "kosu": 629,
+  "isabet": 137,
+  "roi": 0.64,
   "ga95": [
-   0.491,
-   0.783
+   0.5,
+   0.795
   ]
  },
  "bahis_t1": {
-  "bahis": 1401,
-  "kosu": 616,
-  "isabet": 144,
-  "roi": 0.674,
+  "bahis": 1403,
+  "kosu": 617,
+  "isabet": 145,
+  "roi": 0.683,
   "ga95": [
-   0.503,
-   0.876
+   0.512,
+   0.884
   ]
  },
  "bahis_t3": {
-  "bahis": 1365,
-  "kosu": 595,
-  "isabet": 153,
-  "roi": 0.683,
+  "bahis": 1373,
+  "kosu": 596,
+  "isabet": 154,
+  "roi": 0.689,
   "ga95": [
-   0.52,
-   0.883
+   0.526,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-28",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "THIRD COAST",
-   "q": 0.148,
-   "g": 11.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-28",
    "pist": "Gulfstream",
@@ -297,6 +288,15 @@
    "at": "LAST TREASURE",
    "q": 0.028,
    "g": 56.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "MIA ON TAP",
+   "q": 0.049,
+   "g": 32.1,
    "kazandi": false
   },
   {
