@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-05 16:31 UTC",
- "kayitli_kosu": 2049,
- "eslesmeyen_kosu": 1405,
+ "uretim": "2026-12-05 16:46 UTC",
+ "kayitli_kosu": 2051,
+ "eslesmeyen_kosu": 1406,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1073,
- "kosu": 644,
+ "bahis": 1077,
+ "kosu": 645,
  "isabet": 70,
- "roi": 0.877,
+ "roi": 0.874,
  "ga95": [
-  0.646,
-  1.154
+  0.643,
+  1.15
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.768
   },
   "birlesik-krallik": {
-   "bahis": 183,
-   "roi": 1.445
+   "bahis": 187,
+   "roi": 1.414
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1356,
-  "kosu": 623,
-  "isabet": 136,
-  "roi": 0.638,
+  "bahis": 1360,
+  "kosu": 624,
+  "isabet": 135,
+  "roi": 0.635,
   "ga95": [
-   0.497,
-   0.794
+   0.495,
+   0.79
   ]
  },
  "bahis_t1": {
-  "bahis": 1387,
-  "kosu": 611,
+  "bahis": 1391,
+  "kosu": 612,
   "isabet": 144,
-  "roi": 0.681,
+  "roi": 0.679,
   "ga95": [
-   0.509,
-   0.884
+   0.507,
+   0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 1355,
-  "kosu": 590,
+  "bahis": 1359,
+  "kosu": 591,
   "isabet": 153,
-  "roi": 0.688,
+  "roi": 0.686,
   "ga95": [
-   0.524,
-   0.889
+   0.523,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-22",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "NOBURU",
-   "q": 0.059,
-   "g": 49.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-22",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "STRAWBERRY AGAIN",
-   "q": 0.036,
-   "g": 41.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-24",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "PERCY JONES",
-   "q": 0.127,
-   "g": 10.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-26",
-   "pist": "Chelmsford City",
-   "kosu": 8,
-   "at": "REBEL PATH",
-   "q": 0.107,
-   "g": 12.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-26",
    "pist": "Gulfstream",
@@ -423,6 +387,42 @@
    "at": "EZENLI",
    "q": 0.315,
    "g": 10.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "ESPRESSO BREEZE",
+   "q": 0.071,
+   "g": 89.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "SHABBY",
+   "q": 0.052,
+   "g": 47.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "MOLLISHA",
+   "q": 0.086,
+   "g": 22.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "RUM POINT",
+   "q": 0.071,
+   "g": 32.1,
    "kazandi": false
   }
  ]
