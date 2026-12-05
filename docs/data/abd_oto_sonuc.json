@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 21:36 UTC",
- "kayitli_kosu": 2129,
- "eslesmeyen_kosu": 1453,
+ "uretim": "2026-12-05 21:51 UTC",
+ "kayitli_kosu": 2133,
+ "eslesmeyen_kosu": 1456,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1129,
- "kosu": 676,
+ "bahis": 1131,
+ "kosu": 677,
  "isabet": 73,
- "roi": 0.876,
+ "roi": 0.874,
  "ga95": [
-  0.655,
-  1.135
+  0.653,
+  1.132
  ],
  "ulke": {
   "abd": {
-   "bahis": 742,
-   "roi": 0.776
+   "bahis": 744,
+   "roi": 0.773
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -36,53 +36,35 @@
  },
  "bahis_ani": {
   "bahis": 1434,
-  "kosu": 655,
-  "isabet": 146,
-  "roi": 0.657,
+  "kosu": 656,
+  "isabet": 144,
+  "roi": 0.653,
   "ga95": [
-   0.516,
-   0.811
+   0.513,
+   0.804
   ]
  },
  "bahis_t1": {
-  "bahis": 1464,
-  "kosu": 643,
-  "isabet": 153,
-  "roi": 0.691,
+  "bahis": 1472,
+  "kosu": 644,
+  "isabet": 154,
+  "roi": 0.692,
   "ga95": [
-   0.523,
+   0.525,
    0.884
   ]
  },
  "bahis_t3": {
   "bahis": 1436,
-  "kosu": 622,
-  "isabet": 162,
-  "roi": 0.696,
+  "kosu": 623,
+  "isabet": 163,
+  "roi": 0.698,
   "ga95": [
    0.536,
-   0.885
+   0.887
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 6,
-   "at": "HE GONE",
-   "q": 0.113,
-   "g": 12.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 6,
-   "at": "JOURNEY",
-   "q": 0.158,
-   "g": 8.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Gulfstream",
@@ -423,6 +405,24 @@
    "at": "MIRI A ROCKET",
    "q": 0.036,
    "g": 50.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "FAN CLUB",
+   "q": 0.058,
+   "g": 22.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "SWISS GUARD",
+   "q": 0.072,
+   "g": 20.15,
    "kazandi": false
   }
  ]
