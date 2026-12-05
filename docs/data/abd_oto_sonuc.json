@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 18:44 UTC",
- "kayitli_kosu": 2077,
- "eslesmeyen_kosu": 1422,
+ "uretim": "2026-12-05 19:04 UTC",
+ "kayitli_kosu": 2081,
+ "eslesmeyen_kosu": 1425,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1098,
- "kosu": 655,
+ "bahis": 1103,
+ "kosu": 656,
  "isabet": 71,
- "roi": 0.867,
+ "roi": 0.863,
  "ga95": [
-  0.64,
-  1.133
+  0.636,
+  1.13
  ],
  "ulke": {
   "abd": {
-   "bahis": 712,
-   "roi": 0.757
+   "bahis": 717,
+   "roi": 0.752
   },
   "birlesik-krallik": {
    "bahis": 198,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1384,
-  "kosu": 634,
+  "bahis": 1387,
+  "kosu": 635,
   "isabet": 138,
-  "roi": 0.645,
+  "roi": 0.644,
   "ga95": [
-   0.505,
-   0.801
+   0.504,
+   0.799
   ]
  },
  "bahis_t1": {
-  "bahis": 1418,
-  "kosu": 622,
+  "bahis": 1423,
+  "kosu": 623,
   "isabet": 148,
-  "roi": 0.691,
+  "roi": 0.689,
   "ga95": [
-   0.52,
-   0.892
-  ]
- },
- "bahis_t3": {
-  "bahis": 1387,
-  "kosu": 601,
-  "isabet": 156,
-  "roi": 0.69,
-  "ga95": [
-   0.529,
+   0.519,
    0.886
   ]
  },
+ "bahis_t3": {
+  "bahis": 1390,
+  "kosu": 602,
+  "isabet": 156,
+  "roi": 0.689,
+  "ga95": [
+   0.528,
+   0.885
+  ]
+ },
  "bahisler": [
-  {
-   "gun": "2026-12-04",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "POSITIVE THOUGHTS",
-   "q": 0.113,
-   "g": 15.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "TAKE THE A TRAIN",
-   "q": 0.105,
-   "g": 16.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "PALLAS LORD",
-   "q": 0.121,
-   "g": 10.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "TEN SIXTY SIX",
-   "q": 0.03,
-   "g": 41.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-04",
-   "pist": "Penn National",
-   "kosu": 3,
-   "at": "EIMEAR",
-   "q": 0.148,
-   "g": 9.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-04",
    "pist": "Turfway Park",
@@ -216,6 +171,51 @@
    "at": "I'M WITH HER",
    "q": 0.048,
    "g": 27.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "CLAIRBOYANT",
+   "q": 0.051,
+   "g": 26.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "B H BANKER",
+   "q": 0.039,
+   "g": 66.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "CITY OF FURY",
+   "q": 0.181,
+   "g": 7.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "J BUCK",
+   "q": 0.063,
+   "g": 21.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "PRIVATE BANKER",
+   "q": 0.039,
+   "g": 58.65,
    "kazandi": false
   },
   {
