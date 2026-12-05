@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-05 16:58 UTC",
- "kayitli_kosu": 2053,
+ "uretim": "2026-12-05 17:12 UTC",
+ "kayitli_kosu": 2054,
  "eslesmeyen_kosu": 1407,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1079,
- "kosu": 646,
+ "bahis": 1081,
+ "kosu": 647,
  "isabet": 70,
- "roi": 0.872,
+ "roi": 0.871,
  "ga95": [
-  0.642,
-  1.148
+  0.64,
+  1.144
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.766
   },
   "birlesik-krallik": {
-   "bahis": 187,
-   "roi": 1.414
+   "bahis": 189,
+   "roi": 1.399
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1363,
-  "kosu": 625,
+  "bahis": 1364,
+  "kosu": 626,
   "isabet": 136,
-  "roi": 0.635,
+  "roi": 0.634,
   "ga95": [
-   0.495,
-   0.789
+   0.494,
+   0.787
   ]
  },
  "bahis_t1": {
-  "bahis": 1394,
-  "kosu": 613,
+  "bahis": 1395,
+  "kosu": 614,
   "isabet": 144,
   "roi": 0.677,
   "ga95": [
    0.505,
-   0.881
+   0.879
   ]
  },
  "bahis_t3": {
-  "bahis": 1362,
-  "kosu": 592,
+  "bahis": 1363,
+  "kosu": 593,
   "isabet": 153,
-  "roi": 0.685,
+  "roi": 0.684,
   "ga95": [
-   0.521,
+   0.52,
    0.885
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-26",
-   "pist": "Woodbine",
-   "kosu": 1,
-   "at": "BACCARO POINT",
-   "q": 0.116,
-   "g": 14.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-11-27",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "TIZASWEETLADY",
-   "q": 0.111,
-   "g": 13.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-27",
    "pist": "Turf Paradise",
@@ -423,6 +405,24 @@
    "at": "RUM POINT",
    "q": 0.071,
    "g": 32.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "QUITE SIMPLE",
+   "q": 0.221,
+   "g": 6.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "SEETHINGSASTHEYARE",
+   "q": 0.059,
+   "g": 27.8,
    "kazandi": false
   }
  ]
