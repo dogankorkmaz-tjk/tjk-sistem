@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 20:22 UTC",
- "kayitli_kosu": 2107,
- "eslesmeyen_kosu": 1441,
+ "uretim": "2026-12-05 20:37 UTC",
+ "kayitli_kosu": 2111,
+ "eslesmeyen_kosu": 1442,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1116,
- "kosu": 666,
+ "bahis": 1120,
+ "kosu": 669,
  "isabet": 73,
- "roi": 0.886,
+ "roi": 0.883,
  "ga95": [
-  0.661,
-  1.152
+  0.66,
+  1.148
  ],
  "ulke": {
   "abd": {
-   "bahis": 729,
-   "roi": 0.789
+   "bahis": 733,
+   "roi": 0.785
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1413,
-  "kosu": 645,
-  "isabet": 144,
-  "roi": 0.662,
+  "bahis": 1419,
+  "kosu": 648,
+  "isabet": 142,
+  "roi": 0.653,
   "ga95": [
-   0.517,
-   0.82
+   0.513,
+   0.808
   ]
  },
  "bahis_t1": {
-  "bahis": 1442,
-  "kosu": 633,
-  "isabet": 151,
-  "roi": 0.696,
+  "bahis": 1455,
+  "kosu": 636,
+  "isabet": 152,
+  "roi": 0.695,
   "ga95": [
    0.526,
-   0.894
+   0.89
   ]
  },
  "bahis_t3": {
-  "bahis": 1411,
-  "kosu": 612,
-  "isabet": 160,
-  "roi": 0.703,
+  "bahis": 1421,
+  "kosu": 615,
+  "isabet": 162,
+  "roi": 0.702,
   "ga95": [
    0.538,
-   0.899
+   0.896
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "B H BANKER",
-   "q": 0.039,
-   "g": 66.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "CITY OF FURY",
-   "q": 0.181,
-   "g": 7.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "J BUCK",
-   "q": 0.063,
-   "g": 21.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "PRIVATE BANKER",
-   "q": 0.039,
-   "g": 58.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Belmont Park",
@@ -109,6 +73,24 @@
    "q": 0.108,
    "g": 14.4,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "LIVE",
+   "q": 0.086,
+   "g": 15.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "OKARITO",
+   "q": 0.049,
+   "g": 26.25,
+   "kazandi": false
   },
   {
    "gun": "2026-12-05",
@@ -135,6 +117,24 @@
    "at": "MY DAD'S GUITAR",
    "q": 0.11,
    "g": 76.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "A G'S CHARLIE",
+   "q": 0.071,
+   "g": 62.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "SARGE CUSTIVITY",
+   "q": 0.111,
+   "g": 18.85,
    "kazandi": false
   },
   {
