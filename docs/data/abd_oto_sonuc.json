@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 21:01 UTC",
- "kayitli_kosu": 2120,
- "eslesmeyen_kosu": 1448,
+ "uretim": "2026-12-05 21:12 UTC",
+ "kayitli_kosu": 2122,
+ "eslesmeyen_kosu": 1449,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1123,
- "kosu": 672,
+ "bahis": 1125,
+ "kosu": 673,
  "isabet": 73,
- "roi": 0.88,
+ "roi": 0.879,
  "ga95": [
-  0.658,
-  1.143
+  0.657,
+  1.141
  ],
  "ulke": {
   "abd": {
-   "bahis": 736,
-   "roi": 0.782
+   "bahis": 738,
+   "roi": 0.78
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1425,
-  "kosu": 651,
-  "isabet": 143,
-  "roi": 0.654,
+  "bahis": 1430,
+  "kosu": 652,
+  "isabet": 146,
+  "roi": 0.659,
   "ga95": [
-   0.514,
-   0.808
+   0.517,
+   0.813
   ]
  },
  "bahis_t1": {
-  "bahis": 1464,
-  "kosu": 639,
-  "isabet": 154,
-  "roi": 0.696,
+  "bahis": 1460,
+  "kosu": 640,
+  "isabet": 153,
+  "roi": 0.693,
   "ga95": [
-   0.527,
-   0.889
+   0.524,
+   0.885
   ]
  },
  "bahis_t3": {
-  "bahis": 1428,
-  "kosu": 618,
-  "isabet": 163,
-  "roi": 0.702,
+  "bahis": 1431,
+  "kosu": 619,
+  "isabet": 162,
+  "roi": 0.699,
   "ga95": [
-   0.538,
-   0.895
+   0.536,
+   0.888
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "BLAME THROWER",
-   "q": 0.092,
-   "g": 22.0,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "CLEARLY COLOSSAL",
-   "q": 0.11,
-   "g": 17.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Fair Grounds",
@@ -225,6 +207,24 @@
    "at": "GOLDENEYE",
    "q": 0.263,
    "g": 6.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "ALL ABOUT STYLE",
+   "q": 0.085,
+   "g": 22.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "DUTCH GIRL",
+   "q": 0.11,
+   "g": 15.15,
    "kazandi": false
   },
   {
