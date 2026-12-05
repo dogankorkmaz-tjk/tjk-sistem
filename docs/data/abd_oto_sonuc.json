@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 17:12 UTC",
- "kayitli_kosu": 2054,
- "eslesmeyen_kosu": 1407,
+ "uretim": "2026-12-05 17:26 UTC",
+ "kayitli_kosu": 2058,
+ "eslesmeyen_kosu": 1410,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1081,
- "kosu": 647,
+ "bahis": 1082,
+ "kosu": 648,
  "isabet": 70,
- "roi": 0.871,
+ "roi": 0.87,
  "ga95": [
-  0.64,
-  1.144
+  0.639,
+  1.143
  ],
  "ulke": {
   "abd": {
-   "bahis": 704,
-   "roi": 0.766
+   "bahis": 705,
+   "roi": 0.765
   },
   "birlesik-krallik": {
    "bahis": 189,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1364,
-  "kosu": 626,
-  "isabet": 136,
-  "roi": 0.634,
+  "bahis": 1367,
+  "kosu": 627,
+  "isabet": 135,
+  "roi": 0.632,
   "ga95": [
-   0.494,
-   0.787
+   0.492,
+   0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 1395,
-  "kosu": 614,
+  "bahis": 1399,
+  "kosu": 615,
   "isabet": 144,
-  "roi": 0.677,
+  "roi": 0.675,
   "ga95": [
-   0.505,
-   0.879
+   0.503,
+   0.877
   ]
  },
  "bahis_t3": {
-  "bahis": 1363,
-  "kosu": 593,
+  "bahis": 1364,
+  "kosu": 594,
   "isabet": 153,
   "roi": 0.684,
   "ga95": [
    0.52,
-   0.885
+   0.884
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-11-27",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "KIDINTHECANDYSTORE",
-   "q": 0.113,
-   "g": 11.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-11-27",
    "pist": "Woodbine",
@@ -342,6 +333,15 @@
    "at": "BROTHERS WALSH",
    "q": 0.049,
    "g": 45.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "LAST TREASURE",
+   "q": 0.028,
+   "g": 56.25,
    "kazandi": false
   },
   {
