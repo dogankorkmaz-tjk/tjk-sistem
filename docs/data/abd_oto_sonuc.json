@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 19:52 UTC",
- "kayitli_kosu": 2098,
- "eslesmeyen_kosu": 1436,
+ "uretim": "2026-12-05 20:07 UTC",
+ "kayitli_kosu": 2103,
+ "eslesmeyen_kosu": 1439,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1113,
- "kosu": 662,
+ "bahis": 1115,
+ "kosu": 664,
  "isabet": 73,
- "roi": 0.888,
+ "roi": 0.887,
  "ga95": [
   0.662,
-  1.154
+  1.153
  ],
  "ulke": {
   "abd": {
-   "bahis": 726,
-   "roi": 0.793
+   "bahis": 728,
+   "roi": 0.79
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1406,
-  "kosu": 641,
-  "isabet": 142,
-  "roi": 0.658,
+  "bahis": 1407,
+  "kosu": 643,
+  "isabet": 143,
+  "roi": 0.662,
   "ga95": [
-   0.515,
-   0.815
+   0.517,
+   0.822
   ]
  },
  "bahis_t1": {
-  "bahis": 1436,
-  "kosu": 629,
-  "isabet": 149,
-  "roi": 0.692,
+  "bahis": 1437,
+  "kosu": 631,
+  "isabet": 150,
+  "roi": 0.696,
   "ga95": [
-   0.523,
-   0.889
-  ]
- },
- "bahis_t3": {
-  "bahis": 1405,
-  "kosu": 608,
-  "isabet": 158,
-  "roi": 0.699,
-  "ga95": [
-   0.536,
+   0.525,
    0.895
   ]
  },
+ "bahis_t3": {
+  "bahis": 1406,
+  "kosu": 610,
+  "isabet": 159,
+  "roi": 0.703,
+  "ga95": [
+   0.537,
+   0.899
+  ]
+ },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "MIA ON TAP",
-   "q": 0.049,
-   "g": 32.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "I'M WITH HER",
-   "q": 0.048,
-   "g": 27.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Belmont Park",
@@ -145,6 +127,24 @@
    "q": 0.092,
    "g": 22.0,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "CLEARLY COLOSSAL",
+   "q": 0.11,
+   "g": 17.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "MY DAD'S GUITAR",
+   "q": 0.11,
+   "g": 76.5,
+   "kazandi": false
   },
   {
    "gun": "2026-12-05",
