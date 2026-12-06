@@ -1,0 +1,25 @@
+at 378425 koşu 42150 2023-06-01 2026-12-05
+p2 eğitildi: koşu 28289 α=0.311
+=== T228 ===
+
+--- karar anı dk≥2.0 (ANA): 1923 koşu, 16915 at, 50 gün; ortalama dk 6.14 ---
+görüntü→kapanış ganyan değişimi: medyan |log| 0.524, ort log yön -0.132 (negatif = kapanışta kısalma)
+DEĞER oynanabilir (görüntü oranıyla bayrak): bahis 1644 kazanan 233 ROI 0.819 [0.707;0.934] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -0.948
+DEĞER kapanış oranıyla bayrak (T226 yöntemi): bahis 756 kazanan 86 ROI 1.262 [1.038;1.524] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.224
+SÜPRİZ oynanabilir (görüntü oranıyla bayrak): bahis 1055 kazanan 120 ROI 0.830 [0.679;1.001] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -1.344
+SÜPRİZ kapanış oranıyla bayrak (T226 yöntemi): bahis 395 kazanan 25 ROI 1.327 [0.886;1.884] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.399
+
+--- karar anı dk≥5.0 (bilgi): 1688 koşu, 14721 at, 50 gün; ortalama dk 8.75 ---
+görüntü→kapanış ganyan değişimi: medyan |log| 0.573, ort log yön -0.153 (negatif = kapanışta kısalma)
+DEĞER oynanabilir (görüntü oranıyla bayrak): bahis 1516 kazanan 230 ROI 0.858 [0.745;0.975] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -1.036
+DEĞER kapanış oranıyla bayrak (T226 yöntemi): bahis 658 kazanan 74 ROI 1.286 [1.068;1.549] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.241
+SÜPRİZ oynanabilir (görüntü oranıyla bayrak): bahis 1015 kazanan 125 ROI 0.837 [0.697;0.995] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -1.431
+SÜPRİZ kapanış oranıyla bayrak (T226 yöntemi): bahis 347 kazanan 22 ROI 1.345 [0.884;1.891] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.385
+
+--- karar anı dk≥1.0 (bilgi): 2013 koşu, 17734 at, 50 gün; ortalama dk 5.34 ---
+görüntü→kapanış ganyan değişimi: medyan |log| 0.503, ort log yön -0.128 (negatif = kapanışta kısalma)
+DEĞER oynanabilir (görüntü oranıyla bayrak): bahis 1720 kazanan 245 ROI 0.838 [0.731;0.953] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -0.919
+DEĞER kapanış oranıyla bayrak (T226 yöntemi): bahis 782 kazanan 87 ROI 1.227 [1.015;1.471] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.220
+SÜPRİZ oynanabilir (görüntü oranıyla bayrak): bahis 1102 kazanan 117 ROI 0.766 [0.624;0.926] en büyük 38.4 | bayraklılarda görüntü→kapanış log yön -1.307
+SÜPRİZ kapanış oranıyla bayrak (T226 yöntemi): bahis 407 kazanan 25 ROI 1.288 [0.859;1.803] en büyük 33.0 | bayraklılarda görüntü→kapanış log yön +0.387
+BİTTİ

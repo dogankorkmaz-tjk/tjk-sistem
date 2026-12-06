@@ -1,0 +1,11 @@
+at 378425 koşu 42150 2023-06-01 2026-12-05
+p2 eğitildi: koşu 28289 α=0.311
+=== T228 EK: taze görüntü (≤1,5 dk eski) ===
+
+--- karar anı dk≥2.0 (ANA): 931 koşu, 8063 at, 49 gün; ortalama dk 2.43 ---
+görüntü→kapanış ganyan değişimi: medyan |log| 0.482, ort log yön -0.109 (negatif = kapanışta kısalma)
+DEĞER oynanabilir (görüntü oranıyla bayrak): bahis 838 kazanan 121 ROI 0.765 [0.613;0.929] en büyük 29.8 | bayraklılarda görüntü→kapanış log yön -0.877
+DEĞER kapanış oranıyla bayrak (T226 yöntemi): bahis 360 kazanan 44 ROI 1.131 [0.797;1.483] en büyük 29.1 | bayraklılarda görüntü→kapanış log yön +0.173
+SÜPRİZ oynanabilir (görüntü oranıyla bayrak): bahis 460 kazanan 51 ROI 0.749 [0.534;1.004] en büyük 29.8 | bayraklılarda görüntü→kapanış log yön -1.259
+SÜPRİZ kapanış oranıyla bayrak (T226 yöntemi): bahis 188 kazanan 10 ROI 1.109 [0.541;1.752] en büyük 29.8 | bayraklılarda görüntü→kapanış log yön +0.299
+BİTTİ
