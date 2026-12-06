@@ -3051,7 +3051,7 @@ Bulgu: yabanci_kupon ve abd_canli iş akışlarının cron çalışmaları GitHu
 - Değişiklik: tjk/yabanci_kupon.py altılı kur(...) her zaman 'favori' (C2 tanımı). Kural/model katsayıları değişmedi.
 - Not: yabancı altılı konusu T221'de ROI açısından kapalıydı; kupon kâğıt üstü kalır.
 
-### T225 · Ülke bazlı yabancı "değerli at" (ÖN KAYIT, 2026-12-06 22:40; kullanıcı: "Türkiye'deki gibi yurtdışı için de, her ülke için başka şekilde, araştır en doğrusunu bulalım")
+### T225 · Ülke bazlı yabancı "değerli at" (ÖN KAYIT, 2026-12-06 22:22 [saat düzeltildi]; betik çalıştırılmadan önce yazıldı; kullanıcı: "Türkiye'deki gibi yurtdışı için de, her ülke için başka şekilde, araştır en doğrusunu bulalım")
 Ledger kontrolü: T219 (model>piyasa log-kayıp), T220(A) (kural p1×ganyan>1,10, ganyan<100: 479 bahis, ROI 1,889 [1,293; 2,531], post-hoc/aynı veri → bağımsız doğrulama değil), T221 (altılı/sıralı ikili), T222–T224 ülke ayrımı yapmadı. Ülke bazlı ayrıştırma ve ülkeye özel model YAPILMADI.
 Veri: data/yabanci_temiz/yarislar.csv.gz (tjk/yabanci_temiz.py ile yeniden üretilir), T219 özellik/yürüyen aylık eğitim (test ayları ≥2025-01). Gruplar (yer adı son sözcüğü): ABD, GAF (Güney Afrika), UK (Birleşik Krallık), FR (Fransa), AUS (Avustralya), DIGER (kalanlar toplu). TOPLAM da raporlanır.
 Modeller: p1 = T219 havuz modeli (değişmez); pc = ülkeye özel koşul-logit (aynı özellikler, L2 λ=3, yalnız o grubun önceki aylardan eğitim koşusu ≥2000 ise; değilse pc=p1). p0 = yalnız piyasa.
