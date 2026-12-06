@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 20:41 UTC",
- "kayitli_kosu": 2208,
- "eslesmeyen_kosu": 1488,
+ "uretim": "2026-12-06 20:57 UTC",
+ "kayitli_kosu": 2210,
+ "eslesmeyen_kosu": 1489,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1208,
- "kosu": 720,
+ "bahis": 1209,
+ "kosu": 721,
  "isabet": 76,
- "roi": 0.864,
+ "roi": 0.863,
  "ga95": [
-  0.648,
-  1.106
+  0.647,
+  1.105
  ],
  "ulke": {
   "abd": {
-   "bahis": 821,
-   "roi": 0.768
+   "bahis": 822,
+   "roi": 0.767
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1533,
-  "kosu": 699,
+  "bahis": 1534,
+  "kosu": 700,
   "isabet": 151,
   "roi": 0.641,
   "ga95": [
    0.509,
-   0.777
+   0.776
   ]
  },
  "bahis_t1": {
-  "bahis": 1569,
-  "kosu": 687,
+  "bahis": 1570,
+  "kosu": 688,
   "isabet": 161,
   "roi": 0.695,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 1555,
-  "kosu": 666,
+  "bahis": 1557,
+  "kosu": 667,
   "isabet": 176,
-  "roi": 0.707,
+  "roi": 0.706,
   "ga95": [
    0.55,
-   0.886
+   0.885
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "TOY'STROUBLEDHERO",
-   "q": 0.077,
-   "g": 17.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Belmont Park",
@@ -423,6 +414,15 @@
    "at": "SPANISH DEVIL",
    "q": 0.039,
    "g": 49.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Woodbine",
+   "kosu": 6,
+   "at": "DOC DOWN",
+   "q": 0.234,
+   "g": 8.6,
    "kazandi": false
   }
  ]
