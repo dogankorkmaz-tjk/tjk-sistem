@@ -3085,3 +3085,7 @@ Sınırlar: kapanış ganyanı TJK havuzudur (bahis anında bilinmez); T220 ile 
 
 ### SİTE · Yabancı koşu saati yedeği (2026-12-06 23:25; hata düzeltmesi, test yok)
 - Hata: TJK gün dosyasında saati olmayan yabancı koşu (Fair Grounds 5. koşu) canlı listeden ve altılı kupon ekranından düşüyordu (iptal değildi; 4. koşudan başlayan 5'li ganyan 5. koşuyu da kapsıyor). Düzeltme: saat yoksa program 'hour' alanı (arşivde TR saatiyle uyumlu) kullanılır.
+
+## SİTE yabancı altılı: oransız ayak yedeği + tani — 2026-12-06 23:33
+- Oran (havuz/sabit/yerel) yoksa ayak "piyasasız tahmin (deneysel)" ile dolar (pn, T223: zayıf, kanıt yok). Kupon ölçümü ileriye dönük logda.
+- yabanci_bugun.json 'tani': oyun()'un atladığı koşular (<5 aktif at) listelenir; iptal kanıtı değil.

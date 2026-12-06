@@ -828,7 +828,8 @@ function renderKupon(){
     us.forEach(x=>{ x.j=x.u.reduce((a,i)=>a+J0(i),0); x.pp=x.u.reduce((a,i)=>a+out.map[i].pp,0); x.u.sort((a,b)=>J0(b)-J0(a)); x.rep=x.u[0]; }); return us; };
   if(KUP.oto) s+=`<div class="note" style="color:#15803d;font-weight:600;margin-bottom:6px">● Otomatik genişlik AÇIK · kapsama %${Math.round(HED*100)} — at sayısını her ayağın zorluğuna göre sistem seçiyor (elle seçim kapalı).</div>`;
   h.kosular.filter(k=>k.kosu>=KUP.bas&&k.kosu<=KUP.son).forEach(k=>{
-    const out=hesapla(h,k); let kk=KUP.k[h.id+'|'+k.kosu]||2;
+    let out=hesapla(h,k); let kk=KUP.k[h.id+'|'+k.kosu]||2;
+    if(!out&&Z.p==='f'){ const o2=hesapla(h,k,undefined,true); if(o2&&o2.kaynak==='model'){ Object.values(o2.map).forEach(m=>{ m.pj=m.pn; m.pp=m.pn; }); o2.yedek=true; out=o2; } }   // yabancı: oran yoksa piyasasız model (T223), deneysel
     if(out&&KUP.oto){ const ix=unitler(out,k).sort((a,b)=>b.j-a.j); const t=TAU[Math.min(ayakNo,5)];
       const w=ix.map(x=>Math.pow(Math.max(x.j,1e-9),t)), z=w.reduce((a,b)=>a+b,0); let c=0,n=0; while(n<Math.min(10,w.length)&&c<HED){ c+=w[n]/z; n++; } kk=Math.max(1,n); }
     if(out) ayakNo++;
@@ -841,7 +842,7 @@ function renderKupon(){
     combos*=all.length; pm*=sp; pp*=spp; SM.push(sp); SP.push(spp);
     const kaz=k.sonuc&&Object.entries(k.sonuc).find(([n,v])=>v.sira===1);
     const tuttu=kaz?all.some(x=>x.u.some(i=>String(k.atlar[i].no)===kaz[0])):null;
-    s+=`<div class="leg"><div class="hd"><span>${k.kosu}. koşu <span class="note">model ${pct(sp)}% · piyasa ${pct(spp)}%${kaz?` · kazanan ${kaz[0]} ${tuttu?'✓':'✗'}`:''}</span></span>
+    s+=`<div class="leg"><div class="hd"><span>${k.kosu}. koşu <span class="note">model ${pct(sp)}% · ${out.yedek?'<b style="color:#b45309">oran yok: piyasasız tahmin (deneysel)</b>':'piyasa '+pct(spp)+'%'}${kaz?` · kazanan ${kaz[0]} ${tuttu?'✓':'✗'}`:''}</span></span>
       <label>${KUP.oto?'<span style="color:#15803d">otomatik</span> ':''}çekirdek <select data-k="${k.kosu}"${KUP.oto?' disabled':''}>${[1,2,3,4,5,6,7,8,9,10].map(n=>`<option${n===kk?' selected':''}>${n}</option>`).join('')}</select></label></div>
       <div class="chips">${all.map(x=>`<span class="rk${extra.includes(x)?' sur':''}"><b class="c${(k.atlar[x.rep].no-1)%16+1}">${x.u.map(i=>k.atlar[i].no).sort((a,b)=>a-b).join('/')}</b>${esc(x.u.map(i=>k.atlar[i].at).join(' + '))}${x.u.length>1?' (ekür: tek sütun)':''} · ${pct(x.j)}%${extra.includes(x)?' · sürpriz (Jason)':''}</span>`).join('')}</div></div>`;
   });

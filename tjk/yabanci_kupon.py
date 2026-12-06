@@ -214,11 +214,12 @@ def tahmin():
                 if Xz is None or not saat: DIAG.append(f'{hid}|{kn} atlandı: model={Xz is not None} saat={saat} at={len(prog)}')
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
+                    z7 = {int(r.no): round(float(np.log(max(r.pn, 1e-9))), 4) for r in Xz.itertuples()} if 'pn' in Xz else {}   # piyasasız puan: oran gelmeden altılı ayağı (T223)
                     if YQ:   # T224: yerel piyasa oranı olasılığa katılır (s += c·ln q)
                         for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(zz.get(int(n_), 0.0) + C_YEREL * float(np.log(q_)), 4)
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
                         kosu=kn, saat=saat, saat_tahmin=saat_tah, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
-                        atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
+                        atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), z7=z7.get(int(n)), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
                     _Xs, _ks = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xy, 'yerel') if Xy is not None else (None, None)))
                     if _Xs is not None: YB[hid]['kosular'][-1]['sup'] = [dict(no=int(r.no), at=r.ad, g=float(r.g), p1=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR, kaynak=_ks, m1=bool(r.p1 * r.g > 1.10 and r.g < 100), mc=bool(r.pc * r.g > 1.10 and r.g < 100)) for r in _Xs.itertuples() if (r.p1 * r.g > 1.10 or r.pc * r.g > 1.10) and r.g < 100]
                     YBETS[f'{hid}|{kn}'] = (k.get('bets') or '')[:300]
