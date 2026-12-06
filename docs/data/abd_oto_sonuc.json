@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 19:30 UTC",
- "kayitli_kosu": 2192,
+ "uretim": "2026-12-06 19:45 UTC",
+ "kayitli_kosu": 2196,
  "eslesmeyen_kosu": 1486,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1185,
- "kosu": 706,
+ "bahis": 1189,
+ "kosu": 710,
  "isabet": 75,
- "roi": 0.876,
+ "roi": 0.873,
  "ga95": [
-  0.661,
-  1.122
+  0.657,
+  1.118
  ],
  "ulke": {
   "abd": {
-   "bahis": 798,
-   "roi": 0.783
+   "bahis": 802,
+   "roi": 0.779
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1522,
-  "kosu": 685,
-  "isabet": 151,
-  "roi": 0.65,
+  "bahis": 1525,
+  "kosu": 689,
+  "isabet": 149,
+  "roi": 0.641,
   "ga95": [
-   0.52,
-   0.785
+   0.508,
+   0.777
   ]
  },
  "bahis_t1": {
-  "bahis": 1560,
-  "kosu": 673,
-  "isabet": 160,
-  "roi": 0.697,
+  "bahis": 1558,
+  "kosu": 677,
+  "isabet": 159,
+  "roi": 0.695,
   "ga95": [
-   0.527,
-   0.872
+   0.526,
+   0.87
   ]
  },
  "bahis_t3": {
-  "bahis": 1530,
-  "kosu": 652,
-  "isabet": 171,
-  "roi": 0.706,
+  "bahis": 1542,
+  "kosu": 656,
+  "isabet": 173,
+  "roi": 0.704,
   "ga95": [
-   0.549,
-   0.888
+   0.547,
+   0.884
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "AUSTONIAN",
-   "q": 0.269,
-   "g": 9.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "MARTINI BLU",
-   "q": 0.187,
-   "g": 11.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "BOTE",
-   "q": 0.036,
-   "g": 39.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "DAWSON JAMES",
-   "q": 0.217,
-   "g": 8.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Oaklawn Park",
@@ -310,6 +274,15 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "DREAM MACHINE",
+   "q": 0.203,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "SALLY'S SUPRISE",
@@ -337,6 +310,15 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "ATTA BOY PETER ROY",
+   "q": 0.134,
+   "g": 10.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "CAJUN'S MADNESS",
@@ -360,6 +342,24 @@
    "at": "ITAL ROCK",
    "q": 0.087,
    "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "SOMETHING AWESOME",
+   "q": 0.087,
+   "g": 23.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "WESTSIDE SUGAR",
+   "q": 0.174,
+   "g": 10.5,
    "kazandi": false
   },
   {
