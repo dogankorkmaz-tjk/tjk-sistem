@@ -196,7 +196,7 @@ def tahmin():
             _Xs = None
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
-                saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr')
+                saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr') or k.get('hour')   # 6 Ara 2026: gün dosyasında saati olmayan koşu (Fair Grounds 5) listeden düşüyordu; programın 'hour' alanı TR saatidir
                 bt = _bt(k.get('bets') or ''); YQ = _yerel_q(prog, YL) if YL else {}
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}

@@ -3082,3 +3082,6 @@ Sınırlar: kapanış ganyanı TJK havuzudur (bahis anında bilinmez); T220 ile 
 - Yabancıda 'Jason' = tek yabancı model (T219) → Benter ve Jason aynı olasılık; sürpriz kuralı Türk koduyla aynı (j≥0,03 ve j/piyasa ≥1,10).
 - Erken oran: havuz yokken sabit/yerel oran, YLIVE'a 'erken' etiketiyle yazılır (istemci canlı oran gibi kullanır). Altılı başlangıç koşuları yabanci_bugun.json'a (hipodromlar[].altili) eklendi.
 - Kâr/isabet iddiası yok; kâğıt üstü.
+
+### SİTE · Yabancı koşu saati yedeği (2026-12-06 23:25; hata düzeltmesi, test yok)
+- Hata: TJK gün dosyasında saati olmayan yabancı koşu (Fair Grounds 5. koşu) canlı listeden ve altılı kupon ekranından düşüyordu (iptal değildi; 4. koşudan başlayan 5'li ganyan 5. koşuyu da kapsıyor). Düzeltme: saat yoksa program 'hour' alanı (arşivde TR saatiyle uyumlu) kullanılır.
