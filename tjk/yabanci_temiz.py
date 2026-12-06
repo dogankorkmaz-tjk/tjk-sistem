@@ -1,6 +1,6 @@
 """Yurtdışı arşivden (data/yabanci_at) düz tablo: data/yabanci_temiz/yarislar.csv.gz.
 Yalnız SIZINTI GÜVENLİ alanlar (hipotez defteri T219 düzeltmesi): sonuç satırından sıra/ganyan/kilo/handikap/start/jokey/baba, koşu bilgisi."""
-import os, glob, gzip, json
+import re, os, glob, gzip, json
 import pandas as pd
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,13 +28,15 @@ def yap():
                     continue
                 for a in k.get("horses") or []:
                     j = a.get("jockey") or {}
+                    _m = re.match(r'(\d+)y', str(a.get('age') or ''))   # T226 ek alanlar: antrenör, yaş, çırak bayrağı (program verisinde de var)
                     kosmadi = (not a.get("status", True))
                     R.append(dict(tarih=t, hid=hid, yer=ulke.get(hid, ""), kosu=int(k["number"]), no=int(a["number"]), at=(a.get("name") or "").strip(),
                                   sira=int(a.get("order") or 0), ganyan=_s(a.get("ganyan")) if a.get("ganyan") and not kosmadi else float("nan"),
                                   kilo=_s(a.get("weight")), hnd=_s(a.get("handicap")), start=_s(a.get("start")), jokey=(j.get("name") or "").strip(),
                                   baba=((a.get("parents") or {}).get("father") or {}).get("name", ""), kosmadi=kosmadi,
                                   mesafe=_s(k.get("distance")), pist=k.get("raceCourseType") or "", grup=k.get("groupNameAbbreviation") or "",
-                                  cins=k.get("typeDescription") or "", saat=k.get("hour") or ""))
+                                  cins=k.get("typeDescription") or "", saat=k.get("hour") or "",
+                                  antr=((a.get("coach") or {}).get("name") or "").strip(), yas=int(_m.group(1)) if _m else float("nan"), cir=int(bool(j.get("apprentice") or a.get("apprenticeFLG")))))
     D = pd.DataFrame(R)
     os.makedirs(os.path.dirname(CIK), exist_ok=True)
     D.to_csv(CIK, index=False)

@@ -3106,3 +3106,8 @@ Sınırlar: kapanış ganyanı bahis anında bilinmez; canlıda kullanım için 
 - (6) Piyasa kovaları: ülkelerin hepsinde piyasa favorileri (pm>%35) aşırı fiyatlı (gerçek < pm: ABD 0,407 ↔ 0,456; FR 0,357 ↔ 0,444); p2 bunu düzeltiyor (p2 favoride pm'den düşük). p2/pm onluğu: en düşük onluk pm 0,123 → gerçek 0,089 (p2 0,079); en yüksek onluk pm 0,078 → gerçek 0,112 (p2 0,123, hafif fazla güvenli). Yani model piyasadan ayrıştığında çoğunlukla haklı, ama uçlarda ~%10 fazla iddialı.
 - SINIRLAR (dürüst): ROI kapanış ganyanıyla (bahis anında bilinmez; son dakika oran kayması getiriyi düşürür); p2 kuralı p1'den ~18 kat çok bahis işaretliyor, fayda iddiası için ileriye dönük kayıt (T220(B)) şart; ölçüt (6)'daki α tek başına piyasa elastikiyeti değil (lp², ülke etkileşimleri de piyasa terimi). Canlıda kullanım için antrenör/yaş/çırak/mesafe/pist alanları program verisinde doğrulanacak.
 - Sonraki: p2'yi yabanci_kupon.py'ye almak (SİTE girdisi ayrı yazılır). Değer iddiası ileriye dönük ölçüme kadar KURULMAZ.
+
+### SİTE · Yabancı ana model p2'ye (T226) geçti (2026-12-07 00:07; T226 karar koşulu sağlandığı için; yeni test YOK)
+- tjk/yabanci_p2.py (deney betiğiyle aynı mantık): durum_kur tüm arşivle Elo/jokey/antrenör/mesafe-pist özelliklerini ve 5 adımlı modeli eğitir; oyun() p1 ve pc yerine p2 kullanır. Eski T219 olasılığı log'a 'po' sütunu olarak yazılır (ileriye dönük yan yana karşılaştırma). Altılı/süpriz/kupon mantığı değişmedi, ama p2 değer kuralıyla p1'den ~18 kat çok at işaretler.
+- Canlı program verisinde antrenör/yaş/çırak/mesafe/pist alanları doğrulandı (794/794 at). Piyasasız yedek (pn, T223) eski modelde kaldı; yenisi eğitilmedi.
+- Değer/kâr iddiası YOK: kapanış oranı sınırı; kanıt yolu T220(B) ileriye dönük kayıt (artık p2 ile).

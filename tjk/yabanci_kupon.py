@@ -63,7 +63,9 @@ def durum_kur():
     D['grup'] = D.yer.fillna('').map(grup_of); GRP = {}
     for g_, S_ in D.groupby('grup'):   # T225: ülkeye özel model (yalnız ≥2000 koşu; L2 λ=3)
         if S_.gi.nunique() >= 2000: GRP[g_] = _fit(S_[['lp'] + COLS].values.copy(), S_.gi.values, S_.kazandi.values.astype(float), lam=3.0)
-    d = {'grp': GRP, 'at': at, 'jk': jk, 'ba': ba, 'b': b, 'mu': mu, 'sd': sd, 'b_np': bn, 'mu_np': mun, 'sd_np': sdn, 'son_gun': D.tarih.max(), 'koşu': int(D.gi.nunique()), 'kuruldu': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}
+    from . import yabanci_p2 as P2
+    P2D = P2.kur(D)   # T226: Elo/jokey/antrenör/mesafe-pist özellikleri + 5 adımlı sıralama modeli (tüm veriyle)
+    d = {'p2': P2D, 'grp': GRP, 'at': at, 'jk': jk, 'ba': ba, 'b': b, 'mu': mu, 'sd': sd, 'b_np': bn, 'mu_np': mun, 'sd_np': sdn, 'son_gun': D.tarih.max(), 'koşu': int(D.gi.nunique()), 'kuruldu': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}
     os.makedirs(os.path.dirname(DURUM), exist_ok=True); pickle.dump(d, open(DURUM, 'wb'))
     print('durum kuruldu: koşu', d['koşu'], 'son gün', d['son_gun'], 'katsayılar', np.round(b, 3)); return d
 
@@ -87,6 +89,12 @@ def oyun(ST, t, kosu_prog, g, grup=None):
     gm = (ST.get('grp') or {}).get(grup)
     if gm is not None:
         bc, muc, sdc = gm; sc = ((X[['lp'] + COLS].values - muc) / sdc) @ bc; ec = np.exp(sc - sc.max()); X['pc'] = ec / ec.sum()
+    if 'p2' in ST:   # T226: Türk yöntemli yabancı model (p2) ana model olur; eski T219 p1 'po' olarak kalır (ileriye dönük karşılaştırma)
+        try:
+            from . import yabanci_p2 as P2
+            X['po'] = X['p1']; _p2, _s0 = P2.canli(ST['p2'], X, kosu_prog, grup); X['p1'] = _p2; X['pc'] = _p2; X['z6'] = _s0
+        except Exception as ex:
+            print('p2 hata (p1 ile devam):', repr(ex)[:120])
     if 'b_np' in ST:
         X0 = X[['lp'] + COLS].values.copy(); X0[:, 0] = 0.0; sn = ((X0 - ST['mu_np']) / ST['sd_np']) @ ST['b_np']; en = np.exp(sn - sn.max()); X['pn'] = en / en.sum()
     return X
@@ -163,7 +171,7 @@ def _saat_tahmin(T, kn):
 def tahmin():
     from . import yabanci_at as YA, atyapi as A
     ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else None
-    if ST is None or 'b_np' not in ST or 'grp' not in ST: ST = durum_kur()
+    if ST is None or 'b_np' not in ST or 'grp' not in ST or 'p2' not in ST: ST = durum_kur()
     _tr = dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=3)))
     TJK_GUN = (_tr - dt.timedelta(days=1) if _tr.hour < 6 else _tr).strftime('%Y-%m-%d')   # gece yarısından sonraki ABD koşuları önceki TJK gününe aittir
     t = TJK_GUN
@@ -194,7 +202,9 @@ def tahmin():
                 if not a.get('status', True): continue
                 prog[str(a['number'])] = dict(ad=(a.get('name') or '').strip(), jokey=((a.get('jockey') or {}).get('name') or '').strip(),
                                               baba=(((a.get('parents') or {}).get('father') or {}).get('name') or ''), kilo=float(a.get('weight') or np.nan) if a.get('weight') else np.nan,
-                                              hnd=float(a.get('handicap') or 0) if str(a.get('handicap') or '').replace('.', '', 1).isdigit() else np.nan, start=float(a.get('start') or np.nan) if a.get('start') else np.nan)
+                                              hnd=float(a.get('handicap') or 0) if str(a.get('handicap') or '').replace('.', '', 1).isdigit() else np.nan, start=float(a.get('start') or np.nan) if a.get('start') else np.nan,
+                                              antr=((a.get('coach') or {}).get('name') or '').strip(), yas=(int(__import__('re').match(r'(\d+)y', str(a.get('age') or '')).group(1)) if __import__('re').match(r'(\d+)y', str(a.get('age') or '')) else np.nan),
+                                              cir=int(bool((a.get('jockey') or {}).get('apprentice') or a.get('apprenticeFLG'))), mesafe=float(k.get('distance') or np.nan) if str(k.get('distance') or '').replace('.', '', 1).isdigit() else np.nan, pist=k.get('raceCourseType') or '')
             g = {n: v for n, v in (m.get('g') or {}).items() if v}
             try:   # bayat muhtemel (15 dk'dan eski) kullanılmaz: biten koşular listede kalmasın
                 if m and (dt.datetime.utcnow() - dt.datetime.strptime(m['utc'], '%Y-%m-%dT%H:%M:%SZ')).total_seconds() > 900: g = {}
@@ -260,7 +270,7 @@ def tahmin():
                 e['atlar'] = [dict(no=int(r.no), ad=r.ad, jokey=r.jokey, g=float(r.g), pm=round(float(r.pm), 4), p=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR) for r in X.sort_values('no').itertuples()]
                 e['havuz_cift'] = bool(PM.get((kn, 8)))
                 if m.get('dk') is not None and m['dk'] > -3:
-                    for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1), float(r.pc), GR))
+                    for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1), float(r.pc), GR, float(getattr(r, 'po', r.p1))))
             cikti.append(e)
     altili = []
     try:
@@ -338,7 +348,7 @@ def tahmin():
     except Exception as ex: print('yabanci_bugun yazılamadı', repr(ex)[:100])
     if log:
         os.makedirs(LOG, exist_ok=True); y = os.path.join(LOG, t + '.csv.gz')
-        N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1', 'pc', 'grup'])
+        N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1', 'pc', 'grup', 'po'])
         if os.path.exists(y):
             E = pd.read_csv(y); k = set(zip(N.hid, N.kosu)); E = E[[(a, b) not in k for a, b in zip(E.hid, E.kosu)]]; N = pd.concat([E, N])   # yarış başına SON görüntü
         N.to_csv(y, index=False)
