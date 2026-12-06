@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 21:12 UTC",
- "kayitli_kosu": 2213,
- "eslesmeyen_kosu": 1492,
+ "uretim": "2026-12-06 21:16 UTC",
+ "kayitli_kosu": 2214,
+ "eslesmeyen_kosu": 1489,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1209,
- "kosu": 722,
+ "bahis": 1217,
+ "kosu": 725,
  "isabet": 76,
- "roi": 0.863,
+ "roi": 0.858,
  "ga95": [
-  0.647,
-  1.105
+  0.642,
+  1.099
  ],
  "ulke": {
   "abd": {
-   "bahis": 822,
-   "roi": 0.767
+   "bahis": 830,
+   "roi": 0.759
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1534,
-  "kosu": 701,
+  "bahis": 1544,
+  "kosu": 704,
   "isabet": 151,
-  "roi": 0.641,
+  "roi": 0.636,
   "ga95": [
-   0.509,
-   0.776
+   0.504,
+   0.773
   ]
  },
  "bahis_t1": {
-  "bahis": 1571,
-  "kosu": 689,
+  "bahis": 1579,
+  "kosu": 692,
   "isabet": 161,
-  "roi": 0.694,
+  "roi": 0.691,
   "ga95": [
-   0.527,
-   0.869
+   0.525,
+   0.866
   ]
  },
  "bahis_t3": {
-  "bahis": 1557,
-  "kosu": 668,
+  "bahis": 1564,
+  "kosu": 671,
   "isabet": 176,
-  "roi": 0.706,
+  "roi": 0.702,
   "ga95": [
-   0.55,
-   0.885
+   0.548,
+   0.88
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "BUZZER BEATER",
-   "q": 0.116,
-   "g": 11.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "WILL NOT BE SWAYED",
-   "q": 0.112,
-   "g": 11.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "LUCKY LOUISA",
-   "q": 0.086,
-   "g": 25.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "DREAM MACHINE",
-   "q": 0.203,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "INTERLOCK EMPIRE",
-   "q": 0.071,
-   "g": 18.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "ICE TIME",
-   "q": 0.06,
-   "g": 29.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "GO IRISH",
-   "q": 0.143,
-   "g": 9.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "NOBLE HERITAGE",
-   "q": 0.157,
-   "g": 8.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Belmont Park",
@@ -220,6 +148,24 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "RUNNIN MUNNIN",
+   "q": 0.172,
+   "g": 10.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "FRANZ JOSEF",
+   "q": 0.31,
+   "g": 9.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "CAJUN'S MADNESS",
@@ -279,6 +225,51 @@
    "at": "ORTUS",
    "q": 0.105,
    "g": 15.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "PRETTY COOL",
+   "q": 0.086,
+   "g": 32.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "NO MO TEARS",
+   "q": 0.086,
+   "g": 17.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "STARSHIP SEPHORA",
+   "q": 0.06,
+   "g": 25.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "ROCK THEM ALL",
+   "q": 0.111,
+   "g": 25.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "FOXTRESS",
+   "q": 0.141,
+   "g": 9.3,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "DOC DOWN",
    "q": 0.234,
    "g": 8.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Woodbine",
+   "kosu": 7,
+   "at": "WU TANG KING",
+   "q": 0.038,
+   "g": 47.3,
    "kazandi": false
   }
  ]
