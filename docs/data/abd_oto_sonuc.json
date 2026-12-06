@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 20:00 UTC",
- "kayitli_kosu": 2199,
+ "uretim": "2026-12-06 20:13 UTC",
+ "kayitli_kosu": 2202,
  "eslesmeyen_kosu": 1486,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1197,
- "kosu": 713,
- "isabet": 75,
- "roi": 0.867,
+ "bahis": 1202,
+ "kosu": 716,
+ "isabet": 76,
+ "roi": 0.868,
  "ga95": [
-  0.65,
+  0.652,
   1.111
  ],
  "ulke": {
   "abd": {
-   "bahis": 810,
-   "roi": 0.771
+   "bahis": 815,
+   "roi": 0.773
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1527,
-  "kosu": 692,
-  "isabet": 150,
-  "roi": 0.642,
+  "bahis": 1534,
+  "kosu": 695,
+  "isabet": 153,
+  "roi": 0.649,
   "ga95": [
-   0.51,
-   0.779
+   0.52,
+   0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 1563,
-  "kosu": 680,
-  "isabet": 160,
-  "roi": 0.695,
+  "bahis": 1572,
+  "kosu": 683,
+  "isabet": 163,
+  "roi": 0.696,
   "ga95": [
-   0.526,
+   0.528,
    0.87
   ]
  },
  "bahis_t3": {
-  "bahis": 1547,
-  "kosu": 659,
-  "isabet": 174,
-  "roi": 0.704,
+  "bahis": 1543,
+  "kosu": 662,
+  "isabet": 173,
+  "roi": 0.703,
   "ga95": [
-   0.548,
+   0.547,
    0.883
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "ATRABILIOUS",
-   "q": 0.033,
-   "g": 37.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "SLIP STRIKE",
-   "q": 0.065,
-   "g": 28.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "AUTHORITATIVE",
-   "q": 0.207,
-   "g": 9.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "TRUE SILVER J P",
-   "q": 0.159,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "TEARIN'UP MY HEART",
-   "q": 0.137,
-   "g": 12.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Turfway Park",
@@ -409,6 +364,33 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "READY AS EVER",
+   "q": 0.544,
+   "g": 5.6,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "CHATHAM UP",
+   "q": 0.089,
+   "g": 14.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "SURGICAL PRECISION",
+   "q": 0.196,
+   "g": 7.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Woodbine",
    "kosu": 3,
    "at": "START RUNNING",
@@ -423,6 +405,24 @@
    "at": "QUIET VISTA",
    "q": 0.037,
    "g": 42.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Woodbine",
+   "kosu": 5,
+   "at": "ALPHA BOND",
+   "q": 0.091,
+   "g": 30.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Woodbine",
+   "kosu": 5,
+   "at": "SPANISH DEVIL",
+   "q": 0.039,
+   "g": 49.8,
    "kazandi": false
   }
  ]
