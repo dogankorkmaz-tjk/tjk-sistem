@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 18:34 UTC",
- "kayitli_kosu": 2179,
- "eslesmeyen_kosu": 1480,
+ "uretim": "2026-12-06 18:49 UTC",
+ "kayitli_kosu": 2184,
+ "eslesmeyen_kosu": 1483,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1175,
- "kosu": 699,
+ "bahis": 1179,
+ "kosu": 701,
  "isabet": 75,
- "roi": 0.883,
+ "roi": 0.88,
  "ga95": [
-  0.667,
-  1.132
+  0.664,
+  1.129
  ],
  "ulke": {
   "abd": {
-   "bahis": 788,
-   "roi": 0.793
+   "bahis": 792,
+   "roi": 0.789
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1503,
-  "kosu": 678,
-  "isabet": 147,
-  "roi": 0.646,
+  "bahis": 1511,
+  "kosu": 680,
+  "isabet": 148,
+  "roi": 0.645,
   "ga95": [
-   0.512,
-   0.784
+   0.511,
+   0.782
   ]
  },
  "bahis_t1": {
-  "bahis": 1542,
-  "kosu": 666,
-  "isabet": 156,
+  "bahis": 1545,
+  "kosu": 668,
+  "isabet": 157,
   "roi": 0.693,
   "ga95": [
-   0.523,
+   0.524,
    0.87
   ]
  },
  "bahis_t3": {
-  "bahis": 1514,
-  "kosu": 645,
+  "bahis": 1516,
+  "kosu": 647,
   "isabet": 168,
-  "roi": 0.704,
+  "roi": 0.703,
   "ga95": [
-   0.543,
+   0.542,
    0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "MARCHING MAC",
-   "q": 0.065,
-   "g": 28.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "THE CALTONIAN",
-   "q": 0.065,
-   "g": 26.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "ANOTHER ABBOT",
-   "q": 0.169,
-   "g": 23.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "KINETIC FORCE",
-   "q": 0.211,
-   "g": 7.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Newcastle",
@@ -391,6 +355,33 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "CAJUN'S MADNESS",
+   "q": 0.087,
+   "g": 17.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "VITO BOY",
+   "q": 0.143,
+   "g": 8.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "ITAL ROCK",
+   "q": 0.087,
+   "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Laurel Park",
    "kosu": 3,
    "at": "MISSY'S MAP",
@@ -423,6 +414,15 @@
    "at": "TICKLERS",
    "q": 0.078,
    "g": 36.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 4,
+   "at": "ROYAL SEAMSTRESS",
+   "q": 0.305,
+   "g": 6.0,
    "kazandi": false
   }
  ]
