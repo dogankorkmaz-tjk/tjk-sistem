@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 19:45 UTC",
- "kayitli_kosu": 2196,
+ "uretim": "2026-12-06 20:00 UTC",
+ "kayitli_kosu": 2199,
  "eslesmeyen_kosu": 1486,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1189,
- "kosu": 710,
+ "bahis": 1197,
+ "kosu": 713,
  "isabet": 75,
- "roi": 0.873,
+ "roi": 0.867,
  "ga95": [
-  0.657,
-  1.118
+  0.65,
+  1.111
  ],
  "ulke": {
   "abd": {
-   "bahis": 802,
-   "roi": 0.779
+   "bahis": 810,
+   "roi": 0.771
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,19 +35,19 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1525,
-  "kosu": 689,
-  "isabet": 149,
-  "roi": 0.641,
+  "bahis": 1527,
+  "kosu": 692,
+  "isabet": 150,
+  "roi": 0.642,
   "ga95": [
-   0.508,
-   0.777
+   0.51,
+   0.779
   ]
  },
  "bahis_t1": {
-  "bahis": 1558,
-  "kosu": 677,
-  "isabet": 159,
+  "bahis": 1563,
+  "kosu": 680,
+  "isabet": 160,
   "roi": 0.695,
   "ga95": [
    0.526,
@@ -55,88 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 1542,
-  "kosu": 656,
-  "isabet": 173,
+  "bahis": 1547,
+  "kosu": 659,
+  "isabet": 174,
   "roi": 0.704,
   "ga95": [
-   0.547,
-   0.884
+   0.548,
+   0.883
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "MIRI A ROCKET",
-   "q": 0.036,
-   "g": 50.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "FAN CLUB",
-   "q": 0.058,
-   "g": 22.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "SWISS GUARD",
-   "q": 0.072,
-   "g": 20.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "STADION",
-   "q": 0.036,
-   "g": 59.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "SHADDOCK",
-   "q": 0.059,
-   "g": 64.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "SPRING DANCER",
-   "q": 0.094,
-   "g": 13.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "V V'S CANDY",
-   "q": 0.226,
-   "g": 10.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "HE IS A MIRACLE",
-   "q": 0.079,
-   "g": 22.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Turfway Park",
@@ -283,6 +211,60 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "INTERLOCK EMPIRE",
+   "q": 0.071,
+   "g": 18.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "ICE TIME",
+   "q": 0.06,
+   "g": 29.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "GO IRISH",
+   "q": 0.143,
+   "g": 9.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "NOBLE HERITAGE",
+   "q": 0.157,
+   "g": 8.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "JACKSON HEIGHTS",
+   "q": 0.131,
+   "g": 23.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "PETROLO",
+   "q": 0.049,
+   "g": 70.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "SALLY'S SUPRISE",
@@ -315,6 +297,15 @@
    "at": "ATTA BOY PETER ROY",
    "q": 0.134,
    "g": 10.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "BOOST ME BABY",
+   "q": 0.18,
+   "g": 8.25,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "START RUNNING",
    "q": 0.264,
    "g": 5.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Woodbine",
+   "kosu": 4,
+   "at": "QUIET VISTA",
+   "q": 0.037,
+   "g": 42.55,
    "kazandi": false
   }
  ]
