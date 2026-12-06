@@ -1143,11 +1143,11 @@ function renderKuponY(){
   if(!YVERI||!$('fkupon')) return;
   const V=VERI,G=GUN,S=sel,K0=KUP,Z0=KZ; VERI=YVERI; GUN=trBugun();
   try{
-    const hs=(YVERI.hipodromlar||[]).filter(h=>(h.altili||[]).length);
+    let hs=(YVERI.hipodromlar||[]).filter(h=>(h.altili||[]).length); if(!hs.length) hs=(YVERI.hipodromlar||[]).filter(h=>h.kosular.length>=2);   // sunucu 'altili' alanını henüz yazmadıysa tüm hipodromlar
     const sh=$('fkHip'); if(sh){ if(!hs.find(h=>h.id===YSELK.hip)) YSELK.hip=hs.length?hs[0].id:null; sh.innerHTML=hs.map(h=>`<option value="${esc(h.id)}"${h.id===YSELK.hip?' selected':''}>${esc(h.ad)}</option>`).join(''); }
     const h=hs.find(x=>x.id===YSELK.hip); if(!h){ $('fkupon').innerHTML='<div class="card empty">Şu an altılısı olan yabancı koşu yok.</div>'; return; }
     const ks=h.kosular.map(k=>k.kosu);
-    if(!ks.includes(FKUP.bas)||!ks.includes(FKUP.son)){ const st=h.altili.filter(x=>ks.includes(x)).sort((a,b)=>a-b)[0]; FKUP.bas=st!=null?st:ks[0]; FKUP.son=Math.min(FKUP.bas+5,ks[ks.length-1]); }
+    if(!ks.includes(FKUP.bas)||!ks.includes(FKUP.son)){ const st=(h.altili||[]).filter(x=>ks.includes(x)).sort((a,b)=>a-b)[0]; FKUP.bas=st!=null?st:ks[0]; FKUP.son=Math.min(FKUP.bas+5,ks[ks.length-1]); }
     sel={hip:YSELK.hip,kosu:null}; KUP=FKUP; KZ={p:'f',re:renderKuponY,sv:()=>sv('gm2_fkupon',FKUP)};
     renderKupon();
   } finally{ VERI=V; GUN=G; sel=S; KUP=K0; KZ=Z0; }
