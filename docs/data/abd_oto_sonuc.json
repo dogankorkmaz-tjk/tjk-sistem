@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 18:07 UTC",
- "kayitli_kosu": 2172,
- "eslesmeyen_kosu": 1475,
+ "uretim": "2026-12-06 18:21 UTC",
+ "kayitli_kosu": 2177,
+ "eslesmeyen_kosu": 1478,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1170,
- "kosu": 697,
+ "bahis": 1175,
+ "kosu": 699,
  "isabet": 75,
- "roi": 0.887,
+ "roi": 0.883,
  "ga95": [
-  0.67,
-  1.138
+  0.667,
+  1.132
  ],
  "ulke": {
   "abd": {
-   "bahis": 783,
-   "roi": 0.798
+   "bahis": 788,
+   "roi": 0.793
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1497,
-  "kosu": 676,
-  "isabet": 146,
-  "roi": 0.646,
+  "bahis": 1504,
+  "kosu": 678,
+  "isabet": 148,
+  "roi": 0.648,
   "ga95": [
-   0.512,
+   0.514,
    0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 1539,
-  "kosu": 664,
-  "isabet": 156,
+  "bahis": 1543,
+  "kosu": 666,
+  "isabet": 157,
   "roi": 0.694,
   "ga95": [
    0.525,
-   0.872
+   0.871
   ]
  },
  "bahis_t3": {
-  "bahis": 1510,
-  "kosu": 643,
-  "isabet": 167,
+  "bahis": 1514,
+  "kosu": 645,
+  "isabet": 168,
   "roi": 0.704,
   "ga95": [
-   0.542,
-   0.887
+   0.543,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "SHABBY",
-   "q": 0.052,
-   "g": 47.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "MOLLISHA",
-   "q": 0.086,
-   "g": 22.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "RUM POINT",
-   "q": 0.071,
-   "g": 32.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "QUITE SIMPLE",
-   "q": 0.221,
-   "g": 6.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "SEETHINGSASTHEYARE",
-   "q": 0.059,
-   "g": 27.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Newcastle",
@@ -423,6 +378,51 @@
    "at": "BUZZER BEATER",
    "q": 0.116,
    "g": 11.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "WILL NOT BE SWAYED",
+   "q": 0.112,
+   "g": 11.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "MISSY'S MAP",
+   "q": 0.041,
+   "g": 38.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "FAHNEE",
+   "q": 0.095,
+   "g": 44.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "MIDSUMMER MO",
+   "q": 0.095,
+   "g": 18.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "TICKLERS",
+   "q": 0.078,
+   "g": 36.55,
    "kazandi": false
   }
  ]
