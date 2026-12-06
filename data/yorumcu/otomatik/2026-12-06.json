@@ -1,0 +1,194 @@
+{
+ "tarih": "2026-12-06",
+ "kuponlar": {
+  "fenomen-tilki|izmir|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "DROWZEE",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     7,
+     5,
+     9,
+     8,
+     4,
+     2,
+     1,
+     3,
+     6
+    ],
+    [
+     2
+    ],
+    [
+     4
+    ],
+    [
+     8,
+     2,
+     3,
+     6,
+     1,
+     5,
+     4,
+     7
+    ],
+    [
+     2,
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     11,
+     5,
+     4,
+     9,
+     6,
+     8,
+     10,
+     12
+    ]
+   ],
+   "ilk_gorulme": "19:36:59"
+  },
+  "editorun-kuponu|izmir|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "KOĞ TEPESİ",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     4
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     7,
+     9,
+     1,
+     8,
+     2,
+     10,
+     5,
+     3,
+     6
+    ],
+    [
+     2,
+     8,
+     6,
+     3,
+     5,
+     1,
+     7,
+     4
+    ],
+    [
+     1,
+     3,
+     4,
+     2
+    ],
+    [
+     2,
+     1,
+     11,
+     5,
+     3,
+     6,
+     4,
+     9,
+     10,
+     8,
+     12
+    ]
+   ],
+   "ilk_gorulme": "19:36:59"
+  },
+  "hipodrom-guzeli|izmir|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "WHITE WOLF",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     5,
+     7,
+     2,
+     1,
+     4,
+     9,
+     3,
+     8,
+     6
+    ],
+    [
+     2,
+     3,
+     1,
+     4,
+     6,
+     5,
+     9,
+     8,
+     7
+    ],
+    [
+     1,
+     7,
+     10,
+     8,
+     2,
+     4,
+     9,
+     5,
+     3,
+     6
+    ],
+    [
+     8
+    ],
+    [
+     4,
+     1,
+     2,
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "ilk_gorulme": "19:36:59"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|izmir|5": {
+   "ad": "SPRINTMASTER",
+   "at": "LAYLA",
+   "hip": "izmir",
+   "kosu": 5,
+   "ilk_gorulme": "19:36:59"
+  },
+  "BEYGİRBOOSTER|izmir|3": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "FREE BLOOD",
+   "hip": "izmir",
+   "kosu": 3,
+   "ilk_gorulme": "19:36:59"
+  }
+ },
+ "degisiklik": []
+}
