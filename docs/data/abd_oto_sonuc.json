@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 18:49 UTC",
- "kayitli_kosu": 2184,
+ "uretim": "2026-12-06 19:03 UTC",
+ "kayitli_kosu": 2186,
  "eslesmeyen_kosu": 1483,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1179,
- "kosu": 701,
+ "bahis": 1183,
+ "kosu": 703,
  "isabet": 75,
- "roi": 0.88,
+ "roi": 0.877,
  "ga95": [
-  0.664,
-  1.129
+  0.661,
+  1.123
  ],
  "ulke": {
   "abd": {
-   "bahis": 792,
-   "roi": 0.789
+   "bahis": 796,
+   "roi": 0.785
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1511,
-  "kosu": 680,
-  "isabet": 148,
-  "roi": 0.645,
+  "bahis": 1515,
+  "kosu": 682,
+  "isabet": 147,
+  "roi": 0.641,
   "ga95": [
-   0.511,
-   0.782
+   0.508,
+   0.778
   ]
  },
  "bahis_t1": {
-  "bahis": 1545,
-  "kosu": 668,
-  "isabet": 157,
-  "roi": 0.693,
+  "bahis": 1549,
+  "kosu": 670,
+  "isabet": 158,
+  "roi": 0.697,
   "ga95": [
-   0.524,
-   0.87
+   0.527,
+   0.874
   ]
  },
  "bahis_t3": {
-  "bahis": 1516,
-  "kosu": 647,
-  "isabet": 168,
-  "roi": 0.703,
+  "bahis": 1521,
+  "kosu": 649,
+  "isabet": 170,
+  "roi": 0.708,
   "ga95": [
-   0.542,
-   0.886
+   0.549,
+   0.89
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "RIKKI TIKI TAVI",
-   "q": 0.056,
-   "g": 42.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "MYTHICAL PHOENIX",
-   "q": 0.138,
-   "g": 11.0,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "STORM ESME",
-   "q": 0.149,
-   "g": 9.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "KING'S CROWN",
-   "q": 0.208,
-   "g": 8.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Newcastle",
@@ -351,6 +315,42 @@
    "at": "WILL NOT BE SWAYED",
    "q": 0.112,
    "g": 11.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "LUCKY LOUISA",
+   "q": 0.086,
+   "g": 25.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "SALLY'S SUPRISE",
+   "q": 0.061,
+   "g": 58.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "DIAMOND EMPRESS",
+   "q": 0.088,
+   "g": 14.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "MILLIE'S STARDUST",
+   "q": 0.088,
+   "g": 17.5,
    "kazandi": false
   },
   {
