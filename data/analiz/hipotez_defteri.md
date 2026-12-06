@@ -3128,3 +3128,12 @@ Sınırlar: ayrı LightGBM süpriz modeli (Türk T55) denenmiyor; yalnız p2 ora
 
 ### SİTE · Yabancı 'süpriz adayı' etiketi (T227 kararı; 2026-12-07 01:35; yeni test YOK)
 - Koşu kutusunda: ✓ değer (T220 kuralı) ayrı, ⚡ süpriz adayı (ganyan≥15 ve p2/pm≥1,5; eşik donduruldu), 'geniş süpriz' (≥1,363). Altılı '+süpriz' ekleri değer kuralı olarak kaldı. Kâğıt üstü; FR/AUS'ta sinyal yok notu metinde.
+
+### T228 · Oynanabilir oranla yabancı değer/süpriz ROI'si (ÖN KAYIT, 2026-12-07 01:39; betik çalıştırılmadan önce yazıldı; kullanıcı: "bahis anındaki oranları neden bilemiyoruz; gerekli tüm verileri otomatik kaydet")
+Ledger kontrolü: T220/T225/T226 ROI'leri KAPANIŞ ganyanıyla hem bayrak hem getiri hesaplıyor (bahis anında bilinmez). T227 aynı sınırla. Veri zaten otomatik birikiyor: data/muh/<gün>.json 'anlik' (havuz ganyanı zaman serisi, ~40 sn aralıkla, başlamasına ≤12 dk) + 'sonuc' (resmî ganyan). Kapsam: 2026-10-15 → bugün, yabancı yarışlar. Bu test yeni veri toplamaz, birikmiş seriyi kullanır; ek kayıt: yok (zaten otomatik, yabanci_kupon_log + muh).
+Kurulum: p2 (T226 tanımı) 2026-10-15'ten ÖNCEKİ tüm arşivle eğitilir (ileriye dönük, sızıntısız); test = muh kapsamındaki yabancı koşular (arşivde sonucu olan, ≥5 atın hepsinde havuz ganyanı olan).
+Karar anı: yarışa en az 2,0 dk kala (dk≥2,0) EN SON havuz görüntüsü = oyuncunun gördüğü oran. Bayrak bu oranla verilir: değer (p2×g>1,10, g<100) ve süpriz adayı (g≥15 ve p2/pm≥1,5; pm görüntüden normalize). Getiri: resmî ganyan (kazanırsa), yani gerçek ödeme. Ek bilgi kolları: karar anı dk≥5 ve dk≥1,0.
+Karşılaştırma (aynı koşular): (K) bayrak ve getiri kapanış ganyanıyla (T226 yöntemi) — oynanabilir ROI ile farkı göster.
+Ölçütler: bayraklı bahis sayısı, kazanan, ROI (büyük ödemeler dahil), gün kümeli bootstrap %95 GA, atın görüntü→kapanış oran değişimi (medyan |log|, ort log yön); bayraklı atlarda görüntü ganyanı vs kapanış ganyanı farkı (bayraklılar sistematik olarak mı kısalıyor? 'ince oran').
+KARAR: KARAR YOK (örneklem küçük: ~7 hafta). Rapor bilgi içindir; "oynanabilir ROI GA alt sınırı>1" çıksa bile kâr iddiası yapılmaz, T220(B) ileriye dönük kayıt + bu serinin büyümesi beklenir. Amaç: kapanış ROI'sinin ne kadarının görüntü oranıyla korunduğunu görmek.
+Betik: data/analiz/t228_oynanabilir_oran.py, çıktı t228_sonuc.txt (arka planda).
