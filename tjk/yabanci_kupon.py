@@ -190,6 +190,9 @@ def tahmin():
             except Exception: pass
             GR = grup_of(h['hippodrome'].get('place'))
             X = oyun(ST, t, prog, g, GR) if m and g else None
+            YQ0 = _yerel_q(prog, YL) if YL else {}
+            Xf = oyun(ST, t, prog, F1.get((hid, kn), {}), GR) if X is None else None
+            Xy = oyun(ST, t, prog, {n_: float(o_) for n_, (q_, o_) in YQ0.items()}, GR) if (X is None and Xf is None and YQ0) else None   # 6 Ara 2026: havuz yokken yerel oran (Sporting Life/PMU) ile erken tahmin
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
                 saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr')
@@ -201,19 +204,19 @@ def tahmin():
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
                         kosu=kn, saat=saat, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
                         atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
-                    if X is not None: YB[hid]['kosular'][-1]['sup'] = [dict(no=int(r.no), at=r.ad, g=float(r.g), p1=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR, m1=bool(r.p1 * r.g > 1.10 and r.g < 100), mc=bool(r.pc * r.g > 1.10 and r.g < 100)) for r in X.itertuples() if (r.p1 * r.g > 1.10 or r.pc * r.g > 1.10) and r.g < 100]
+                    _Xs, _ks = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xy, 'yerel') if Xy is not None else (None, None)))
+                    if _Xs is not None: YB[hid]['kosular'][-1]['sup'] = [dict(no=int(r.no), at=r.ad, g=float(r.g), p1=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR, kaynak=_ks, m1=bool(r.p1 * r.g > 1.10 and r.g < 100), mc=bool(r.pc * r.g > 1.10 and r.g < 100)) for r in _Xs.itertuples() if (r.p1 * r.g > 1.10 or r.pc * r.g > 1.10) and r.g < 100]
                     YBETS[f'{hid}|{kn}'] = (k.get('bets') or '')[:300]
                 if m and g and Xz is not None:
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
             except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80])
-            Xf = oyun(ST, t, prog, F1.get((hid, kn), {}), GR) if X is None else None
             Xn = None
-            if X is None and Xf is None:   # oran yok: piyasasız model (T223) — yalnız altılı bacağı için
+            if X is None and Xf is None and Xy is None:   # oran yok: piyasasız model (T223) — yalnız altılı bacağı için
                 try:
                     Xn = oyun(ST, t, prog, {n: 2.0 for n in prog})
                     if Xn is not None: Xn['p1'] = Xn['pn']; Xn['pm'] = Xn['pn']
                 except Exception: Xn = None
-            RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xn, 'piyasasız') if Xn is not None else None))
+            RX.setdefault(hid, {})[kn] = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xy, 'yerel') if Xy is not None else ((Xn, 'piyasasız') if Xn is not None else None)))
             YER[hid] = h['hippodrome'].get('place')
             import re as _re
             _b = k.get('bets') or ''   # "2. 6'LI GANYAN bu koşudan başlar": baştaki sayı ALTILININ sırasıdır, koşu numarası bu koşunun kendisi (6 Ara 2026 düzeltme; 903/903 arşiv ödemesiyle doğrulandı)
@@ -243,7 +246,7 @@ def tahmin():
             cikti.append(e)
     altili = []
     try:
-        from .kupon import kur
+        from .kupon import kur, ozet
     except Exception as ex:
         kur = None; print('kupon.kur yok', repr(ex)[:80])
     for hid, bs in STARTS.items():
@@ -262,6 +265,15 @@ def tahmin():
                     X = a['X'].set_index(X_NO := a['X'].no.astype(str)); q = float(sum(X.loc[n, 'p1'] for n in ss)); tut *= q
                     leg.append(dict(kosu=a['kosu'], kaynak=a['kaynak'], sec=[dict(no=int(n), ad=X.loc[n, 'ad'], p=round(float(X.loc[n, 'p1']), 3)) for n in ss]))
                 e.update(ayaklar=leg, kombin=int(np.prod([len(x) for x in sec])), tutma=round(tut, 4), piyasasiz=vs)
+                STR = []   # Türk otomatik kupon: favori/değer × bütçe 48/192; beklenen getiri ≥ 1,20 → 'önerilir' (modelin kendi tahmini)
+                for mod_, B_ in (('favori', 48), ('deger', 48), ('favori', 192), ('deger', 192)):
+                    ayd = [{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a_['X'].itertuples()} for a_ in ay]
+                    sc_ = kur(ayd, B_, mod_); oz = ozet(ayd, sc_); lg = []
+                    for a_, ss_ in zip(ay, sc_):
+                        Xi = a_['X'].set_index(a_['X'].no.astype(str))
+                        lg.append(dict(kosu=a_['kosu'], kaynak=a_['kaynak'], sec=[dict(no=int(n_), ad=Xi.loc[n_, 'ad'], p=round(float(Xi.loc[n_, 'p1']), 3), g=round(float(Xi.loc[n_, 'g']), 2)) for n_ in sorted(ss_, key=lambda z: -float(Xi.loc[z, 'p1']))]))
+                    STR.append(dict(mod=mod_, butce=B_, kombinasyon=int(oz['kombinasyon']), tutma_model=round(oz['tutma_model'], 5), tutma_piyasa=round(oz['tutma_piyasa'], 5), beklenen=round(oz['beklenen_getiri_orani'], 3), oner=bool(oz['beklenen_getiri_orani'] >= 1.20 and not vs), ayaklar=lg))
+                e['strat'] = STR
                 # Türk 'gen_kapsama' mantığı (7 Kas 2026, Doğan): genişlik ayağın zorluğuna göre — her ayakta kapsama hedefine (HED) ulaşana kadar at, en çok 10; ayak j'de olasılık p^τ_j ile yassılanır
                 TAU = [1.0, 1.0, 0.95, 0.90, 0.85, 0.80]; KP = []
                 for HED in (0.50, 0.65):
@@ -293,7 +305,7 @@ def tahmin():
             hh, mm = int(sa[:2]), int(sa[3:5]); dl = dt.datetime.strptime(t, '%Y-%m-%d').replace(hour=hh, minute=mm) + (dt.timedelta(days=1) if hh < 6 else dt.timedelta())
             key = f"{e['yer']}|{e['basla']}"
             if old.get(key, {}).get('donuk'): continue
-            old[key] = dict(yer=e['yer'], basla=e['basla'], ilk_saat=sa, donuk=bool(_trn >= dl - dt.timedelta(minutes=1)), uretim=_trn.strftime('%H:%M'), kuponlar=e['kuponlar'], favori48=dict(ayaklar=e.get('ayaklar'), kombin=e.get('kombin'), tutma=e.get('tutma')))
+            old[key] = dict(yer=e['yer'], basla=e['basla'], ilk_saat=sa, donuk=bool(_trn >= dl - dt.timedelta(minutes=1)), uretim=_trn.strftime('%H:%M'), kuponlar=e['kuponlar'], strat=e.get('strat'), favori48=dict(ayaklar=e.get('ayaklar'), kombin=e.get('kombin'), tutma=e.get('tutma')))
         json.dump(old, open(fa, 'w'), ensure_ascii=False, separators=(',', ':'))
     except Exception as ex: print('altılı log hata', repr(ex)[:120])
     hazir = sum(1 for e in cikti if e['durum'] == 'hazır')
