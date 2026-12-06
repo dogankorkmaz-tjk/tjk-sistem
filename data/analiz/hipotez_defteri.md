@@ -3040,3 +3040,8 @@ Soru: ABD/İngiltere/İrlanda (+ 18 Ekim'den beri abd_oto'daki diğer ülkeler) 
 
 ### SİTE/OPERASYON · yabancı zincirleme (2026-12-05 02:40)
 Bulgu: yabanci_kupon ve abd_canli iş akışlarının cron çalışmaları GitHub tarafından ~günde 1–2'ye düşürülmüş (yabanci_kupon'un son 12 çalışmasının hepsi elle tetiklemeydi; abd.json 17:57 UTC'den beri güncellenmiyordu → yerel oran sütunu boş kaldı). Çözüm: iki iş akışı da bitince (07–09 TR dışında, data/log/zincir_dur yoksa, sırada/çalışan başka tur yoksa) bir sonrakini workflow_dispatch ile başlatıyor (tjk.yml zinciri gibi). Kural/model değişmedi.
+
+### SİTE · Yabancı ikili/sıralı ikili değer kuponu gölge olarak açıldı (2026-12-06 22:20, kullanıcı onaylı)
+- Önceki durum: T222 (yabancı sıralı ikili ROI 0,67 [0,44; 0,92]; ikili 1,00 [0,72; 1,32]) nedeniyle yabancı sekmede kupon kapalıydı; kullanıcı Türkiye ile aynı sistemi istedi.
+- Değişiklik: yabancıda Türk değer kuralı (eşik 1,2, ×0,96) aynen, yalnız GÖLGE (kâğıt üstü) gösterilir; kart üstünde T222 zarar uyarısı. Kural parametreleri değişmedi. Üçlü/5'li kapalı kalır.
+- Kanıt iddiası yok; ileriye dönük değerlendirme ayrıca ön kayıtla yapılır.
