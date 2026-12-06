@@ -171,7 +171,7 @@ def tahmin():
     try: muh = json.load(open(os.path.join(KOK, 'docs', 'data', 'muh_canli.json')))
     except Exception: pass
     cikti = []; log = []; RX = {}; STARTS = {}; YER = {}
-    YB = {}; YLIVE = {}; YBETS = {}; YL = _yerel_yukle()
+    YB = {}; YLIVE = {}; YBETS = {}; YL = _yerel_yukle(); DIAG = []
     try:
         from .muhtemeller import yurtdisi_saatleri
         YSAAT = yurtdisi_saatleri(TJK_GUN) or {}
@@ -211,6 +211,7 @@ def tahmin():
                 saat_tah = False
                 if not saat: saat = _saat_tahmin(YSAAT.get(hid.upper()) or {}, kn); saat_tah = bool(saat)
                 bt = _bt(k.get('bets') or ''); YQ = _yerel_q(prog, YL) if YL else {}
+                if Xz is None or not saat: DIAG.append(f'{hid}|{kn} atlandı: model={Xz is not None} saat={saat} at={len(prog)}')
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
                     if YQ:   # T224: yerel piyasa oranı olasılığa katılır (s += c·ln q)
@@ -225,7 +226,7 @@ def tahmin():
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
                 elif _Xs is not None and Xz is not None:   # erken oran (havuz öncesi): sabit veya yerel oran; istemci 'erken' etiketiyle gösterir
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(int(r.no)): float(r.g) for r in _Xs.itertuples()}, utc=dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), durum='AÇIK', hv=dict(si=[], ik=[]), erken=_ks)
-            except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80])
+            except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80]); DIAG.append(f'{hid}|{kn} hata {repr(ex)[:120]}')
             Xn = None
             if X is None and Xf is None and Xy is None:   # oran yok: piyasasız model (T223) — yalnız altılı bacağı için
                 try:
@@ -331,7 +332,7 @@ def tahmin():
                    not_='KÂĞIT ÜSTÜ gözlem: kanıt değildir, bahis önerisi değildir (hipotez defteri T219/T220).'), open(CIK, 'w'), ensure_ascii=False, separators=(',', ':'))
     try:
         b0 = float(ST['b'][0] / ST['sd'][0])
-        json.dump(dict(tarih=t, guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), w0=round(b0, 4), hipodromlar=[dict(v, kosular=sorted(v['kosular'], key=lambda z: z['kosu'])) for v in YB.values()], live=YLIVE, bets=YBETS),
+        json.dump(dict(tarih=t, guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), w0=round(b0, 4), hipodromlar=[dict(v, kosular=sorted(v['kosular'], key=lambda z: z['kosu'])) for v in YB.values()], live=YLIVE, bets=YBETS, tani=DIAG[:40]),
                   open(os.path.join(os.path.dirname(CIK), 'yabanci_bugun.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     except Exception as ex: print('yabanci_bugun yazılamadı', repr(ex)[:100])
     if log:
