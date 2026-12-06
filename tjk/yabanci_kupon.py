@@ -149,6 +149,17 @@ def _bt(txt):
     return ('UCLU' in u), ('TABELA' in u), ("5'LI" in u)
 
 
+def _saat_tahmin(T, kn):
+    """TJK gün dosyasında saati olmayan koşu: komşu koşu saatleri arasında doğrusal tahmin (gece yarısını aşar)."""
+    def dk(x): return int(x[:2]) * 60 + int(x[3:5])
+    ks = sorted(T); on = [x for x in ks if x < kn]; so = [x for x in ks if x > kn]
+    if not on or not so: return None
+    a, b = on[-1], so[0]; ta, tb = dk(T[a]), dk(T[b])
+    if tb < ta: tb += 1440
+    v = int(round(ta + (tb - ta) * (kn - a) / (b - a))) % 1440
+    return '%02d:%02d' % (v // 60, v % 60)
+
+
 def tahmin():
     from . import yabanci_at as YA, atyapi as A
     ST = pickle.load(open(DURUM, 'rb')) if os.path.exists(DURUM) else None
@@ -197,13 +208,15 @@ def tahmin():
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
                 saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr') or k.get('hour')   # 6 Ara 2026: gün dosyasında saati olmayan koşu (Fair Grounds 5) listeden düşüyordu; programın 'hour' alanı TR saatidir
+                saat_tah = False
+                if not saat: saat = _saat_tahmin(YSAAT.get(hid.upper()) or {}, kn); saat_tah = bool(saat)
                 bt = _bt(k.get('bets') or ''); YQ = _yerel_q(prog, YL) if YL else {}
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
                     if YQ:   # T224: yerel piyasa oranı olasılığa katılır (s += c·ln q)
                         for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(zz.get(int(n_), 0.0) + C_YEREL * float(np.log(q_)), 4)
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
-                        kosu=kn, saat=saat, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
+                        kosu=kn, saat=saat, saat_tahmin=saat_tah, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
                         atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
                     _Xs, _ks = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xy, 'yerel') if Xy is not None else (None, None)))
                     if _Xs is not None: YB[hid]['kosular'][-1]['sup'] = [dict(no=int(r.no), at=r.ad, g=float(r.g), p1=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR, kaynak=_ks, m1=bool(r.p1 * r.g > 1.10 and r.g < 100), mc=bool(r.pc * r.g > 1.10 and r.g < 100)) for r in _Xs.itertuples() if (r.p1 * r.g > 1.10 or r.pc * r.g > 1.10) and r.g < 100]
