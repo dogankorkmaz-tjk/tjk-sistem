@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-05 22:03 UTC",
- "kayitli_kosu": 2134,
- "eslesmeyen_kosu": 1456,
+ "uretim": "2026-12-06 00:40 UTC",
+ "kayitli_kosu": 2156,
+ "eslesmeyen_kosu": 1470,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1133,
- "kosu": 678,
- "isabet": 73,
- "roi": 0.873,
+ "bahis": 1149,
+ "kosu": 686,
+ "isabet": 74,
+ "roi": 0.878,
  "ga95": [
-  0.652,
+  0.66,
   1.132
  ],
  "ulke": {
   "abd": {
-   "bahis": 746,
-   "roi": 0.771
+   "bahis": 762,
+   "roi": 0.781
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1438,
-  "kosu": 657,
+  "bahis": 1458,
+  "kosu": 665,
   "isabet": 144,
-  "roi": 0.651,
+  "roi": 0.642,
   "ga95": [
-   0.512,
-   0.801
+   0.508,
+   0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 1476,
-  "kosu": 645,
-  "isabet": 154,
-  "roi": 0.69,
+  "bahis": 1496,
+  "kosu": 653,
+  "isabet": 155,
+  "roi": 0.694,
   "ga95": [
-   0.523,
+   0.528,
    0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 1440,
-  "kosu": 624,
-  "isabet": 163,
-  "roi": 0.696,
+  "bahis": 1465,
+  "kosu": 632,
+  "isabet": 165,
+  "roi": 0.701,
   "ga95": [
-   0.536,
-   0.885
+   0.539,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "DELTA QUEEN",
-   "q": 0.163,
-   "g": 9.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "GOLD GLITTERS",
-   "q": 0.128,
-   "g": 10.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "ONE MORE ROUND",
-   "q": 0.056,
-   "g": 32.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "BOLD N BREEZY",
-   "q": 0.037,
-   "g": 43.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "KAZOOZA",
-   "q": 0.049,
-   "g": 103.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "DON'T TELL BERT",
-   "q": 0.049,
-   "g": 42.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "STONE AGED",
-   "q": 0.087,
-   "g": 16.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "NOBLE TIGER",
-   "q": 0.052,
-   "g": 36.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "TITAN",
-   "q": 0.153,
-   "g": 10.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Gulfstream",
@@ -423,6 +342,87 @@
    "at": "SWISS GUARD",
    "q": 0.072,
    "g": 20.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "STADION",
+   "q": 0.036,
+   "g": 59.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "SHADDOCK",
+   "q": 0.059,
+   "g": 64.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "SPRING DANCER",
+   "q": 0.094,
+   "g": 13.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "V V'S CANDY",
+   "q": 0.226,
+   "g": 10.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "HE IS A MIRACLE",
+   "q": 0.079,
+   "g": 22.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "ATRABILIOUS",
+   "q": 0.033,
+   "g": 37.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "SLIP STRIKE",
+   "q": 0.065,
+   "g": 28.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "AUTHORITATIVE",
+   "q": 0.207,
+   "g": 9.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "TRUE SILVER J P",
+   "q": 0.159,
+   "g": 8.45,
    "kazandi": false
   }
  ]
