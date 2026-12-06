@@ -238,7 +238,7 @@ def tahmin():
             e = dict(yer=YER.get(hid), basla=b0, durum='hazır' if ok and kur else 'oran bekleniyor')
             if ok and kur:
                 vs = any(a['kaynak'] == 'piyasasız' for a in ay)   # piyasasız bacak varsa tüm kupon 'favori' modunda (T223 sınamasındaki gibi)
-                sec = kur([{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a['X'].itertuples()} for a in ay], 48, 'favori' if vs else 'deger')
+                sec = kur([{str(int(r.no)): (float(r.p1), float(r.pm)) for r in a['X'].itertuples()} for a in ay], 48, 'favori')   # 6 Ara 2026: T221'de C2 (model favori) 111 isabet, M (değer) 23 → yabancı altılı HER ZAMAN 'favori'
                 tut = 1.0; leg = []
                 for a, ss in zip(ay, sec):
                     X = a['X'].set_index(X_NO := a['X'].no.astype(str)); q = float(sum(X.loc[n, 'p1'] for n in ss)); tut *= q

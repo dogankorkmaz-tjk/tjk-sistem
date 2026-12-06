@@ -3045,3 +3045,8 @@ Bulgu: yabanci_kupon ve abd_canli iş akışlarının cron çalışmaları GitHu
 - Önceki durum: T222 (yabancı sıralı ikili ROI 0,67 [0,44; 0,92]; ikili 1,00 [0,72; 1,32]) nedeniyle yabancı sekmede kupon kapalıydı; kullanıcı Türkiye ile aynı sistemi istedi.
 - Değişiklik: yabancıda Türk değer kuralı (eşik 1,2, ×0,96) aynen, yalnız GÖLGE (kâğıt üstü) gösterilir; kart üstünde T222 zarar uyarısı. Kural parametreleri değişmedi. Üçlü/5'li kapalı kalır.
 - Kanıt iddiası yok; ileriye dönük değerlendirme ayrıca ön kayıtla yapılır.
+
+### SİTE · Yabancı altılı kupon modu 'deger' → 'favori' (2026-12-06 22:25, kullanıcı: "ne gerekiyorsa yap"; yeni test YOK)
+- Dayanak: T221(A), 4.645 altılı: M (model/piyasa değer kuponu) 23 isabet, C1 (piyasa favori) 102, C2 (model favori, kur(...,'favori') p1) 111; M−C1 = −0,0170 [−0,0223; −0,0119]. Sitedeki yabancı altılı M modundaydı (en kötü olan). ROI üçünde de <1 (M 0,475; C1 0,496; C2 0,492) → kâr iddiası yok, yalnız isabet iyileştirmesi.
+- Değişiklik: tjk/yabanci_kupon.py altılı kur(...) her zaman 'favori' (C2 tanımı). Kural/model katsayıları değişmedi.
+- Not: yabancı altılı konusu T221'de ROI açısından kapalıydı; kupon kâğıt üstü kalır.
