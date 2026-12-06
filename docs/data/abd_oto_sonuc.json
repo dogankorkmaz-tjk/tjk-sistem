@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 00:41 UTC",
- "kayitli_kosu": 2156,
- "eslesmeyen_kosu": 1469,
+ "uretim": "2026-12-06 06:20 UTC",
+ "kayitli_kosu": 2169,
+ "eslesmeyen_kosu": 1473,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1149,
- "kosu": 687,
- "isabet": 74,
- "roi": 0.878,
+ "bahis": 1169,
+ "kosu": 696,
+ "isabet": 75,
+ "roi": 0.888,
  "ga95": [
-  0.66,
-  1.132
+  0.67,
+  1.139
  ],
  "ulke": {
   "abd": {
-   "bahis": 762,
-   "roi": 0.781
+   "bahis": 782,
+   "roi": 0.799
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1461,
-  "kosu": 666,
-  "isabet": 144,
-  "roi": 0.64,
+  "bahis": 1495,
+  "kosu": 675,
+  "isabet": 146,
+  "roi": 0.647,
   "ga95": [
-   0.507,
-   0.783
+   0.514,
+   0.786
   ]
  },
  "bahis_t1": {
-  "bahis": 1499,
-  "kosu": 654,
-  "isabet": 155,
-  "roi": 0.693,
+  "bahis": 1537,
+  "kosu": 663,
+  "isabet": 156,
+  "roi": 0.695,
   "ga95": [
-   0.527,
-   0.883
+   0.53,
+   0.878
   ]
  },
  "bahis_t3": {
-  "bahis": 1469,
-  "kosu": 633,
-  "isabet": 165,
-  "roi": 0.699,
+  "bahis": 1509,
+  "kosu": 642,
+  "isabet": 167,
+  "roi": 0.704,
   "ga95": [
-   0.538,
+   0.541,
    0.885
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "FREDERICKSBURG",
-   "q": 0.04,
-   "g": 108.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "GIFTEDBYDESIGN",
-   "q": 0.027,
-   "g": 65.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "GOLDENEYE",
-   "q": 0.263,
-   "g": 6.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "ALL ABOUT STYLE",
-   "q": 0.085,
-   "g": 22.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "DUTCH GIRL",
-   "q": 0.11,
-   "g": 15.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "ROI DE COEUR",
-   "q": 0.218,
-   "g": 7.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "JUJUBELLA",
-   "q": 0.074,
-   "g": 19.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 2,
-   "at": "EZENLI",
-   "q": 0.315,
-   "g": 10.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Newcastle",
@@ -423,6 +351,78 @@
    "at": "TRUE SILVER J P",
    "q": 0.159,
    "g": 8.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "TEARIN'UP MY HEART",
+   "q": 0.137,
+   "g": 12.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "CODE OF CONDUCT",
+   "q": 0.039,
+   "g": 489.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "ROYALLY SASSY",
+   "q": 0.15,
+   "g": 8.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "MIGHTY RISKY",
+   "q": 0.118,
+   "g": 14.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "SECTION",
+   "q": 0.063,
+   "g": 21.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "HAMUNAPTRA",
+   "q": 0.063,
+   "g": 43.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "ZEE FIRE",
+   "q": 0.053,
+   "g": 24.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-05",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "TOY'STROUBLEDHERO",
+   "q": 0.077,
+   "g": 17.15,
    "kazandi": false
   }
  ]
