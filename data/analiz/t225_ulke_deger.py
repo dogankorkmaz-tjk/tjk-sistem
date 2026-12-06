@@ -63,3 +63,12 @@ for th in (1.10,1.25):
         print('θ%.2f %s %-7s bahis %5d kazanan %4d ROI %.3f [%.3f;%.3f]  A(%d) %.3f  B(%d) %.3f  Σp %.1f ↔ gerçek %d  en büyük ödeme %.1f'%(
             th,pn,g,len(B),int(B.kz.sum()),r.mean(),lo,hi,len(ra),ra.mean() if len(ra) else np.nan,len(rb),rb.mean() if len(rb) else np.nan,B[pn].sum(),int(B.kz.sum()),r.max()),flush=True)
 print('resmî ödemesi bulunan koşu',len(ode))
+# EK (sonuç görüldükten sonra eklendi, ön kayıtlı ölçüt (1) için eksik GA çıktısı; ROI bölümündeki rastgele sayı akışına dokunmaz)
+rng2=np.random.default_rng(2250)
+print('=== pc−p1 log-kazanç GA (%99,6, gün kümeli; ön kayıtlı ölçüt 1 eksik çıktısı) ===')
+for g in ['TOPLAM','ABD','GAF','UK','FR','AUS','DIGER']:
+    S=W if g=='TOPLAM' else W[W.grup==g]
+    if len(S)<50: continue
+    d=(np.log(S.pc)-np.log(S.p1)).values;day=S.tarih.values;u=np.unique(day);gi={x:np.where(day==x)[0] for x in u}
+    bs=[d[np.concatenate([gi[u[i]] for i in rng2.integers(0,len(u),len(u))])].mean() for _ in range(4000)]
+    print('%-7s pc−p1 %+.5f  %%99,6 GA [%+.5f;%+.5f]'%(g,d.mean(),*np.percentile(bs,[0.2,99.8])),flush=True)

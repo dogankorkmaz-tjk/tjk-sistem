@@ -1,0 +1,71 @@
+at 378425 koşu 42150 2023-06-01 2026-12-05
+2025-01 7145 ok
+2025-02 6706 ok
+2025-03 6694 ok
+2025-04 7024 ok
+2025-05 7893 ok
+2025-06 7317 ok
+2025-07 7979 ok
+2025-08 7774 ok
+2025-09 7829 ok
+2025-10 10325 ok
+2025-11 9635 ok
+2025-12 9832 ok
+2026-01 10276 ok
+2026-02 9188 ok
+2026-03 9922 ok
+2026-04 9437 ok
+2026-05 9832 ok
+2026-06 9452 ok
+2026-07 12290 ok
+2026-08 13908 ok
+2026-09 14682 ok
+2026-10 16289 ok
+2026-11 18221 ok
+2026-12 3278 ok
+=== log-kayıp kazancı (kazanan log p farkı, nats/koşu) ülke bazlı ===
+TOPLAM  koşu  26468  p1−p0 +0.00582  pc−p0 +0.00689  pc−p1 +0.00106
+ABD     koşu  12171  p1−p0 +0.00372  pc−p0 +0.00409  pc−p1 +0.00037
+GAF     koşu   4288  p1−p0 +0.01549  pc−p0 +0.02177  pc−p1 +0.00628
+UK      koşu   3012  p1−p0 +0.00186  pc−p0 -0.00112  pc−p1 -0.00298
+FR      koşu   2108  p1−p0 +0.00486  pc−p0 +0.00641  pc−p1 +0.00154
+AUS     koşu   1622  p1−p0 +0.00389  pc−p0 +0.00401  pc−p1 +0.00012
+DIGER   koşu   3267  p1−p0 +0.00620  pc−p0 +0.00689  pc−p1 +0.00069
+=== değer kuralı ROI (birim bahis, büyük ödemeler DAHİL; %99,6 GA = 12 karşılaştırmalı Bonferroni) ===
+θ1.10 p1 TOPLAM  bahis   484 kazanan   35 ROI 1.870 [1.050;2.867]  A(147) 2.699  B(337) 1.508  Σp 20.0 ↔ gerçek 35  en büyük ödeme 72.2
+θ1.10 p1 ABD     bahis   189 kazanan   15 ROI 2.191 [0.809;3.984]  A(50) 3.840  B(139) 1.598  Σp 7.6 ↔ gerçek 15  en büyük ödeme 72.2
+θ1.10 p1 GAF     bahis 20 (az)
+θ1.10 p1 UK      bahis    81 kazanan    2 ROI 0.911 [0.000;3.297]  A(38) 1.942  B(43) 0.000  Σp 3.0 ↔ gerçek 2  en büyük ödeme 48.8
+θ1.10 p1 FR      bahis    59 kazanan    4 ROI 1.219 [0.000;3.760]  A(21) 2.117  B(38) 0.724  Σp 3.5 ↔ gerçek 4  en büyük ödeme 30.6
+θ1.10 p1 AUS     bahis 22 (az)
+θ1.10 p1 DIGER   bahis   113 kazanan   10 ROI 2.185 [0.416;4.548]  A(27) 2.361  B(86) 2.130  Σp 4.2 ↔ gerçek 10  en büyük ödeme 38.8
+θ1.10 pc TOPLAM  bahis  1192 kazanan   82 ROI 1.226 [0.801;1.703]  A(448) 1.508  B(744) 1.057  Σp 81.1 ↔ gerçek 82  en büyük ödeme 72.2
+θ1.10 pc ABD     bahis   199 kazanan   13 ROI 1.826 [0.575;3.236]  A(48) 2.561  B(151) 1.593  Σp 9.4 ↔ gerçek 13  en büyük ödeme 72.2
+θ1.10 pc GAF     bahis   424 kazanan   42 ROI 0.984 [0.539;1.543]  A(254) 0.978  B(170) 0.993  Σp 45.9 ↔ gerçek 42  en büyük ödeme 33.2
+θ1.10 pc UK      bahis    64 kazanan    4 ROI 2.116 [0.000;5.117]  A(47) 2.882  B(17) 0.000  Σp 3.3 ↔ gerçek 4  en büyük ödeme 48.8
+θ1.10 pc FR      bahis   175 kazanan    5 ROI 0.504 [0.000;1.439]  A(32) 2.198  B(143) 0.124  Σp 9.0 ↔ gerçek 5  en büyük ödeme 30.6
+θ1.10 pc AUS     bahis 21 (az)
+θ1.10 pc DIGER   bahis   309 kazanan   16 ROI 1.294 [0.511;2.384]  A(60) 1.265  B(249) 1.301  Σp 12.9 ↔ gerçek 16  en büyük ödeme 38.8
+θ1.25 p1 TOPLAM  bahis    84 kazanan    7 ROI 2.360 [0.267;5.425]  A(17) 4.794  B(67) 1.743  Σp 3.0 ↔ gerçek 7  en büyük ödeme 72.2
+θ1.25 p1 ABD     bahis    39 kazanan    5 ROI 4.236 [0.000;10.363]  A(7) 11.643  B(32) 2.616  Σp 1.3 ↔ gerçek 5  en büyük ödeme 72.2
+θ1.25 p1 GAF     bahis 2 (az)
+θ1.25 p1 UK      bahis 15 (az)
+θ1.25 p1 FR      bahis 6 (az)
+θ1.25 p1 AUS     bahis 2 (az)
+θ1.25 p1 DIGER   bahis 20 (az)
+θ1.25 pc TOPLAM  bahis   239 kazanan   17 ROI 1.377 [0.497;2.608]  A(84) 1.304  B(155) 1.417  Σp 16.4 ↔ gerçek 17  en büyük ödeme 72.2
+θ1.25 pc ABD     bahis    45 kazanan    4 ROI 3.267 [0.000;7.932]  A(5) 6.040  B(40) 2.920  Σp 1.4 ↔ gerçek 4  en büyük ödeme 72.2
+θ1.25 pc GAF     bahis    89 kazanan    8 ROI 1.041 [0.131;2.126]  A(52) 0.811  B(37) 1.365  Σp 9.5 ↔ gerçek 8  en büyük ödeme 22.6
+θ1.25 pc UK      bahis 15 (az)
+θ1.25 pc FR      bahis    30 kazanan    0 ROI 0.000 [0.000;0.000]  A(2) 0.000  B(28) 0.000  Σp 1.5 ↔ gerçek 0  en büyük ödeme 0.0
+θ1.25 pc AUS     bahis 0 (az)
+θ1.25 pc DIGER   bahis    60 kazanan    4 ROI 1.076 [0.000;2.547]  A(17) 0.715  B(43) 1.219  Σp 2.5 ↔ gerçek 4  en büyük ödeme 22.2
+resmî ödemesi bulunan koşu 43359
+=== pc−p1 log-kazanç GA (%99,6, gün kümeli; ön kayıtlı ölçüt 1 eksik çıktısı) ===
+TOPLAM  pc−p1 +0.00106  %99,6 GA [-0.00064;+0.00246]
+ABD     pc−p1 +0.00037  %99,6 GA [-0.00080;+0.00152]
+GAF     pc−p1 +0.00628  %99,6 GA [+0.00156;+0.01158]
+UK      pc−p1 -0.00298  %99,6 GA [-0.01462;+0.00279]
+FR      pc−p1 +0.00154  %99,6 GA [-0.00369;+0.00675]
+AUS     pc−p1 +0.00012  %99,6 GA [-0.00175;+0.00176]
+DIGER   pc−p1 +0.00069  %99,6 GA [-0.00177;+0.00350]
