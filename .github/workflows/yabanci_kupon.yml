@@ -38,7 +38,7 @@ jobs:
             BAS=$(date +%s)
             python -u -m tjk.muhtemeller || true          # havuz ganyanı (başlamasına ≤12 dk kalan yabancı koşular)
             python -u -m tjk.yabanci_kupon tahmin || true
-            git add -A docs/data/yabanci_kupon.json docs/data/yabanci_bugun.json data/yabanci_kupon_log docs/data/muh_canli.json data/muh
+            git add -A data/yabanci_altili_log docs/data/yabanci_kupon.json docs/data/yabanci_bugun.json data/yabanci_kupon_log docs/data/muh_canli.json data/muh
             if ! git diff --cached --quiet; then
               git commit -q -m "yabancı kupon $(date -u '+%H:%M') UTC"
               for k in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 8; done
