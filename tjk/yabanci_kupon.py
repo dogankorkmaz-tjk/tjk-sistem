@@ -193,6 +193,7 @@ def tahmin():
             YQ0 = _yerel_q(prog, YL) if YL else {}
             Xf = oyun(ST, t, prog, F1.get((hid, kn), {}), GR) if X is None else None
             Xy = oyun(ST, t, prog, {n_: float(o_) for n_, (q_, o_) in YQ0.items()}, GR) if (X is None and Xf is None and YQ0) else None   # 6 Ara 2026: havuz yokken yerel oran (Sporting Life/PMU) ile erken tahmin
+            _Xs = None
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
                 saat = (YSAAT.get(hid.upper()) or {}).get(kn) or m.get('saat_tr')
@@ -209,6 +210,8 @@ def tahmin():
                     YBETS[f'{hid}|{kn}'] = (k.get('bets') or '')[:300]
                 if m and g and Xz is not None:
                     YLIVE[f'{hid}|{kn}'] = dict(g={str(n): float(v) for n, v in g.items()}, utc=m.get('utc'), durum='AÇIK', hv=dict(si=[], ik=[]))
+                elif _Xs is not None and Xz is not None:   # erken oran (havuz öncesi): sabit veya yerel oran; istemci 'erken' etiketiyle gösterir
+                    YLIVE[f'{hid}|{kn}'] = dict(g={str(int(r.no)): float(r.g) for r in _Xs.itertuples()}, utc=dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), durum='AÇIK', hv=dict(si=[], ik=[]), erken=_ks)
             except Exception as ex: print('canlı yapı hata', hid, kn, repr(ex)[:80])
             Xn = None
             if X is None and Xf is None and Xy is None:   # oran yok: piyasasız model (T223) — yalnız altılı bacağı için
@@ -308,6 +311,7 @@ def tahmin():
             old[key] = dict(yer=e['yer'], basla=e['basla'], ilk_saat=sa, donuk=bool(_trn >= dl - dt.timedelta(minutes=1)), uretim=_trn.strftime('%H:%M'), kuponlar=e['kuponlar'], strat=e.get('strat'), favori48=dict(ayaklar=e.get('ayaklar'), kombin=e.get('kombin'), tutma=e.get('tutma')))
         json.dump(old, open(fa, 'w'), ensure_ascii=False, separators=(',', ':'))
     except Exception as ex: print('altılı log hata', repr(ex)[:120])
+    for _h, _v in YB.items(): _v['altili'] = sorted(STARTS.get(_h, []))
     hazir = sum(1 for e in cikti if e['durum'] == 'hazır')
     os.makedirs(os.path.dirname(CIK), exist_ok=True)
     json.dump(dict(guncel=dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), tarih=t, model_gunu=ST['son_gun'], kosular=cikti, altili=altili,

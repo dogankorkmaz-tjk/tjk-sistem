@@ -3076,3 +3076,9 @@ Sınırlar: kapanış ganyanı TJK havuzudur (bahis anında bilinmez); T220 ile 
 - Altılı kartı: Türk 'Altılı kupon testi' ile aynı yapıcı (tjk.kupon.kur/ozet): favori ve değer × bütçe 48/192; beklenen getiri (model p / piyasa p, kesinti 0,31) ≥1,20 → "model önerir". 'Değer' kuponu = süpriz arayan (Jason değer karşılığı; yabancıda tek model p1). Ayrıca zorluğa göre kapsama %50/%65. UYARI (kartta yazılı): T221'de yabancı altılıda değer kuponu favoriden 4× az tuttu, ROI ~0,48; ★ güvenilmez. Birim fiyat (TL) yabancıda doğrulanmadı → yalnız kombinasyon sayısı.
 - Erken oran: havuz ganyanı yokken önce sabit oran (F1001), yoksa yerel oran (Sporting Life/PMU, T224 eşleşme kuralı) ile model tahmini ve süpriz işareti (kaynak etiketi: sabit/yerel). Bu oranlarla süpriz kuralı SINANMADI; gölge. Altılı ayak kaynağı önceliği: havuz > sabit > yerel > piyasasız.
 - İleriye dönük kayıt (data/yabanci_altili_log) 'strat' alanını da dondurur.
+
+### SİTE · Yabancı Altılı = Koşu sekmesindeki Kupon ekranının aynısı (2026-12-06 23:40, kullanıcı: "böyle olsun dedim"; yeni test YOK)
+- Önceki yabancı altılı kartı Türk Kupon ekranından farklıydı (kullanıcı yakaladı). Şimdi Yabancı → Altılı sekmesi, Koşu sekmesindeki renderKupon() fonksiyonunun kendisini çalıştırıyor (yabancı veri YVERI, ayrı durum FKUP): hipodrom/ilk-son ayak seçici, birim fiyat, "Sürpriz at ekle (Jason seçer)", kapsama (%50/65/80), "Ayağın zorluğuna göre genişlik (otomatik)", ayak başına model %/piyasa %, çekirdek sayısı, sürpriz çipi, kombinasyon/tutma/dağılım özeti. Türk kod yolu tek fark: ID öneki ve durum nesnesi parametrelendi.
+- Yabancıda 'Jason' = tek yabancı model (T219) → Benter ve Jason aynı olasılık; sürpriz kuralı Türk koduyla aynı (j≥0,03 ve j/piyasa ≥1,10).
+- Erken oran: havuz yokken sabit/yerel oran, YLIVE'a 'erken' etiketiyle yazılır (istemci canlı oran gibi kullanır). Altılı başlangıç koşuları yabanci_bugun.json'a (hipodromlar[].altili) eklendi.
+- Kâr/isabet iddiası yok; kâğıt üstü.

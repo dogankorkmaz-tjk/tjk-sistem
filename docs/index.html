@@ -808,15 +808,17 @@ function dagilim(SM,SP){
   return `<div class="card stat">${r.join('')}<div><b>${oran.toFixed(2)}×</b><span>değer oranı (model/piyasa, tam tutma)</span></div></div>`;
 }
 // ---------- kupon ----------
+let KZ={p:'',re:()=>renderKupon(),sv:()=>sv('gm2_kupon',KUP)};
 function renderKupon(){
-  const h=hipBul(sel.hip); if(!h){$('kupon').innerHTML='';return}
+  const Z=KZ, KU=KUP;
+  const h=hipBul(sel.hip); if(!h){$(Z.p+'kupon').innerHTML='';return}
   const ks=h.kosular.map(k=>k.kosu);
   if(!ks.includes(KUP.bas)) KUP.bas=ks[Math.max(0,ks.length-6)];
   if(!ks.includes(KUP.son)) KUP.son=ks[ks.length-1];
   if(KUP.son<KUP.bas) KUP.son=KUP.bas;
   const opt=v=>ks.map(k=>`<option value="${k}"${k===v?' selected':''}>${k}. koşu</option>`).join('');
-  $('kBas').innerHTML=opt(KUP.bas); $('kSon').innerHTML=opt(KUP.son);
-  $('kSur').checked=!!KUP.sur; if($('kFiyat')!==document.activeElement) $('kFiyat').value=KUP.fiyat||''; if(KUP.kap) $('kKap').value=String(KUP.kap); $('kOto').checked=!!KUP.oto;
+  $(Z.p+'kBas').innerHTML=opt(KUP.bas); $(Z.p+'kSon').innerHTML=opt(KUP.son);
+  $(Z.p+'kSur').checked=!!KUP.sur; if($(Z.p+'kFiyat')!==document.activeElement) $(Z.p+'kFiyat').value=KUP.fiyat||''; if(KUP.kap) $(Z.p+'kKap').value=String(KUP.kap); $(Z.p+'kOto').checked=!!KUP.oto;
   let s='<div class="card">',combos=1,pm=1,pp=1,tam=true; const SM=[],SP=[];
   const HED=parseFloat(KUP.kap||0.65)||0.65, TAU=[1,1,0.95,0.9,0.85,0.8]; let ayakNo=0;
   // 1 Aralık 2026 (Doğan onayı): ekür grubu altılıda TEK giriş (biri kazanırsa grubun hepsi kazanır) -> grup tek birim, olasılık = üyelerin toplamı
@@ -850,8 +852,8 @@ function renderKupon(){
     ${dagilim(SM,SP)}
     <div class="note">Ödeme havuza göre belirlenir, burada hesaplanmaz. Bu bir test aracıdır.</div>`;
   }
-  $('kupon').innerHTML=s;
-  $('kupon').querySelectorAll('select').forEach(x=>x.onchange=()=>{KUP.k[h.id+'|'+x.dataset.k]=+x.value;sv('gm2_kupon',KUP);renderKupon()});
+  $(Z.p+'kupon').innerHTML=s;
+  $(Z.p+'kupon').querySelectorAll('select').forEach(x=>x.onchange=()=>{KU.k[h.id+'|'+x.dataset.k]=+x.value;Z.sv();Z.re()});
 }
 $('kBas').onchange=()=>{KUP.bas=+$('kBas').value;sv('gm2_kupon',KUP);renderKupon()};
 $('kSon').onchange=()=>{KUP.son=+$('kSon').value;sv('gm2_kupon',KUP);renderKupon()};
@@ -1120,20 +1122,57 @@ function canliCizY(){
   if(!YVERI) return; const V=VERI, G=GUN, C=CANLI_SEC, Z=CZ;
   VERI=YVERI; GUN=trBugun(); CANLI_SEC=YSEC; CZ={ic:'ykIc',sel:'ykSel2',y:true};
   try{ canliCiz(); } finally{ YSEC=CANLI_SEC; VERI=V; GUN=G; CANLI_SEC=C; CZ=Z; } }
-async function ykCanliYukle(){
+async function ykCanliYukle(sadeceVeri){
   const ic=$('ykIc');
   try{
     const d=await getJSON('data/yabanci_bugun.json'); const n=Date.now();
-    const hip=(d.hipodromlar||[]).map(h=>({id:h.id,ad:h.ad,kosular:h.kosular.filter(k=>trDk(k.saat)>-25).map(k=>({...k,atlar:k.atlar.map(a=>({...a,z:a.z6,z2:a.z6}))}))})).filter(h=>h.kosular.length);
+    const hip=(d.hipodromlar||[]).map(h=>({id:h.id,ad:h.ad,altili:h.altili||[],kosular:h.kosular.filter(k=>trDk(k.saat)>-25).map(k=>({...k,atlar:k.atlar.map(a=>({...a,z:a.z6,z2:a.z6}))}))})).filter(h=>h.kosular.length);
     YVERI={tarih:trBugun(),hipodromlar:hip,w0:d.w0,w0_aday:d.w0,lp2_aday:0,w0_g1:d.w0,lp2_g1:0,a_g1:[1,0.765,0.638,0.638,0.638]};
     Object.entries(d.live||{}).forEach(([key,v])=>{
       const yas=Date.parse(String(v.utc||'').replace(' ','T')); if(!(n-yas<900000)) return;   // 15 dk'dan eski görüntü kullanılmaz
       const g={}; Object.entries(v.g||{}).forEach(([a,b])=>{ g[parseInt(a)]=b; });
-      LIVE[key]={g,hv:v.hv||{si:[],ik:[]},durum:v.durum||'AÇIK',ts:n,t:new Date(yas).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul'})+' · '+Math.max(0,Math.round((n-yas)/60000))+' dk önce'}; });
-    YTS=n; canliCizY();
+      LIVE[key]={g,hv:v.hv||{si:[],ik:[]},durum:v.durum||'AÇIK',erken:v.erken||null,ts:n,t:new Date(yas).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul'})+' · '+Math.max(0,Math.round((n-yas)/60000))+' dk önce'}; });
+    YTS=n; if(!sadeceVeri) canliCizY();
   }catch(e){ console.log('YERR',e.stack); ic.innerHTML='<div class="card empty">Yabancı canlı veri henüz yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }
-setInterval(()=>{ try{ if(YK_MOD==='canli'&&!$('ykupon').hidden&&!document.hidden) ykCanliYukle(); }catch(e){} },60000);
+setInterval(()=>{ try{ if(YK_MOD==='canli'&&!$('ykupon').hidden&&!document.hidden) ykCanliYukle(); else if(YK_MOD==='altili'&&!$('ykupon').hidden&&!document.hidden){ const a=document.activeElement; if(!(a&&a.closest&&a.closest('#ykIc'))) ykCanliYukle(true).then(renderKuponY); } }catch(e){} },60000);
+
+// Yabancı Altılı = Koşu sekmesindeki Kupon ekranının AYNISI (renderKupon), yabancı veri ve ayrı durumla (6 Ara 2026, Doğan)
+let FKUP=ld('gm2_fkupon',{bas:null,son:null,k:{},sur:true,fiyat:'',kap:0.65,oto:true}), YSELK={hip:null,kosu:null};
+function renderKuponY(){
+  if(!YVERI||!$('fkupon')) return;
+  const V=VERI,G=GUN,S=sel,K0=KUP,Z0=KZ; VERI=YVERI; GUN=trBugun();
+  try{
+    const hs=(YVERI.hipodromlar||[]).filter(h=>(h.altili||[]).length);
+    const sh=$('fkHip'); if(sh){ if(!hs.find(h=>h.id===YSELK.hip)) YSELK.hip=hs.length?hs[0].id:null; sh.innerHTML=hs.map(h=>`<option value="${esc(h.id)}"${h.id===YSELK.hip?' selected':''}>${esc(h.ad)}</option>`).join(''); }
+    const h=hs.find(x=>x.id===YSELK.hip); if(!h){ $('fkupon').innerHTML='<div class="card empty">Şu an altılısı olan yabancı koşu yok.</div>'; return; }
+    const ks=h.kosular.map(k=>k.kosu);
+    if(!ks.includes(FKUP.bas)||!ks.includes(FKUP.son)){ const st=h.altili.filter(x=>ks.includes(x)).sort((a,b)=>a-b)[0]; FKUP.bas=st!=null?st:ks[0]; FKUP.son=Math.min(FKUP.bas+5,ks[ks.length-1]); }
+    sel={hip:YSELK.hip,kosu:null}; KUP=FKUP; KZ={p:'f',re:renderKuponY,sv:()=>sv('gm2_fkupon',FKUP)};
+    renderKupon();
+  } finally{ VERI=V; GUN=G; sel=S; KUP=K0; KZ=Z0; }
+}
+function yAltiliKur(){
+  const w=(id,fn)=>{ const e=$(id); if(e) fn(e); };
+  w('fkHip',e=>e.onchange=()=>{ YSELK.hip=e.value; FKUP.bas=null; FKUP.son=null; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkBas',e=>e.onchange=()=>{ FKUP.bas=+e.value; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkSon',e=>e.onchange=()=>{ FKUP.son=+e.value; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkSur',e=>e.onchange=()=>{ FKUP.sur=e.checked; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkFiyat',e=>e.oninput=()=>{ FKUP.fiyat=e.value; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkOto',e=>e.onchange=()=>{ FKUP.oto=e.checked; FKUP.kap=parseFloat($('fkKap').value)||0.65; sv('gm2_fkupon',FKUP); renderKuponY(); });
+  w('fkKap',e=>e.onchange=()=>{ FKUP.kap=parseFloat(e.value)||0.65; sv('gm2_fkupon',FKUP); renderKuponY(); });
+}
+const YK_KUPON_UI=`<div class="card"><div class="actions kf">
+  <label>Hipodrom <select id="fkHip"></select></label>
+  <label>İlk ayak <select id="fkBas"></select></label>
+  <label>Son ayak <select id="fkSon"></select></label>
+  <label>Birim fiyat (TL) <input id="fkFiyat" inputmode="decimal" placeholder="isteğe bağlı"></label>
+  <label class="ck"><input type="checkbox" id="fkSur"> Sürpriz at ekle (Jason seçer)</label>
+  <span class="note">Çekirdek atlar da Jason'a göre seçilir.</span>
+  <label>Kapsama <select id="fkKap"><option value="0.5">Dar (%50)</option><option value="0.65">Orta (%65)</option><option value="0.8">Geniş (%80)</option></select></label>
+  <label class="ck"><input type="checkbox" id="fkOto"> Ayağın zorluğuna göre genişlik (otomatik)</label>
+  <span class="note">Koşu sekmesindeki kupon ekranının aynısı, yabancı model ve yabancı oranlarla. Yabancıda kâr kanıtı yok (T221/T225): kâğıt üstü, ileriye dönük ölçülüyor. Oran gelmeyen ayak "piyasa verisi yok" yazar; havuz oranı başlamasına ≤12 dk kala gelir, ondan önce sabit/yerel oran varsa o kullanılır.</span>
+</div></div><div id="fkupon"></div>`;
 async function ykuponYukle(){
   const ic=$('ykIc'); const canli=YK_MOD==='canli'; document.querySelectorAll('#ykSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===YK_MOD)); const esc=x=>String(x==null?'':x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   if(canli){ await ykCanliYukle(); return; }
@@ -1146,6 +1185,7 @@ async function ykuponYukle(){
       if(YK_MOD==='deger') s+=`<div class="card" style="margin-bottom:12px;border-left:3px solid var(--accent)"><b>Değerli atlar (yabancı model)</b><div class="sub" style="margin:2px 0 6px">Kural (T220): model olasılığı × ganyan >1,10 ve ganyan <100; iki modelle: <b>Havuz</b> (T219) ve <b>Ülke</b> (ülkeye özel, T225). T225 sınamasında hiçbir ülkede kâr kanıtı çıkmadı; bu liste kâğıt üstü, ileriye dönük ölçülüyor (gerçek para için değil).</div>`+(P.length?P.sort((p,q)=>q.x.deger-p.x.deger).map(({k,x})=>`<div style="margin:4px 0"><b>${esc(k.yer)} ${esc(k.kosu)}. koşu · ${x.no} ${esc(x.ad)}</b> — ganyan ${x.g}, havuz %${(x.p*100).toFixed(1)}${x.oyna?' ✓':''} · ülke(${esc(x.grup||'')}) %${((x.pc||0)*100).toFixed(1)}${x.oynac?' ✓':''}, değer ${x.deger} <span class="sub">(${esc(dkS(k))})</span></div>`).join(''):'<div class="sub">Şu an değerli at yok.</div>')+'</div>';
       const A=(d.altili||[]); const ah=A.filter(a=>a.durum==='hazır');
       if(YK_MOD!=='altili'){ ic.innerHTML=s; return; }
+      await ykCanliYukle(true); const eskiS=s; s='';
       s+=`<div class="card"><b>Altılı ganyan kuponları</b><div class="sub" style="margin:2px 0 6px">Türk otomatik kuponunun aynısı: favori ve değer (süpriz arayan) kuponlar, bütçe 48 ve 192; ayrıca ayağın zorluğuna göre at sayısı (kapsama %50 / %65). Beklenen getiri modelin kendi tahmini: yabancı altılıda geçmiş sınamada (T221) değer kuponu favoriden 4 kat az tuttu ve ROI ~0,48 çıktı, yani ★ işaretine güvenme. Kâğıt üstü, ileriye dönük ölçülüyor. Bir ayağın oranı henüz yoksa kupon bekler; havuz ganyanı gelmeyen ayakta sabit ihtimalli oran kullanılır (sabit etiketi).</div>`;
       if(!ah.length) s+=`<div class="sub">Şu an tamamlanmış altılı yok${A.length?' ('+A.length+' altılı oran bekliyor)':''}.</div>`;
       A.filter(a=>a.durum!=='hazır'&&a.basla===Math.min(...A.filter(z=>z.yer===a.yer).map(z=>z.basla))).forEach(a=>{ const ek=a.ayaklar.filter(y=>!y.kaynak).map(y=>y.kosu+'. koşu'); s+=`<div style="margin:10px 0;padding-top:8px;border-top:1px solid var(--line);opacity:.85"><b>${esc(a.yer)} · ${esc(a.basla)}. koşudan başlayan altılı</b> <span class="sub">· bekliyor</span><div class="sub">Oranı henüz gelmeyen ayaklar: ${esc(ek.join(', '))}. Bu pistte sabit oran yok; havuz oranı her koşuya ≤12 dk kala gelir, ayaklar geldikçe kupon oluşur (geç kalabilir).</div></div>`; });
@@ -1154,6 +1194,7 @@ async function ykuponYukle(){
         +(a.kuponlar||[]).map(t=>`<div style="margin:8px 0;padding:6px 8px;border:1px solid var(--line);border-radius:8px"><b>Kapsama %${Math.round(t.hed*100)}</b> <span class="sub">· ${t.kombin} kombinasyon · tutma tahmini %${(t.tutma*100).toFixed(2)}${t.kombin_sup>t.kombin?` · süpriz dahil ${t.kombin_sup} komb., %${(t.tutma_sup*100).toFixed(2)}`:''}</span>${cv(t)}</div>`).join('')
         +(a.strat||[]).map(q=>`<div style="margin-top:8px"><b>Yabancı model ${q.mod==='favori'?'favori':'değer'} ~${q.butce}</b>${q.oner?' <span style="color:#3ecf8e">★ model önerir</span>':' <span style="opacity:.5">(önerilmez)</span>'} · ${q.kombinasyon} kombinasyon · tutma %${(q.tutma_model*100).toFixed(2)} · beklenen ${q.beklenen.toFixed(2)}<div class="sub" style="font-family:monospace">${q.ayaklar.map(y=>y.sec.map(z=>z.no).join(',')).join(' | ')}</div><div class="sub">${q.ayaklar.map((y,i)=>`${i+1}. ayak: ${y.sec.map(z=>z.no+' '+esc(z.ad)).join(', ')}`).join('<br>')}</div></div>`).join('')+'</div>'; });
       s+='</div>';
+    if(YK_MOD==='altili'){ ic.innerHTML=YK_KUPON_UI+`<details style="margin-top:12px"><summary class="sub">Sunucu kuponları (favori/değer 48/192 ve kapsama; ileriye dönük kayıt bunlardan)</summary>${eskiS}${s}</details>`; $('fkKap').value=String(FKUP.kap||0.65); $('fkOto').checked=!!FKUP.oto; $('fkSur').checked=!!FKUP.sur; $('fkFiyat').value=FKUP.fiyat||''; yAltiliKur(); renderKuponY(); return; }
     ic.innerHTML=s; const sel=$('ykSel'); if(sel) sel.onchange=e=>{ YK_SEC=e.target.value; ykuponYukle(); };
   }catch(e){ ic.innerHTML='<div class="card empty">Henüz veri yok. İlk çalışma birkaç dakika sürer.</div>'; }
 }
