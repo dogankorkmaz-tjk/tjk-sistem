@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 17:46 UTC",
- "kayitli_kosu": 2171,
+ "uretim": "2026-12-06 18:07 UTC",
+ "kayitli_kosu": 2172,
  "eslesmeyen_kosu": 1475,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1169,
- "kosu": 696,
+ "bahis": 1170,
+ "kosu": 697,
  "isabet": 75,
- "roi": 0.888,
+ "roi": 0.887,
  "ga95": [
   0.67,
-  1.139
+  1.138
  ],
  "ulke": {
   "abd": {
-   "bahis": 782,
-   "roi": 0.799
+   "bahis": 783,
+   "roi": 0.798
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1495,
-  "kosu": 675,
+  "bahis": 1497,
+  "kosu": 676,
   "isabet": 146,
-  "roi": 0.647,
+  "roi": 0.646,
   "ga95": [
-   0.514,
-   0.786
+   0.512,
+   0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 1537,
-  "kosu": 663,
+  "bahis": 1539,
+  "kosu": 664,
   "isabet": 156,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
-   0.53,
-   0.878
+   0.525,
+   0.872
   ]
  },
  "bahis_t3": {
-  "bahis": 1509,
-  "kosu": 642,
+  "bahis": 1510,
+  "kosu": 643,
   "isabet": 167,
   "roi": 0.704,
   "ga95": [
-   0.541,
-   0.885
+   0.542,
+   0.887
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "ESPRESSO BREEZE",
-   "q": 0.071,
-   "g": 89.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Newcastle",
@@ -423,6 +414,15 @@
    "at": "TOY'STROUBLEDHERO",
    "q": 0.077,
    "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "BUZZER BEATER",
+   "q": 0.116,
+   "g": 11.25,
    "kazandi": false
   }
  ]
