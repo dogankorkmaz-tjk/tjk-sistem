@@ -3125,3 +3125,6 @@ Sınırlar: ayrı LightGBM süpriz modeli (Türk T55) denenmiyor; yalnız p2 ora
 - Bilgi: ROI 1,414 [1,208; 1,640] (kapanış oranı; büyük ödemeler dahil, en büyük 72,2). Ülke: ABD %5,6 (taban %3,2), GAF %7,0 (%3,0), UK %8,4 (%3,3), DIGER %7,3 (%3,0); FR %3,2 (%3,2) ve AUS %2,8 (%3,2) taban düzeyinde (FR/AUS'ta süpriz sinyali yok; n küçük: 247 ve 72).
 - SAYI: ana eşikte bayraklı koşu %12,8 (koşu başına 0,169 at). %90 eşik: %21,3 koşu, ROI 1,174 [1,034; 1,321], kazanma +2,17 pp; %80 eşik: %34,6 koşu, ROI 1,054 [0,942; 1,179], +1,63 pp. Yani daha çok süpriz için eşik gevşetilebilir ama her gevşetmede isabet avantajı ve ROI düşer; "az çıkıyor" büyük ölçüde yapısal (uzun oranlı + piyasadan ayrışan at nadir). Türk tanımı mevcut değer kuralından DAHA AZ bayrak üretir (0,169 vs 0,332 at/koşu).
 - Uygulama (gölge): süpriz adayı = ganyan ≥15 ve p2/pm ≥1,5 (eşik donduruldu), sitede ayrı etiket; %90 eşik ('geniş') ayrıca işaretlenir. Kâr iddiası yok; ileriye dönük ölçüm log'da (po/p1 + pm + ganyan ile yeniden hesaplanabilir).
+
+### SİTE · Yabancı 'süpriz adayı' etiketi (T227 kararı; 2026-12-07 01:35; yeni test YOK)
+- Koşu kutusunda: ✓ değer (T220 kuralı) ayrı, ⚡ süpriz adayı (ganyan≥15 ve p2/pm≥1,5; eşik donduruldu), 'geniş süpriz' (≥1,363). Altılı '+süpriz' ekleri değer kuralı olarak kaldı. Kâğıt üstü; FR/AUS'ta sinyal yok notu metinde.
