@@ -1,0 +1,18 @@
+uzun oranlı (ganyan≥15): F1 29541 at (884 kazanan), F2 37569 at (1106 kazanan)
+(a) uzun oranlılarda log-kayıp iyileşmesi (taban−model) F2: +0.001614 [+0.001213;+0.002012]  (n=37569)
+--- ANA %95: eşik r≥1.500 | F2 bayraklı 2661 at, kazanan 161, bayraklı koşu 2015/15746 (12.8%), koşu başına 0.169
+(b) kazanma 0.0605 − taban beklenti 0.0315 = +2.90 pp [+2.06;+3.73]  <-- KARAR ÖLÇÜTÜ
+(c) ROI 1.414 [1.208;1.640] en büyük ödeme 72.2
+   ABD   bayraklı 1223 kazanma 0.0556 taban 0.0319
+   GAF   bayraklı  331 kazanma 0.0695 taban 0.0304
+   UK    bayraklı  227 kazanma 0.0837 taban 0.0328
+   FR    bayraklı  247 kazanma 0.0324 taban 0.0322
+   AUS   bayraklı   72 kazanma 0.0278 taban 0.0320
+   DIGER bayraklı  561 kazanma 0.0731 taban 0.0304
+--- bilgi %90: eşik r≥1.363 | F2 bayraklı 4792 at, kazanan 254, bayraklı koşu 3359/15746 (21.3%), koşu başına 0.304
+(b) kazanma 0.0530 − taban beklenti 0.0313 = +2.17 pp [+1.59;+2.78]
+(c) ROI 1.174 [1.034;1.321] en büyük ödeme 72.2
+--- bilgi %80: eşik r≥1.222 | F2 bayraklı 8699 at, kazanan 413, bayraklı koşu 5450/15746 (34.6%), koşu başına 0.552
+(b) kazanma 0.0475 − taban beklenti 0.0312 = +1.63 pp [+1.18;+2.08]
+(c) ROI 1.054 [0.942;1.179] en büyük ödeme 212.0
+BİTTİ
