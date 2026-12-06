@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-06 20:26 UTC",
- "kayitli_kosu": 2204,
- "eslesmeyen_kosu": 1487,
+ "uretim": "2026-12-06 20:41 UTC",
+ "kayitli_kosu": 2208,
+ "eslesmeyen_kosu": 1488,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1203,
- "kosu": 717,
+ "bahis": 1208,
+ "kosu": 720,
  "isabet": 76,
- "roi": 0.867,
+ "roi": 0.864,
  "ga95": [
-  0.651,
-  1.11
+  0.648,
+  1.106
  ],
  "ulke": {
   "abd": {
-   "bahis": 816,
-   "roi": 0.772
+   "bahis": 821,
+   "roi": 0.768
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1536,
-  "kosu": 696,
-  "isabet": 153,
-  "roi": 0.648,
+  "bahis": 1533,
+  "kosu": 699,
+  "isabet": 151,
+  "roi": 0.641,
   "ga95": [
-   0.519,
-   0.782
+   0.509,
+   0.777
   ]
  },
  "bahis_t1": {
-  "bahis": 1574,
-  "kosu": 684,
-  "isabet": 163,
+  "bahis": 1569,
+  "kosu": 687,
+  "isabet": 161,
   "roi": 0.695,
   "ga95": [
    0.527,
-   0.869
+   0.87
   ]
  },
  "bahis_t3": {
-  "bahis": 1545,
-  "kosu": 663,
-  "isabet": 173,
-  "roi": 0.702,
+  "bahis": 1555,
+  "kosu": 666,
+  "isabet": 176,
+  "roi": 0.707,
   "ga95": [
-   0.547,
-   0.882
+   0.55,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "ROYALLY SASSY",
-   "q": 0.15,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "MIGHTY RISKY",
-   "q": 0.118,
-   "g": 14.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "SECTION",
-   "q": 0.063,
-   "g": 21.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "HAMUNAPTRA",
-   "q": 0.063,
-   "g": 43.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-05",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "ZEE FIRE",
-   "q": 0.053,
-   "g": 24.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-05",
    "pist": "Turfway Park",
@@ -265,6 +220,15 @@
   },
   {
    "gun": "2026-12-06",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "WATERING",
+   "q": 0.313,
+   "g": 4.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "CAJUN'S MADNESS",
@@ -306,6 +270,24 @@
    "at": "WESTSIDE SUGAR",
    "q": 0.174,
    "g": 10.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "MALCOLM X",
+   "q": 0.105,
+   "g": 15.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "ORTUS",
+   "q": 0.105,
+   "g": 15.05,
    "kazandi": false
   },
   {
@@ -387,6 +369,24 @@
    "at": "SURGICAL PRECISION",
    "q": 0.196,
    "g": 7.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "GAEL MY BOY",
+   "q": 0.119,
+   "g": 12.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "NOT FORGOTTEN",
+   "q": 0.222,
+   "g": 9.95,
    "kazandi": false
   },
   {
