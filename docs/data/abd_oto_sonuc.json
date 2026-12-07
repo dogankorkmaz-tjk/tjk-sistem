@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-07 00:44 UTC",
- "kayitli_kosu": 2229,
- "eslesmeyen_kosu": 1495,
+ "uretim": "2026-12-07 06:23 UTC",
+ "kayitli_kosu": 2235,
+ "eslesmeyen_kosu": 1496,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1226,
- "kosu": 734,
- "isabet": 77,
- "roi": 0.859,
+ "bahis": 1236,
+ "kosu": 739,
+ "isabet": 78,
+ "roi": 0.857,
  "ga95": [
-  0.647,
-  1.099
+  0.646,
+  1.097
  ],
  "ulke": {
   "abd": {
-   "bahis": 839,
-   "roi": 0.763
+   "bahis": 849,
+   "roi": 0.761
   },
   "birlesik-krallik": {
    "bahis": 199,
@@ -35,126 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1558,
-  "kosu": 713,
-  "isabet": 153,
-  "roi": 0.64,
+  "bahis": 1581,
+  "kosu": 718,
+  "isabet": 157,
+  "roi": 0.641,
   "ga95": [
-   0.51,
-   0.775
+   0.514,
+   0.774
   ]
  },
  "bahis_t1": {
-  "bahis": 1595,
-  "kosu": 701,
-  "isabet": 162,
-  "roi": 0.687,
+  "bahis": 1615,
+  "kosu": 706,
+  "isabet": 166,
+  "roi": 0.688,
   "ga95": [
-   0.522,
+   0.526,
    0.861
   ]
  },
  "bahis_t3": {
-  "bahis": 1579,
-  "kosu": 680,
-  "isabet": 177,
-  "roi": 0.699,
+  "bahis": 1599,
+  "kosu": 685,
+  "isabet": 181,
+  "roi": 0.7,
   "ga95": [
-   0.546,
+   0.549,
    0.877
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 5,
-   "at": "RUNNIN MUNNIN",
-   "q": 0.172,
-   "g": 10.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 5,
-   "at": "FRANZ JOSEF",
-   "q": 0.31,
-   "g": 9.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 6,
-   "at": "ONCE UPON A KISS",
-   "q": 0.116,
-   "g": 15.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 6,
-   "at": "DELICIOUS DIVA",
-   "q": 0.116,
-   "g": 12.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "SHE'S A LIVE WIRE",
-   "q": 0.154,
-   "g": 15.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "SUNNY'S FLAME",
-   "q": 0.168,
-   "g": 14.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "CAJUN'S MADNESS",
-   "q": 0.087,
-   "g": 17.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "VITO BOY",
-   "q": 0.143,
-   "g": 8.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "ITAL ROCK",
-   "q": 0.087,
-   "g": 17.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "SOMETHING AWESOME",
-   "q": 0.087,
-   "g": 23.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Gulfstream",
@@ -361,6 +271,96 @@
    "q": 0.198,
    "g": 7.8,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "MEANT TO BE LUCKY",
+   "q": 0.151,
+   "g": 11.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "WYNN GIANT",
+   "q": 0.075,
+   "g": 44.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "ORB OF THE BORO",
+   "q": 0.052,
+   "g": 55.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 3,
+   "at": "TAPPIN ROYALTY",
+   "q": 0.089,
+   "g": 21.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 3,
+   "at": "HOUSEBUILDER",
+   "q": 0.245,
+   "g": 26.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 3,
+   "at": "MEMPHIS SLIM",
+   "q": 0.061,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "KITTYUP",
+   "q": 0.051,
+   "g": 28.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "BUXTEHUDE",
+   "q": 0.051,
+   "g": 28.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 5,
+   "at": "SUGAR BRITCHES",
+   "q": 0.134,
+   "g": 13.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-06",
+   "pist": "Mountaineer",
+   "kosu": 6,
+   "at": "TRANSACTIONAL GUY",
+   "q": 0.239,
+   "g": 5.8,
+   "kazandi": true
   },
   {
    "gun": "2026-12-06",
