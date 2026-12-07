@@ -12,6 +12,7 @@ CIK = os.path.join(KOK, "docs", "data", "yabanci_kupon.json")
 LOG = os.path.join(KOK, "data", "yabanci_kupon_log")
 COLS = ['at_n', 'at_res', 'at_pct', 'gap', 'jk_res', 'ba_res', 'kilo_r', 'hnd_r', 'st_r']
 K = 20.0
+B_YEREL = 1.171   # T229: yerel keskin piyasa varken olasılık = q^b / Σ q^b (ayarda uydurulan b; sınamada q'ya göre +0,0074 nat [+0,0040; +0,0110]); model p2 bu koşularda q'ya bilgi eklemedi
 C_YEREL = 0.376   # T224 (ayar yarısında uydurulan; sınama yarısında +0,033 nat [+0,024; +0,042])
 
 
@@ -150,6 +151,17 @@ def _yerel_q(prog, YL):
     z = sum(1 / v for v in o.values()); return {n: (round((1 / v) / z, 4), v) for n, v in o.items()}
 
 
+def _yerel_uygula(Xd, YQ):
+    """T229: yerel oran (q) varsa ve tüm atlar kapsanıyorsa p1/pc = q^b normalize; model p2 'pmod' sütununda kalır (log/ileriye dönük karşılaştırma)."""
+    if Xd is None or not YQ: return Xd
+    q = {int(n): float(v[0]) for n, v in YQ.items()}
+    try:
+        if any(int(n) not in q for n in Xd.no): return Xd
+        Xd['pmod'] = Xd['p1']; w = np.array([q[int(n)] ** B_YEREL for n in Xd.no]); w = w / w.sum(); Xd['p1'] = w; Xd['pc'] = w
+    except Exception as ex: print('yerel uygula hata', repr(ex)[:80])
+    return Xd
+
+
 def _bt(txt):
     """programdaki bahis metninden (üçlü, tabela, sıralı 5'li) oynanıyor mu. Metin boşsa None (bilinmiyor → kupon gösterilir); metin varsa anahtar sözcük aranır."""
     if not (txt or '').strip(): return None, None, None
@@ -213,7 +225,8 @@ def tahmin():
             X = oyun(ST, t, prog, g, GR) if m and g else None
             YQ0 = _yerel_q(prog, YL) if YL else {}
             Xf = oyun(ST, t, prog, F1.get((hid, kn), {}), GR) if X is None else None
-            Xy = oyun(ST, t, prog, {n_: float(o_) for n_, (q_, o_) in YQ0.items()}, GR) if (X is None and Xf is None and YQ0) else None   # 6 Ara 2026: havuz yokken yerel oran (Sporting Life/PMU) ile erken tahmin
+            Xy = oyun(ST, t, prog, {n_: float(o_) for n_, (q_, o_) in YQ0.items()}, GR) if (X is None and Xf is None and YQ0) else None
+            X, Xf, Xy = _yerel_uygula(X, YQ0), _yerel_uygula(Xf, YQ0), _yerel_uygula(Xy, YQ0)   # T229   # 6 Ara 2026: havuz yokken yerel oran (Sporting Life/PMU) ile erken tahmin
             _Xs = None
             try:   # Canlı sekmesi için: oranlardan bağımsız model puanı (z6) + koşu saati + bahis türleri
                 Xz = oyun(ST, t, prog, {n: 2.0 for n in prog})
@@ -225,8 +238,8 @@ def tahmin():
                 if Xz is not None and saat:
                     zz = {int(r.no): round(float(r.z6), 4) for r in Xz.itertuples()}
                     z7 = {int(r.no): round(float(np.log(max(r.pn, 1e-9))), 4) for r in Xz.itertuples()} if 'pn' in Xz else {}   # piyasasız puan: oran gelmeden altılı ayağı (T223)
-                    if YQ:   # T224: yerel piyasa oranı olasılığa katılır (s += c·ln q)
-                        for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(zz.get(int(n_), 0.0) + C_YEREL * float(np.log(q_)), 4)
+                    if YQ:   # T229 (T224'ün yerine): yerel piyasa varsa puan yalnız yerel orandan
+                        for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(B_YEREL * float(np.log(q_)), 4)   # T229: yerel piyasa varken puan = b·ln q (model puanının yerini alır)
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
                         kosu=kn, saat=saat, saat_tahmin=saat_tah, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
                         atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), z7=z7.get(int(n)), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
@@ -270,7 +283,7 @@ def tahmin():
                 e['atlar'] = [dict(no=int(r.no), ad=r.ad, jokey=r.jokey, g=float(r.g), pm=round(float(r.pm), 4), p=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR) for r in X.sort_values('no').itertuples()]
                 e['havuz_cift'] = bool(PM.get((kn, 8)))
                 if m.get('dk') is not None and m['dk'] > -3:
-                    for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1), float(r.pc), GR, float(getattr(r, 'po', r.p1))))
+                    for r in X.itertuples(): log.append((m.get('utc'), hid, kn, int(r.no), r.ad, float(r.g), float(r.pm), float(r.p1), float(r.pc), GR, float(getattr(r, 'po', r.p1)), float(getattr(r, 'pmod', r.p1))))
             cikti.append(e)
     altili = []
     try:
@@ -348,7 +361,7 @@ def tahmin():
     except Exception as ex: print('yabanci_bugun yazılamadı', repr(ex)[:100])
     if log:
         os.makedirs(LOG, exist_ok=True); y = os.path.join(LOG, t + '.csv.gz')
-        N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1', 'pc', 'grup', 'po'])
+        N = pd.DataFrame(log, columns=['utc', 'hid', 'kosu', 'no', 'ad', 'g', 'pm', 'p1', 'pc', 'grup', 'po', 'pmod'])
         if os.path.exists(y):
             E = pd.read_csv(y); k = set(zip(N.hid, N.kosu)); E = E[[(a, b) not in k for a, b in zip(E.hid, E.kosu)]]; N = pd.concat([E, N])   # yarış başına SON görüntü
         N.to_csv(y, index=False)
