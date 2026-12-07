@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-07 20:13 UTC",
- "kayitli_kosu": 2239,
+ "uretim": "2026-12-07 20:51 UTC",
+ "kayitli_kosu": 2243,
  "eslesmeyen_kosu": 1499,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1236,
- "kosu": 740,
- "isabet": 78,
- "roi": 0.857,
+ "bahis": 1241,
+ "kosu": 744,
+ "isabet": 79,
+ "roi": 0.858,
  "ga95": [
-  0.646,
-  1.097
+  0.647,
+  1.108
  ],
  "ulke": {
   "abd": {
-   "bahis": 849,
-   "roi": 0.761
+   "bahis": 852,
+   "roi": 0.765
   },
   "birlesik-krallik": {
-   "bahis": 199,
-   "roi": 1.384
+   "bahis": 201,
+   "roi": 1.37
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1581,
-  "kosu": 719,
-  "isabet": 157,
-  "roi": 0.641,
+  "bahis": 1590,
+  "kosu": 723,
+  "isabet": 159,
+  "roi": 0.644,
   "ga95": [
-   0.514,
-   0.774
+   0.516,
+   0.775
   ]
  },
  "bahis_t1": {
-  "bahis": 1615,
-  "kosu": 707,
-  "isabet": 166,
-  "roi": 0.688,
+  "bahis": 1624,
+  "kosu": 711,
+  "isabet": 168,
+  "roi": 0.691,
   "ga95": [
-   0.526,
-   0.861
+   0.528,
+   0.865
   ]
  },
  "bahis_t3": {
-  "bahis": 1599,
-  "kosu": 686,
-  "isabet": 181,
-  "roi": 0.7,
+  "bahis": 1601,
+  "kosu": 690,
+  "isabet": 182,
+  "roi": 0.702,
   "ga95": [
    0.549,
-   0.877
+   0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "WESTSIDE SUGAR",
-   "q": 0.174,
-   "g": 10.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "MALCOLM X",
-   "q": 0.105,
-   "g": 15.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "ORTUS",
-   "q": 0.105,
-   "g": 15.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "PRETTY COOL",
-   "q": 0.086,
-   "g": 32.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "NO MO TEARS",
-   "q": 0.086,
-   "g": 17.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Gulfstream",
@@ -424,6 +379,51 @@
    "q": 0.158,
    "g": 9.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "THESTRAL",
+   "q": 0.054,
+   "g": 32.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "BENNYWORTH",
+   "q": 0.179,
+   "g": 10.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 3,
+   "at": "COMPETITIVE IDEA",
+   "q": 0.291,
+   "g": 5.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "COUNTRY PRINCESS",
+   "q": 0.195,
+   "g": 14.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "ALL IN TIZ",
+   "q": 0.068,
+   "g": 23.75,
+   "kazandi": false
   }
  ]
 }
