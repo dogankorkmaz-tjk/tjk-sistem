@@ -50,10 +50,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          H=$(date -u +%H); H=$((10#$H))
           if [ -f data/log/zincir_dur ]; then echo "zincir_dur var"; exit 0; fi
-          if [ $H -ge 4 ] && [ $H -le 5 ]; then echo "pencere dışı (07:00–09:00 TR): zincir bekler, cron başlatır"; exit 0; fi
+          # 7 Ara 2026: zincir 2 kez koptu (abd_canli 05:51 UTC'de pencere duraklamasında kaldı, cron saatlerce tetiklemedi; yabanci_kupon 'Q=1' bekleyen koşu görüp başlatmadı).
+          # Düzeltme: duraklama penceresi kaldırıldı; bekleyen koşu engel sayılmaz (aynı concurrency grubunda yeni dispatch eskisini değiştirir); iki zincir birbirini de canlandırır.
           W="$GITHUB_REPOSITORY/actions/workflows/abd_canli.yml"
-          Q=$(gh api "repos/$W/runs?status=queued" --jq '.total_count' || echo 0)
           P=$(gh api "repos/$W/runs?status=in_progress" --jq '.total_count' || echo 1)
-          if [ "$Q" -eq 0 ] && [ "$P" -le 1 ]; then gh api -X POST "repos/$W/dispatches" -f ref=main && echo "sonraki tur başlatıldı"; else echo "zaten sırada/çalışıyor: başlatılmadı (Q=$Q P=$P)"; fi
+          if [ "$P" -le 1 ]; then gh api -X POST "repos/$W/dispatches" -f ref=main && echo "sonraki tur başlatıldı"; else echo "zaten çalışıyor (P=$P): başlatılmadı"; fi
+          O="$GITHUB_REPOSITORY/actions/workflows/yabanci_kupon.yml"
+          PO=$(gh api "repos/$O/runs?status=in_progress" --jq '.total_count' || echo 1); QO=$(gh api "repos/$O/runs?status=queued" --jq '.total_count' || echo 1)
+          if [ "$PO" -eq 0 ] && [ "$QO" -eq 0 ]; then gh api -X POST "repos/$O/dispatches" -f ref=main && echo "yabanci_kupon zinciri canlandırıldı"; fi

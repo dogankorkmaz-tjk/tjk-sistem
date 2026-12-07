@@ -1562,7 +1562,7 @@ function canliCiz(){
   const sig=s=>1/(1+Math.exp(-s));
   const liste=[]; (VERI.hipodromlar||[]).forEach(h=>h.kosular.forEach(k=>{ if(k.saat&&!k.sonuc){ const L=LIVE[h.id+'|'+k.kosu]; const sd=saatDuz(h,k); if(!sd) return; liste.push({h,k:{...k,saat:sd},key:h.id+'|'+k.kosu,dk:trDk(sd),L}); } }));
   if(GUN!==trBugun()||!liste.length){ el.innerHTML=Yb?'<div class="card empty">Şu an listede yabancı koşu yok (program henüz gelmedi ya da günün koşuları bitti).</div>':'<div class="card empty">Bugün için bitmemiş koşu yok. Canlı sekme yalnız bugünün koşularında çalışır.</div>'; return; }
-  liste.sort((a,b)=>Math.abs(a.dk)-Math.abs(b.dk));
+  liste.sort((a,b)=>{ const f=x=>x.dk>=-4?x.dk:1000-x.dk; return f(a)-f(b); });   // önce yaklaşan koşular (geçmiş koşu en sona)
   const canlilar=liste.filter(x=>x.L&&Date.now()-x.L.ts<150000);
   if(!CANLI_SEC||!liste.some(x=>x.key===CANLI_SEC)) CANLI_SEC=(canlilar[0]||liste[0]).key;
   const cs=liste.find(x=>x.key===CANLI_SEC), {h,k,L}=cs;

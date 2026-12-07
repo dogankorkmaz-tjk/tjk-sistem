@@ -3165,3 +3165,8 @@ Betik: data/analiz/t229_sentez_ve_kapanis.py, çıktı t229_sonuc.txt (arka plan
 ### SİTE · Yerel oranı olan yabancı koşularda olasılık = q^1,171 (T229 kararı; 2026-12-07 11:30; kullanıcı onaylı "Yap"; yeni test YOK)
 - Değişiklik: tjk/yabanci_kupon.py _yerel_uygula(): TÜM atların yerel oranı (Sporting Life/PMU) varsa p1=pc=q^b/Σq^b (b=1,171; T229 ayarı), Canlı sekmesi z6 = b·ln q (T224'ün 0,376·ln q ekini ve model puanını bu koşularda ikame eder). Model p2 sütunu log'da 'pmod' olarak kalır (ileriye dönük karşılaştırma). Yerel oran yoksa p2 aynen.
 - Kanıt sınırı: sınama %93 ABD; UK/FR/DIGER'de örnek az, koşu başına b ayrıca doğrulanmadı. Değer/süpriz etiketleri bu koşularda seyrek çıkacak (model q'dan ayrışmıyor). Kâr iddiası yok.
+
+### OPERASYON · Zincir kopması (7 Ara 2026, 2026-12-07 22:42; kullanıcı: "Veriler yok?" ekran görüntüsü)
+- Bulgu: abd_canli zinciri 05:51 UTC'de (07–09 TR duraklama penceresi) durdu ve GitHub cron'u 14 saat tetiklemedi → abd.json/yerel oran (yq) gün boyu yoktu; yabanci_kupon zinciri 17:26 UTC'de 'Q=1 P=0' görüp (bekleyen ama hiç başlamayan koşu) sonraki turu başlatmadı → yabanci_bugun.json 2 saat 15 dk bayattı.
+- Düzeltme: iki iş akışında duraklama penceresi kaldırıldı; bekleyen koşu engel değil (aynı concurrency grubunda yeni dispatch eskisini değiştirir); her zincir diğerini de canlandırır (P=0 ve Q=0 ise). Elle iki zincir yeniden başlatıldı. İstemci: koşu seçimi artık yaklaşan koşuyu öne alır (geçmiş koşu en sona). Model/kural değişmedi.
+- Beklenen: zincir 24 saat kesintisiz; izleme: 'veri' commit'leri ≤30 dk aralıkla.
