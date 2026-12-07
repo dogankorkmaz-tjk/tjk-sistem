@@ -3183,3 +3183,7 @@ Betik: data/analiz/t230_piyasa_bilgi.py, çıktı t230_sonuc.txt (arka planda).
 - YORUM: Yerel keskin piyasa varken eldeki veri-temelli özellikler (Elo, jokey/antrenör, mesafe/pist/yaş, form) q'ya ölçülebilir bilgi eklemiyor; eklenince hafif zarar (aşırı uyum/gürültü). T229 EK ile tutarlı. Karar: ön kayıttaki kural gereği yerel oranlı koşularda p = q^1,171 kalır; S3 karışımı ÖNERİLMEZ. Yerel oran olmayan koşularda (Şili/Arjantin/Brezilya) bu sonuç bilgi vermez.
 - B kısmı betik hatası (özellik boyutu uyumsuzluğu, ön kayıtta betimsel/karar yok) nedeniyle çalışmadı; örnek ≈110 koşu olduğundan düzeltilmedi, abd_oto/muh büyüdükçe yeniden kurulacak.
 - SINIRLAR: eğitim 2.495 koşu (özellik modeli T226'da 28 bin koşuyla eğitildi); özellikler yerel piyasa zaten fiyatlamış olabilir (ABD %87); yalnızca q'su olan koşular.
+
+### OPERASYON · Sıralı 5'li "oynanmıyor" hatası (7 Ara 2026 22:56; kullanıcı ekran görüntüsü, Wolverhampton 7)
+- Bulgu: _bt() program metninde "5'LI" arıyordu; TJK bahis adı "SIRALI 5 Lİ BAHİS" (betTypeId 61) → sıralı 5'li bulunamayıp çoğu koşuda besli=False yazılıyordu (Wolverhampton 7 koşudan yalnız 3. koşu True). Tabela/üçlü aramaları doğruydu.
+- Düzeltme: regex SIRALI\s*5 | 5\s*'?\s*LI\s*BAHIS ("5'Lİ GANYAN" ayrı havuz, eşleşmez). Ham bahis metni artık json'da 'bahis' alanında (doğrulama için). Model/kural değişmedi.

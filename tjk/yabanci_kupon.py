@@ -2,6 +2,7 @@
 durum  : python -m tjk.yabanci_kupon durum   -> arşivden geçmiş durumu + model katsayıları (data/yabanci_model/durum.pkl, commit EDİLMEZ; Actions cache)
 tahmin : python -m tjk.yabanci_kupon tahmin  -> bugünün yabancı koşuları için docs/data/yabanci_kupon.json + data/yabanci_kupon_log/<gün>.csv.gz
 Özellik/formül t219_yabanci_model.py ile BİREBİR aynı (K=20, aynı sütunlar, lam=1)."""
+import re
 import os, sys, json, gzip, pickle, datetime as dt, itertools
 import numpy as np, pandas as pd
 from scipy.optimize import minimize
@@ -166,7 +167,8 @@ def _bt(txt):
     """programdaki bahis metninden (üçlü, tabela, sıralı 5'li) oynanıyor mu. Metin boşsa None (bilinmiyor → kupon gösterilir); metin varsa anahtar sözcük aranır."""
     if not (txt or '').strip(): return None, None, None
     u = txt.replace('İ', 'I').replace('ı', 'I').replace('Ü', 'U').replace('ü', 'U').replace('Ç', 'C').replace('ç', 'C').upper()
-    return ('UCLU' in u), ('TABELA' in u), ("5'LI" in u)
+    # 7 Ara 2026: TJK bahis adı "SIRALI 5 Lİ BAHİS" (betTypeId 61); eski "5'LI" araması bunu bulamayıp sıralı 5'liyi yanlışlıkla 'oynanmıyor' işaretliyordu ("5'Lİ GANYAN" ise başka havuz)
+    return ('UCLU' in u), ('TABELA' in u), bool(re.search(r"SIRALI\s*5|5\s*'?\s*LI\s*BAHIS", u))
 
 
 def _saat_tahmin(T, kn):
@@ -241,7 +243,7 @@ def tahmin():
                     if YQ:   # T229 (T224'ün yerine): yerel piyasa varsa puan yalnız yerel orandan
                         for n_, (q_, o_) in YQ.items(): zz[int(n_)] = round(B_YEREL * float(np.log(q_)), 4)   # T229: yerel piyasa varken puan = b·ln q (model puanının yerini alır)
                     YB.setdefault(hid, dict(id=hid, ad=h['hippodrome'].get('place'), kosular=[]))['kosular'].append(dict(
-                        kosu=kn, saat=saat, saat_tahmin=saat_tah, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2],
+                        kosu=kn, saat=saat, saat_tahmin=saat_tah, mesafe=k.get('distance'), pist=k.get('raceCourseType'), uclu=bt[0], tabela=bt[1], besli=bt[2], bahis=(k.get('bets') or '')[:160],
                         atlar=[dict(no=int(n), at=v['ad'], jokey=v['jokey'], z6=zz.get(int(n), 0.0), z7=z7.get(int(n)), agf=0, kosmaz=False, **({'yq': YQ[n][0], 'yo': YQ[n][1]} if n in YQ else {})) for n, v in sorted(prog.items(), key=lambda z: int(z[0]))]))
                     _Xs, _ks = (X, 'havuz') if X is not None else ((Xf, 'sabit') if Xf is not None else ((Xy, 'yerel') if Xy is not None else (None, None)))
                     if _Xs is not None: YB[hid]['kosular'][-1]['sup'] = [dict(no=int(r.no), at=r.ad, g=float(r.g), p1=round(float(r.p1), 4), pc=round(float(r.pc), 4), grup=GR, kaynak=_ks, m1=bool(r.p1 * r.g > 1.10 and r.g < 100), mc=bool(r.pc * r.g > 1.10 and r.g < 100), ts=bool(r.g >= 15 and r.p1 / r.pm >= 1.5), tg=bool(r.g >= 15 and r.p1 / r.pm >= 1.363)) for r in _Xs.itertuples() if ((r.p1 * r.g > 1.10 or r.pc * r.g > 1.10) and r.g < 100) or (r.g >= 15 and r.p1 / r.pm >= 1.363)]   # T227: ts = Türk tarzı süpriz adayı (ganyan≥15 ve p2/pm≥1,5; F1 %95), tg = geniş (≥1,363; F1 %90)
