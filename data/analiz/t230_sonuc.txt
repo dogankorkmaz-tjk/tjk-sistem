@@ -1,0 +1,21 @@
+at 378425 koşu 42150 2023-06-01 2026-12-05
+p2 eğitildi: koşu 28289 α=0.311
+=== T230 A: eşleşen koşu 6288; ayar 3140, sınama 3148 (bölme 2026-06-25)
+S0: b(q^b) ayarda = 1.171
+  model tüm              α(ln q)=1.135 n_koşu_eğitim 2495
+  model -Elo             α(ln q)=1.140 n_koşu_eğitim 2495
+  model -jokey/antr      α(ln q)=1.122 n_koşu_eğitim 2495
+  model -mesafe/pist/yaş α(ln q)=1.137 n_koşu_eğitim 2495
+
+--- S3−S0 (sınama, kazanan log p, nats/koşu) ---
+tüm                -0.00692 [-0.01102;-0.00303] koşu 3148   <-- ANA
+-Elo               -0.00592 [-0.00947;-0.00222] koşu 3148
+-jokey/antr        -0.00602 [-0.00975;-0.00235] koşu 3148
+-mesafe/pist/yaş   -0.00696 [-0.01064;-0.00307] koşu 3148
+  ABD   koşu 2735  S3−S0 -0.00683
+  UK    koşu  219  S3−S0 -0.01381
+  FR    koşu   67  S3−S0 +0.00292
+  DIGER koşu  101  S3−S0 -0.01145
+özellik katsayıları (z başına): {'at_n': 0.043, 'at_res': -0.007, 'at_pct': 0.048, 'gap': -0.019, 'jk_res': -0.012, 'ba_res': 0.027, 'kilo_r': 0.031, 'hnd_r': 0.074, 'st_r': -0.019, 'f_elo': 0.073, 'f_rak3': -0.005, 'f_jel': -0.01, 'f_tel': -0.02, 'aj_res': 0.011, 'an_res': 0.006, 'md_res': 0.006, 'ps_res': -0.035, 'yas_r': -0.019, 'cir': 0.0, 'nf_': -0.0}
+B hata: ValueError('operands could not be broadcast together with shapes (16915,17) (26,) ')
+BİTTİ
