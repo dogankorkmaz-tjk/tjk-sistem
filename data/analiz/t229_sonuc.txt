@@ -1,0 +1,23 @@
+at 378425 koşu 42150 2023-06-01 2026-12-05
+p2 eğitildi: koşu 28289 α=0.311
+=== T229 A: eşleşen koşu 6288, at 49506, {'ABD': 5875, 'DIGER': 101, 'FR': 67, 'GAF': 26, 'UK': 219}
+bölme günü 2026-06-25; ayar koşu 3140, sınama koşu 3148; a(ln p2)=-0.057 b(ln q)=1.220
+S2(karışım)−S0(q)      +0.00523 [+0.00168;+0.00892]  koşu 3148
+S2(karışım)−S1(p2)     +0.08319 [+0.06400;+0.10192]  koşu 3148
+S0(q)−S1(p2)           +0.07795 [+0.06071;+0.09485]  koşu 3148
+  ABD   koşu 2735  karışım−q +0.00733  karışım−p2 +0.09684
+  UK    koşu  219  karışım−q -0.00933  karışım−p2 +0.00964
+  FR    koşu   67  karışım−q -0.01301  karışım−p2 -0.06534
+  DIGER koşu  101  karışım−q -0.00201  karışım−p2 +0.02238
+
+=== T229 B: görüntü(dk≥2)+yerel q eşleşen koşu 669, at 5687, gün 46
+ayar: 27 gün/559 koşu; sınama (≥2026-11-14): 19 gün/110 koşu
+kapanış regresyonu: ln g_kap = -0.086 + 0.285·ln g_görüntü + 0.655·ln(1/q); artık sd 0.563
+sınama |log hata|: naif (g_kap=g_görüntü) 0.626 ; regresyon 0.446
+sınama R²: naif 0.086 ; regresyon 0.621
+p_hat = softmax(0.423·ln ps + 0.875·ln q)
+T228 kuralı (ps × görüntü g > 1,10)      bahis   87 kazanan  13 ROI 1.151 [0.655;1.559] en büyük 29.8 | görüntü→kapanış log yön -0.932
+karışım p_hat × görüntü g > 1,10         bahis  223 kazanan  32 ROI 1.083 [0.537;1.505] en büyük 29.8 | görüntü→kapanış log yön -0.770
+ps × tahmini E[g_kap] > 1,10             bahis  224 kazanan  34 ROI 0.670 [0.401;0.983] en büyük 14.1 | görüntü→kapanış log yön +0.312
+ANA: p_hat × E[g_kap] > 1,10             bahis   86 kazanan  23 ROI 1.047 [0.456;1.199] en büyük 29.8 | görüntü→kapanış log yön -0.424
+BİTTİ
