@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-07 20:51 UTC",
- "kayitli_kosu": 2243,
- "eslesmeyen_kosu": 1499,
+ "uretim": "2026-12-07 23:20 UTC",
+ "kayitli_kosu": 2250,
+ "eslesmeyen_kosu": 1501,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1241,
- "kosu": 744,
+ "bahis": 1247,
+ "kosu": 749,
  "isabet": 79,
- "roi": 0.858,
+ "roi": 0.854,
  "ga95": [
-  0.647,
-  1.108
+  0.643,
+  1.102
  ],
  "ulke": {
   "abd": {
-   "bahis": 852,
-   "roi": 0.765
+   "bahis": 858,
+   "roi": 0.759
   },
   "birlesik-krallik": {
    "bahis": 201,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1590,
-  "kosu": 723,
+  "bahis": 1597,
+  "kosu": 728,
   "isabet": 159,
-  "roi": 0.644,
+  "roi": 0.639,
   "ga95": [
-   0.516,
-   0.775
+   0.512,
+   0.77
   ]
  },
  "bahis_t1": {
-  "bahis": 1624,
-  "kosu": 711,
+  "bahis": 1630,
+  "kosu": 716,
   "isabet": 168,
-  "roi": 0.691,
+  "roi": 0.688,
   "ga95": [
-   0.528,
-   0.865
+   0.527,
+   0.862
   ]
  },
  "bahis_t3": {
-  "bahis": 1601,
-  "kosu": 690,
+  "bahis": 1608,
+  "kosu": 695,
   "isabet": 182,
-  "roi": 0.702,
+  "roi": 0.699,
   "ga95": [
-   0.549,
-   0.876
+   0.546,
+   0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "STARSHIP SEPHORA",
-   "q": 0.06,
-   "g": 25.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "ROCK THEM ALL",
-   "q": 0.111,
-   "g": 25.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "FOXTRESS",
-   "q": 0.141,
-   "g": 9.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 10,
-   "at": "THE KID IS BACK",
-   "q": 0.11,
-   "g": 22.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Gulfstream",
-   "kosu": 10,
-   "at": "VINTUR",
-   "q": 0.059,
-   "g": 31.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "MISSY'S MAP",
-   "q": 0.041,
-   "g": 38.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Laurel Park",
@@ -423,6 +369,60 @@
    "at": "ALL IN TIZ",
    "q": 0.068,
    "g": 23.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "DADDY WHAT IF",
+   "q": 0.106,
+   "g": 13.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "ARCH CITY",
+   "q": 0.106,
+   "g": 19.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "SHORT ROUND BOUND",
+   "q": 0.06,
+   "g": 26.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "DELBERT TOO",
+   "q": 0.071,
+   "g": 26.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "TEN FIGURES",
+   "q": 0.089,
+   "g": 17.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "BAROSSA",
+   "q": 0.229,
+   "g": 7.25,
    "kazandi": false
   }
  ]
