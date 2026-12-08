@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-08 20:32 UTC",
- "kayitli_kosu": 2329,
- "eslesmeyen_kosu": 1552,
+ "uretim": "2026-12-08 21:37 UTC",
+ "kayitli_kosu": 2337,
+ "eslesmeyen_kosu": 1555,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1306,
- "kosu": 777,
+ "bahis": 1319,
+ "kosu": 782,
  "isabet": 84,
- "roi": 0.844,
+ "roi": 0.836,
  "ga95": [
-  0.64,
-  1.076
+  0.631,
+  1.071
  ],
  "ulke": {
   "abd": {
-   "bahis": 875,
-   "roi": 0.773
+   "bahis": 888,
+   "roi": 0.761
   },
   "birlesik-krallik": {
    "bahis": 243,
@@ -35,144 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1669,
-  "kosu": 756,
-  "isabet": 168,
-  "roi": 0.641,
+  "bahis": 1680,
+  "kosu": 761,
+  "isabet": 169,
+  "roi": 0.639,
   "ga95": [
-   0.519,
-   0.764
+   0.518,
+   0.761
   ]
  },
  "bahis_t1": {
-  "bahis": 1707,
-  "kosu": 744,
-  "isabet": 177,
-  "roi": 0.686,
+  "bahis": 1715,
+  "kosu": 749,
+  "isabet": 178,
+  "roi": 0.685,
   "ga95": [
    0.534,
-   0.851
+   0.85
   ]
  },
  "bahis_t3": {
-  "bahis": 1688,
-  "kosu": 723,
-  "isabet": 192,
-  "roi": 0.699,
+  "bahis": 1697,
+  "kosu": 728,
+  "isabet": 193,
+  "roi": 0.698,
   "ga95": [
    0.551,
-   0.864
+   0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "EDUCATE",
-   "q": 0.113,
-   "g": 19.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "MAZZA",
-   "q": 0.077,
-   "g": 17.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "LAWMANS BLIS",
-   "q": 0.077,
-   "g": 47.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "FIGHTING POET",
-   "q": 0.008,
-   "g": 267.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 4,
-   "at": "STANAGE",
-   "q": 0.19,
-   "g": 10.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 4,
-   "at": "CAVALLO PAZZO",
-   "q": 0.183,
-   "g": 10.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 4,
-   "at": "SWIFT SALIAN",
-   "q": 0.039,
-   "g": 65.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 6,
-   "at": "JR'S DREAM",
-   "q": 0.025,
-   "g": 59.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 6,
-   "at": "EBURY STREET",
-   "q": 0.36,
-   "g": 6.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 6,
-   "at": "ANOTHER FESTIVAL",
-   "q": 0.033,
-   "g": 45.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 8,
-   "at": "GREEN STAR",
-   "q": 0.051,
-   "g": 59.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 8,
-   "at": "TANGO HOTEL",
-   "q": 0.051,
-   "g": 124.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Southwell",
@@ -234,6 +126,60 @@
    "at": "SAECULAMATION",
    "q": 0.076,
    "g": 24.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "CYCLONE BLAST",
+   "q": 0.116,
+   "g": 13.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "SMILE SMILE SMILE",
+   "q": 0.27,
+   "g": 5.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 4,
+   "at": "KIDINTHECANDYSTORE",
+   "q": 0.178,
+   "g": 8.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 4,
+   "at": "RUSTY BOY",
+   "q": 0.153,
+   "g": 19.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 4,
+   "at": "BETTERLETITRIDE",
+   "q": 0.214,
+   "g": 6.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 4,
+   "at": "RENATO'S SPIRIT",
+   "q": 0.097,
+   "g": 45.05,
    "kazandi": false
   },
   {
@@ -423,6 +369,60 @@
    "at": "COMFORT DANCE",
    "q": 0.073,
    "g": 34.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "AWSOME CHARLIE",
+   "q": 0.262,
+   "g": 7.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "FORTY FIVE",
+   "q": 0.112,
+   "g": 25.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "LOOKATHERGLIDE",
+   "q": 0.06,
+   "g": 47.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "WHIMSICAL HEIR",
+   "q": 0.156,
+   "g": 9.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "MISS LUCKY LADY",
+   "q": 0.13,
+   "g": 25.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "SOPHISTICAT",
+   "q": 0.087,
+   "g": 43.45,
    "kazandi": false
   }
  ]
