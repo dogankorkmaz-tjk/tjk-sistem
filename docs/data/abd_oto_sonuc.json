@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 15:23 UTC",
- "kayitli_kosu": 2289,
- "eslesmeyen_kosu": 1531,
+ "uretim": "2026-12-08 15:44 UTC",
+ "kayitli_kosu": 2291,
+ "eslesmeyen_kosu": 1532,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1263,
- "kosu": 758,
+ "bahis": 1266,
+ "kosu": 759,
  "isabet": 81,
- "roi": 0.856,
+ "roi": 0.854,
  "ga95": [
-  0.644,
-  1.091
+  0.643,
+  1.087
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.77
   },
   "birlesik-krallik": {
-   "bahis": 208,
-   "roi": 1.324
+   "bahis": 211,
+   "roi": 1.305
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1626,
-  "kosu": 737,
-  "isabet": 161,
-  "roi": 0.637,
+  "bahis": 1629,
+  "kosu": 738,
+  "isabet": 162,
+  "roi": 0.639,
   "ga95": [
-   0.511,
-   0.763
+   0.514,
+   0.765
   ]
  },
  "bahis_t1": {
-  "bahis": 1658,
-  "kosu": 725,
+  "bahis": 1660,
+  "kosu": 726,
   "isabet": 170,
-  "roi": 0.686,
+  "roi": 0.685,
   "ga95": [
    0.529,
-   0.853
+   0.852
   ]
  },
  "bahis_t3": {
-  "bahis": 1631,
-  "kosu": 704,
+  "bahis": 1633,
+  "kosu": 705,
   "isabet": 184,
-  "roi": 0.699,
+  "roi": 0.698,
   "ga95": [
-   0.545,
-   0.869
+   0.544,
+   0.868
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 3,
-   "at": "HOUSEBUILDER",
-   "q": 0.245,
-   "g": 26.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 3,
-   "at": "MEMPHIS SLIM",
-   "q": 0.061,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "KITTYUP",
-   "q": 0.051,
-   "g": 28.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Mountaineer",
@@ -423,6 +396,33 @@
    "at": "FIGHTING POET",
    "q": 0.008,
    "g": 267.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 4,
+   "at": "STANAGE",
+   "q": 0.19,
+   "g": 10.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 4,
+   "at": "CAVALLO PAZZO",
+   "q": 0.183,
+   "g": 10.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 4,
+   "at": "SWIFT SALIAN",
+   "q": 0.039,
+   "g": 65.35,
    "kazandi": false
   }
  ]
