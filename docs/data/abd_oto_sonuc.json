@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 18:45 UTC",
- "kayitli_kosu": 2313,
- "eslesmeyen_kosu": 1544,
+ "uretim": "2026-12-08 19:00 UTC",
+ "kayitli_kosu": 2315,
+ "eslesmeyen_kosu": 1545,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1295,
- "kosu": 769,
+ "bahis": 1301,
+ "kosu": 770,
  "isabet": 83,
- "roi": 0.846,
+ "roi": 0.842,
  "ga95": [
-  0.64,
-  1.079
+  0.635,
+  1.076
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.776
   },
   "birlesik-krallik": {
-   "bahis": 236,
-   "roi": 1.193
+   "bahis": 242,
+   "roi": 1.164
   },
   "fransa": {
    "bahis": 99,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1657,
-  "kosu": 748,
+  "bahis": 1659,
+  "kosu": 749,
   "isabet": 165,
-  "roi": 0.64,
+  "roi": 0.639,
   "ga95": [
-   0.516,
-   0.763
+   0.515,
+   0.762
   ]
  },
  "bahis_t1": {
-  "bahis": 1698,
-  "kosu": 736,
+  "bahis": 1700,
+  "kosu": 737,
   "isabet": 175,
   "roi": 0.683,
   "ga95": [
-   0.531,
-   0.85
+   0.53,
+   0.848
   ]
  },
  "bahis_t3": {
-  "bahis": 1672,
-  "kosu": 715,
-  "isabet": 188,
-  "roi": 0.693,
+  "bahis": 1673,
+  "kosu": 716,
+  "isabet": 189,
+  "roi": 0.696,
   "ga95": [
-   0.543,
-   0.861
+   0.547,
+   0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "BAROSSA",
-   "q": 0.229,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "CODE NAME MAISIE",
-   "q": 0.188,
-   "g": 8.95,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "SHE'S A GODDESS",
-   "q": 0.207,
-   "g": 9.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "BLONDIENESS",
-   "q": 0.115,
-   "g": 43.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "HE'S A PISCES",
-   "q": 0.084,
-   "g": 34.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 2,
-   "at": "TRULY GLAMOROUS",
-   "q": 0.094,
-   "g": 14.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Southwell",
@@ -423,6 +369,60 @@
    "at": "CORNICHON",
    "q": 0.334,
    "g": 6.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "LAYLATY",
+   "q": 0.107,
+   "g": 12.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "PRINTING MONEY",
+   "q": 0.247,
+   "g": 5.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "YOU'RE SENSATIONAL",
+   "q": 0.047,
+   "g": 30.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "JEEPERS FORTUNE",
+   "q": 0.038,
+   "g": 62.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "WILD TERRAIN",
+   "q": 0.031,
+   "g": 46.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "CHIEF MINISTER",
+   "q": 0.073,
+   "g": 17.2,
    "kazandi": false
   }
  ]
