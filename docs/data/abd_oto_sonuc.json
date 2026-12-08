@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 16:54 UTC",
- "kayitli_kosu": 2297,
- "eslesmeyen_kosu": 1536,
+ "uretim": "2026-12-08 17:19 UTC",
+ "kayitli_kosu": 2299,
+ "eslesmeyen_kosu": 1537,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1271,
- "kosu": 761,
+ "bahis": 1275,
+ "kosu": 762,
  "isabet": 82,
- "roi": 0.855,
+ "roi": 0.852,
  "ga95": [
-  0.645,
-  1.089
+  0.643,
+  1.085
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.77
   },
   "birlesik-krallik": {
-   "bahis": 216,
-   "roi": 1.304
+   "bahis": 220,
+   "roi": 1.28
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1632,
-  "kosu": 740,
+  "bahis": 1634,
+  "kosu": 741,
   "isabet": 163,
-  "roi": 0.642,
+  "roi": 0.641,
   "ga95": [
    0.516,
-   0.767
+   0.765
   ]
  },
  "bahis_t1": {
-  "bahis": 1667,
-  "kosu": 728,
+  "bahis": 1669,
+  "kosu": 729,
   "isabet": 171,
-  "roi": 0.686,
+  "roi": 0.685,
   "ga95": [
-   0.531,
-   0.853
+   0.53,
+   0.852
   ]
  },
  "bahis_t3": {
-  "bahis": 1641,
-  "kosu": 707,
+  "bahis": 1643,
+  "kosu": 708,
   "isabet": 185,
-  "roi": 0.698,
+  "roi": 0.697,
   "ga95": [
-   0.545,
-   0.867
+   0.544,
+   0.866
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 5,
-   "at": "ALPHA BOND",
-   "q": 0.091,
-   "g": 30.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 5,
-   "at": "SPANISH DEVIL",
-   "q": 0.039,
-   "g": 49.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "DOC DOWN",
-   "q": 0.234,
-   "g": 8.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "WU TANG KING",
-   "q": 0.038,
-   "g": 47.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Woodbine",
@@ -423,6 +387,42 @@
    "at": "RED WALLS",
    "q": 0.037,
    "g": 43.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "SAVANNAH SMILES",
+   "q": 0.237,
+   "g": 7.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "IN DENIAL",
+   "q": 0.075,
+   "g": 17.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "NAD ALSHIBA SNOW",
+   "q": 0.049,
+   "g": 33.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "INDEPENDENT ANGEL",
+   "q": 0.008,
+   "g": 483.0,
    "kazandi": false
   }
  ]
