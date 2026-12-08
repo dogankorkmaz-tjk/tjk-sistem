@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-08 17:51 UTC",
- "kayitli_kosu": 2307,
+ "uretim": "2026-12-08 18:07 UTC",
+ "kayitli_kosu": 2309,
  "eslesmeyen_kosu": 1542,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1288,
- "kosu": 765,
+ "bahis": 1293,
+ "kosu": 767,
  "isabet": 83,
- "roi": 0.851,
+ "roi": 0.847,
  "ga95": [
-  0.643,
-  1.082
+  0.641,
+  1.079
  ],
  "ulke": {
   "abd": {
-   "bahis": 870,
-   "roi": 0.777
+   "bahis": 871,
+   "roi": 0.776
   },
   "birlesik-krallik": {
-   "bahis": 230,
-   "roi": 1.224
+   "bahis": 234,
+   "roi": 1.203
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1646,
-  "kosu": 744,
+  "bahis": 1650,
+  "kosu": 746,
   "isabet": 164,
-  "roi": 0.642,
+  "roi": 0.64,
   "ga95": [
-   0.518,
-   0.765
+   0.516,
+   0.764
   ]
  },
  "bahis_t1": {
-  "bahis": 1682,
-  "kosu": 732,
+  "bahis": 1687,
+  "kosu": 734,
   "isabet": 173,
-  "roi": 0.686,
+  "roi": 0.684,
   "ga95": [
-   0.532,
-   0.852
+   0.53,
+   0.851
   ]
  },
  "bahis_t3": {
-  "bahis": 1658,
-  "kosu": 711,
+  "bahis": 1664,
+  "kosu": 713,
   "isabet": 187,
-  "roi": 0.697,
+  "roi": 0.695,
   "ga95": [
-   0.547,
-   0.865
+   0.543,
+   0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "COUNTRY PRINCESS",
-   "q": 0.195,
-   "g": 14.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "ALL IN TIZ",
-   "q": 0.068,
-   "g": 23.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "DADDY WHAT IF",
-   "q": 0.106,
-   "g": 13.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "ARCH CITY",
-   "q": 0.106,
-   "g": 19.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "SHORT ROUND BOUND",
-   "q": 0.06,
-   "g": 26.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-07",
    "pist": "Zia Park",
@@ -162,6 +117,15 @@
    "at": "BLONDIENESS",
    "q": 0.115,
    "g": 43.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "HE'S A PISCES",
+   "q": 0.084,
+   "g": 34.95,
    "kazandi": false
   },
   {
@@ -324,6 +288,42 @@
    "at": "JOLLY GOOD FELLOWS",
    "q": 0.051,
    "g": 133.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 9,
+   "at": "ICONIC TIMES",
+   "q": 0.093,
+   "g": 14.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 9,
+   "at": "BIG APPLE JACK",
+   "q": 0.168,
+   "g": 12.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 9,
+   "at": "KILFRUSH BLUE",
+   "q": 0.025,
+   "g": 87.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 9,
+   "at": "SAECULAMATION",
+   "q": 0.076,
+   "g": 24.25,
    "kazandi": false
   },
   {
