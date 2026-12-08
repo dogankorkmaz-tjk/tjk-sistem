@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-08 17:19 UTC",
- "kayitli_kosu": 2299,
- "eslesmeyen_kosu": 1537,
+ "uretim": "2026-12-08 17:34 UTC",
+ "kayitli_kosu": 2303,
+ "eslesmeyen_kosu": 1539,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1275,
- "kosu": 762,
- "isabet": 82,
- "roi": 0.852,
+ "bahis": 1283,
+ "kosu": 764,
+ "isabet": 83,
+ "roi": 0.854,
  "ga95": [
-  0.643,
-  1.085
+  0.645,
+  1.086
  ],
  "ulke": {
   "abd": {
-   "bahis": 867,
-   "roi": 0.77
+   "bahis": 870,
+   "roi": 0.777
   },
   "birlesik-krallik": {
-   "bahis": 220,
-   "roi": 1.28
+   "bahis": 225,
+   "roi": 1.252
   },
   "fransa": {
    "bahis": 99,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1634,
-  "kosu": 741,
-  "isabet": 163,
-  "roi": 0.641,
+  "bahis": 1643,
+  "kosu": 743,
+  "isabet": 165,
+  "roi": 0.644,
   "ga95": [
-   0.516,
-   0.765
+   0.52,
+   0.768
   ]
  },
  "bahis_t1": {
-  "bahis": 1669,
-  "kosu": 729,
-  "isabet": 171,
-  "roi": 0.685,
+  "bahis": 1678,
+  "kosu": 731,
+  "isabet": 173,
+  "roi": 0.688,
   "ga95": [
-   0.53,
-   0.852
+   0.533,
+   0.853
   ]
  },
  "bahis_t3": {
-  "bahis": 1643,
-  "kosu": 708,
-  "isabet": 185,
-  "roi": 0.697,
+  "bahis": 1652,
+  "kosu": 710,
+  "isabet": 187,
+  "roi": 0.7,
   "ga95": [
-   0.544,
-   0.866
+   0.549,
+   0.868
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "BONGINO WARRIOR",
-   "q": 0.158,
-   "g": 9.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 1,
-   "at": "VINTAGE SPARKLE",
-   "q": 0.138,
-   "g": 9.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 1,
-   "at": "JE SUIS RAPIDE",
-   "q": 0.138,
-   "g": 9.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "FAR FROM HOME",
-   "q": 0.191,
-   "g": 8.65,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "S S TRACKSIDE FUN",
-   "q": 0.104,
-   "g": 12.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "STRIDE",
-   "q": 0.164,
-   "g": 8.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "DANELAND",
-   "q": 0.088,
-   "g": 23.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-07",
-   "pist": "Mountaineer",
-   "kosu": 5,
-   "at": "BET A FORTUNE",
-   "q": 0.261,
-   "g": 7.0,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-07",
    "pist": "Mountaineer",
@@ -256,6 +184,33 @@
   },
   {
    "gun": "2026-12-08",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "CODE NAME MAISIE",
+   "q": 0.188,
+   "g": 8.95,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "SHE'S A GODDESS",
+   "q": 0.207,
+   "g": 9.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "BLONDIENESS",
+   "q": 0.115,
+   "g": 43.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
    "pist": "Southwell",
    "kosu": 2,
    "at": "TRULY GLAMOROUS",
@@ -369,6 +324,51 @@
    "at": "ANOTHER FESTIVAL",
    "q": 0.033,
    "g": 45.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "GREEN STAR",
+   "q": 0.051,
+   "g": 59.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "TANGO HOTEL",
+   "q": 0.051,
+   "g": 124.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "TRUE CHARM",
+   "q": 0.199,
+   "g": 8.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "CLOUD SUMMIT",
+   "q": 0.066,
+   "g": 27.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "JOLLY GOOD FELLOWS",
+   "q": 0.051,
+   "g": 133.7,
    "kazandi": false
   },
   {
