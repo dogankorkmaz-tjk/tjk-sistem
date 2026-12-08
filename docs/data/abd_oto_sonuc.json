@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 14:43 UTC",
- "kayitli_kosu": 2282,
- "eslesmeyen_kosu": 1525,
+ "uretim": "2026-12-08 15:23 UTC",
+ "kayitli_kosu": 2289,
+ "eslesmeyen_kosu": 1531,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1258,
- "kosu": 757,
+ "bahis": 1263,
+ "kosu": 758,
  "isabet": 81,
- "roi": 0.859,
+ "roi": 0.856,
  "ga95": [
-  0.646,
-  1.094
+  0.644,
+  1.091
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.77
   },
   "birlesik-krallik": {
-   "bahis": 203,
-   "roi": 1.356
+   "bahis": 208,
+   "roi": 1.324
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1621,
-  "kosu": 736,
+  "bahis": 1626,
+  "kosu": 737,
   "isabet": 161,
-  "roi": 0.639,
+  "roi": 0.637,
   "ga95": [
-   0.513,
-   0.765
+   0.511,
+   0.763
   ]
  },
  "bahis_t1": {
-  "bahis": 1653,
-  "kosu": 724,
+  "bahis": 1658,
+  "kosu": 725,
   "isabet": 170,
-  "roi": 0.688,
+  "roi": 0.686,
   "ga95": [
-   0.531,
-   0.859
+   0.529,
+   0.853
   ]
  },
  "bahis_t3": {
-  "bahis": 1629,
-  "kosu": 703,
+  "bahis": 1631,
+  "kosu": 704,
   "isabet": 184,
-  "roi": 0.7,
+  "roi": 0.699,
   "ga95": [
-   0.546,
+   0.545,
    0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 1,
-   "at": "JULIE'S FERRARI",
-   "q": 0.198,
-   "g": 7.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 2,
-   "at": "MEANT TO BE LUCKY",
-   "q": 0.151,
-   "g": 11.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 2,
-   "at": "WYNN GIANT",
-   "q": 0.075,
-   "g": 44.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 2,
-   "at": "ORB OF THE BORO",
-   "q": 0.052,
-   "g": 55.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 3,
-   "at": "TAPPIN ROYALTY",
-   "q": 0.089,
-   "g": 21.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Mountaineer",
@@ -423,6 +378,51 @@
    "at": "KOMORKIS",
    "q": 0.17,
    "g": 9.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "MOON OVER THE SEA",
+   "q": 0.17,
+   "g": 15.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "EDUCATE",
+   "q": 0.113,
+   "g": 19.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "MAZZA",
+   "q": 0.077,
+   "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "LAWMANS BLIS",
+   "q": 0.077,
+   "g": 47.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "FIGHTING POET",
+   "q": 0.008,
+   "g": 267.0,
    "kazandi": false
   }
  ]
