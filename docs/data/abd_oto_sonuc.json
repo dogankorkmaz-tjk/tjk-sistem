@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-07 23:48 UTC",
- "kayitli_kosu": 2250,
- "eslesmeyen_kosu": 1500,
+ "uretim": "2026-12-08 06:20 UTC",
+ "kayitli_kosu": 2257,
+ "eslesmeyen_kosu": 1501,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1247,
- "kosu": 750,
- "isabet": 79,
- "roi": 0.854,
+ "bahis": 1256,
+ "kosu": 756,
+ "isabet": 81,
+ "roi": 0.86,
  "ga95": [
-  0.643,
-  1.102
+  0.653,
+  1.108
  ],
  "ulke": {
   "abd": {
-   "bahis": 858,
-   "roi": 0.759
+   "bahis": 867,
+   "roi": 0.77
   },
   "birlesik-krallik": {
    "bahis": 201,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1600,
-  "kosu": 729,
-  "isabet": 159,
-  "roi": 0.638,
+  "bahis": 1618,
+  "kosu": 735,
+  "isabet": 161,
+  "roi": 0.64,
   "ga95": [
-   0.51,
-   0.768
+   0.516,
+   0.77
   ]
  },
  "bahis_t1": {
-  "bahis": 1633,
-  "kosu": 717,
-  "isabet": 168,
-  "roi": 0.687,
+  "bahis": 1651,
+  "kosu": 723,
+  "isabet": 170,
+  "roi": 0.689,
   "ga95": [
-   0.525,
+   0.529,
    0.86
   ]
  },
  "bahis_t3": {
-  "bahis": 1608,
-  "kosu": 696,
-  "isabet": 182,
-  "roi": 0.699,
+  "bahis": 1626,
+  "kosu": 702,
+  "isabet": 184,
+  "roi": 0.701,
   "ga95": [
-   0.546,
+   0.549,
    0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "FAHNEE",
-   "q": 0.095,
-   "g": 44.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "MIDSUMMER MO",
-   "q": 0.095,
-   "g": 18.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "TICKLERS",
-   "q": 0.078,
-   "g": 36.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 4,
-   "at": "ROYAL SEAMSTRESS",
-   "q": 0.305,
-   "g": 6.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "MALIBU HOOCH",
-   "q": 0.237,
-   "g": 8.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "READY AS EVER",
-   "q": 0.544,
-   "g": 5.6,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "CHATHAM UP",
-   "q": 0.089,
-   "g": 14.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "SURGICAL PRECISION",
-   "q": 0.196,
-   "g": 7.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "GAEL MY BOY",
-   "q": 0.119,
-   "g": 12.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Laurel Park",
@@ -325,6 +244,87 @@
    "q": 0.158,
    "g": 9.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 1,
+   "at": "VINTAGE SPARKLE",
+   "q": 0.138,
+   "g": 9.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 1,
+   "at": "JE SUIS RAPIDE",
+   "q": 0.138,
+   "g": 9.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "FAR FROM HOME",
+   "q": 0.191,
+   "g": 8.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "S S TRACKSIDE FUN",
+   "q": 0.104,
+   "g": 12.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "STRIDE",
+   "q": 0.164,
+   "g": 8.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 4,
+   "at": "DANELAND",
+   "q": 0.088,
+   "g": 23.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 5,
+   "at": "BET A FORTUNE",
+   "q": 0.261,
+   "g": 7.0,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 5,
+   "at": "GRAMS OF CANDY",
+   "q": 0.098,
+   "g": 16.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-07",
+   "pist": "Mountaineer",
+   "kosu": 5,
+   "at": "ODESSA DREAM",
+   "q": 0.157,
+   "g": 10.65,
+   "kazandi": false
   },
   {
    "gun": "2026-12-07",

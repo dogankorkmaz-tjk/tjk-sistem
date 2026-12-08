@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-08",
- "zaman": "2026-12-08 02:41 TR",
+ "zaman": "2026-12-08 09:20 TR",
  "genel": "ok",
  "kontroller": [
   {
@@ -81,7 +81,7 @@
   {
    "ad": "Benter-K gölge puanı (zk6)",
    "durum": "ok",
-   "detay": "AGF henüz yok — sabah AGF gelince yazılır"
+   "detay": "kapsam %96 (AGF'si gelmiş başlamamış koşulardaki atlar)"
   },
   {
    "ad": "Benter sıra üstelleri (a_g1)",
