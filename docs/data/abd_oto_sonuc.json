@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-08 20:12 UTC",
+ "uretim": "2026-12-08 20:32 UTC",
  "kayitli_kosu": 2329,
- "eslesmeyen_kosu": 1554,
+ "eslesmeyen_kosu": 1552,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1303,
- "kosu": 775,
+ "bahis": 1306,
+ "kosu": 777,
  "isabet": 84,
- "roi": 0.846,
+ "roi": 0.844,
  "ga95": [
-  0.641,
-  1.077
+  0.64,
+  1.076
  ],
  "ulke": {
   "abd": {
-   "bahis": 872,
-   "roi": 0.775
+   "bahis": 875,
+   "roi": 0.773
   },
   "birlesik-krallik": {
    "bahis": 243,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1665,
-  "kosu": 754,
-  "isabet": 166,
+  "bahis": 1669,
+  "kosu": 756,
+  "isabet": 168,
   "roi": 0.641,
   "ga95": [
-   0.518,
+   0.519,
    0.764
   ]
  },
  "bahis_t1": {
-  "bahis": 1709,
-  "kosu": 742,
+  "bahis": 1707,
+  "kosu": 744,
   "isabet": 177,
-  "roi": 0.685,
+  "roi": 0.686,
   "ga95": [
    0.534,
-   0.85
+   0.851
   ]
  },
  "bahis_t3": {
-  "bahis": 1681,
-  "kosu": 721,
-  "isabet": 191,
+  "bahis": 1688,
+  "kosu": 723,
+  "isabet": 192,
   "roi": 0.699,
   "ga95": [
    0.551,
-   0.865
+   0.864
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "MOON OVER THE SEA",
-   "q": 0.17,
-   "g": 15.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Southwell",
@@ -424,6 +415,15 @@
    "q": 0.208,
    "g": 6.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 3,
+   "at": "COMFORT DANCE",
+   "q": 0.073,
+   "g": 34.55,
+   "kazandi": false
   }
  ]
 }
