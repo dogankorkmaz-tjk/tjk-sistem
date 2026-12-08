@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 19:15 UTC",
- "kayitli_kosu": 2319,
+ "uretim": "2026-12-08 19:30 UTC",
+ "kayitli_kosu": 2320,
  "eslesmeyen_kosu": 1548,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1301,
- "kosu": 771,
- "isabet": 83,
- "roi": 0.842,
+ "bahis": 1302,
+ "kosu": 772,
+ "isabet": 84,
+ "roi": 0.847,
  "ga95": [
-  0.635,
-  1.076
+  0.642,
+  1.079
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.776
   },
   "birlesik-krallik": {
-   "bahis": 242,
-   "roi": 1.164
+   "bahis": 243,
+   "roi": 1.187
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1660,
-  "kosu": 750,
-  "isabet": 165,
-  "roi": 0.638,
+  "bahis": 1661,
+  "kosu": 751,
+  "isabet": 166,
+  "roi": 0.642,
   "ga95": [
-   0.515,
-   0.762
+   0.52,
+   0.765
   ]
  },
  "bahis_t1": {
-  "bahis": 1701,
-  "kosu": 738,
-  "isabet": 175,
-  "roi": 0.682,
+  "bahis": 1703,
+  "kosu": 739,
+  "isabet": 176,
+  "roi": 0.685,
   "ga95": [
-   0.529,
-   0.848
+   0.533,
+   0.851
   ]
  },
  "bahis_t3": {
-  "bahis": 1675,
-  "kosu": 717,
-  "isabet": 189,
-  "roi": 0.695,
+  "bahis": 1677,
+  "kosu": 718,
+  "isabet": 190,
+  "roi": 0.699,
   "ga95": [
-   0.546,
-   0.862
+   0.55,
+   0.865
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 2,
-   "at": "KOMORKIS",
-   "q": 0.17,
-   "g": 9.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Southwell",
@@ -424,6 +415,15 @@
    "q": 0.073,
    "g": 17.2,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "JAMIE SOMMERS",
+   "q": 0.208,
+   "g": 6.85,
+   "kazandi": true
   }
  ]
 }
