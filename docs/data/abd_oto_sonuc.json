@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 14:05 UTC",
- "kayitli_kosu": 2277,
- "eslesmeyen_kosu": 1521,
+ "uretim": "2026-12-08 14:22 UTC",
+ "kayitli_kosu": 2280,
+ "eslesmeyen_kosu": 1523,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1256,
- "kosu": 756,
+ "bahis": 1258,
+ "kosu": 757,
  "isabet": 81,
- "roi": 0.86,
+ "roi": 0.859,
  "ga95": [
-  0.653,
-  1.108
+  0.646,
+  1.094
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.77
   },
   "birlesik-krallik": {
-   "bahis": 201,
-   "roi": 1.37
+   "bahis": 203,
+   "roi": 1.356
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1618,
-  "kosu": 735,
+  "bahis": 1621,
+  "kosu": 736,
   "isabet": 161,
-  "roi": 0.64,
+  "roi": 0.639,
   "ga95": [
-   0.516,
-   0.77
+   0.513,
+   0.765
   ]
  },
  "bahis_t1": {
-  "bahis": 1651,
-  "kosu": 723,
+  "bahis": 1653,
+  "kosu": 724,
   "isabet": 170,
-  "roi": 0.689,
+  "roi": 0.688,
   "ga95": [
-   0.529,
-   0.86
+   0.531,
+   0.859
   ]
  },
  "bahis_t3": {
-  "bahis": 1626,
-  "kosu": 702,
+  "bahis": 1629,
+  "kosu": 703,
   "isabet": 184,
-  "roi": 0.701,
+  "roi": 0.7,
   "ga95": [
-   0.549,
-   0.871
+   0.546,
+   0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "NOT FORGOTTEN",
-   "q": 0.222,
-   "g": 9.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 1,
-   "at": "GRAND MORNING",
-   "q": 0.038,
-   "g": 55.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Mountaineer",
@@ -423,6 +405,24 @@
    "at": "BAROSSA",
    "q": 0.229,
    "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "TRULY GLAMOROUS",
+   "q": 0.094,
+   "g": 14.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "KOMORKIS",
+   "q": 0.17,
+   "g": 9.45,
    "kazandi": false
   }
  ]
