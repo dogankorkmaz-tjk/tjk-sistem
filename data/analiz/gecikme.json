@@ -5434,5 +5434,161 @@
 "acik_son_dk": 1.4,
 "kapali_ilk_dk": 8.4,
 "n": 6
+},
+"2026-12-07|BURSA-1": {
+"saat": "13:30",
+"acik_son_dk": 1.5,
+"kapali_ilk_dk": 5.1,
+"n": 6
+},
+"2026-12-07|BURSA-2": {
+"saat": "14:00",
+"acik_son_dk": -1.6,
+"kapali_ilk_dk": 2.1,
+"n": 4
+},
+"2026-12-07|BURSA-3": {
+"saat": "14:30",
+"acik_son_dk": 3.6,
+"kapali_ilk_dk": 4.9,
+"n": 6
+},
+"2026-12-07|BURSA-4": {
+"saat": "15:00",
+"acik_son_dk": 2.0,
+"kapali_ilk_dk": 5.7,
+"n": 6
+},
+"2026-12-07|BURSA-5": {
+"saat": "15:30",
+"acik_son_dk": -1.0,
+"kapali_ilk_dk": 2.7,
+"n": 5
+},
+"2026-12-07|BURSA-6": {
+"saat": "16:00",
+"acik_son_dk": -0.2,
+"kapali_ilk_dk": 3.5,
+"n": 5
+},
+"2026-12-07|BURSA-7": {
+"saat": "16:30",
+"acik_son_dk": 0.5,
+"kapali_ilk_dk": 1.9,
+"n": 5
+},
+"2026-12-07|BURSA-8": {
+"saat": "17:00",
+"acik_son_dk": 6.3,
+"kapali_ilk_dk": 10.0,
+"n": 7
+},
+"2026-12-07|SANLIURFA-1": {
+"saat": "18:00",
+"acik_son_dk": 0.2,
+"kapali_ilk_dk": 4.9,
+"n": 5
+},
+"2026-12-07|SANLIURFA-2": {
+"saat": "18:30",
+"acik_son_dk": 2.8,
+"kapali_ilk_dk": 6.4,
+"n": 6
+},
+"2026-12-07|SANLIURFA-3": {
+"saat": "19:00",
+"acik_son_dk": 3.7,
+"kapali_ilk_dk": 7.3,
+"n": 6
+},
+"2026-12-07|SANLIURFA-4": {
+"saat": "19:30",
+"acik_son_dk": 0.8,
+"kapali_ilk_dk": 4.5,
+"n": 5
+},
+"2026-12-07|SANLIURFA-5": {
+"saat": "20:00",
+"acik_son_dk": 3.2,
+"kapali_ilk_dk": 6.9,
+"n": 6
+},
+"2026-12-07|SANLIURFA-6": {
+"saat": "20:30",
+"acik_son_dk": 1.8,
+"kapali_ilk_dk": 14.8,
+"n": 4
+},
+"2026-12-07|SANLIURFA-7": {
+"saat": "21:00",
+"acik_son_dk": -1.9,
+"kapali_ilk_dk": 12.4,
+"n": 2
+},
+"2026-12-07|SANLIURFA-8": {
+"saat": "21:30",
+"acik_son_dk": -3.4,
+"kapali_ilk_dk": 10.8,
+"n": 2
+},
+"2026-12-07|GAVEA-1": {
+"saat": "00:00",
+"acik_son_dk": 1439.3,
+"kapali_ilk_dk": 7.3,
+"n": 30
+},
+"2026-12-07|GAVEA-2": {
+"saat": "00:30",
+"acik_son_dk": 5.3,
+"kapali_ilk_dk": 7.1,
+"n": 18
+},
+"2026-12-07|GAVEA-3": {
+"saat": "01:00",
+"acik_son_dk": 4.8,
+"kapali_ilk_dk": 7.8,
+"n": 15
+},
+"2026-12-07|GAVEA-4": {
+"saat": "01:30",
+"acik_son_dk": 5.2,
+"kapali_ilk_dk": 8.8,
+"n": 12
+},
+"2026-12-07|GAVEA-5": {
+"saat": "02:00",
+"acik_son_dk": 13.5,
+"kapali_ilk_dk": 15.0,
+"n": 9
+},
+"2026-12-07|GAVEA-6": {
+"saat": "02:30",
+"acik_son_dk": 12.5,
+"kapali_ilk_dk": 16.1,
+"n": 9
+},
+"2026-12-07|GAVEA-7": {
+"saat": "03:00",
+"acik_son_dk": 9.7,
+"kapali_ilk_dk": 13.3,
+"n": 8
+},
+"2026-12-07|GAVEA-8": {
+"saat": "03:30",
+"acik_son_dk": 6.8,
+"kapali_ilk_dk": 10.4,
+"n": 7
+},
+"2026-12-08|ADANA-1": {
+"saat": "14:00",
+"acik_son_dk": -0.2,
+"kapali_ilk_dk": 0.5,
+"n": 22
+},
+"2026-12-08|ADANA-2": {
+"saat": "14:30",
+"acik_son_dk": -27.4,
+"kapali_ilk_dk": null,
+"n": 1
 }
 }
