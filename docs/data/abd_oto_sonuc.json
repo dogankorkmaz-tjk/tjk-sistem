@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-08 16:35 UTC",
- "kayitli_kosu": 2293,
- "eslesmeyen_kosu": 1534,
+ "uretim": "2026-12-08 16:54 UTC",
+ "kayitli_kosu": 2297,
+ "eslesmeyen_kosu": 1536,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1266,
- "kosu": 759,
- "isabet": 81,
- "roi": 0.854,
+ "bahis": 1271,
+ "kosu": 761,
+ "isabet": 82,
+ "roi": 0.855,
  "ga95": [
-  0.643,
-  1.087
+  0.645,
+  1.089
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.77
   },
   "birlesik-krallik": {
-   "bahis": 211,
-   "roi": 1.305
+   "bahis": 216,
+   "roi": 1.304
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1629,
-  "kosu": 738,
-  "isabet": 162,
-  "roi": 0.639,
+  "bahis": 1632,
+  "kosu": 740,
+  "isabet": 163,
+  "roi": 0.642,
   "ga95": [
-   0.514,
-   0.765
+   0.516,
+   0.767
   ]
  },
  "bahis_t1": {
-  "bahis": 1660,
-  "kosu": 726,
-  "isabet": 170,
-  "roi": 0.685,
+  "bahis": 1667,
+  "kosu": 728,
+  "isabet": 171,
+  "roi": 0.686,
   "ga95": [
-   0.529,
-   0.852
+   0.531,
+   0.853
   ]
  },
  "bahis_t3": {
-  "bahis": 1633,
-  "kosu": 705,
-  "isabet": 184,
+  "bahis": 1641,
+  "kosu": 707,
+  "isabet": 185,
   "roi": 0.698,
   "ga95": [
-   0.544,
-   0.868
+   0.545,
+   0.867
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 4,
-   "at": "BUXTEHUDE",
-   "q": 0.051,
-   "g": 28.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 5,
-   "at": "SUGAR BRITCHES",
-   "q": 0.134,
-   "g": 13.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Mountaineer",
-   "kosu": 6,
-   "at": "TRANSACTIONAL GUY",
-   "q": 0.239,
-   "g": 5.8,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "START RUNNING",
-   "q": 0.264,
-   "g": 5.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-06",
-   "pist": "Woodbine",
-   "kosu": 4,
-   "at": "QUIET VISTA",
-   "q": 0.037,
-   "g": 42.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-06",
    "pist": "Woodbine",
@@ -423,6 +378,51 @@
    "at": "SWIFT SALIAN",
    "q": 0.039,
    "g": 65.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "JR'S DREAM",
+   "q": 0.025,
+   "g": 59.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "EBURY STREET",
+   "q": 0.36,
+   "g": 6.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "ANOTHER FESTIVAL",
+   "q": 0.033,
+   "g": 45.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "SO GRATEFUL",
+   "q": 0.107,
+   "g": 12.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "RED WALLS",
+   "q": 0.037,
+   "g": 43.5,
    "kazandi": false
   }
  ]
