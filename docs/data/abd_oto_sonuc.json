@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 17:21 UTC",
- "kayitli_kosu": 2426,
- "eslesmeyen_kosu": 1609,
+ "uretim": "2026-12-09 17:36 UTC",
+ "kayitli_kosu": 2431,
+ "eslesmeyen_kosu": 1612,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1398,
- "kosu": 817,
- "isabet": 85,
- "roi": 0.822,
+ "bahis": 1406,
+ "kosu": 819,
+ "isabet": 86,
+ "roi": 0.861,
  "ga95": [
-  0.623,
-  1.054
+  0.645,
+  1.101
  ],
  "ulke": {
   "abd": {
-   "bahis": 912,
-   "roi": 0.741
+   "bahis": 915,
+   "roi": 0.739
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -30,68 +30,41 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 53,
-   "roi": 0.879
+   "bahis": 58,
+   "roi": 1.86
   }
  },
  "bahis_ani": {
-  "bahis": 1776,
-  "kosu": 796,
-  "isabet": 174,
-  "roi": 0.613,
+  "bahis": 1782,
+  "kosu": 798,
+  "isabet": 175,
+  "roi": 0.615,
   "ga95": [
-   0.492,
-   0.735
+   0.497,
+   0.736
   ]
  },
  "bahis_t1": {
-  "bahis": 1813,
-  "kosu": 784,
+  "bahis": 1817,
+  "kosu": 786,
   "isabet": 188,
-  "roi": 0.667,
+  "roi": 0.665,
   "ga95": [
-   0.518,
-   0.833
+   0.517,
+   0.831
   ]
  },
  "bahis_t3": {
-  "bahis": 1795,
-  "kosu": 763,
+  "bahis": 1800,
+  "kosu": 765,
   "isabet": 197,
-  "roi": 0.667,
+  "roi": 0.665,
   "ga95": [
-   0.522,
-   0.835
+   0.519,
+   0.834
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Dundalk",
-   "kosu": 4,
-   "at": "WHIPTAIL",
-   "q": 0.042,
-   "g": 63.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "SADEED",
-   "q": 0.184,
-   "g": 9.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "NIA MISS",
-   "q": 0.032,
-   "g": 75.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -252,6 +225,33 @@
    "at": "SIR EDWARD LEAR",
    "q": 0.083,
    "g": 15.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "HIGH FIRE",
+   "q": 0.073,
+   "g": 52.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "NANCYFROMTHEBLOCK",
+   "q": 0.061,
+   "g": 44.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "OUR LAST SONG",
+   "q": 0.307,
+   "g": 5.2,
    "kazandi": false
   },
   {
