@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 20:30 UTC",
- "kayitli_kosu": 2456,
- "eslesmeyen_kosu": 1622,
+ "uretim": "2026-12-09 20:53 UTC",
+ "kayitli_kosu": 2461,
+ "eslesmeyen_kosu": 1625,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1419,
- "kosu": 834,
+ "bahis": 1420,
+ "kosu": 836,
  "isabet": 86,
- "roi": 0.853,
+ "roi": 0.852,
  "ga95": [
   0.643,
-  1.085
+  1.084
  ],
  "ulke": {
   "abd": {
-   "bahis": 923,
-   "roi": 0.733
+   "bahis": 924,
+   "roi": 0.732
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1801,
-  "kosu": 813,
+  "bahis": 1803,
+  "kosu": 815,
   "isabet": 175,
-  "roi": 0.606,
+  "roi": 0.605,
   "ga95": [
-   0.482,
+   0.481,
    0.731
   ]
  },
  "bahis_t1": {
-  "bahis": 1838,
-  "kosu": 801,
+  "bahis": 1840,
+  "kosu": 803,
   "isabet": 190,
-  "roi": 0.661,
+  "roi": 0.66,
   "ga95": [
-   0.514,
-   0.826
+   0.513,
+   0.825
   ]
  },
  "bahis_t3": {
-  "bahis": 1820,
-  "kosu": 780,
+  "bahis": 1821,
+  "kosu": 782,
   "isabet": 200,
   "roi": 0.663,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 5,
-   "at": "MILITZIE",
-   "q": 0.038,
-   "g": 98.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -198,6 +189,15 @@
    "at": "WHO DA BOSS",
    "q": 0.179,
    "g": 7.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mahoning Valley",
+   "kosu": 8,
+   "at": "JOSIE'S DAY",
+   "q": 0.133,
+   "g": 13.9,
    "kazandi": false
   },
   {
