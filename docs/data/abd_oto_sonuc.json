@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 15:44 UTC",
- "kayitli_kosu": 2417,
+ "uretim": "2026-12-09 15:59 UTC",
+ "kayitli_kosu": 2419,
  "eslesmeyen_kosu": 1604,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1379,
- "kosu": 813,
- "isabet": 84,
- "roi": 0.8,
+ "bahis": 1389,
+ "kosu": 815,
+ "isabet": 85,
+ "roi": 0.827,
  "ga95": [
-  0.594,
-  1.041
+  0.626,
+  1.06
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 260,
-   "roi": 1.109
+   "bahis": 263,
+   "roi": 1.097
   },
   "fransa": {
    "bahis": 99,
@@ -30,75 +30,48 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 37,
-   "roi": 0.0
+   "bahis": 44,
+   "roi": 1.059
   }
  },
  "bahis_ani": {
-  "bahis": 1765,
-  "kosu": 792,
+  "bahis": 1767,
+  "kosu": 794,
   "isabet": 174,
-  "roi": 0.617,
+  "roi": 0.616,
   "ga95": [
-   0.497,
+   0.496,
    0.737
   ]
  },
  "bahis_t1": {
-  "bahis": 1804,
-  "kosu": 780,
-  "isabet": 187,
-  "roi": 0.668,
+  "bahis": 1808,
+  "kosu": 782,
+  "isabet": 188,
+  "roi": 0.669,
   "ga95": [
    0.519,
    0.834
   ]
  },
  "bahis_t3": {
-  "bahis": 1785,
-  "kosu": 759,
+  "bahis": 1788,
+  "kosu": 761,
   "isabet": 197,
-  "roi": 0.671,
+  "roi": 0.67,
   "ga95": [
-   0.526,
+   0.525,
    0.836
   ]
  },
  "bahisler": [
   {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "CAPROCK CUTIE",
-   "q": 0.12,
-   "g": 22.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "HALLIE'S GAL",
-   "q": 0.094,
-   "g": 30.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "B F T RIGGED UP",
-   "q": 0.053,
-   "g": 39.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "SHEZ PUNCTUAL",
-   "q": 0.077,
-   "g": 25.45,
+   "gun": "2026-12-09",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "BRIGIDS CHARM",
+   "q": 0.03,
+   "g": 81.95,
    "kazandi": false
   },
   {
@@ -252,6 +225,33 @@
    "at": "AKIRRA",
    "q": 0.04,
    "g": 35.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "MOONLIGHT WARRIOR",
+   "q": 0.054,
+   "g": 28.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "JACK SPAROWE",
+   "q": 0.061,
+   "g": 30.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "SIR EDWARD LEAR",
+   "q": 0.083,
+   "g": 15.15,
    "kazandi": false
   },
   {
