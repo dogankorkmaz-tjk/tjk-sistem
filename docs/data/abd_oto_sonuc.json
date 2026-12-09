@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-09 19:06 UTC",
- "kayitli_kosu": 2446,
+ "uretim": "2026-12-09 19:20 UTC",
+ "kayitli_kosu": 2448,
  "eslesmeyen_kosu": 1618,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1413,
- "kosu": 828,
+ "bahis": 1414,
+ "kosu": 830,
  "isabet": 86,
- "roi": 0.857,
+ "roi": 0.856,
  "ga95": [
   0.644,
-  1.094
+  1.092
  ],
  "ulke": {
   "abd": {
-   "bahis": 917,
+   "bahis": 918,
    "roi": 0.737
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1794,
-  "kosu": 807,
+  "bahis": 1796,
+  "kosu": 809,
   "isabet": 176,
   "roi": 0.612,
   "ga95": [
-   0.493,
+   0.492,
    0.734
   ]
  },
  "bahis_t1": {
-  "bahis": 1828,
-  "kosu": 795,
+  "bahis": 1830,
+  "kosu": 797,
   "isabet": 189,
   "roi": 0.662,
   "ga95": [
-   0.515,
-   0.828
+   0.514,
+   0.827
   ]
  },
  "bahis_t3": {
-  "bahis": 1815,
-  "kosu": 774,
-  "isabet": 199,
-  "roi": 0.663,
+  "bahis": 1817,
+  "kosu": 776,
+  "isabet": 200,
+  "roi": 0.664,
   "ga95": [
-   0.517,
+   0.519,
    0.833
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "PERZAANEH",
-   "q": 0.096,
-   "g": 24.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -234,6 +225,15 @@
    "at": "OUR LAST SONG",
    "q": 0.307,
    "g": 5.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "THIRSTY ACCOUNTANT",
+   "q": 0.2,
+   "g": 7.35,
    "kazandi": false
   },
   {
