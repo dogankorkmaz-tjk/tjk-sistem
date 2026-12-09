@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 20:10 UTC",
- "kayitli_kosu": 2453,
- "eslesmeyen_kosu": 1621,
+ "uretim": "2026-12-09 20:30 UTC",
+ "kayitli_kosu": 2456,
+ "eslesmeyen_kosu": 1622,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1416,
- "kosu": 832,
+ "bahis": 1419,
+ "kosu": 834,
  "isabet": 86,
- "roi": 0.855,
+ "roi": 0.853,
  "ga95": [
-  0.644,
-  1.09
+  0.643,
+  1.085
  ],
  "ulke": {
   "abd": {
-   "bahis": 920,
-   "roi": 0.735
+   "bahis": 923,
+   "roi": 0.733
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1799,
-  "kosu": 811,
+  "bahis": 1801,
+  "kosu": 813,
   "isabet": 175,
   "roi": 0.606,
   "ga95": [
-   0.483,
+   0.482,
    0.731
   ]
  },
  "bahis_t1": {
-  "bahis": 1836,
-  "kosu": 799,
+  "bahis": 1838,
+  "kosu": 801,
   "isabet": 190,
   "roi": 0.661,
   "ga95": [
@@ -55,43 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 1817,
-  "kosu": 778,
-  "isabet": 199,
-  "roi": 0.662,
+  "bahis": 1820,
+  "kosu": 780,
+  "isabet": 200,
+  "roi": 0.663,
   "ga95": [
-   0.516,
+   0.518,
    0.832
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "OPAL ROSE",
-   "q": 0.033,
-   "g": 40.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "SPORTY SOCKS",
-   "q": 0.041,
-   "g": 73.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "EVEREST",
-   "q": 0.233,
-   "g": 13.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -423,6 +396,33 @@
    "at": "YO STELLA",
    "q": 0.268,
    "g": 5.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 6,
+   "at": "AIR INVASION",
+   "q": 0.027,
+   "g": 89.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 6,
+   "at": "DOIN THIS",
+   "q": 0.167,
+   "g": 33.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 6,
+   "at": "RAGING FURY",
+   "q": 0.119,
+   "g": 17.45,
    "kazandi": false
   }
  ]
