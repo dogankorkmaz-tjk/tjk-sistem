@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 13:13 UTC",
- "kayitli_kosu": 2389,
- "eslesmeyen_kosu": 1587,
+ "uretim": "2026-12-09 13:28 UTC",
+ "kayitli_kosu": 2391,
+ "eslesmeyen_kosu": 1588,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1357,
- "kosu": 802,
+ "bahis": 1362,
+ "kosu": 803,
  "isabet": 84,
- "roi": 0.813,
+ "roi": 0.81,
  "ga95": [
-  0.608,
-  1.052
+  0.605,
+  1.049
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 247,
-   "roi": 1.168
+   "bahis": 252,
+   "roi": 1.145
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1730,
-  "kosu": 781,
+  "bahis": 1733,
+  "kosu": 782,
   "isabet": 173,
-  "roi": 0.627,
+  "roi": 0.626,
   "ga95": [
-   0.51,
-   0.747
+   0.509,
+   0.745
   ]
  },
  "bahis_t1": {
-  "bahis": 1766,
-  "kosu": 769,
+  "bahis": 1769,
+  "kosu": 770,
   "isabet": 183,
-  "roi": 0.673,
+  "roi": 0.672,
   "ga95": [
-   0.52,
-   0.839
+   0.519,
+   0.838
   ]
  },
  "bahis_t3": {
-  "bahis": 1745,
-  "kosu": 748,
+  "bahis": 1752,
+  "kosu": 749,
   "isabet": 195,
-  "roi": 0.681,
+  "roi": 0.678,
   "ga95": [
-   0.536,
-   0.849
+   0.533,
+   0.845
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "OBSIDIAN BAY",
-   "q": 0.066,
-   "g": 46.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "DIVINE WHISPER",
-   "q": 0.293,
-   "g": 6.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "CORNICHON",
-   "q": 0.334,
-   "g": 6.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "LAYLATY",
-   "q": 0.107,
-   "g": 12.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "PRINTING MONEY",
-   "q": 0.247,
-   "g": 5.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Wolverhampton",
@@ -333,6 +288,51 @@
    "at": "KAHALA HEAT",
    "q": 0.277,
    "g": 9.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "PERZAANEH",
+   "q": 0.096,
+   "g": 24.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "KATALYST",
+   "q": 0.041,
+   "g": 36.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "LIBERTY BIRD",
+   "q": 0.025,
+   "g": 72.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "OPAL ROSE",
+   "q": 0.033,
+   "g": 40.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "SPORTY SOCKS",
+   "q": 0.041,
+   "g": 73.75,
    "kazandi": false
   },
   {
