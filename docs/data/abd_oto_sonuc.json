@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 15:02 UTC",
- "kayitli_kosu": 2411,
- "eslesmeyen_kosu": 1601,
+ "uretim": "2026-12-09 15:23 UTC",
+ "kayitli_kosu": 2413,
+ "eslesmeyen_kosu": 1602,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1374,
- "kosu": 810,
+ "bahis": 1377,
+ "kosu": 811,
  "isabet": 84,
- "roi": 0.802,
+ "roi": 0.801,
  "ga95": [
-  0.598,
-  1.045
+  0.597,
+  1.042
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 257,
-   "roi": 1.122
+   "bahis": 260,
+   "roi": 1.109
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1757,
-  "kosu": 789,
+  "bahis": 1760,
+  "kosu": 790,
   "isabet": 174,
-  "roi": 0.62,
+  "roi": 0.619,
   "ga95": [
-   0.502,
+   0.5,
    0.739
   ]
  },
  "bahis_t1": {
-  "bahis": 1793,
-  "kosu": 777,
-  "isabet": 185,
-  "roi": 0.668,
+  "bahis": 1796,
+  "kosu": 778,
+  "isabet": 186,
+  "roi": 0.669,
   "ga95": [
-   0.518,
-   0.834
+   0.519,
+   0.835
   ]
  },
  "bahis_t3": {
-  "bahis": 1775,
-  "kosu": 756,
+  "bahis": 1777,
+  "kosu": 757,
   "isabet": 196,
-  "roi": 0.673,
+  "roi": 0.672,
   "ga95": [
    0.527,
-   0.838
+   0.837
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "LEVI'S FIRST",
-   "q": 0.13,
-   "g": 11.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "MISS PETTY CASH",
-   "q": 0.112,
-   "g": 13.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "HANKY PANKY GIRL",
-   "q": 0.087,
-   "g": 15.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Zia Park",
@@ -270,6 +243,33 @@
    "at": "EVERYDAYSASATURDAY",
    "q": 0.122,
    "g": 12.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "KOLKATA KNIGHT",
+   "q": 0.168,
+   "g": 7.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "LOGI BEAR",
+   "q": 0.187,
+   "g": 17.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "AKIRRA",
+   "q": 0.04,
+   "g": 35.95,
    "kazandi": false
   },
   {
