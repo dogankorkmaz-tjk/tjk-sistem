@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 13:41 UTC",
- "kayitli_kosu": 2395,
+ "uretim": "2026-12-09 13:56 UTC",
+ "kayitli_kosu": 2397,
  "eslesmeyen_kosu": 1591,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1364,
- "kosu": 804,
+ "bahis": 1366,
+ "kosu": 806,
  "isabet": 84,
- "roi": 0.808,
+ "roi": 0.807,
  "ga95": [
-  0.604,
-  1.049
+  0.602,
+  1.047
  ],
  "ulke": {
   "abd": {
@@ -18,16 +18,16 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 252,
-   "roi": 1.145
+   "bahis": 253,
+   "roi": 1.14
   },
   "fransa": {
    "bahis": 99,
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 64,
-   "roi": 1.386
+   "bahis": 65,
+   "roi": 1.365
   },
   "irlanda": {
    "bahis": 37,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1742,
-  "kosu": 783,
-  "isabet": 173,
-  "roi": 0.623,
+  "bahis": 1746,
+  "kosu": 785,
+  "isabet": 174,
+  "roi": 0.624,
   "ga95": [
-   0.505,
+   0.507,
    0.744
   ]
  },
  "bahis_t1": {
-  "bahis": 1780,
-  "kosu": 771,
-  "isabet": 183,
-  "roi": 0.667,
+  "bahis": 1783,
+  "kosu": 773,
+  "isabet": 184,
+  "roi": 0.669,
   "ga95": [
-   0.516,
-   0.834
+   0.518,
+   0.835
   ]
  },
  "bahis_t3": {
-  "bahis": 1763,
-  "kosu": 750,
-  "isabet": 195,
-  "roi": 0.674,
+  "bahis": 1770,
+  "kosu": 752,
+  "isabet": 196,
+  "roi": 0.675,
   "ga95": [
-   0.528,
-   0.841
+   0.529,
+   0.84
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "WILD TERRAIN",
-   "q": 0.031,
-   "g": 46.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "CHIEF MINISTER",
-   "q": 0.073,
-   "g": 17.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Wolverhampton",
@@ -319,6 +301,15 @@
   },
   {
    "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 4,
+   "at": "EVEREST",
+   "q": 0.233,
+   "g": 13.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
    "pist": "Scottsville",
    "kosu": 1,
    "at": "FLORAL PRINCESS",
@@ -423,6 +414,15 @@
    "at": "TARGARYEN KNIGHT",
    "q": 0.053,
    "g": 36.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 5,
+   "at": "NORDIC CHIEF",
+   "q": 0.135,
+   "g": 12.4,
    "kazandi": false
   }
  ]
