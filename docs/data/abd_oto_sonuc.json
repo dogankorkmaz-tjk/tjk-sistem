@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 14:17 UTC",
- "kayitli_kosu": 2401,
- "eslesmeyen_kosu": 1595,
+ "uretim": "2026-12-09 14:32 UTC",
+ "kayitli_kosu": 2404,
+ "eslesmeyen_kosu": 1596,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1366,
- "kosu": 806,
+ "bahis": 1369,
+ "kosu": 808,
  "isabet": 84,
- "roi": 0.807,
+ "roi": 0.805,
  "ga95": [
-  0.602,
-  1.047
+  0.601,
+  1.046
  ],
  "ulke": {
   "abd": {
@@ -18,16 +18,16 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 253,
-   "roi": 1.14
+   "bahis": 254,
+   "roi": 1.136
   },
   "fransa": {
    "bahis": 99,
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 65,
-   "roi": 1.365
+   "bahis": 67,
+   "roi": 1.324
   },
   "irlanda": {
    "bahis": 37,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1746,
-  "kosu": 785,
+  "bahis": 1751,
+  "kosu": 787,
   "isabet": 174,
-  "roi": 0.624,
+  "roi": 0.622,
   "ga95": [
-   0.507,
-   0.744
+   0.504,
+   0.742
   ]
  },
  "bahis_t1": {
-  "bahis": 1783,
-  "kosu": 773,
+  "bahis": 1788,
+  "kosu": 775,
   "isabet": 184,
-  "roi": 0.669,
+  "roi": 0.668,
   "ga95": [
-   0.518,
-   0.835
+   0.516,
+   0.834
   ]
  },
  "bahis_t3": {
-  "bahis": 1770,
-  "kosu": 752,
+  "bahis": 1773,
+  "kosu": 754,
   "isabet": 196,
-  "roi": 0.675,
+  "roi": 0.673,
   "ga95": [
-   0.529,
-   0.84
+   0.528,
+   0.839
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "JAMIE SOMMERS",
-   "q": 0.208,
-   "g": 6.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 3,
-   "at": "COMFORT DANCE",
-   "q": 0.073,
-   "g": 34.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "AWSOME CHARLIE",
-   "q": 0.262,
-   "g": 7.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Zia Park",
@@ -310,6 +283,15 @@
   },
   {
    "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 5,
+   "at": "MILITZIE",
+   "q": 0.038,
+   "g": 98.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
    "pist": "Scottsville",
    "kosu": 1,
    "at": "FLORAL PRINCESS",
@@ -423,6 +405,24 @@
    "at": "NORDIC CHIEF",
    "q": 0.135,
    "g": 12.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 6,
+   "at": "KLIPTOWN",
+   "q": 0.049,
+   "g": 30.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 6,
+   "at": "HOODIA",
+   "q": 0.104,
+   "g": 15.4,
    "kazandi": false
   }
  ]
