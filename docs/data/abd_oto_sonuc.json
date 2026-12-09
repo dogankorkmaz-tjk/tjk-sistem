@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 15:23 UTC",
- "kayitli_kosu": 2413,
- "eslesmeyen_kosu": 1602,
+ "uretim": "2026-12-09 15:44 UTC",
+ "kayitli_kosu": 2417,
+ "eslesmeyen_kosu": 1604,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1377,
- "kosu": 811,
+ "bahis": 1379,
+ "kosu": 813,
  "isabet": 84,
- "roi": 0.801,
+ "roi": 0.8,
  "ga95": [
-  0.597,
-  1.042
+  0.594,
+  1.041
  ],
  "ulke": {
   "abd": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 69,
-   "roi": 1.286
+   "bahis": 71,
+   "roi": 1.249
   },
   "irlanda": {
    "bahis": 37,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1760,
-  "kosu": 790,
+  "bahis": 1765,
+  "kosu": 792,
   "isabet": 174,
-  "roi": 0.619,
+  "roi": 0.617,
   "ga95": [
-   0.5,
-   0.739
+   0.497,
+   0.737
   ]
  },
  "bahis_t1": {
-  "bahis": 1796,
-  "kosu": 778,
-  "isabet": 186,
-  "roi": 0.669,
+  "bahis": 1804,
+  "kosu": 780,
+  "isabet": 187,
+  "roi": 0.668,
   "ga95": [
    0.519,
-   0.835
+   0.834
   ]
  },
  "bahis_t3": {
-  "bahis": 1777,
-  "kosu": 757,
-  "isabet": 196,
-  "roi": 0.672,
+  "bahis": 1785,
+  "kosu": 759,
+  "isabet": 197,
+  "roi": 0.671,
   "ga95": [
-   0.527,
-   0.837
+   0.526,
+   0.836
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "READS ARTFUL RUN",
-   "q": 0.135,
-   "g": 14.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "SGT MUSKETT",
-   "q": 0.172,
-   "g": 8.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Zia Park",
@@ -423,6 +405,24 @@
    "at": "KING OF SPIN",
    "q": 0.054,
    "g": 35.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 8,
+   "at": "DE GULDEN",
+   "q": 0.044,
+   "g": 81.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 8,
+   "at": "FLEUR DE LING",
+   "q": 0.057,
+   "g": 46.0,
    "kazandi": false
   }
  ]
