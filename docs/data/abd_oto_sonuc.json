@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-09 14:47 UTC",
- "kayitli_kosu": 2407,
- "eslesmeyen_kosu": 1598,
+ "uretim": "2026-12-09 15:02 UTC",
+ "kayitli_kosu": 2411,
+ "eslesmeyen_kosu": 1601,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1372,
- "kosu": 809,
+ "bahis": 1374,
+ "kosu": 810,
  "isabet": 84,
- "roi": 0.804,
+ "roi": 0.802,
  "ga95": [
-  0.599,
+  0.598,
   1.045
  ],
  "ulke": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 67,
-   "roi": 1.324
+   "bahis": 69,
+   "roi": 1.286
   },
   "irlanda": {
    "bahis": 37,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1754,
-  "kosu": 788,
+  "bahis": 1757,
+  "kosu": 789,
   "isabet": 174,
-  "roi": 0.621,
+  "roi": 0.62,
   "ga95": [
-   0.503,
-   0.741
+   0.502,
+   0.739
   ]
  },
  "bahis_t1": {
-  "bahis": 1791,
-  "kosu": 776,
-  "isabet": 184,
-  "roi": 0.666,
+  "bahis": 1793,
+  "kosu": 777,
+  "isabet": 185,
+  "roi": 0.668,
   "ga95": [
-   0.515,
-   0.833
+   0.518,
+   0.834
   ]
  },
  "bahis_t3": {
-  "bahis": 1774,
-  "kosu": 755,
+  "bahis": 1775,
+  "kosu": 756,
   "isabet": 196,
   "roi": 0.673,
   "ga95": [
-   0.528,
+   0.527,
    0.838
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "MISS LUCKY LADY",
-   "q": 0.13,
-   "g": 25.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "SOPHISTICAT",
-   "q": 0.087,
-   "g": 43.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Zia Park",
@@ -423,6 +405,24 @@
    "at": "HOODIA",
    "q": 0.104,
    "g": 15.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 7,
+   "at": "CAVALRY COMMANDER",
+   "q": 0.074,
+   "g": 28.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 7,
+   "at": "KING OF SPIN",
+   "q": 0.054,
+   "g": 35.15,
    "kazandi": false
   }
  ]
