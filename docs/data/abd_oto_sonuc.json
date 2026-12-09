@@ -1,13 +1,13 @@
 {
- "uretim": "2026-12-09 11:22 UTC",
+ "uretim": "2026-12-09 11:37 UTC",
  "kayitli_kosu": 2376,
- "eslesmeyen_kosu": 1579,
+ "eslesmeyen_kosu": 1578,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1343,
- "kosu": 797,
+ "bahis": 1345,
+ "kosu": 798,
  "isabet": 84,
- "roi": 0.821,
+ "roi": 0.82,
  "ga95": [
   0.614,
   1.06
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 52,
-   "roi": 1.706
+   "bahis": 54,
+   "roi": 1.643
   },
   "irlanda": {
    "bahis": 37,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1709,
-  "kosu": 776,
+  "bahis": 1713,
+  "kosu": 777,
   "isabet": 172,
-  "roi": 0.634,
+  "roi": 0.632,
   "ga95": [
-   0.514,
-   0.754
+   0.516,
+   0.752
   ]
  },
  "bahis_t1": {
-  "bahis": 1751,
-  "kosu": 764,
+  "bahis": 1752,
+  "kosu": 765,
   "isabet": 182,
   "roi": 0.677,
   "ga95": [
-   0.529,
-   0.842
+   0.526,
+   0.847
   ]
  },
  "bahis_t3": {
-  "bahis": 1723,
-  "kosu": 743,
+  "bahis": 1727,
+  "kosu": 744,
   "isabet": 194,
-  "roi": 0.689,
+  "roi": 0.687,
   "ga95": [
    0.542,
-   0.853
+   0.857
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 4,
-   "at": "RENATO'S SPIRIT",
-   "q": 0.097,
-   "g": 45.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 5,
-   "at": "UPRIGHT",
-   "q": 0.346,
-   "g": 5.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Turf Paradise",
@@ -423,6 +405,24 @@
    "at": "SHEZ PUNCTUAL",
    "q": 0.077,
    "g": 25.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 1,
+   "at": "FLORAL PRINCESS",
+   "q": 0.223,
+   "g": 6.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 1,
+   "at": "THE SILVER STAR",
+   "q": 0.105,
+   "g": 12.5,
    "kazandi": false
   }
  ]
