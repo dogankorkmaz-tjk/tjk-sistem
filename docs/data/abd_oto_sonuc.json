@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 19:49 UTC",
- "kayitli_kosu": 2452,
+ "uretim": "2026-12-09 20:10 UTC",
+ "kayitli_kosu": 2453,
  "eslesmeyen_kosu": 1621,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1415,
- "kosu": 831,
+ "bahis": 1416,
+ "kosu": 832,
  "isabet": 86,
  "roi": 0.855,
  "ga95": [
   0.644,
-  1.091
+  1.09
  ],
  "ulke": {
   "abd": {
-   "bahis": 919,
-   "roi": 0.736
+   "bahis": 920,
+   "roi": 0.735
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1796,
-  "kosu": 810,
-  "isabet": 176,
-  "roi": 0.612,
+  "bahis": 1799,
+  "kosu": 811,
+  "isabet": 175,
+  "roi": 0.606,
   "ga95": [
-   0.492,
-   0.734
+   0.483,
+   0.731
   ]
  },
  "bahis_t1": {
-  "bahis": 1830,
-  "kosu": 798,
-  "isabet": 189,
-  "roi": 0.662,
+  "bahis": 1836,
+  "kosu": 799,
+  "isabet": 190,
+  "roi": 0.661,
   "ga95": [
    0.514,
-   0.827
+   0.826
   ]
  },
  "bahis_t3": {
-  "bahis": 1818,
-  "kosu": 777,
-  "isabet": 200,
-  "roi": 0.664,
+  "bahis": 1817,
+  "kosu": 778,
+  "isabet": 199,
+  "roi": 0.662,
   "ga95": [
-   0.519,
-   0.833
+   0.516,
+   0.832
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "LIBERTY BIRD",
-   "q": 0.025,
-   "g": 72.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -423,6 +414,15 @@
    "at": "CHARA",
    "q": 0.162,
    "g": 8.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "YO STELLA",
+   "q": 0.268,
+   "g": 5.0,
    "kazandi": false
   }
  ]
