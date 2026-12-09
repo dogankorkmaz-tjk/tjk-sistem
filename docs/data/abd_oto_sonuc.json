@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 11:58 UTC",
- "kayitli_kosu": 2378,
- "eslesmeyen_kosu": 1580,
+ "uretim": "2026-12-09 12:07 UTC",
+ "kayitli_kosu": 2380,
+ "eslesmeyen_kosu": 1581,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1345,
- "kosu": 798,
+ "bahis": 1348,
+ "kosu": 799,
  "isabet": 84,
- "roi": 0.82,
+ "roi": 0.818,
  "ga95": [
-  0.614,
-  1.06
+  0.613,
+  1.057
  ],
  "ulke": {
   "abd": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 54,
-   "roi": 1.643
+   "bahis": 57,
+   "roi": 1.556
   },
   "irlanda": {
    "bahis": 37,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1713,
-  "kosu": 777,
+  "bahis": 1719,
+  "kosu": 778,
   "isabet": 172,
-  "roi": 0.632,
+  "roi": 0.63,
   "ga95": [
-   0.516,
-   0.752
+   0.513,
+   0.75
   ]
  },
  "bahis_t1": {
-  "bahis": 1752,
-  "kosu": 765,
+  "bahis": 1756,
+  "kosu": 766,
   "isabet": 182,
-  "roi": 0.677,
+  "roi": 0.676,
   "ga95": [
-   0.526,
-   0.847
+   0.524,
+   0.843
   ]
  },
  "bahis_t3": {
-  "bahis": 1727,
-  "kosu": 744,
+  "bahis": 1733,
+  "kosu": 745,
   "isabet": 194,
-  "roi": 0.687,
+  "roi": 0.685,
   "ga95": [
-   0.542,
-   0.857
+   0.539,
+   0.855
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 6,
-   "at": "MAIUS",
-   "q": 0.155,
-   "g": 13.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 8,
-   "at": "RIVERALATION",
-   "q": 0.075,
-   "g": 17.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "SO GRATEFUL",
-   "q": 0.107,
-   "g": 12.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Wolverhampton",
@@ -423,6 +396,33 @@
    "at": "THE SILVER STAR",
    "q": 0.105,
    "g": 12.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 2,
+   "at": "WORLD NEWS",
+   "q": 0.086,
+   "g": 43.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 2,
+   "at": "MYTHICAL WIND",
+   "q": 0.015,
+   "g": 114.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 2,
+   "at": "JEANIEE BAGS",
+   "q": 0.015,
+   "g": 122.0,
    "kazandi": false
   }
  ]
