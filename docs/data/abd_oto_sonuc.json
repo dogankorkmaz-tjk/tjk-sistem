@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 14:32 UTC",
- "kayitli_kosu": 2404,
- "eslesmeyen_kosu": 1596,
+ "uretim": "2026-12-09 14:47 UTC",
+ "kayitli_kosu": 2407,
+ "eslesmeyen_kosu": 1598,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1369,
- "kosu": 808,
+ "bahis": 1372,
+ "kosu": 809,
  "isabet": 84,
- "roi": 0.805,
+ "roi": 0.804,
  "ga95": [
-  0.601,
-  1.046
+  0.599,
+  1.045
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 254,
-   "roi": 1.136
+   "bahis": 257,
+   "roi": 1.122
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1751,
-  "kosu": 787,
+  "bahis": 1754,
+  "kosu": 788,
   "isabet": 174,
-  "roi": 0.622,
+  "roi": 0.621,
   "ga95": [
-   0.504,
-   0.742
+   0.503,
+   0.741
   ]
  },
  "bahis_t1": {
-  "bahis": 1788,
-  "kosu": 775,
+  "bahis": 1791,
+  "kosu": 776,
   "isabet": 184,
-  "roi": 0.668,
+  "roi": 0.666,
   "ga95": [
-   0.516,
-   0.834
+   0.515,
+   0.833
   ]
  },
  "bahis_t3": {
-  "bahis": 1773,
-  "kosu": 754,
+  "bahis": 1774,
+  "kosu": 755,
   "isabet": 196,
   "roi": 0.673,
   "ga95": [
    0.528,
-   0.839
+   0.838
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "FORTY FIVE",
-   "q": 0.112,
-   "g": 25.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "LOOKATHERGLIDE",
-   "q": 0.06,
-   "g": 47.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "WHIMSICAL HEIR",
-   "q": 0.156,
-   "g": 9.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Zia Park",
@@ -288,6 +261,33 @@
    "at": "MILITZIE",
    "q": 0.038,
    "g": 98.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "BALON D'OR",
+   "q": 0.155,
+   "g": 10.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "DIAMOND DREAMER",
+   "q": 0.213,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "EVERYDAYSASATURDAY",
+   "q": 0.122,
+   "g": 12.0,
    "kazandi": false
   },
   {
