@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-09 13:28 UTC",
- "kayitli_kosu": 2391,
- "eslesmeyen_kosu": 1588,
+ "uretim": "2026-12-09 13:41 UTC",
+ "kayitli_kosu": 2395,
+ "eslesmeyen_kosu": 1591,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1362,
- "kosu": 803,
+ "bahis": 1364,
+ "kosu": 804,
  "isabet": 84,
- "roi": 0.81,
+ "roi": 0.808,
  "ga95": [
-  0.605,
+  0.604,
   1.049
  ],
  "ulke": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 62,
-   "roi": 1.431
+   "bahis": 64,
+   "roi": 1.386
   },
   "irlanda": {
    "bahis": 37,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1733,
-  "kosu": 782,
+  "bahis": 1742,
+  "kosu": 783,
   "isabet": 173,
-  "roi": 0.626,
+  "roi": 0.623,
   "ga95": [
-   0.509,
-   0.745
+   0.505,
+   0.744
   ]
  },
  "bahis_t1": {
-  "bahis": 1769,
-  "kosu": 770,
+  "bahis": 1780,
+  "kosu": 771,
   "isabet": 183,
-  "roi": 0.672,
+  "roi": 0.667,
   "ga95": [
-   0.519,
-   0.838
+   0.516,
+   0.834
   ]
  },
  "bahis_t3": {
-  "bahis": 1752,
-  "kosu": 749,
+  "bahis": 1763,
+  "kosu": 750,
   "isabet": 195,
-  "roi": 0.678,
+  "roi": 0.674,
   "ga95": [
-   0.533,
-   0.845
+   0.528,
+   0.841
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "YOU'RE SENSATIONAL",
-   "q": 0.047,
-   "g": 30.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "JEEPERS FORTUNE",
-   "q": 0.038,
-   "g": 62.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Wolverhampton",
@@ -423,6 +405,24 @@
    "at": "LINE CALL",
    "q": 0.039,
    "g": 68.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 4,
+   "at": "MS GALORE",
+   "q": 0.023,
+   "g": 70.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 4,
+   "at": "TARGARYEN KNIGHT",
+   "q": 0.053,
+   "g": 36.05,
    "kazandi": false
   }
  ]
