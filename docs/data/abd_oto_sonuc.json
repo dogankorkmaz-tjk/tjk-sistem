@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-08 22:03 UTC",
- "kayitli_kosu": 2339,
- "eslesmeyen_kosu": 1556,
+ "uretim": "2026-12-09 06:26 UTC",
+ "kayitli_kosu": 2373,
+ "eslesmeyen_kosu": 1576,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1322,
- "kosu": 783,
+ "bahis": 1343,
+ "kosu": 797,
  "isabet": 84,
- "roi": 0.834,
+ "roi": 0.821,
  "ga95": [
-  0.63,
-  1.069
+  0.614,
+  1.06
  ],
  "ulke": {
   "abd": {
-   "bahis": 891,
-   "roi": 0.759
+   "bahis": 912,
+   "roi": 0.741
   },
   "birlesik-krallik": {
    "bahis": 243,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1682,
-  "kosu": 762,
-  "isabet": 169,
-  "roi": 0.639,
+  "bahis": 1709,
+  "kosu": 776,
+  "isabet": 172,
+  "roi": 0.634,
   "ga95": [
-   0.517,
-   0.76
+   0.514,
+   0.754
   ]
  },
  "bahis_t1": {
-  "bahis": 1717,
-  "kosu": 750,
-  "isabet": 178,
-  "roi": 0.685,
+  "bahis": 1751,
+  "kosu": 764,
+  "isabet": 182,
+  "roi": 0.677,
   "ga95": [
-   0.534,
-   0.848
+   0.529,
+   0.842
   ]
  },
  "bahis_t3": {
-  "bahis": 1699,
-  "kosu": 729,
-  "isabet": 193,
-  "roi": 0.697,
+  "bahis": 1723,
+  "kosu": 743,
+  "isabet": 194,
+  "roi": 0.689,
   "ga95": [
-   0.551,
-   0.862
+   0.542,
+   0.853
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 9,
-   "at": "ICONIC TIMES",
-   "q": 0.093,
-   "g": 14.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 9,
-   "at": "BIG APPLE JACK",
-   "q": 0.168,
-   "g": 12.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 9,
-   "at": "KILFRUSH BLUE",
-   "q": 0.025,
-   "g": 87.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Southwell",
-   "kosu": 9,
-   "at": "SAECULAMATION",
-   "q": 0.076,
-   "g": 24.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "CYCLONE BLAST",
-   "q": 0.116,
-   "g": 13.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "SMILE SMILE SMILE",
-   "q": 0.27,
-   "g": 5.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 4,
-   "at": "KIDINTHECANDYSTORE",
-   "q": 0.178,
-   "g": 8.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 4,
-   "at": "RUSTY BOY",
-   "q": 0.153,
-   "g": 19.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Turf Paradise",
-   "kosu": 4,
-   "at": "BETTERLETITRIDE",
-   "q": 0.214,
-   "g": 6.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Turf Paradise",
@@ -153,6 +72,33 @@
    "at": "RENATO'S SPIRIT",
    "q": 0.097,
    "g": 45.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "UPRIGHT",
+   "q": 0.346,
+   "g": 5.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 6,
+   "at": "MAIUS",
+   "q": 0.155,
+   "g": 13.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Turf Paradise",
+   "kosu": 8,
+   "at": "RIVERALATION",
+   "q": 0.075,
+   "g": 17.55,
    "kazandi": false
   },
   {
@@ -423,6 +369,60 @@
    "at": "HANKY PANKY GIRL",
    "q": 0.087,
    "g": 15.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "READS ARTFUL RUN",
+   "q": 0.135,
+   "g": 14.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "SGT MUSKETT",
+   "q": 0.172,
+   "g": 8.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "CAPROCK CUTIE",
+   "q": 0.12,
+   "g": 22.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "HALLIE'S GAL",
+   "q": 0.094,
+   "g": 30.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "B F T RIGGED UP",
+   "q": 0.053,
+   "g": 39.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-08",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "SHEZ PUNCTUAL",
+   "q": 0.077,
+   "g": 25.45,
    "kazandi": false
   }
  ]
