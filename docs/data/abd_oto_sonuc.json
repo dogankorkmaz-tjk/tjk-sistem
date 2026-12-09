@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 17:36 UTC",
- "kayitli_kosu": 2431,
- "eslesmeyen_kosu": 1612,
+ "uretim": "2026-12-09 17:52 UTC",
+ "kayitli_kosu": 2434,
+ "eslesmeyen_kosu": 1614,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1406,
- "kosu": 819,
+ "bahis": 1408,
+ "kosu": 820,
  "isabet": 86,
- "roi": 0.861,
+ "roi": 0.86,
  "ga95": [
   0.645,
-  1.101
+  1.099
  ],
  "ulke": {
   "abd": {
-   "bahis": 915,
-   "roi": 0.739
+   "bahis": 917,
+   "roi": 0.737
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1782,
-  "kosu": 798,
+  "bahis": 1784,
+  "kosu": 799,
   "isabet": 175,
   "roi": 0.615,
   "ga95": [
-   0.497,
-   0.736
+   0.495,
+   0.735
   ]
  },
  "bahis_t1": {
-  "bahis": 1817,
-  "kosu": 786,
+  "bahis": 1819,
+  "kosu": 787,
   "isabet": 188,
   "roi": 0.665,
   "ga95": [
-   0.517,
+   0.516,
    0.831
   ]
  },
  "bahis_t3": {
-  "bahis": 1800,
-  "kosu": 765,
+  "bahis": 1801,
+  "kosu": 766,
   "isabet": 197,
   "roi": 0.665,
   "ga95": [
-   0.519,
+   0.518,
    0.834
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 2,
-   "at": "BRIGAND",
-   "q": 0.055,
-   "g": 29.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 2,
-   "at": "KAHALA HEAT",
-   "q": 0.277,
-   "g": 9.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -423,6 +405,24 @@
    "at": "FLEUR DE LING",
    "q": 0.057,
    "g": 46.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 1,
+   "at": "HARD TO SAY NO",
+   "q": 0.051,
+   "g": 30.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Tampa Bay Downs",
+   "kosu": 1,
+   "at": "CHARA",
+   "q": 0.162,
+   "g": 8.05,
    "kazandi": false
   }
  ]
