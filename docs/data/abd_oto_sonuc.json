@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-09 12:35 UTC",
- "kayitli_kosu": 2384,
- "eslesmeyen_kosu": 1584,
+ "uretim": "2026-12-09 12:53 UTC",
+ "kayitli_kosu": 2385,
+ "eslesmeyen_kosu": 1583,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1350,
- "kosu": 800,
+ "bahis": 1357,
+ "kosu": 802,
  "isabet": 84,
- "roi": 0.817,
+ "roi": 0.813,
  "ga95": [
-  0.611,
-  1.057
+  0.608,
+  1.052
  ],
  "ulke": {
   "abd": {
@@ -18,16 +18,16 @@
    "roi": 0.741
   },
   "birlesik-krallik": {
-   "bahis": 245,
-   "roi": 1.177
+   "bahis": 247,
+   "roi": 1.168
   },
   "fransa": {
    "bahis": 99,
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 57,
-   "roi": 1.556
+   "bahis": 62,
+   "roi": 1.431
   },
   "irlanda": {
    "bahis": 37,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1725,
-  "kosu": 779,
-  "isabet": 172,
-  "roi": 0.628,
+  "bahis": 1730,
+  "kosu": 781,
+  "isabet": 173,
+  "roi": 0.627,
   "ga95": [
-   0.511,
+   0.51,
    0.747
   ]
  },
  "bahis_t1": {
-  "bahis": 1762,
-  "kosu": 767,
-  "isabet": 182,
+  "bahis": 1766,
+  "kosu": 769,
+  "isabet": 183,
   "roi": 0.673,
   "ga95": [
    0.52,
-   0.84
+   0.839
   ]
  },
  "bahis_t3": {
-  "bahis": 1741,
-  "kosu": 746,
-  "isabet": 194,
-  "roi": 0.682,
+  "bahis": 1745,
+  "kosu": 748,
+  "isabet": 195,
+  "roi": 0.681,
   "ga95": [
    0.536,
-   0.85
+   0.849
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "IN DENIAL",
-   "q": 0.075,
-   "g": 17.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "NAD ALSHIBA SNOW",
-   "q": 0.049,
-   "g": 33.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "INDEPENDENT ANGEL",
-   "q": 0.008,
-   "g": 483.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "AINTNOSTOPPINUSNOW",
-   "q": 0.1,
-   "g": 12.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "CLUEISINTHETITLE",
-   "q": 0.095,
-   "g": 16.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "FASTER LOVE",
-   "q": 0.041,
-   "g": 65.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-08",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "FEAR THE DARK",
-   "q": 0.122,
-   "g": 16.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-08",
    "pist": "Wolverhampton",
@@ -382,6 +319,24 @@
   },
   {
    "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "BRIGAND",
+   "q": 0.055,
+   "g": 29.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "KAHALA HEAT",
+   "q": 0.277,
+   "g": 9.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
    "pist": "Scottsville",
    "kosu": 1,
    "at": "FLORAL PRINCESS",
@@ -423,6 +378,51 @@
    "at": "JEANIEE BAGS",
    "q": 0.015,
    "g": 122.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 3,
+   "at": "NIGHTMAREONELMST",
+   "q": 0.138,
+   "g": 9.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 3,
+   "at": "AUGRABIES",
+   "q": 0.055,
+   "g": 49.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 3,
+   "at": "GRAND TOUR",
+   "q": 0.064,
+   "g": 26.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 3,
+   "at": "CHANTILLY LADY",
+   "q": 0.039,
+   "g": 39.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Scottsville",
+   "kosu": 3,
+   "at": "LINE CALL",
+   "q": 0.039,
+   "g": 68.35,
    "kazandi": false
   }
  ]
