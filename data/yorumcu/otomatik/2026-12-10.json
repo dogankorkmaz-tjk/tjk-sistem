@@ -1,0 +1,210 @@
+{
+ "tarih": "2026-12-10",
+ "kuponlar": {
+  "fenomen-tilki|adana|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "ATAMANBEY",
+   "altili": "Adana II. Altılı Ganyan",
+   "hip": "adana",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     2,
+     1,
+     3,
+     11,
+     8,
+     7,
+     5,
+     4,
+     10,
+     9,
+     6
+    ],
+    [
+     10,
+     2,
+     1,
+     7,
+     13,
+     3,
+     14,
+     8,
+     5,
+     11
+    ],
+    [
+     8
+    ],
+    [
+     10,
+     5,
+     3,
+     9,
+     1,
+     7,
+     6,
+     4,
+     2,
+     12,
+     11
+    ],
+    [
+     9
+    ],
+    [
+     11,
+     13,
+     10,
+     14,
+     2,
+     3,
+     4,
+     9,
+     6,
+     7
+    ]
+   ],
+   "ilk_gorulme": "01:45:45"
+  },
+  "editorun-kuponu|adana|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "TRUE ACTION",
+   "altili": "Adana II. Altılı Ganyan",
+   "hip": "adana",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     2
+    ],
+    [
+     2,
+     10,
+     7,
+     1,
+     3,
+     13,
+     8,
+     14,
+     11,
+     5
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     10,
+     5,
+     9,
+     7,
+     1,
+     6,
+     4,
+     12,
+     2,
+     11
+    ],
+    [
+     2,
+     9,
+     10,
+     4,
+     11,
+     6,
+     13,
+     8,
+     7,
+     5,
+     3
+    ],
+    [
+     13,
+     11,
+     14,
+     10,
+     3,
+     2,
+     9,
+     4,
+     7,
+     6
+    ]
+   ],
+   "ilk_gorulme": "01:45:45"
+  },
+  "hipodrom-guzeli|adana|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "SERÇE KIZI",
+   "altili": "Adana II. Altılı Ganyan",
+   "hip": "adana",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     1,
+     2,
+     11,
+     3,
+     7,
+     8,
+     4,
+     5,
+     10,
+     9,
+     6
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     8,
+     9,
+     12,
+     4,
+     5,
+     7,
+     10,
+     6,
+     1,
+     11
+    ],
+    [
+     5,
+     10,
+     9,
+     3,
+     7,
+     1,
+     4,
+     6,
+     12,
+     2,
+     11
+    ],
+    [
+     2,
+     10,
+     9,
+     4,
+     1,
+     6,
+     13,
+     7,
+     5,
+     8,
+     14
+    ],
+    [
+     11
+    ]
+   ],
+   "ilk_gorulme": "01:45:45"
+  }
+ },
+ "yz": {},
+ "degisiklik": []
+}
