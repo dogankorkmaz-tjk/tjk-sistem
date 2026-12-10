@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-10 19:09 UTC",
- "kayitli_kosu": 2565,
- "eslesmeyen_kosu": 1702,
+ "uretim": "2026-12-10 19:39 UTC",
+ "kayitli_kosu": 2572,
+ "eslesmeyen_kosu": 1705,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1480,
- "kosu": 863,
- "isabet": 93,
- "roi": 0.88,
+ "bahis": 1488,
+ "kosu": 867,
+ "isabet": 94,
+ "roi": 0.879,
  "ga95": [
   0.652,
-  1.115
+  1.112
  ],
  "ulke": {
   "abd": {
-   "bahis": 975,
-   "roi": 0.779
+   "bahis": 981,
+   "roi": 0.775
   },
   "birlesik-krallik": {
-   "bahis": 272,
-   "roi": 1.089
+   "bahis": 274,
+   "roi": 1.101
   },
   "fransa": {
    "bahis": 99,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1892,
-  "kosu": 842,
+  "bahis": 1895,
+  "kosu": 846,
   "isabet": 184,
-  "roi": 0.619,
+  "roi": 0.62,
   "ga95": [
-   0.51,
+   0.512,
    0.732
   ]
  },
  "bahis_t1": {
-  "bahis": 1932,
-  "kosu": 830,
-  "isabet": 202,
-  "roi": 0.675,
+  "bahis": 1937,
+  "kosu": 834,
+  "isabet": 199,
+  "roi": 0.669,
   "ga95": [
-   0.541,
-   0.826
+   0.534,
+   0.82
   ]
  },
  "bahis_t3": {
-  "bahis": 1911,
-  "kosu": 809,
-  "isabet": 214,
-  "roi": 0.685,
+  "bahis": 1923,
+  "kosu": 813,
+  "isabet": 213,
+  "roi": 0.679,
   "ga95": [
-   0.557,
-   0.84
+   0.552,
+   0.832
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "RAFAELLA",
-   "q": 0.056,
-   "g": 31.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "SABATON",
-   "q": 0.045,
-   "g": 29.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "VIC SIX",
-   "q": 0.034,
-   "g": 70.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "J P HELLISH",
-   "q": 0.127,
-   "g": 28.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "NIP N TUCK",
-   "q": 0.152,
-   "g": 25.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "PARISINTHESPRING",
-   "q": 0.079,
-   "g": 20.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "BOURBON STREET BOY",
-   "q": 0.06,
-   "g": 30.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "LAVENDER EARL",
-   "q": 0.025,
-   "g": 65.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Turfway Park",
@@ -256,6 +184,24 @@
   },
   {
    "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "RAYNHAM HALL",
+   "q": 0.194,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "SHAYAPRAYER",
+   "q": 0.067,
+   "g": 28.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
    "pist": "Chelmsford City",
    "kosu": 1,
    "at": "GLITTER CODE",
@@ -333,6 +279,42 @@
    "at": "QUEENS BANDIT",
    "q": 0.345,
    "g": 5.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 6,
+   "at": "EXOTIC BABY",
+   "q": 0.251,
+   "g": 5.3,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 6,
+   "at": "NOW U HAVE IT",
+   "q": 0.063,
+   "g": 20.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "DAGWOODS LEGACY",
+   "q": 0.113,
+   "g": 39.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "ABOVE THE WORLD",
+   "q": 0.113,
+   "g": 31.25,
    "kazandi": false
   },
   {
@@ -423,6 +405,24 @@
    "at": "HIGHER SELF",
    "q": 0.117,
    "g": 16.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "COLONEL ROYALE",
+   "q": 0.049,
+   "g": 42.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "ORO PURO",
+   "q": 0.037,
+   "g": 43.95,
    "kazandi": false
   }
  ]
