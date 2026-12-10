@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-09 22:30 UTC",
- "kayitli_kosu": 2466,
- "eslesmeyen_kosu": 1628,
+ "uretim": "2026-12-10 00:24 UTC",
+ "kayitli_kosu": 2473,
+ "eslesmeyen_kosu": 1632,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1421,
- "kosu": 838,
- "isabet": 87,
- "roi": 0.855,
+ "bahis": 1426,
+ "kosu": 841,
+ "isabet": 88,
+ "roi": 0.86,
  "ga95": [
-  0.644,
-  1.089
+  0.645,
+  1.095
  ],
  "ulke": {
   "abd": {
-   "bahis": 925,
-   "roi": 0.736
+   "bahis": 930,
+   "roi": 0.745
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1803,
-  "kosu": 817,
-  "isabet": 177,
-  "roi": 0.611,
+  "bahis": 1816,
+  "kosu": 820,
+  "isabet": 175,
+  "roi": 0.601,
   "ga95": [
-   0.492,
-   0.733
+   0.472,
+   0.73
   ]
  },
  "bahis_t1": {
-  "bahis": 1838,
-  "kosu": 805,
-  "isabet": 191,
-  "roi": 0.663,
+  "bahis": 1852,
+  "kosu": 808,
+  "isabet": 190,
+  "roi": 0.656,
   "ga95": [
-   0.516,
-   0.828
+   0.507,
+   0.825
   ]
  },
  "bahis_t3": {
-  "bahis": 1823,
-  "kosu": 784,
+  "bahis": 1834,
+  "kosu": 787,
   "isabet": 200,
-  "roi": 0.662,
+  "roi": 0.658,
   "ga95": [
-   0.517,
-   0.832
+   0.512,
+   0.83
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "DIAMOND DREAMER",
-   "q": 0.213,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "EVERYDAYSASATURDAY",
-   "q": 0.122,
-   "g": 12.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 7,
-   "at": "KOLKATA KNIGHT",
-   "q": 0.168,
-   "g": 7.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 7,
-   "at": "LOGI BEAR",
-   "q": 0.187,
-   "g": 17.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 7,
-   "at": "AKIRRA",
-   "q": 0.04,
-   "g": 35.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Lingfield",
@@ -423,6 +378,51 @@
    "at": "MOLLY THE GREAT",
    "q": 0.268,
    "g": 4.7,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "LITTLE HERCALEAZE",
+   "q": 0.065,
+   "g": 22.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "NAOS",
+   "q": 0.079,
+   "g": 23.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "CRUISIN AND BOOZIN",
+   "q": 0.111,
+   "g": 25.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "BLACKMORE",
+   "q": 0.066,
+   "g": 22.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "NOE STANDARD RISK",
+   "q": 0.213,
+   "g": 11.55,
    "kazandi": true
   }
  ]
