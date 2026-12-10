@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-10 18:09 UTC",
- "kayitli_kosu": 2554,
- "eslesmeyen_kosu": 1697,
+ "uretim": "2026-12-10 18:24 UTC",
+ "kayitli_kosu": 2557,
+ "eslesmeyen_kosu": 1698,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1465,
- "kosu": 857,
+ "bahis": 1470,
+ "kosu": 859,
  "isabet": 92,
- "roi": 0.882,
+ "roi": 0.879,
  "ga95": [
-  0.652,
-  1.119
+  0.648,
+  1.115
  ],
  "ulke": {
   "abd": {
-   "bahis": 965,
-   "roi": 0.777
+   "bahis": 968,
+   "roi": 0.775
   },
   "birlesik-krallik": {
-   "bahis": 267,
-   "roi": 1.11
+   "bahis": 269,
+   "roi": 1.101
   },
   "fransa": {
    "bahis": 99,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 1870,
-  "kosu": 836,
+  "kosu": 838,
   "isabet": 181,
   "roi": 0.619,
   "ga95": [
@@ -45,71 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 1911,
-  "kosu": 824,
-  "isabet": 197,
-  "roi": 0.673,
+  "bahis": 1912,
+  "kosu": 826,
+  "isabet": 196,
+  "roi": 0.671,
   "ga95": [
-   0.538,
-   0.826
+   0.534,
+   0.823
   ]
  },
  "bahis_t3": {
-  "bahis": 1889,
-  "kosu": 803,
+  "bahis": 1893,
+  "kosu": 805,
   "isabet": 209,
-  "roi": 0.683,
+  "roi": 0.681,
   "ga95": [
-   0.554,
-   0.84
+   0.552,
+   0.837
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 8,
-   "at": "FLEUR DE LING",
-   "q": 0.057,
-   "g": 46.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 1,
-   "at": "HARD TO SAY NO",
-   "q": 0.051,
-   "g": 30.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 1,
-   "at": "CHARA",
-   "q": 0.162,
-   "g": 8.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "YO STELLA",
-   "q": 0.268,
-   "g": 5.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "AIR INVASION",
-   "q": 0.027,
-   "g": 89.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Tampa Bay Downs",
@@ -337,6 +292,33 @@
   },
   {
    "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "TAKE A STANCE",
+   "q": 0.155,
+   "g": 8.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "DILIELLO",
+   "q": 0.129,
+   "g": 10.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "MAXIMUM HEAT",
+   "q": 0.037,
+   "g": 56.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
    "pist": "Chelmsford City",
    "kosu": 1,
    "at": "GLITTER CODE",
@@ -370,6 +352,24 @@
    "q": 0.231,
    "g": 7.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 4,
+   "at": "SPEED BASILICA",
+   "q": 0.162,
+   "g": 8.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 4,
+   "at": "STORM BOLT",
+   "q": 0.069,
+   "g": 21.2,
+   "kazandi": false
   },
   {
    "gun": "2026-12-10",
