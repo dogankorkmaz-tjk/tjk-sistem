@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-10 20:36 UTC",
- "kayitli_kosu": 2581,
- "eslesmeyen_kosu": 1707,
+ "uretim": "2026-12-10 22:37 UTC",
+ "kayitli_kosu": 2595,
+ "eslesmeyen_kosu": 1711,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1495,
- "kosu": 874,
- "isabet": 95,
- "roi": 0.883,
+ "bahis": 1517,
+ "kosu": 884,
+ "isabet": 96,
+ "roi": 0.88,
  "ga95": [
   0.657,
-  1.115
+  1.109
  ],
  "ulke": {
   "abd": {
-   "bahis": 988,
-   "roi": 0.782
+   "bahis": 1010,
+   "roi": 0.78
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,162 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1911,
-  "kosu": 853,
-  "isabet": 186,
-  "roi": 0.617,
+  "bahis": 1936,
+  "kosu": 863,
+  "isabet": 191,
+  "roi": 0.627,
   "ga95": [
-   0.509,
-   0.73
+   0.519,
+   0.737
   ]
  },
  "bahis_t1": {
-  "bahis": 1953,
-  "kosu": 841,
-  "isabet": 201,
-  "roi": 0.666,
+  "bahis": 1974,
+  "kosu": 851,
+  "isabet": 203,
+  "roi": 0.663,
   "ga95": [
-   0.531,
-   0.815
+   0.529,
+   0.812
   ]
  },
  "bahis_t3": {
-  "bahis": 1940,
-  "kosu": 820,
-  "isabet": 217,
-  "roi": 0.678,
+  "bahis": 1964,
+  "kosu": 830,
+  "isabet": 221,
+  "roi": 0.684,
   "ga95": [
-   0.551,
-   0.83
+   0.558,
+   0.834
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "TAKE A STANCE",
-   "q": 0.155,
-   "g": 8.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "DILIELLO",
-   "q": 0.129,
-   "g": 10.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "MAXIMUM HEAT",
-   "q": 0.037,
-   "g": 56.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "FIRECRACKER KREESA",
-   "q": 0.038,
-   "g": 32.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "BELLAMINI",
-   "q": 0.038,
-   "g": 63.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "ALL STAR LEIGH",
-   "q": 0.201,
-   "g": 7.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "RAYNHAM HALL",
-   "q": 0.194,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "SHAYAPRAYER",
-   "q": 0.067,
-   "g": 28.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "ICAN",
-   "q": 0.129,
-   "g": 12.75,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "BLAME IT ON K J",
-   "q": 0.194,
-   "g": 7.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "GOOD BALI",
-   "q": 0.066,
-   "g": 19.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "MAGNUM'S MACROBRST",
-   "q": 0.041,
-   "g": 56.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "ROMEO VOID",
-   "q": 0.066,
-   "g": 28.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Chelmsford City",
-   "kosu": 1,
-   "at": "GLITTER CODE",
-   "q": 0.296,
-   "g": 8.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Chelmsford City",
@@ -296,6 +170,33 @@
    "kosu": 2,
    "at": "ABOVE THE WORLD",
    "q": 0.113,
+   "g": 31.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "DADDY'S CODE",
+   "q": 0.134,
+   "g": 14.8,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Fair Grounds",
+   "kosu": 6,
+   "at": "MO TOURING",
+   "q": 0.114,
+   "g": 15.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Fair Grounds",
+   "kosu": 6,
+   "at": "MY SOUTHERN GIRL",
+   "q": 0.093,
    "g": 31.25,
    "kazandi": false
   },
@@ -409,6 +310,24 @@
   },
   {
    "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "MISS MAGICAL",
+   "q": 0.209,
+   "g": 7.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "LEX GO HONEY",
+   "q": 0.134,
+   "g": 10.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
    "pist": "Woodbine",
    "kosu": 1,
    "at": "CHINOOK",
@@ -423,6 +342,87 @@
    "at": "MATOAKA",
    "q": 0.195,
    "g": 8.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 3,
+   "at": "PICKFORD SWEET",
+   "q": 0.038,
+   "g": 46.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 3,
+   "at": "CHARGETHATMOUNTAIN",
+   "q": 0.049,
+   "g": 35.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 3,
+   "at": "ANITA MARGARITA",
+   "q": 0.072,
+   "g": 31.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 3,
+   "at": "WORRY LESS",
+   "q": 0.143,
+   "g": 9.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 3,
+   "at": "MY CASH FACTOR",
+   "q": 0.197,
+   "g": 7.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 4,
+   "at": "NOCHE DE DAMAS",
+   "q": 0.064,
+   "g": 27.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 5,
+   "at": "VOICE FROM ABOVE",
+   "q": 0.086,
+   "g": 17.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 5,
+   "at": "MIA MITOLE",
+   "q": 0.06,
+   "g": 26.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Woodbine",
+   "kosu": 5,
+   "at": "VRANA",
+   "q": 0.037,
+   "g": 57.4,
    "kazandi": false
   }
  ]
