@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-10 18:51 UTC",
- "kayitli_kosu": 2559,
- "eslesmeyen_kosu": 1699,
+ "uretim": "2026-12-10 19:09 UTC",
+ "kayitli_kosu": 2565,
+ "eslesmeyen_kosu": 1702,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1473,
- "kosu": 860,
+ "bahis": 1480,
+ "kosu": 863,
  "isabet": 93,
- "roi": 0.884,
+ "roi": 0.88,
  "ga95": [
-  0.654,
-  1.119
+  0.652,
+  1.115
  ],
  "ulke": {
   "abd": {
-   "bahis": 971,
-   "roi": 0.783
+   "bahis": 975,
+   "roi": 0.779
   },
   "birlesik-krallik": {
-   "bahis": 269,
-   "roi": 1.101
+   "bahis": 272,
+   "roi": 1.089
   },
   "fransa": {
    "bahis": 99,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1880,
-  "kosu": 839,
-  "isabet": 183,
-  "roi": 0.622,
+  "bahis": 1892,
+  "kosu": 842,
+  "isabet": 184,
+  "roi": 0.619,
   "ga95": [
-   0.513,
-   0.736
+   0.51,
+   0.732
   ]
  },
  "bahis_t1": {
-  "bahis": 1921,
-  "kosu": 827,
-  "isabet": 199,
+  "bahis": 1932,
+  "kosu": 830,
+  "isabet": 202,
   "roi": 0.675,
   "ga95": [
    0.541,
-   0.828
+   0.826
   ]
  },
  "bahis_t3": {
-  "bahis": 1900,
-  "kosu": 806,
-  "isabet": 211,
-  "roi": 0.686,
+  "bahis": 1911,
+  "kosu": 809,
+  "isabet": 214,
+  "roi": 0.685,
   "ga95": [
    0.557,
-   0.842
+   0.84
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "LITTLE HERCALEAZE",
-   "q": 0.065,
-   "g": 22.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "NAOS",
-   "q": 0.079,
-   "g": 23.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "CRUISIN AND BOOZIN",
-   "q": 0.111,
-   "g": 25.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "BLACKMORE",
-   "q": 0.066,
-   "g": 22.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "NOE STANDARD RISK",
-   "q": 0.213,
-   "g": 11.55,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "PEACHES POINT",
-   "q": 0.043,
-   "g": 34.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "NIGHT CRY",
-   "q": 0.056,
-   "g": 46.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Turfway Park",
@@ -292,6 +229,33 @@
   },
   {
    "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "FIRECRACKER KREESA",
+   "q": 0.038,
+   "g": 32.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "BELLAMINI",
+   "q": 0.038,
+   "g": 63.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "ALL STAR LEIGH",
+   "q": 0.201,
+   "g": 7.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
    "pist": "Chelmsford City",
    "kosu": 1,
    "at": "GLITTER CODE",
@@ -342,6 +306,33 @@
    "at": "STORM BOLT",
    "q": 0.069,
    "g": 21.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 5,
+   "at": "PERFECT PAIRS",
+   "q": 0.164,
+   "g": 8.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 5,
+   "at": "WHAT A GO I'VE HAD",
+   "q": 0.048,
+   "g": 32.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 5,
+   "at": "QUEENS BANDIT",
+   "q": 0.345,
+   "g": 5.45,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "EAMONN",
    "q": 0.135,
    "g": 12.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "HIGHER SELF",
+   "q": 0.117,
+   "g": 16.7,
    "kazandi": false
   }
  ]
