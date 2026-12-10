@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-10 16:52 UTC",
- "kayitli_kosu": 2542,
- "eslesmeyen_kosu": 1691,
+ "uretim": "2026-12-10 17:06 UTC",
+ "kayitli_kosu": 2545,
+ "eslesmeyen_kosu": 1693,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1452,
- "kosu": 851,
+ "bahis": 1453,
+ "kosu": 852,
  "isabet": 91,
- "roi": 0.885,
+ "roi": 0.884,
  "ga95": [
   0.652,
-  1.126
+  1.122
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.784
   },
   "birlesik-krallik": {
-   "bahis": 263,
-   "roi": 1.097
+   "bahis": 264,
+   "roi": 1.093
   },
   "fransa": {
    "bahis": 99,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1855,
-  "kosu": 830,
+  "bahis": 1857,
+  "kosu": 831,
   "isabet": 180,
-  "roi": 0.62,
+  "roi": 0.619,
   "ga95": [
-   0.511,
-   0.736
+   0.507,
+   0.734
   ]
  },
  "bahis_t1": {
-  "bahis": 1895,
-  "kosu": 818,
+  "bahis": 1897,
+  "kosu": 819,
   "isabet": 195,
   "roi": 0.672,
   "ga95": [
-   0.532,
-   0.831
+   0.534,
+   0.826
   ]
  },
  "bahis_t3": {
   "bahis": 1877,
-  "kosu": 797,
+  "kosu": 798,
   "isabet": 206,
   "roi": 0.681,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 3,
-   "at": "NIGHTMAREONELMST",
-   "q": 0.138,
-   "g": 9.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Scottsville",
@@ -423,6 +414,15 @@
    "at": "FREE AMERICA",
    "q": 0.025,
    "g": 53.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 1,
+   "at": "GLITTER CODE",
+   "q": 0.296,
+   "g": 8.9,
    "kazandi": false
   }
  ]
