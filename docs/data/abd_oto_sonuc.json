@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-10 17:56 UTC",
- "kayitli_kosu": 2552,
- "eslesmeyen_kosu": 1696,
+ "uretim": "2026-12-10 18:09 UTC",
+ "kayitli_kosu": 2554,
+ "eslesmeyen_kosu": 1697,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1462,
- "kosu": 856,
+ "bahis": 1465,
+ "kosu": 857,
  "isabet": 92,
- "roi": 0.884,
+ "roi": 0.882,
  "ga95": [
-  0.654,
-  1.121
+  0.652,
+  1.119
  ],
  "ulke": {
   "abd": {
-   "bahis": 962,
-   "roi": 0.78
+   "bahis": 965,
+   "roi": 0.777
   },
   "birlesik-krallik": {
    "bahis": 267,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1864,
-  "kosu": 835,
+  "bahis": 1870,
+  "kosu": 836,
   "isabet": 181,
-  "roi": 0.621,
+  "roi": 0.619,
   "ga95": [
-   0.511,
-   0.736
+   0.508,
+   0.733
   ]
  },
  "bahis_t1": {
-  "bahis": 1905,
-  "kosu": 823,
-  "isabet": 196,
+  "bahis": 1911,
+  "kosu": 824,
+  "isabet": 197,
   "roi": 0.673,
   "ga95": [
    0.538,
-   0.827
+   0.826
   ]
  },
  "bahis_t3": {
-  "bahis": 1883,
-  "kosu": 802,
-  "isabet": 208,
-  "roi": 0.684,
+  "bahis": 1889,
+  "kosu": 803,
+  "isabet": 209,
+  "roi": 0.683,
   "ga95": [
    0.554,
-   0.842
+   0.84
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 7,
-   "at": "CAVALRY COMMANDER",
-   "q": 0.074,
-   "g": 28.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 7,
-   "at": "KING OF SPIN",
-   "q": 0.054,
-   "g": 35.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 8,
-   "at": "DE GULDEN",
-   "q": 0.044,
-   "g": 81.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Scottsville",
@@ -423,6 +396,33 @@
    "at": "JUKEBOX JENNY",
    "q": 0.081,
    "g": 18.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "MY MOM FOREVER",
+   "q": 0.112,
+   "g": 12.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "BRUSHFIRE",
+   "q": 0.391,
+   "g": 4.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "VINICIO",
+   "q": 0.037,
+   "g": 34.3,
    "kazandi": false
   }
  ]
