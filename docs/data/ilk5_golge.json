@@ -1,17 +1,17 @@
 {
  "not": "2.–5. sıra negatif log-olabilirlik toplamı (düşük iyi). fark = mevcut − yeni (+ yeni daha iyi). Ön-kayıt: 25 Ekim 2026.",
- "kosu": 446,
+ "kosu": 449,
  "ort": {
-  "harville": 7.2425,
-  "mevcut": 6.9836,
-  "yeni": 6.9678
+  "harville": 7.2392,
+  "mevcut": 6.9885,
+  "yeni": 6.9681
  },
- "fark": 0.0159,
+ "fark": 0.0204,
  "ga": [
-  -0.0476,
-  0.0861
+  -0.0409,
+  0.0902
  ],
- "gun": 44,
+ "gun": 45,
  "kupon_5li": {
   "48": {
    "kosu": 48,
@@ -78,21 +78,21 @@
   }
  },
  "v3": {
-  "kosu": 288,
+  "kosu": 291,
   "ort": {
-   "mevcut": 7.2748,
-   "yeni": 7.2572,
-   "yeni3": 7.269
+   "mevcut": 7.2792,
+   "yeni": 7.2546,
+   "yeni3": 7.2653
   },
   "fark3_mevcut": [
-   0.0058,
-   -0.072,
-   0.0873
+   0.0139,
+   -0.0621,
+   0.1035
   ],
   "fark3_v2": [
-   -0.0118,
-   -0.0441,
-   0.0212
+   -0.0107,
+   -0.0445,
+   0.0186
   ]
  }
 }
