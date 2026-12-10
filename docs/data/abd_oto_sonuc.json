@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-10 17:27 UTC",
- "kayitli_kosu": 2546,
- "eslesmeyen_kosu": 1693,
+ "uretim": "2026-12-10 17:56 UTC",
+ "kayitli_kosu": 2552,
+ "eslesmeyen_kosu": 1696,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1455,
- "kosu": 853,
- "isabet": 91,
- "roi": 0.883,
+ "bahis": 1462,
+ "kosu": 856,
+ "isabet": 92,
+ "roi": 0.884,
  "ga95": [
-  0.65,
+  0.654,
   1.121
  ],
  "ulke": {
   "abd": {
-   "bahis": 956,
-   "roi": 0.784
+   "bahis": 962,
+   "roi": 0.78
   },
   "birlesik-krallik": {
-   "bahis": 266,
-   "roi": 1.084
+   "bahis": 267,
+   "roi": 1.11
   },
   "fransa": {
    "bahis": 99,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1859,
-  "kosu": 832,
-  "isabet": 180,
-  "roi": 0.619,
+  "bahis": 1864,
+  "kosu": 835,
+  "isabet": 181,
+  "roi": 0.621,
   "ga95": [
-   0.507,
-   0.733
+   0.511,
+   0.736
   ]
  },
  "bahis_t1": {
-  "bahis": 1899,
-  "kosu": 820,
-  "isabet": 195,
-  "roi": 0.671,
+  "bahis": 1905,
+  "kosu": 823,
+  "isabet": 196,
+  "roi": 0.673,
   "ga95": [
-   0.533,
-   0.824
+   0.538,
+   0.827
   ]
  },
  "bahis_t3": {
-  "bahis": 1879,
-  "kosu": 799,
-  "isabet": 206,
-  "roi": 0.68,
+  "bahis": 1883,
+  "kosu": 802,
+  "isabet": 208,
+  "roi": 0.684,
   "ga95": [
-   0.55,
-   0.837
+   0.554,
+   0.842
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 3,
-   "at": "CHANTILLY LADY",
-   "q": 0.039,
-   "g": 39.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 3,
-   "at": "LINE CALL",
-   "q": 0.039,
-   "g": 68.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 4,
-   "at": "MS GALORE",
-   "q": 0.023,
-   "g": 70.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 4,
-   "at": "TARGARYEN KNIGHT",
-   "q": 0.053,
-   "g": 36.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 5,
-   "at": "NORDIC CHIEF",
-   "q": 0.135,
-   "g": 12.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 6,
-   "at": "KLIPTOWN",
-   "q": 0.049,
-   "g": 30.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Scottsville",
-   "kosu": 6,
-   "at": "HOODIA",
-   "q": 0.104,
-   "g": 15.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Scottsville",
@@ -400,6 +337,33 @@
   },
   {
    "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "TIZ CAPITOL",
+   "q": 0.055,
+   "g": 27.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "OATH",
+   "q": 0.127,
+   "g": 10.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "PEOPLE PLEASER",
+   "q": 0.098,
+   "g": 32.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
    "pist": "Chelmsford City",
    "kosu": 1,
    "at": "GLITTER CODE",
@@ -423,6 +387,42 @@
    "at": "PRIDE'S QUEEN",
    "q": 0.162,
    "g": 8.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Chelmsford City",
+   "kosu": 3,
+   "at": "HOOSIER",
+   "q": 0.231,
+   "g": 7.85,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "MABIE'S TAVERN",
+   "q": 0.056,
+   "g": 23.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "INFLAME",
+   "q": 0.043,
+   "g": 35.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "JUKEBOX JENNY",
+   "q": 0.081,
+   "g": 18.2,
    "kazandi": false
   }
  ]
