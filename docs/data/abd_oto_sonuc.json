@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-10 00:43 UTC",
- "kayitli_kosu": 2475,
- "eslesmeyen_kosu": 1634,
+ "uretim": "2026-12-10 00:51 UTC",
+ "kayitli_kosu": 2476,
+ "eslesmeyen_kosu": 1633,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1426,
- "kosu": 841,
- "isabet": 88,
- "roi": 0.86,
+ "bahis": 1432,
+ "kosu": 843,
+ "isabet": 89,
+ "roi": 0.872,
  "ga95": [
-  0.645,
-  1.095
+  0.648,
+  1.112
  ],
  "ulke": {
   "abd": {
-   "bahis": 930,
-   "roi": 0.745
+   "bahis": 936,
+   "roi": 0.763
   },
   "birlesik-krallik": {
    "bahis": 263,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1816,
-  "kosu": 820,
-  "isabet": 175,
-  "roi": 0.601,
+  "bahis": 1821,
+  "kosu": 822,
+  "isabet": 176,
+  "roi": 0.611,
   "ga95": [
-   0.472,
-   0.73
+   0.494,
+   0.731
   ]
  },
  "bahis_t1": {
-  "bahis": 1852,
-  "kosu": 808,
-  "isabet": 190,
-  "roi": 0.656,
+  "bahis": 1858,
+  "kosu": 810,
+  "isabet": 191,
+  "roi": 0.665,
   "ga95": [
-   0.507,
-   0.825
+   0.52,
+   0.829
   ]
  },
  "bahis_t3": {
-  "bahis": 1834,
-  "kosu": 787,
-  "isabet": 200,
-  "roi": 0.658,
+  "bahis": 1840,
+  "kosu": 789,
+  "isabet": 202,
+  "roi": 0.674,
   "ga95": [
-   0.512,
-   0.83
+   0.536,
+   0.836
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "MOONLIGHT WARRIOR",
-   "q": 0.054,
-   "g": 28.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "JACK SPAROWE",
-   "q": 0.061,
-   "g": 30.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "SIR EDWARD LEAR",
-   "q": 0.083,
-   "g": 15.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "HIGH FIRE",
-   "q": 0.073,
-   "g": 52.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "NANCYFROMTHEBLOCK",
-   "q": 0.061,
-   "g": 44.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "OUR LAST SONG",
-   "q": 0.307,
-   "g": 5.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-09",
    "pist": "Mahoning Valley",
@@ -145,6 +91,33 @@
    "q": 0.133,
    "g": 13.9,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "ROCKIBLE",
+   "q": 0.071,
+   "g": 20.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "VERSATILE",
+   "q": 0.084,
+   "g": 28.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Mountaineer",
+   "kosu": 2,
+   "at": "REMYS GUNSMOKE",
+   "q": 0.154,
+   "g": 21.75,
+   "kazandi": true
   },
   {
    "gun": "2026-12-09",
@@ -424,6 +397,33 @@
    "q": 0.213,
    "g": 11.55,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "PEACHES POINT",
+   "q": 0.043,
+   "g": 34.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "NIGHT CRY",
+   "q": 0.056,
+   "g": 46.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-09",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "RAFAELLA",
+   "q": 0.056,
+   "g": 31.25,
+   "kazandi": false
   }
  ]
 }
