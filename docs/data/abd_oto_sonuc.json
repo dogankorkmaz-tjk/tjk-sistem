@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-10 18:24 UTC",
- "kayitli_kosu": 2557,
- "eslesmeyen_kosu": 1698,
+ "uretim": "2026-12-10 18:51 UTC",
+ "kayitli_kosu": 2559,
+ "eslesmeyen_kosu": 1699,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1470,
- "kosu": 859,
- "isabet": 92,
- "roi": 0.879,
+ "bahis": 1473,
+ "kosu": 860,
+ "isabet": 93,
+ "roi": 0.884,
  "ga95": [
-  0.648,
-  1.115
+  0.654,
+  1.119
  ],
  "ulke": {
   "abd": {
-   "bahis": 968,
-   "roi": 0.775
+   "bahis": 971,
+   "roi": 0.783
   },
   "birlesik-krallik": {
    "bahis": 269,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1870,
-  "kosu": 838,
-  "isabet": 181,
-  "roi": 0.619,
+  "bahis": 1880,
+  "kosu": 839,
+  "isabet": 183,
+  "roi": 0.622,
   "ga95": [
-   0.508,
-   0.733
+   0.513,
+   0.736
   ]
  },
  "bahis_t1": {
-  "bahis": 1912,
-  "kosu": 826,
-  "isabet": 196,
-  "roi": 0.671,
+  "bahis": 1921,
+  "kosu": 827,
+  "isabet": 199,
+  "roi": 0.675,
   "ga95": [
-   0.534,
-   0.823
+   0.541,
+   0.828
   ]
  },
  "bahis_t3": {
-  "bahis": 1893,
-  "kosu": 805,
-  "isabet": 209,
-  "roi": 0.681,
+  "bahis": 1900,
+  "kosu": 806,
+  "isabet": 211,
+  "roi": 0.686,
   "ga95": [
-   0.552,
-   0.837
+   0.557,
+   0.842
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "DOIN THIS",
-   "q": 0.167,
-   "g": 33.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "RAGING FURY",
-   "q": 0.119,
-   "g": 17.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-09",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "MOLLY THE GREAT",
-   "q": 0.268,
-   "g": 4.7,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-09",
    "pist": "Turfway Park",
@@ -423,6 +396,33 @@
    "at": "VINICIO",
    "q": 0.037,
    "g": 34.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "FLUID SITUATION",
+   "q": 0.172,
+   "g": 9.9,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "RASHID",
+   "q": 0.105,
+   "g": 17.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "EAMONN",
+   "q": 0.135,
+   "g": 12.7,
    "kazandi": false
   }
  ]
