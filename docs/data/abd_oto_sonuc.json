@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 20:17 UTC",
- "kayitli_kosu": 2727,
- "eslesmeyen_kosu": 1804,
+ "uretim": "2026-12-11 20:32 UTC",
+ "kayitli_kosu": 2731,
+ "eslesmeyen_kosu": 1806,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1611,
- "kosu": 923,
+ "bahis": 1618,
+ "kosu": 925,
  "isabet": 109,
- "roi": 1.0,
+ "roi": 0.996,
  "ga95": [
-  0.723,
-  1.27
+  0.719,
+  1.26
  ],
  "ulke": {
   "abd": {
-   "bahis": 1104,
-   "roi": 0.963
+   "bahis": 1111,
+   "roi": 0.957
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2038,
-  "kosu": 902,
-  "isabet": 201,
-  "roi": 0.63,
+  "bahis": 2051,
+  "kosu": 904,
+  "isabet": 199,
+  "roi": 0.622,
   "ga95": [
-   0.528,
-   0.738
+   0.521,
+   0.724
   ]
  },
  "bahis_t1": {
-  "bahis": 2089,
-  "kosu": 890,
-  "isabet": 218,
-  "roi": 0.677,
+  "bahis": 2100,
+  "kosu": 892,
+  "isabet": 216,
+  "roi": 0.669,
   "ga95": [
-   0.551,
-   0.825
+   0.547,
+   0.815
   ]
  },
  "bahis_t3": {
-  "bahis": 2077,
-  "kosu": 869,
+  "bahis": 2102,
+  "kosu": 871,
   "isabet": 229,
-  "roi": 0.679,
+  "roi": 0.671,
   "ga95": [
-   0.559,
-   0.824
+   0.554,
+   0.811
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 5,
-   "at": "MIA MITOLE",
-   "q": 0.06,
-   "g": 26.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 5,
-   "at": "VRANA",
-   "q": 0.037,
-   "g": 57.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "ENGLISH JUBILEE",
-   "q": 0.179,
-   "g": 7.5,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "REMARKABLY HUMAN",
-   "q": 0.09,
-   "g": 22.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "SURFSIDE BEACH",
-   "q": 0.096,
-   "g": 13.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "TANZANITE LILY",
-   "q": 0.192,
-   "g": 28.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "I LOVE PRESENTS",
-   "q": 0.077,
-   "g": 17.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Woodbine",
@@ -265,6 +202,33 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "LESLIE'S STAR",
+   "q": 0.071,
+   "g": 36.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "MAXISURE",
+   "q": 0.037,
+   "g": 57.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "WILL OF A WOMANNE",
+   "q": 0.037,
+   "g": 35.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "LEO'S CHIC",
@@ -351,6 +315,42 @@
    "at": "HONEST ANGUS",
    "q": 0.132,
    "g": 12.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "GOOD TO BE PRINCE",
+   "q": 0.09,
+   "g": 22.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "PAYNE",
+   "q": 0.338,
+   "g": 5.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "LAMBO",
+   "q": 0.18,
+   "g": 11.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "GAVEL",
+   "q": 0.116,
+   "g": 11.4,
    "kazandi": false
   },
   {
