@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 17:45 UTC",
- "kayitli_kosu": 2680,
- "eslesmeyen_kosu": 1772,
+ "uretim": "2026-12-11 18:01 UTC",
+ "kayitli_kosu": 2682,
+ "eslesmeyen_kosu": 1773,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1581,
- "kosu": 908,
+ "bahis": 1583,
+ "kosu": 909,
  "isabet": 105,
- "roi": 0.991,
+ "roi": 0.99,
  "ga95": [
-  0.707,
-  1.263
+  0.705,
+  1.261
  ],
  "ulke": {
   "abd": {
-   "bahis": 1074,
-   "roi": 0.949
+   "bahis": 1076,
+   "roi": 0.948
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2002,
-  "kosu": 887,
-  "isabet": 196,
-  "roi": 0.621,
+  "bahis": 2007,
+  "kosu": 888,
+  "isabet": 197,
+  "roi": 0.62,
   "ga95": [
-   0.518,
-   0.727
+   0.517,
+   0.726
   ]
  },
  "bahis_t1": {
-  "bahis": 2053,
-  "kosu": 875,
-  "isabet": 213,
-  "roi": 0.669,
+  "bahis": 2057,
+  "kosu": 876,
+  "isabet": 214,
+  "roi": 0.668,
   "ga95": [
    0.542,
-   0.818
+   0.817
   ]
  },
  "bahis_t3": {
-  "bahis": 2051,
-  "kosu": 854,
+  "bahis": 2056,
+  "kosu": 855,
   "isabet": 227,
-  "roi": 0.673,
+  "roi": 0.671,
   "ga95": [
-   0.553,
-   0.819
+   0.55,
+   0.816
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 7,
-   "at": "MOJO PROMISE",
-   "q": 0.117,
-   "g": 33.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "HAIL D'ETAT",
-   "q": 0.062,
-   "g": 106.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Turfway Park",
@@ -406,6 +388,24 @@
    "q": 0.17,
    "g": 12.7,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "KOVA",
+   "q": 0.111,
+   "g": 22.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "CHARLATAN'S LADY",
+   "q": 0.111,
+   "g": 19.55,
+   "kazandi": false
   },
   {
    "gun": "2026-12-11",
