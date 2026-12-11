@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-11",
- "zaman": "2026-12-11 03:08 TR",
+ "zaman": "2026-12-11 05:56 TR",
  "genel": "uyari",
  "kontroller": [
   {
@@ -35,8 +35,8 @@
   },
   {
    "ad": "atyarisi arşivi (dün)",
-   "durum": "ok",
-   "detay": "sonuçlar 03:40'ta tamamlanacak"
+   "durum": "uyari",
+   "detay": "sonuçları eksik"
   },
   {
    "ad": "Jason eğitimi",

@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 00:09 UTC",
- "kayitli_kosu": 2602,
- "eslesmeyen_kosu": 1709,
+ "uretim": "2026-12-11 02:57 UTC",
+ "kayitli_kosu": 2618,
+ "eslesmeyen_kosu": 1711,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1540,
- "kosu": 893,
- "isabet": 100,
- "roi": 0.902,
+ "bahis": 1579,
+ "kosu": 907,
+ "isabet": 105,
+ "roi": 0.992,
  "ga95": [
-  0.679,
-  1.127
+  0.701,
+  1.282
  ],
  "ulke": {
   "abd": {
-   "bahis": 1033,
-   "roi": 0.815
+   "bahis": 1072,
+   "roi": 0.951
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,187 +35,61 @@
   }
  },
  "bahis_ani": {
-  "bahis": 1961,
-  "kosu": 872,
-  "isabet": 194,
-  "roi": 0.629,
+  "bahis": 2001,
+  "kosu": 886,
+  "isabet": 196,
+  "roi": 0.621,
   "ga95": [
-   0.521,
-   0.738
+   0.518,
+   0.729
   ]
  },
  "bahis_t1": {
-  "bahis": 2004,
-  "kosu": 860,
-  "isabet": 211,
-  "roi": 0.68,
+  "bahis": 2051,
+  "kosu": 874,
+  "isabet": 213,
+  "roi": 0.669,
   "ga95": [
-   0.549,
-   0.826
+   0.544,
+   0.812
   ]
  },
  "bahis_t3": {
-  "bahis": 1994,
-  "kosu": 839,
-  "isabet": 224,
-  "roi": 0.685,
+  "bahis": 2049,
+  "kosu": 853,
+  "isabet": 227,
+  "roi": 0.673,
   "ga95": [
-   0.561,
-   0.833
+   0.554,
+   0.818
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "FLUID SITUATION",
-   "q": 0.172,
-   "g": 9.9,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "RASHID",
-   "q": 0.105,
-   "g": 17.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "EAMONN",
-   "q": 0.135,
-   "g": 12.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "HIGHER SELF",
-   "q": 0.117,
-   "g": 16.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "COLONEL ROYALE",
-   "q": 0.049,
-   "g": 42.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "ORO PURO",
-   "q": 0.037,
-   "g": 43.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
+   "pist": "Penn National",
    "kosu": 7,
-   "at": "MISS MAGICAL",
-   "q": 0.209,
-   "g": 7.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "LEX GO HONEY",
-   "q": 0.134,
-   "g": 10.5,
+   "at": "SPARKLING RUBY",
+   "q": 0.075,
+   "g": 35.95,
    "kazandi": false
   },
   {
    "gun": "2026-12-10",
    "pist": "Penn National",
-   "kosu": 1,
-   "at": "ROYAL MIST",
-   "q": 0.076,
-   "g": 31.4,
+   "kosu": 7,
+   "at": "VINO AMORE",
+   "q": 0.075,
+   "g": 24.55,
    "kazandi": false
   },
   {
    "gun": "2026-12-10",
    "pist": "Penn National",
-   "kosu": 1,
-   "at": "SO NOBLE",
-   "q": 0.21,
-   "g": 16.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 1,
-   "at": "FIREFLY LANE",
-   "q": 0.093,
-   "g": 152.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 1,
-   "at": "MISS KY TAP",
-   "q": 0.076,
-   "g": 18.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "LORD'S LADY",
-   "q": 0.073,
-   "g": 29.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "ECLIPTICAL GINA",
-   "q": 0.114,
-   "g": 21.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "PASORIA",
-   "q": 0.062,
-   "g": 20.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "DISCO RULES",
-   "q": 0.16,
-   "g": 18.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "SECRET JOURNEY",
-   "q": 0.05,
-   "g": 33.55,
+   "kosu": 7,
+   "at": "MOJO PROMISE",
+   "q": 0.117,
+   "g": 33.15,
    "kazandi": false
   },
   {
@@ -270,6 +144,132 @@
    "at": "FOR MAMA",
    "q": 0.076,
    "g": 17.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "CAVATELLI",
+   "q": 0.098,
+   "g": 19.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "SASSY KATIE",
+   "q": 0.083,
+   "g": 20.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "RAZZLE RED",
+   "q": 0.067,
+   "g": 25.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "BIJOU BABY",
+   "q": 0.12,
+   "g": 15.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "PINK MOON",
+   "q": 0.051,
+   "g": 48.0,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "WHY NOT FLY",
+   "q": 0.025,
+   "g": 52.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "MAGIC MOOSE",
+   "q": 0.154,
+   "g": 16.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "PRIVATE SHOW",
+   "q": 0.128,
+   "g": 16.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "MOST PROBABLE",
+   "q": 0.048,
+   "g": 26.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "CLASSIC TAP",
+   "q": 0.091,
+   "g": 52.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "CITY OF LIFE",
+   "q": 0.108,
+   "g": 26.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "MY BLUE HEAVEN",
+   "q": 0.214,
+   "g": 11.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "MAPPING",
+   "q": 0.244,
+   "g": 5.15,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-10",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "HAPPY PRINCE",
+   "q": 0.072,
+   "g": 17.65,
    "kazandi": false
   },
   {
