@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 20:32 UTC",
- "kayitli_kosu": 2731,
- "eslesmeyen_kosu": 1806,
+ "uretim": "2026-12-11 23:27 UTC",
+ "kayitli_kosu": 2763,
+ "eslesmeyen_kosu": 1821,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1618,
- "kosu": 925,
- "isabet": 109,
- "roi": 0.996,
+ "bahis": 1660,
+ "kosu": 942,
+ "isabet": 110,
+ "roi": 0.98,
  "ga95": [
-  0.719,
-  1.26
+  0.709,
+  1.243
  ],
  "ulke": {
   "abd": {
-   "bahis": 1111,
-   "roi": 0.957
+   "bahis": 1153,
+   "roi": 0.936
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,322 +35,79 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2051,
-  "kosu": 904,
-  "isabet": 199,
-  "roi": 0.622,
+  "bahis": 2086,
+  "kosu": 921,
+  "isabet": 202,
+  "roi": 0.616,
   "ga95": [
-   0.521,
-   0.724
+   0.516,
+   0.717
   ]
  },
  "bahis_t1": {
-  "bahis": 2100,
-  "kosu": 892,
-  "isabet": 216,
-  "roi": 0.669,
+  "bahis": 2137,
+  "kosu": 909,
+  "isabet": 219,
+  "roi": 0.662,
   "ga95": [
-   0.547,
-   0.815
+   0.54,
+   0.804
   ]
  },
  "bahis_t3": {
-  "bahis": 2102,
-  "kosu": 871,
-  "isabet": 229,
+  "bahis": 2137,
+  "kosu": 888,
+  "isabet": 233,
   "roi": 0.671,
   "ga95": [
-   0.554,
-   0.811
+   0.556,
+   0.81
   ]
  },
  "bahisler": [
   {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 6,
+   "at": "WABASH",
+   "q": 0.226,
+   "g": 6.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 7,
+   "at": "GOTTA KEEP HIM",
+   "q": 0.082,
+   "g": 28.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 7,
+   "at": "DON PABLO",
+   "q": 0.151,
+   "g": 9.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 7,
+   "at": "TWOKO BAY",
+   "q": 0.057,
+   "g": 25.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
    "kosu": 8,
-   "at": "BALLET BEAUTY",
-   "q": 0.17,
-   "g": 12.7,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "KOVA",
-   "q": 0.111,
-   "g": 22.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "CHARLATAN'S LADY",
-   "q": 0.111,
-   "g": 19.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "MAGIC BEAM",
-   "q": 0.07,
-   "g": 23.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "SPARKLING MAMA",
-   "q": 0.048,
-   "g": 33.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "BEIRA",
-   "q": 0.086,
-   "g": 16.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "FRESH START",
-   "q": 0.121,
-   "g": 15.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "MR. BRES",
-   "q": 0.053,
-   "g": 26.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "WAKING THE LION",
-   "q": 0.04,
-   "g": 73.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "D'ENTOURAGE",
-   "q": 0.052,
-   "g": 24.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "SAOIRSE SILK",
-   "q": 0.119,
-   "g": 28.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "ROYAL VICTORIA",
-   "q": 0.064,
-   "g": 25.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "LITTLE MO BETTER",
-   "q": 0.052,
-   "g": 42.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "IN VELVET",
-   "q": 0.093,
-   "g": 22.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "GOOSE QUILL",
-   "q": 0.052,
-   "g": 28.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "LESLIE'S STAR",
-   "q": 0.071,
-   "g": 36.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "MAXISURE",
-   "q": 0.037,
-   "g": 57.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "WILL OF A WOMANNE",
-   "q": 0.037,
-   "g": 35.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "LEO'S CHIC",
-   "q": 0.205,
-   "g": 14.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "SPITFIRE CAT",
-   "q": 0.231,
-   "g": 8.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "GREY STRAT",
-   "q": 0.264,
-   "g": 10.1,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "EXPRESS LINE",
-   "q": 0.204,
-   "g": 8.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "CAJUN SWAGGER",
-   "q": 0.049,
-   "g": 60.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "JUSTAWALKINTHEPARK",
-   "q": 0.146,
-   "g": 18.9,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "BIG D",
-   "q": 0.093,
-   "g": 33.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "ITS SATISFACTUAL",
-   "q": 0.038,
-   "g": 52.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "SECURED",
-   "q": 0.061,
-   "g": 21.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "HONEST ANGUS",
-   "q": 0.132,
-   "g": 12.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "GOOD TO BE PRINCE",
-   "q": 0.09,
-   "g": 22.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "PAYNE",
-   "q": 0.338,
-   "g": 5.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "LAMBO",
-   "q": 0.18,
-   "g": 11.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "GAVEL",
-   "q": 0.116,
-   "g": 11.4,
+   "at": "DIXIE HEX",
+   "q": 0.138,
+   "g": 9.3,
    "kazandi": false
   },
   {
@@ -400,6 +157,69 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "HE'S OVERWHELMING",
+   "q": 0.072,
+   "g": 38.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "FREEDOM RULES",
+   "q": 0.134,
+   "g": 11.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "SPONGE TIME",
+   "q": 0.117,
+   "g": 20.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "FIRST CLASS WINK",
+   "q": 0.182,
+   "g": 8.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "LETHAL SPEED",
+   "q": 0.149,
+   "g": 11.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "HIGH GREATNESS",
+   "q": 0.136,
+   "g": 25.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 9,
+   "at": "NOFFIES LATE NITE",
+   "q": 0.191,
+   "g": 8.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Oaklawn Park",
    "kosu": 3,
    "at": "SWUNG",
@@ -424,6 +244,186 @@
    "q": 0.196,
    "g": 6.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "MEL'S JOY",
+   "q": 0.182,
+   "g": 15.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "TWO STEPPIN RAY",
+   "q": 0.039,
+   "g": 46.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "DUAL MONARCHY",
+   "q": 0.038,
+   "g": 64.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "RAYMOND",
+   "q": 0.266,
+   "g": 9.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "HAWKEYE",
+   "q": 0.072,
+   "g": 25.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SIR STERLING",
+   "q": 0.038,
+   "g": 41.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "WILBURTON",
+   "q": 0.025,
+   "g": 58.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "TOUGH SAMARITAN",
+   "q": 0.064,
+   "g": 21.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "ONE CLICK",
+   "q": 0.052,
+   "g": 25.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "SPECIAL SESSION",
+   "q": 0.111,
+   "g": 15.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "SWEET ZIP",
+   "q": 0.058,
+   "g": 30.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "FORGOTTEN ABOUT",
+   "q": 0.15,
+   "g": 8.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "COURTNEY FAY",
+   "q": 0.024,
+   "g": 76.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "ALOHA BABY",
+   "q": 0.036,
+   "g": 46.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "WILDWOOD QUEEN",
+   "q": 0.068,
+   "g": 18.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Penn National",
+   "kosu": 1,
+   "at": "CAUSE IT'S TIME",
+   "q": 0.086,
+   "g": 14.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Penn National",
+   "kosu": 1,
+   "at": "RUSSETS RAGE",
+   "q": 0.185,
+   "g": 8.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "MOTHER VOLGA",
+   "q": 0.132,
+   "g": 24.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "LA HEROICA",
+   "q": 0.044,
+   "g": 51.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "SHE STOPPED SHORT",
+   "q": 0.205,
+   "g": 7.95,
+   "kazandi": false
   }
  ]
 }
