@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 19:40 UTC",
- "kayitli_kosu": 2717,
- "eslesmeyen_kosu": 1799,
+ "uretim": "2026-12-11 20:01 UTC",
+ "kayitli_kosu": 2721,
+ "eslesmeyen_kosu": 1801,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1599,
- "kosu": 918,
- "isabet": 107,
+ "bahis": 1607,
+ "kosu": 920,
+ "isabet": 108,
  "roi": 0.998,
  "ga95": [
-  0.718,
-  1.27
+  0.72,
+  1.268
  ],
  "ulke": {
   "abd": {
-   "bahis": 1092,
-   "roi": 0.96
+   "bahis": 1100,
+   "roi": 0.961
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2023,
-  "kosu": 897,
-  "isabet": 199,
-  "roi": 0.63,
+  "bahis": 2033,
+  "kosu": 899,
+  "isabet": 200,
+  "roi": 0.628,
   "ga95": [
-   0.528,
-   0.74
+   0.526,
+   0.735
   ]
  },
  "bahis_t1": {
-  "bahis": 2072,
-  "kosu": 885,
-  "isabet": 216,
-  "roi": 0.678,
+  "bahis": 2085,
+  "kosu": 887,
+  "isabet": 217,
+  "roi": 0.675,
   "ga95": [
-   0.551,
-   0.827
+   0.55,
+   0.822
   ]
  },
  "bahis_t3": {
-  "bahis": 2075,
-  "kosu": 864,
+  "bahis": 2073,
+  "kosu": 866,
   "isabet": 229,
-  "roi": 0.679,
+  "roi": 0.68,
   "ga95": [
-   0.559,
-   0.825
+   0.56,
+   0.826
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "MY BLUE HEAVEN",
-   "q": 0.214,
-   "g": 11.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "MAPPING",
-   "q": 0.244,
-   "g": 5.15,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "HAPPY PRINCE",
-   "q": 0.072,
-   "g": 17.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 1,
-   "at": "CHINOOK",
-   "q": 0.142,
-   "g": 11.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 1,
-   "at": "MATOAKA",
-   "q": 0.195,
-   "g": 8.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "PICKFORD SWEET",
-   "q": 0.038,
-   "g": 46.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "CHARGETHATMOUNTAIN",
-   "q": 0.049,
-   "g": 35.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "ANITA MARGARITA",
-   "q": 0.072,
-   "g": 31.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Woodbine",
@@ -319,6 +247,60 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "D'ENTOURAGE",
+   "q": 0.052,
+   "g": 24.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "SAOIRSE SILK",
+   "q": 0.119,
+   "g": 28.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "ROYAL VICTORIA",
+   "q": 0.064,
+   "g": 25.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "LITTLE MO BETTER",
+   "q": 0.052,
+   "g": 42.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "IN VELVET",
+   "q": 0.093,
+   "g": 22.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "GOOSE QUILL",
+   "q": 0.052,
+   "g": 28.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "LEO'S CHIC",
@@ -423,6 +405,24 @@
    "at": "MY MISS SHERRY",
    "q": 0.111,
    "g": 18.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "SWUNG",
+   "q": 0.202,
+   "g": 8.1,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "SWAGING",
+   "q": 0.18,
+   "g": 8.65,
    "kazandi": false
   }
  ]
