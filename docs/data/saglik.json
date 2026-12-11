@@ -1,7 +1,7 @@
 {
  "tarih": "2026-12-11",
- "zaman": "2026-12-11 19:03 TR",
- "genel": "uyari",
+ "zaman": "2026-12-11 19:25 TR",
+ "genel": "ok",
  "kontroller": [
   {
    "ad": "veri: sonuclar",
@@ -30,8 +30,8 @@
   },
   {
    "ad": "veri: galop",
-   "durum": "uyari",
-   "detay": "son gün 2026-12-07 (4 gün önce)"
+   "durum": "ok",
+   "detay": "son gün 2026-12-10 (1 gün önce)"
   },
   {
    "ad": "atyarisi arşivi (dün)",
