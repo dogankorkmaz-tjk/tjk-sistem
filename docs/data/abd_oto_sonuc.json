@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 18:18 UTC",
- "kayitli_kosu": 2691,
- "eslesmeyen_kosu": 1781,
+ "uretim": "2026-12-11 18:34 UTC",
+ "kayitli_kosu": 2694,
+ "eslesmeyen_kosu": 1783,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1583,
- "kosu": 910,
+ "bahis": 1586,
+ "kosu": 911,
  "isabet": 105,
- "roi": 0.99,
+ "roi": 0.988,
  "ga95": [
-  0.705,
-  1.261
+  0.702,
+  1.256
  ],
  "ulke": {
   "abd": {
-   "bahis": 1076,
-   "roi": 0.948
+   "bahis": 1079,
+   "roi": 0.945
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2004,
-  "kosu": 889,
-  "isabet": 197,
-  "roi": 0.621,
+  "bahis": 2008,
+  "kosu": 890,
+  "isabet": 198,
+  "roi": 0.626,
   "ga95": [
-   0.518,
-   0.727
+   0.524,
+   0.733
   ]
  },
  "bahis_t1": {
-  "bahis": 2057,
-  "kosu": 877,
-  "isabet": 214,
-  "roi": 0.668,
+  "bahis": 2061,
+  "kosu": 878,
+  "isabet": 215,
+  "roi": 0.672,
   "ga95": [
-   0.542,
-   0.817
+   0.548,
+   0.822
   ]
  },
  "bahis_t3": {
-  "bahis": 2055,
-  "kosu": 856,
-  "isabet": 227,
-  "roi": 0.671,
+  "bahis": 2059,
+  "kosu": 857,
+  "isabet": 228,
+  "roi": 0.675,
   "ga95": [
-   0.551,
-   0.817
+   0.556,
+   0.821
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "ARDENNES",
-   "q": 0.134,
-   "g": 23.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "HOECAKES",
-   "q": 0.062,
-   "g": 93.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "VODKA N GINGERALE",
-   "q": 0.138,
-   "g": 20.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Turfway Park",
@@ -405,6 +378,33 @@
    "at": "CHARLATAN'S LADY",
    "q": 0.111,
    "g": 19.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "MAGIC BEAM",
+   "q": 0.07,
+   "g": 23.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "SPARKLING MAMA",
+   "q": 0.048,
+   "g": 33.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "BEIRA",
+   "q": 0.086,
+   "g": 16.55,
    "kazandi": false
   },
   {
