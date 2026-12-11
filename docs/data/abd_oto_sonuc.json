@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 18:50 UTC",
- "kayitli_kosu": 2700,
- "eslesmeyen_kosu": 1788,
+ "uretim": "2026-12-11 19:10 UTC",
+ "kayitli_kosu": 2705,
+ "eslesmeyen_kosu": 1790,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1587,
- "kosu": 912,
- "isabet": 105,
- "roi": 0.987,
+ "bahis": 1590,
+ "kosu": 915,
+ "isabet": 106,
+ "roi": 0.992,
  "ga95": [
-  0.701,
-  1.255
+  0.71,
+  1.262
  ],
  "ulke": {
   "abd": {
-   "bahis": 1080,
-   "roi": 0.944
+   "bahis": 1083,
+   "roi": 0.951
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2012,
-  "kosu": 891,
+  "bahis": 2017,
+  "kosu": 894,
   "isabet": 199,
-  "roi": 0.625,
+  "roi": 0.624,
   "ga95": [
-   0.524,
-   0.733
+   0.522,
+   0.73
   ]
  },
  "bahis_t1": {
-  "bahis": 2065,
-  "kosu": 879,
+  "bahis": 2069,
+  "kosu": 882,
   "isabet": 216,
-  "roi": 0.672,
+  "roi": 0.671,
   "ga95": [
    0.548,
-   0.821
+   0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2060,
-  "kosu": 858,
+  "bahis": 2064,
+  "kosu": 861,
   "isabet": 228,
-  "roi": 0.675,
+  "roi": 0.674,
   "ga95": [
    0.555,
-   0.821
+   0.82
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "FOR MAMA",
-   "q": 0.076,
-   "g": 17.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "CAVATELLI",
-   "q": 0.098,
-   "g": 19.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "SASSY KATIE",
-   "q": 0.083,
-   "g": 20.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Turfway Park",
@@ -397,6 +370,33 @@
    "q": 0.086,
    "g": 16.55,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "LEO'S CHIC",
+   "q": 0.205,
+   "g": 14.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "SPITFIRE CAT",
+   "q": 0.231,
+   "g": 8.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "GREY STRAT",
+   "q": 0.264,
+   "g": 10.1,
+   "kazandi": true
   },
   {
    "gun": "2026-12-11",
