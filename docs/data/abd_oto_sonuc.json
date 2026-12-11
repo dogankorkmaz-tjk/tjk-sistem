@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 18:34 UTC",
- "kayitli_kosu": 2694,
- "eslesmeyen_kosu": 1783,
+ "uretim": "2026-12-11 18:50 UTC",
+ "kayitli_kosu": 2700,
+ "eslesmeyen_kosu": 1788,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1586,
- "kosu": 911,
+ "bahis": 1587,
+ "kosu": 912,
  "isabet": 105,
- "roi": 0.988,
+ "roi": 0.987,
  "ga95": [
-  0.702,
-  1.256
+  0.701,
+  1.255
  ],
  "ulke": {
   "abd": {
-   "bahis": 1079,
-   "roi": 0.945
+   "bahis": 1080,
+   "roi": 0.944
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2008,
-  "kosu": 890,
-  "isabet": 198,
-  "roi": 0.626,
+  "bahis": 2012,
+  "kosu": 891,
+  "isabet": 199,
+  "roi": 0.625,
   "ga95": [
    0.524,
    0.733
   ]
  },
  "bahis_t1": {
-  "bahis": 2061,
-  "kosu": 878,
-  "isabet": 215,
+  "bahis": 2065,
+  "kosu": 879,
+  "isabet": 216,
   "roi": 0.672,
   "ga95": [
    0.548,
-   0.822
+   0.821
   ]
  },
  "bahis_t3": {
-  "bahis": 2059,
-  "kosu": 857,
+  "bahis": 2060,
+  "kosu": 858,
   "isabet": 228,
   "roi": 0.675,
   "ga95": [
-   0.556,
+   0.555,
    0.821
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "PET MAT",
-   "q": 0.151,
-   "g": 21.4,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-10",
    "pist": "Turfway Park",
@@ -423,6 +414,15 @@
    "at": "SUPER SECRET",
    "q": 0.092,
    "g": 17.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "BRETHREN LOVE",
+   "q": 0.045,
+   "g": 54.3,
    "kazandi": false
   }
  ]
