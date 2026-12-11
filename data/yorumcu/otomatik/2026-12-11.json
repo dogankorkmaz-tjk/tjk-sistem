@@ -1,0 +1,99 @@
+{
+ "tarih": "2026-12-11",
+ "kuponlar": {
+  "fenomen-tilki|None|None": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "GÜLNARLI",
+   "altili": "İzmir Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [],
+    [
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     6,
+     10
+    ],
+    [
+     7
+    ],
+    []
+   ],
+   "ilk_gorulme": "06:21:45"
+  },
+  "editorun-kuponu|None|None": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "SAĞLAMCAN",
+   "altili": "İzmir. Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [],
+    [
+     1,
+     7,
+     10
+    ],
+    []
+   ],
+   "ilk_gorulme": "06:21:45"
+  },
+  "hipodrom-guzeli|None|None": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "RÜZGAR BARIŞ",
+   "altili": "İzmir  Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [
+     5
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [],
+    [],
+    [
+     5,
+     7
+    ]
+   ],
+   "ilk_gorulme": "06:21:45"
+  }
+ },
+ "yz": {},
+ "degisiklik": []
+}
