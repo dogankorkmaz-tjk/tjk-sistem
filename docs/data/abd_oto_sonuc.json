@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 17:32 UTC",
- "kayitli_kosu": 2675,
- "eslesmeyen_kosu": 1768,
+ "uretim": "2026-12-11 17:45 UTC",
+ "kayitli_kosu": 2680,
+ "eslesmeyen_kosu": 1772,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1579,
- "kosu": 907,
+ "bahis": 1581,
+ "kosu": 908,
  "isabet": 105,
- "roi": 0.992,
+ "roi": 0.991,
  "ga95": [
-  0.701,
-  1.282
+  0.707,
+  1.263
  ],
  "ulke": {
   "abd": {
-   "bahis": 1072,
-   "roi": 0.951
+   "bahis": 1074,
+   "roi": 0.949
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2001,
-  "kosu": 886,
+  "bahis": 2002,
+  "kosu": 887,
   "isabet": 196,
   "roi": 0.621,
   "ga95": [
    0.518,
-   0.729
+   0.727
   ]
  },
  "bahis_t1": {
-  "bahis": 2051,
-  "kosu": 874,
+  "bahis": 2053,
+  "kosu": 875,
   "isabet": 213,
   "roi": 0.669,
   "ga95": [
-   0.544,
-   0.812
-  ]
- },
- "bahis_t3": {
-  "bahis": 2049,
-  "kosu": 853,
-  "isabet": 227,
-  "roi": 0.673,
-  "ga95": [
-   0.554,
+   0.542,
    0.818
   ]
  },
+ "bahis_t3": {
+  "bahis": 2051,
+  "kosu": 854,
+  "isabet": 227,
+  "roi": 0.673,
+  "ga95": [
+   0.553,
+   0.819
+  ]
+ },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 7,
-   "at": "SPARKLING RUBY",
-   "q": 0.075,
-   "g": 35.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Penn National",
-   "kosu": 7,
-   "at": "VINO AMORE",
-   "q": 0.075,
-   "g": 24.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Penn National",
@@ -424,6 +406,24 @@
    "q": 0.17,
    "g": 12.7,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "SWEET TRIP TO EDEN",
+   "q": 0.145,
+   "g": 18.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "SUPER SECRET",
+   "q": 0.092,
+   "g": 17.5,
+   "kazandi": false
   }
  ]
 }
