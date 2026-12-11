@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 20:01 UTC",
- "kayitli_kosu": 2721,
- "eslesmeyen_kosu": 1801,
+ "uretim": "2026-12-11 20:17 UTC",
+ "kayitli_kosu": 2727,
+ "eslesmeyen_kosu": 1804,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1607,
- "kosu": 920,
- "isabet": 108,
- "roi": 0.998,
+ "bahis": 1611,
+ "kosu": 923,
+ "isabet": 109,
+ "roi": 1.0,
  "ga95": [
-  0.72,
-  1.268
+  0.723,
+  1.27
  ],
  "ulke": {
   "abd": {
-   "bahis": 1100,
-   "roi": 0.961
+   "bahis": 1104,
+   "roi": 0.963
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2033,
-  "kosu": 899,
-  "isabet": 200,
-  "roi": 0.628,
+  "bahis": 2038,
+  "kosu": 902,
+  "isabet": 201,
+  "roi": 0.63,
   "ga95": [
-   0.526,
-   0.735
+   0.528,
+   0.738
   ]
  },
  "bahis_t1": {
-  "bahis": 2085,
-  "kosu": 887,
-  "isabet": 217,
-  "roi": 0.675,
+  "bahis": 2089,
+  "kosu": 890,
+  "isabet": 218,
+  "roi": 0.677,
   "ga95": [
-   0.55,
-   0.822
+   0.551,
+   0.825
   ]
  },
  "bahis_t3": {
-  "bahis": 2073,
-  "kosu": 866,
+  "bahis": 2077,
+  "kosu": 869,
   "isabet": 229,
-  "roi": 0.68,
+  "roi": 0.679,
   "ga95": [
-   0.56,
-   0.826
+   0.559,
+   0.824
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "WORRY LESS",
-   "q": 0.143,
-   "g": 9.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 3,
-   "at": "MY CASH FACTOR",
-   "q": 0.197,
-   "g": 7.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 4,
-   "at": "NOCHE DE DAMAS",
-   "q": 0.064,
-   "g": 27.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-10",
-   "pist": "Woodbine",
-   "kosu": 5,
-   "at": "VOICE FROM ABOVE",
-   "q": 0.086,
-   "g": 17.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-10",
    "pist": "Woodbine",
@@ -364,6 +328,33 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "ITS SATISFACTUAL",
+   "q": 0.038,
+   "g": 52.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "SECURED",
+   "q": 0.061,
+   "g": 21.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "HONEST ANGUS",
+   "q": 0.132,
+   "g": 12.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "SWEET TRIP TO EDEN",
@@ -424,6 +415,15 @@
    "q": 0.18,
    "g": 8.65,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "FINAL THOUGHTS",
+   "q": 0.196,
+   "g": 6.85,
+   "kazandi": true
   }
  ]
 }
