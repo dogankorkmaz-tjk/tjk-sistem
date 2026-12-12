@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 17:43 UTC",
- "kayitli_kosu": 2863,
- "eslesmeyen_kosu": 1899,
+ "uretim": "2026-12-12 17:58 UTC",
+ "kayitli_kosu": 2868,
+ "eslesmeyen_kosu": 1902,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1714,
- "kosu": 964,
+ "bahis": 1716,
+ "kosu": 966,
  "isabet": 113,
- "roi": 0.962,
+ "roi": 0.961,
  "ga95": [
-  0.687,
-  1.241
+  0.686,
+  1.239
  ],
  "ulke": {
   "abd": {
-   "bahis": 1181,
-   "roi": 0.914
+   "bahis": 1183,
+   "roi": 0.912
   },
   "birlesik-krallik": {
    "bahis": 300,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2158,
-  "kosu": 943,
-  "isabet": 207,
+  "bahis": 2166,
+  "kosu": 945,
+  "isabet": 208,
   "roi": 0.614,
   "ga95": [
-   0.518,
-   0.714
+   0.517,
+   0.713
   ]
  },
  "bahis_t1": {
-  "bahis": 2210,
-  "kosu": 931,
-  "isabet": 227,
-  "roi": 0.664,
+  "bahis": 2219,
+  "kosu": 933,
+  "isabet": 228,
+  "roi": 0.663,
   "ga95": [
-   0.549,
-   0.802
+   0.548,
+   0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 2206,
-  "kosu": 910,
+  "bahis": 2218,
+  "kosu": 912,
   "isabet": 241,
-  "roi": 0.676,
+  "roi": 0.672,
   "ga95": [
-   0.566,
-   0.813
+   0.562,
+   0.81
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "LEGIT CHICK",
-   "q": 0.036,
-   "g": 34.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "GERALDRAYDAPLEGRAY",
-   "q": 0.032,
-   "g": 73.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Turfway Park",
@@ -189,6 +171,24 @@
    "at": "FLAT TO DA MAT",
    "q": 0.122,
    "g": 11.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "ANAITA",
+   "q": 0.093,
+   "g": 15.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "WONDER GIRL",
+   "q": 0.152,
+   "g": 9.9,
    "kazandi": false
   },
   {
