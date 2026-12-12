@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-12 15:42 UTC",
- "kayitli_kosu": 2839,
- "eslesmeyen_kosu": 1886,
+ "uretim": "2026-12-12 15:56 UTC",
+ "kayitli_kosu": 2842,
+ "eslesmeyen_kosu": 1887,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1685,
- "kosu": 953,
+ "bahis": 1690,
+ "kosu": 955,
  "isabet": 111,
- "roi": 0.969,
+ "roi": 0.967,
  "ga95": [
-  0.69,
-  1.257
+  0.688,
+  1.251
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.918
   },
   "birlesik-krallik": {
-   "bahis": 277,
-   "roi": 1.114
+   "bahis": 282,
+   "roi": 1.094
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2127,
-  "kosu": 932,
-  "isabet": 205,
-  "roi": 0.618,
+  "bahis": 2138,
+  "kosu": 934,
+  "isabet": 206,
+  "roi": 0.616,
   "ga95": [
-   0.521,
-   0.72
+   0.519,
+   0.716
   ]
  },
  "bahis_t1": {
-  "bahis": 2174,
-  "kosu": 920,
-  "isabet": 223,
-  "roi": 0.666,
+  "bahis": 2185,
+  "kosu": 922,
+  "isabet": 224,
+  "roi": 0.664,
   "ga95": [
-   0.548,
-   0.805
+   0.546,
+   0.802
   ]
  },
  "bahis_t3": {
-  "bahis": 2175,
-  "kosu": 899,
-  "isabet": 237,
-  "roi": 0.675,
+  "bahis": 2186,
+  "kosu": 901,
+  "isabet": 238,
+  "roi": 0.673,
   "ga95": [
-   0.563,
-   0.815
+   0.562,
+   0.812
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SIR STERLING",
-   "q": 0.038,
-   "g": 41.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "WILBURTON",
-   "q": 0.025,
-   "g": 58.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "TOUGH SAMARITAN",
-   "q": 0.064,
-   "g": 21.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "ONE CLICK",
-   "q": 0.052,
-   "g": 25.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "SPECIAL SESSION",
-   "q": 0.111,
-   "g": 15.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Oaklawn Park",
@@ -400,6 +355,33 @@
   },
   {
    "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "FARASI LANE",
+   "q": 0.052,
+   "g": 51.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "HIGH POINT",
+   "q": 0.012,
+   "g": 134.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "PROJECT GEOFIN",
+   "q": 0.06,
+   "g": 25.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "UNCLE SAM",
@@ -423,6 +405,24 @@
    "at": "GOLDTRADER",
    "q": 0.346,
    "g": 4.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "SQUIFFY",
+   "q": 0.078,
+   "g": 17.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "ALL ABOUT GEORGE",
+   "q": 0.051,
+   "g": 25.2,
    "kazandi": false
   }
  ]
