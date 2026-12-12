@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 18:14 UTC",
- "kayitli_kosu": 2875,
- "eslesmeyen_kosu": 1908,
+ "uretim": "2026-12-12 18:28 UTC",
+ "kayitli_kosu": 2879,
+ "eslesmeyen_kosu": 1911,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1717,
- "kosu": 967,
+ "bahis": 1720,
+ "kosu": 968,
  "isabet": 113,
- "roi": 0.96,
+ "roi": 0.959,
  "ga95": [
-  0.686,
-  1.237
+  0.684,
+  1.235
  ],
  "ulke": {
   "abd": {
-   "bahis": 1183,
-   "roi": 0.912
+   "bahis": 1186,
+   "roi": 0.91
   },
   "birlesik-krallik": {
    "bahis": 301,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2168,
-  "kosu": 946,
+  "bahis": 2174,
+  "kosu": 947,
   "isabet": 208,
-  "roi": 0.613,
+  "roi": 0.612,
   "ga95": [
-   0.517,
-   0.712
+   0.515,
+   0.71
   ]
  },
  "bahis_t1": {
-  "bahis": 2221,
-  "kosu": 934,
+  "bahis": 2227,
+  "kosu": 935,
   "isabet": 228,
-  "roi": 0.663,
+  "roi": 0.661,
   "ga95": [
-   0.547,
-   0.799
+   0.545,
+   0.797
   ]
  },
  "bahis_t3": {
-  "bahis": 2220,
-  "kosu": 913,
+  "bahis": 2226,
+  "kosu": 914,
   "isabet": 243,
-  "roi": 0.679,
+  "roi": 0.677,
   "ga95": [
-   0.57,
-   0.816
+   0.568,
+   0.813
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "ELEVATED GAME",
-   "q": 0.075,
-   "g": 26.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "MY ROMEO LIMA",
-   "q": 0.032,
-   "g": 60.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "SHIDONI",
-   "q": 0.037,
-   "g": 34.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Turfway Park",
@@ -180,6 +153,33 @@
    "at": "WONDER GIRL",
    "q": 0.152,
    "g": 9.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "BLENHEIM BABY",
+   "q": 0.052,
+   "g": 107.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "PLEASANT DREAMS",
+   "q": 0.039,
+   "g": 34.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "EXCLUSIVE CHAMPION",
+   "q": 0.039,
+   "g": 107.8,
    "kazandi": false
   },
   {
