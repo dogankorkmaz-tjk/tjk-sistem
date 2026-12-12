@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 00:32 UTC",
- "kayitli_kosu": 2769,
- "eslesmeyen_kosu": 1823,
+ "uretim": "2026-12-12 02:54 UTC",
+ "kayitli_kosu": 2785,
+ "eslesmeyen_kosu": 1834,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1673,
- "kosu": 946,
+ "bahis": 1682,
+ "kosu": 951,
  "isabet": 110,
- "roi": 0.972,
+ "roi": 0.967,
  "ga95": [
-  0.7,
-  1.236
+  0.696,
+  1.232
  ],
  "ulke": {
   "abd": {
-   "bahis": 1166,
-   "roi": 0.925
+   "bahis": 1175,
+   "roi": 0.918
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2092,
-  "kosu": 925,
-  "isabet": 204,
+  "bahis": 2118,
+  "kosu": 930,
+  "isabet": 205,
   "roi": 0.621,
   "ga95": [
    0.524,
-   0.722
+   0.72
   ]
  },
  "bahis_t1": {
-  "bahis": 2144,
-  "kosu": 913,
-  "isabet": 220,
-  "roi": 0.662,
+  "bahis": 2165,
+  "kosu": 918,
+  "isabet": 223,
+  "roi": 0.669,
   "ga95": [
-   0.541,
-   0.804
+   0.549,
+   0.81
   ]
  },
  "bahis_t3": {
-  "bahis": 2129,
-  "kosu": 892,
-  "isabet": 233,
-  "roi": 0.674,
+  "bahis": 2164,
+  "kosu": 897,
+  "isabet": 237,
+  "roi": 0.679,
   "ga95": [
-   0.557,
-   0.814
+   0.564,
+   0.817
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "FIRST CLASS WINK",
-   "q": 0.182,
-   "g": 8.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "LETHAL SPEED",
-   "q": 0.149,
-   "g": 11.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "HIGH GREATNESS",
-   "q": 0.136,
-   "g": 25.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 9,
-   "at": "NOFFIES LATE NITE",
-   "q": 0.191,
-   "g": 8.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "SWUNG",
-   "q": 0.202,
-   "g": 8.1,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "SWAGING",
-   "q": 0.18,
-   "g": 8.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "FINAL THOUGHTS",
-   "q": 0.196,
-   "g": 6.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "MEL'S JOY",
-   "q": 0.182,
-   "g": 15.5,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "TWO STEPPIN RAY",
-   "q": 0.039,
-   "g": 46.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Oaklawn Park",
@@ -301,6 +220,15 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Penn National",
+   "kosu": 6,
+   "at": "STONECOLDHANDSOME",
+   "q": 0.089,
+   "g": 26.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Turfway Park",
    "kosu": 1,
    "at": "MOTHER VOLGA",
@@ -423,6 +351,78 @@
    "at": "BUTCH'S BEST",
    "q": 0.125,
    "g": 11.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "LEGIT CHICK",
+   "q": 0.036,
+   "g": 34.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "GERALDRAYDAPLEGRAY",
+   "q": 0.032,
+   "g": 73.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "SHANKAR",
+   "q": 0.135,
+   "g": 9.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "ELEVATED GAME",
+   "q": 0.075,
+   "g": 26.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "MY ROMEO LIMA",
+   "q": 0.032,
+   "g": 60.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "SHIDONI",
+   "q": 0.037,
+   "g": 34.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "WEFT",
+   "q": 0.07,
+   "g": 23.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "ANTISOCIAL",
+   "q": 0.183,
+   "g": 9.7,
    "kazandi": false
   }
  ]
