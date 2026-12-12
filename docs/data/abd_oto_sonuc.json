@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-12 14:23 UTC",
- "kayitli_kosu": 2824,
- "eslesmeyen_kosu": 1873,
+ "uretim": "2026-12-12 14:38 UTC",
+ "kayitli_kosu": 2827,
+ "eslesmeyen_kosu": 1875,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1682,
- "kosu": 951,
- "isabet": 110,
- "roi": 0.967,
+ "bahis": 1684,
+ "kosu": 952,
+ "isabet": 111,
+ "roi": 0.97,
  "ga95": [
-  0.696,
-  1.232
+  0.691,
+  1.257
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.918
   },
   "birlesik-krallik": {
-   "bahis": 274,
-   "roi": 1.101
+   "bahis": 276,
+   "roi": 1.118
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2118,
-  "kosu": 930,
+  "bahis": 2126,
+  "kosu": 931,
   "isabet": 205,
-  "roi": 0.621,
+  "roi": 0.619,
   "ga95": [
-   0.524,
+   0.521,
    0.72
   ]
  },
  "bahis_t1": {
-  "bahis": 2165,
-  "kosu": 918,
+  "bahis": 2173,
+  "kosu": 919,
   "isabet": 223,
-  "roi": 0.669,
+  "roi": 0.666,
   "ga95": [
    0.549,
-   0.81
+   0.805
   ]
  },
  "bahis_t3": {
-  "bahis": 2164,
-  "kosu": 897,
+  "bahis": 2173,
+  "kosu": 898,
   "isabet": 237,
-  "roi": 0.679,
+  "roi": 0.676,
   "ga95": [
    0.564,
-   0.817
+   0.816
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "DUAL MONARCHY",
-   "q": 0.038,
-   "g": 64.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "RAYMOND",
-   "q": 0.266,
-   "g": 9.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Oaklawn Park",
@@ -423,6 +405,24 @@
    "at": "ANTISOCIAL",
    "q": 0.183,
    "g": 9.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "UNCLE SAM",
+   "q": 0.249,
+   "g": 7.0,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "OUTER EDGE",
+   "q": 0.135,
+   "g": 10.85,
    "kazandi": false
   }
  ]
