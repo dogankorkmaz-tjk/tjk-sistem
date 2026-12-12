@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-12 16:45 UTC",
- "kayitli_kosu": 2850,
- "eslesmeyen_kosu": 1892,
+ "uretim": "2026-12-12 17:02 UTC",
+ "kayitli_kosu": 2853,
+ "eslesmeyen_kosu": 1893,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1697,
- "kosu": 958,
- "isabet": 111,
- "roi": 0.963,
+ "bahis": 1704,
+ "kosu": 960,
+ "isabet": 112,
+ "roi": 0.964,
  "ga95": [
-  0.684,
+  0.687,
   1.245
  ],
  "ulke": {
   "abd": {
-   "bahis": 1175,
-   "roi": 0.918
+   "bahis": 1180,
+   "roi": 0.914
   },
   "birlesik-krallik": {
-   "bahis": 289,
-   "roi": 1.068
+   "bahis": 291,
+   "roi": 1.089
   },
   "fransa": {
    "bahis": 99,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2137,
-  "kosu": 937,
-  "isabet": 206,
-  "roi": 0.617,
+  "bahis": 2139,
+  "kosu": 939,
+  "isabet": 207,
+  "roi": 0.62,
   "ga95": [
-   0.519,
-   0.717
+   0.523,
+   0.721
   ]
  },
  "bahis_t1": {
-  "bahis": 2188,
-  "kosu": 925,
-  "isabet": 224,
-  "roi": 0.663,
+  "bahis": 2191,
+  "kosu": 927,
+  "isabet": 225,
+  "roi": 0.666,
   "ga95": [
-   0.545,
-   0.802
+   0.55,
+   0.804
   ]
  },
  "bahis_t3": {
-  "bahis": 2191,
-  "kosu": 904,
-  "isabet": 238,
-  "roi": 0.672,
+  "bahis": 2193,
+  "kosu": 906,
+  "isabet": 239,
+  "roi": 0.675,
   "ga95": [
-   0.56,
-   0.81
+   0.564,
+   0.813
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "ANNIHILATE 'EM",
-   "q": 0.239,
-   "g": 10.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Penn National",
-   "kosu": 3,
-   "at": "DEBIT CARD",
-   "q": 0.076,
-   "g": 39.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Penn National",
-   "kosu": 6,
-   "at": "STONECOLDHANDSOME",
-   "q": 0.089,
-   "g": 26.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "MOTHER VOLGA",
-   "q": 0.132,
-   "g": 24.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "LA HEROICA",
-   "q": 0.044,
-   "g": 51.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "SHE STOPPED SHORT",
-   "q": 0.205,
-   "g": 7.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "FIERY CROSS",
-   "q": 0.13,
-   "g": 29.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Turfway Park",
@@ -292,6 +229,51 @@
   },
   {
    "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "CHESS MATCH",
+   "q": 0.049,
+   "g": 36.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "M D FIELDSTONE",
+   "q": 0.173,
+   "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "COPPERLINE",
+   "q": 0.06,
+   "g": 25.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "PILOT KNOB",
+   "q": 0.06,
+   "g": 32.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "VIOLIN",
+   "q": 0.037,
+   "g": 104.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "FARASI LANE",
@@ -424,6 +406,24 @@
    "q": 0.025,
    "g": 60.5,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "WATCH THE KING",
+   "q": 0.148,
+   "g": 10.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "MERCI MONSIEUR",
+   "q": 0.161,
+   "g": 8.35,
+   "kazandi": true
   }
  ]
 }
