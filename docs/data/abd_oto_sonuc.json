@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 20:17 UTC",
- "kayitli_kosu": 2914,
- "eslesmeyen_kosu": 1935,
+ "uretim": "2026-12-12 20:32 UTC",
+ "kayitli_kosu": 2918,
+ "eslesmeyen_kosu": 1936,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1742,
- "kosu": 979,
+ "bahis": 1758,
+ "kosu": 982,
  "isabet": 115,
- "roi": 0.981,
+ "roi": 0.972,
  "ga95": [
-  0.711,
-  1.258
+  0.705,
+  1.244
  ],
  "ulke": {
   "abd": {
-   "bahis": 1207,
-   "roi": 0.944
+   "bahis": 1223,
+   "roi": 0.931
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,61 +35,43 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2193,
-  "kosu": 958,
+  "bahis": 2209,
+  "kosu": 961,
   "isabet": 212,
-  "roi": 0.636,
+  "roi": 0.632,
   "ga95": [
-   0.537,
-   0.742
+   0.535,
+   0.733
   ]
  },
  "bahis_t1": {
-  "bahis": 2247,
-  "kosu": 946,
+  "bahis": 2263,
+  "kosu": 949,
   "isabet": 232,
-  "roi": 0.684,
+  "roi": 0.679,
   "ga95": [
-   0.567,
-   0.823
+   0.564,
+   0.815
   ]
  },
  "bahis_t3": {
-  "bahis": 2247,
-  "kosu": 925,
+  "bahis": 2262,
+  "kosu": 928,
   "isabet": 246,
-  "roi": 0.676,
+  "roi": 0.671,
   "ga95": [
-   0.568,
-   0.811
+   0.564,
+   0.807
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "FROSTED OVER",
-   "q": 0.111,
-   "g": 25.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
    "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "LITTLE MISS CURLIN",
-   "q": 0.319,
-   "g": 7.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "CAJUN CAVIAR",
-   "q": 0.337,
-   "g": 5.85,
+   "kosu": 5,
+   "at": "COFFEE COUNTY",
+   "q": 0.052,
+   "g": 39.7,
    "kazandi": false
   },
   {
@@ -333,6 +315,24 @@
    "at": "EMMALLENE",
    "q": 0.042,
    "g": 30.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "MOON OVER CHOCTAW",
+   "q": 0.135,
+   "g": 13.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "REIGN CHAMPAGNE",
+   "q": 0.106,
+   "g": 19.05,
    "kazandi": false
   },
   {
