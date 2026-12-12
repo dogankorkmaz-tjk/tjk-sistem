@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-12 16:28 UTC",
- "kayitli_kosu": 2847,
- "eslesmeyen_kosu": 1890,
+ "uretim": "2026-12-12 16:45 UTC",
+ "kayitli_kosu": 2850,
+ "eslesmeyen_kosu": 1892,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1695,
- "kosu": 957,
+ "bahis": 1697,
+ "kosu": 958,
  "isabet": 111,
- "roi": 0.964,
+ "roi": 0.963,
  "ga95": [
-  0.685,
-  1.247
+  0.684,
+  1.245
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.918
   },
   "birlesik-krallik": {
-   "bahis": 287,
-   "roi": 1.075
+   "bahis": 289,
+   "roi": 1.068
   },
   "fransa": {
    "bahis": 99,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2136,
-  "kosu": 936,
+  "bahis": 2137,
+  "kosu": 937,
   "isabet": 206,
   "roi": 0.617,
   "ga95": [
@@ -45,10 +45,10 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2186,
-  "kosu": 924,
+  "bahis": 2188,
+  "kosu": 925,
   "isabet": 224,
-  "roi": 0.664,
+  "roi": 0.663,
   "ga95": [
    0.545,
    0.802
@@ -56,7 +56,7 @@
  },
  "bahis_t3": {
   "bahis": 2191,
-  "kosu": 903,
+  "kosu": 904,
   "isabet": 238,
   "roi": 0.672,
   "ga95": [
@@ -65,24 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Penn National",
-   "kosu": 1,
-   "at": "CAUSE IT'S TIME",
-   "q": 0.086,
-   "g": 14.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Penn National",
-   "kosu": 1,
-   "at": "RUSSETS RAGE",
-   "q": 0.185,
-   "g": 8.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Penn National",
@@ -360,6 +342,24 @@
    "at": "CANT BEAR THE HEAT",
    "q": 0.088,
    "g": 16.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "AURORA VALKYRIE",
+   "q": 0.062,
+   "g": 28.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "TIME AND EFFORT",
+   "q": 0.186,
+   "g": 7.25,
    "kazandi": false
   },
   {
