@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 19:35 UTC",
- "kayitli_kosu": 2900,
- "eslesmeyen_kosu": 1926,
+ "uretim": "2026-12-12 19:56 UTC",
+ "kayitli_kosu": 2905,
+ "eslesmeyen_kosu": 1929,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1734,
- "kosu": 974,
+ "bahis": 1738,
+ "kosu": 976,
  "isabet": 115,
- "roi": 0.985,
+ "roi": 0.983,
  "ga95": [
-  0.715,
-  1.267
+  0.713,
+  1.262
  ],
  "ulke": {
   "abd": {
-   "bahis": 1199,
-   "roi": 0.95
+   "bahis": 1203,
+   "roi": 0.947
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2189,
-  "kosu": 953,
+  "bahis": 2190,
+  "kosu": 955,
   "isabet": 211,
-  "roi": 0.636,
+  "roi": 0.634,
   "ga95": [
    0.536,
-   0.742
+   0.738
   ]
  },
  "bahis_t1": {
-  "bahis": 2239,
-  "kosu": 941,
-  "isabet": 230,
-  "roi": 0.663,
+  "bahis": 2244,
+  "kosu": 943,
+  "isabet": 231,
+  "roi": 0.682,
   "ga95": [
-   0.549,
-   0.799
+   0.565,
+   0.82
   ]
  },
  "bahis_t3": {
-  "bahis": 2234,
-  "kosu": 920,
+  "bahis": 2243,
+  "kosu": 922,
   "isabet": 244,
-  "roi": 0.679,
+  "roi": 0.673,
   "ga95": [
-   0.572,
-   0.815
+   0.565,
+   0.809
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "CAN'T SAY",
-   "q": 0.111,
-   "g": 17.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "BULLISTIC",
-   "q": 0.06,
-   "g": 35.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "LONGFIELD",
-   "q": 0.048,
-   "g": 32.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "BACK IN THE SADDLE",
-   "q": 0.025,
-   "g": 61.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Belmont Park",
@@ -333,6 +297,42 @@
    "at": "CAYMAN TAI",
    "q": 0.212,
    "g": 7.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "YES INDEED",
+   "q": 0.194,
+   "g": 8.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "CLEVER CLEMENTINE",
+   "q": 0.042,
+   "g": 190.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "FIERY SONGBIRD",
+   "q": 0.055,
+   "g": 26.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "EMMALLENE",
+   "q": 0.042,
+   "g": 30.1,
    "kazandi": false
   },
   {
