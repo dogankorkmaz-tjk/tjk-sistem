@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-11 23:27 UTC",
- "kayitli_kosu": 2763,
- "eslesmeyen_kosu": 1821,
+ "uretim": "2026-12-12 00:32 UTC",
+ "kayitli_kosu": 2769,
+ "eslesmeyen_kosu": 1823,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1660,
- "kosu": 942,
+ "bahis": 1673,
+ "kosu": 946,
  "isabet": 110,
- "roi": 0.98,
+ "roi": 0.972,
  "ga95": [
-  0.709,
-  1.243
+  0.7,
+  1.236
  ],
  "ulke": {
   "abd": {
-   "bahis": 1153,
-   "roi": 0.936
+   "bahis": 1166,
+   "roi": 0.925
   },
   "birlesik-krallik": {
    "bahis": 274,
@@ -35,153 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2086,
-  "kosu": 921,
-  "isabet": 202,
-  "roi": 0.616,
+  "bahis": 2092,
+  "kosu": 925,
+  "isabet": 204,
+  "roi": 0.621,
   "ga95": [
-   0.516,
-   0.717
+   0.524,
+   0.722
   ]
  },
  "bahis_t1": {
-  "bahis": 2137,
-  "kosu": 909,
-  "isabet": 219,
+  "bahis": 2144,
+  "kosu": 913,
+  "isabet": 220,
   "roi": 0.662,
   "ga95": [
-   0.54,
+   0.541,
    0.804
   ]
  },
  "bahis_t3": {
-  "bahis": 2137,
-  "kosu": 888,
+  "bahis": 2129,
+  "kosu": 892,
   "isabet": 233,
-  "roi": 0.671,
+  "roi": 0.674,
   "ga95": [
-   0.556,
-   0.81
+   0.557,
+   0.814
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 6,
-   "at": "WABASH",
-   "q": 0.226,
-   "g": 6.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "GOTTA KEEP HIM",
-   "q": 0.082,
-   "g": 28.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "DON PABLO",
-   "q": 0.151,
-   "g": 9.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "TWOKO BAY",
-   "q": 0.057,
-   "g": 25.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Fair Grounds",
-   "kosu": 8,
-   "at": "DIXIE HEX",
-   "q": 0.138,
-   "g": 9.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "SWEET TRIP TO EDEN",
-   "q": 0.145,
-   "g": 18.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "SUPER SECRET",
-   "q": 0.092,
-   "g": 17.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "BRETHREN LOVE",
-   "q": 0.045,
-   "g": 54.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "WILD ROAR",
-   "q": 0.194,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "MY MISS SHERRY",
-   "q": 0.111,
-   "g": 18.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "HE'S OVERWHELMING",
-   "q": 0.072,
-   "g": 38.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "FREEDOM RULES",
-   "q": 0.134,
-   "g": 11.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "SPONGE TIME",
-   "q": 0.117,
-   "g": 20.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Gulfstream",
@@ -400,6 +283,24 @@
   },
   {
    "gun": "2026-12-11",
+   "pist": "Penn National",
+   "kosu": 2,
+   "at": "ANNIHILATE 'EM",
+   "q": 0.239,
+   "g": 10.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Penn National",
+   "kosu": 3,
+   "at": "DEBIT CARD",
+   "q": 0.076,
+   "g": 39.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
    "pist": "Turfway Park",
    "kosu": 1,
    "at": "MOTHER VOLGA",
@@ -423,6 +324,105 @@
    "at": "SHE STOPPED SHORT",
    "q": 0.205,
    "g": 7.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "FIERY CROSS",
+   "q": 0.13,
+   "g": 29.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "HOWARD'S GRIT",
+   "q": 0.025,
+   "g": 51.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "MAN OF QUALITY",
+   "q": 0.049,
+   "g": 37.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "BAYTOWN ANUBIS",
+   "q": 0.071,
+   "g": 21.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "ADAM FIVE OH",
+   "q": 0.037,
+   "g": 51.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "EDDIE HASKELL",
+   "q": 0.036,
+   "g": 48.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MAJOR WAGER",
+   "q": 0.083,
+   "g": 20.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "CUT GLASS",
+   "q": 0.058,
+   "g": 23.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "SCOVILLE UNIT",
+   "q": 0.024,
+   "g": 61.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "OPTIMAL COURAGE",
+   "q": 0.036,
+   "g": 61.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-11",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "BUTCH'S BEST",
+   "q": 0.125,
+   "g": 11.4,
    "kazandi": false
   }
  ]
