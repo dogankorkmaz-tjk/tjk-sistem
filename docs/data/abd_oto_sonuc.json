@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-12 15:07 UTC",
- "kayitli_kosu": 2832,
- "eslesmeyen_kosu": 1880,
+ "uretim": "2026-12-12 15:20 UTC",
+ "kayitli_kosu": 2835,
+ "eslesmeyen_kosu": 1882,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1684,
- "kosu": 952,
+ "bahis": 1685,
+ "kosu": 953,
  "isabet": 111,
- "roi": 0.97,
+ "roi": 0.969,
  "ga95": [
-  0.691,
+  0.69,
   1.257
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 0.918
   },
   "birlesik-krallik": {
-   "bahis": 276,
-   "roi": 1.118
+   "bahis": 277,
+   "roi": 1.114
   },
   "fransa": {
    "bahis": 99,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2124,
-  "kosu": 931,
+  "bahis": 2125,
+  "kosu": 932,
   "isabet": 205,
   "roi": 0.619,
   "ga95": [
@@ -45,35 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2173,
-  "kosu": 919,
+  "bahis": 2174,
+  "kosu": 920,
   "isabet": 223,
   "roi": 0.666,
   "ga95": [
-   0.549,
+   0.548,
    0.805
   ]
  },
  "bahis_t3": {
-  "bahis": 2173,
-  "kosu": 898,
+  "bahis": 2175,
+  "kosu": 899,
   "isabet": 237,
-  "roi": 0.676,
+  "roi": 0.675,
   "ga95": [
-   0.564,
-   0.816
+   0.563,
+   0.815
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "HAWKEYE",
-   "q": 0.072,
-   "g": 25.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-11",
    "pist": "Oaklawn Park",
@@ -423,6 +414,15 @@
    "at": "OUTER EDGE",
    "q": 0.135,
    "g": 10.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "GOLDTRADER",
+   "q": 0.346,
+   "g": 4.1,
    "kazandi": false
   }
  ]
