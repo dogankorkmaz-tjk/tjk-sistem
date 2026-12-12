@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-12 18:28 UTC",
- "kayitli_kosu": 2879,
- "eslesmeyen_kosu": 1911,
+ "uretim": "2026-12-12 18:42 UTC",
+ "kayitli_kosu": 2886,
+ "eslesmeyen_kosu": 1916,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1720,
- "kosu": 968,
- "isabet": 113,
- "roi": 0.959,
+ "bahis": 1722,
+ "kosu": 970,
+ "isabet": 114,
+ "roi": 0.963,
  "ga95": [
-  0.684,
-  1.235
+  0.69,
+  1.24
  ],
  "ulke": {
   "abd": {
-   "bahis": 1186,
-   "roi": 0.91
+   "bahis": 1187,
+   "roi": 0.917
   },
   "birlesik-krallik": {
-   "bahis": 301,
-   "roi": 1.076
+   "bahis": 302,
+   "roi": 1.073
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2174,
-  "kosu": 947,
-  "isabet": 208,
-  "roi": 0.612,
+  "bahis": 2179,
+  "kosu": 949,
+  "isabet": 209,
+  "roi": 0.611,
   "ga95": [
    0.515,
    0.71
   ]
  },
  "bahis_t1": {
-  "bahis": 2227,
-  "kosu": 935,
+  "bahis": 2229,
+  "kosu": 937,
   "isabet": 228,
-  "roi": 0.661,
+  "roi": 0.66,
   "ga95": [
-   0.545,
-   0.797
+   0.544,
+   0.796
   ]
  },
  "bahis_t3": {
-  "bahis": 2226,
-  "kosu": 914,
-  "isabet": 243,
-  "roi": 0.677,
+  "bahis": 2230,
+  "kosu": 916,
+  "isabet": 241,
+  "roi": 0.668,
   "ga95": [
-   0.568,
-   0.813
+   0.558,
+   0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "WEFT",
-   "q": 0.07,
-   "g": 23.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-11",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "ANTISOCIAL",
-   "q": 0.183,
-   "g": 9.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Belmont Park",
@@ -181,6 +163,15 @@
    "q": 0.039,
    "g": 107.8,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "CASE LAW",
+   "q": 0.196,
+   "g": 9.55,
+   "kazandi": true
   },
   {
    "gun": "2026-12-12",
@@ -333,6 +324,15 @@
    "at": "SWORD",
    "q": 0.099,
    "g": 30.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "CAYMAN TAI",
+   "q": 0.212,
+   "g": 7.7,
    "kazandi": false
   },
   {
