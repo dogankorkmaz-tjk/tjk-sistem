@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 18:42 UTC",
- "kayitli_kosu": 2886,
- "eslesmeyen_kosu": 1916,
+ "uretim": "2026-12-12 19:03 UTC",
+ "kayitli_kosu": 2890,
+ "eslesmeyen_kosu": 1919,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1722,
- "kosu": 970,
+ "bahis": 1726,
+ "kosu": 971,
  "isabet": 114,
- "roi": 0.963,
+ "roi": 0.961,
  "ga95": [
-  0.69,
-  1.24
+  0.688,
+  1.236
  ],
  "ulke": {
   "abd": {
-   "bahis": 1187,
-   "roi": 0.917
+   "bahis": 1191,
+   "roi": 0.914
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2179,
-  "kosu": 949,
+  "bahis": 2182,
+  "kosu": 950,
   "isabet": 209,
   "roi": 0.611,
   "ga95": [
-   0.515,
-   0.71
+   0.514,
+   0.709
   ]
  },
  "bahis_t1": {
-  "bahis": 2229,
-  "kosu": 937,
+  "bahis": 2232,
+  "kosu": 938,
   "isabet": 228,
-  "roi": 0.66,
+  "roi": 0.659,
   "ga95": [
-   0.544,
-   0.796
+   0.543,
+   0.795
   ]
  },
  "bahis_t3": {
-  "bahis": 2230,
-  "kosu": 916,
-  "isabet": 241,
-  "roi": 0.668,
+  "bahis": 2233,
+  "kosu": 917,
+  "isabet": 242,
+  "roi": 0.672,
   "ga95": [
-   0.558,
-   0.806
+   0.563,
+   0.809
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "CHESS MATCH",
-   "q": 0.049,
-   "g": 36.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "M D FIELDSTONE",
-   "q": 0.173,
-   "g": 7.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "COPPERLINE",
-   "q": 0.06,
-   "g": 25.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "PILOT KNOB",
-   "q": 0.06,
-   "g": 32.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Belmont Park",
@@ -162,6 +126,42 @@
    "at": "EXCLUSIVE CHAMPION",
    "q": 0.039,
    "g": 107.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "GREEN BERET",
+   "q": 0.086,
+   "g": 23.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "CAN'T SAY",
+   "q": 0.111,
+   "g": 17.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "BULLISTIC",
+   "q": 0.06,
+   "g": 35.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "LONGFIELD",
+   "q": 0.048,
+   "g": 32.55,
    "kazandi": false
   },
   {
