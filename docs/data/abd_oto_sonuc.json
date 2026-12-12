@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 19:56 UTC",
- "kayitli_kosu": 2905,
- "eslesmeyen_kosu": 1929,
+ "uretim": "2026-12-12 20:17 UTC",
+ "kayitli_kosu": 2914,
+ "eslesmeyen_kosu": 1935,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1738,
- "kosu": 976,
+ "bahis": 1742,
+ "kosu": 979,
  "isabet": 115,
- "roi": 0.983,
+ "roi": 0.981,
  "ga95": [
-  0.713,
-  1.262
+  0.711,
+  1.258
  ],
  "ulke": {
   "abd": {
-   "bahis": 1203,
-   "roi": 0.947
+   "bahis": 1207,
+   "roi": 0.944
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,61 +35,43 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2190,
-  "kosu": 955,
-  "isabet": 211,
-  "roi": 0.634,
+  "bahis": 2193,
+  "kosu": 958,
+  "isabet": 212,
+  "roi": 0.636,
   "ga95": [
-   0.536,
-   0.738
+   0.537,
+   0.742
   ]
  },
  "bahis_t1": {
-  "bahis": 2244,
-  "kosu": 943,
-  "isabet": 231,
-  "roi": 0.682,
+  "bahis": 2247,
+  "kosu": 946,
+  "isabet": 232,
+  "roi": 0.684,
   "ga95": [
-   0.565,
-   0.82
+   0.567,
+   0.823
   ]
  },
  "bahis_t3": {
-  "bahis": 2243,
-  "kosu": 922,
-  "isabet": 244,
-  "roi": 0.673,
+  "bahis": 2247,
+  "kosu": 925,
+  "isabet": 246,
+  "roi": 0.676,
   "ga95": [
-   0.565,
-   0.809
+   0.568,
+   0.811
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-12",
    "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "RUSSI",
-   "q": 0.11,
-   "g": 19.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "SEEKER'S HOPE",
-   "q": 0.085,
-   "g": 15.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "ENDURING GOLD",
-   "q": 0.11,
-   "g": 17.05,
+   "kosu": 7,
+   "at": "FROSTED OVER",
+   "q": 0.111,
+   "g": 25.6,
    "kazandi": false
   },
   {
@@ -99,6 +81,15 @@
    "at": "LITTLE MISS CURLIN",
    "q": 0.319,
    "g": 7.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "CAJUN CAVIAR",
+   "q": 0.337,
+   "g": 5.85,
    "kazandi": false
   },
   {
@@ -135,6 +126,15 @@
    "at": "SWASHBUCKLE",
    "q": 0.05,
    "g": 41.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Gulfstream",
+   "kosu": 6,
+   "at": "NIMBLE JACK",
+   "q": 0.071,
+   "g": 21.9,
    "kazandi": false
   },
   {
