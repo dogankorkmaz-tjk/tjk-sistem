@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 01:36 UTC",
+ "uretim": "2026-12-13 02:01 UTC",
  "kayitli_kosu": 2965,
- "eslesmeyen_kosu": 1959,
+ "eslesmeyen_kosu": 1957,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1817,
- "kosu": 1006,
+ "bahis": 1824,
+ "kosu": 1008,
  "isabet": 116,
- "roi": 0.943,
+ "roi": 0.939,
  "ga95": [
-  0.683,
+  0.681,
   1.219
  ],
  "ulke": {
   "abd": {
-   "bahis": 1282,
-   "roi": 0.892
+   "bahis": 1289,
+   "roi": 0.887
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2265,
-  "kosu": 985,
+  "bahis": 2274,
+  "kosu": 987,
   "isabet": 217,
-  "roi": 0.627,
+  "roi": 0.624,
   "ga95": [
-   0.533,
-   0.722
+   0.532,
+   0.718
   ]
  },
  "bahis_t1": {
-  "bahis": 2313,
-  "kosu": 973,
+  "bahis": 2321,
+  "kosu": 975,
   "isabet": 236,
-  "roi": 0.653,
+  "roi": 0.651,
   "ga95": [
-   0.54,
+   0.538,
    0.79
   ]
  },
  "bahis_t3": {
-  "bahis": 2326,
-  "kosu": 952,
-  "isabet": 252,
-  "roi": 0.669,
+  "bahis": 2334,
+  "kosu": 954,
+  "isabet": 251,
+  "roi": 0.665,
   "ga95": [
-   0.565,
-   0.802
+   0.561,
+   0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "COMMANDER STORM",
-   "q": 0.038,
-   "g": 49.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "OWN THE FIELD",
-   "q": 0.061,
-   "g": 31.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "LUX AETERNA",
-   "q": 0.081,
-   "g": 34.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "SLEEPER",
-   "q": 0.096,
-   "g": 15.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Oaklawn Park",
@@ -333,6 +297,42 @@
    "at": "SHAPE NOTE",
    "q": 0.174,
    "g": 7.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "THE MIZEN QUEEN",
+   "q": 0.054,
+   "g": 74.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "STORM CLOUD RISING",
+   "q": 0.041,
+   "g": 99.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "MYSTIC REALM",
+   "q": 0.041,
+   "g": 340.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "DARE TO FLY",
+   "q": 0.078,
+   "g": 70.05,
    "kazandi": false
   },
   {
