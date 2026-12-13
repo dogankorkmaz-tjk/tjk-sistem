@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 16:51 UTC",
- "kayitli_kosu": 3024,
- "eslesmeyen_kosu": 2012,
+ "uretim": "2026-12-13 17:06 UTC",
+ "kayitli_kosu": 3026,
+ "eslesmeyen_kosu": 2013,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1845,
- "kosu": 1012,
+ "bahis": 1849,
+ "kosu": 1013,
  "isabet": 119,
- "roi": 0.947,
+ "roi": 0.945,
  "ga95": [
-  0.692,
-  1.219
+  0.697,
+  1.211
  ],
  "ulke": {
   "abd": {
-   "bahis": 1310,
-   "roi": 0.899
+   "bahis": 1314,
+   "roi": 0.896
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2294,
-  "kosu": 991,
+  "bahis": 2295,
+  "kosu": 992,
   "isabet": 218,
-  "roi": 0.622,
+  "roi": 0.621,
   "ga95": [
-   0.532,
-   0.715
+   0.531,
+   0.718
   ]
  },
  "bahis_t1": {
-  "bahis": 2341,
-  "kosu": 979,
+  "bahis": 2342,
+  "kosu": 980,
   "isabet": 238,
   "roi": 0.65,
   "ga95": [
-   0.538,
-   0.789
+   0.54,
+   0.782
   ]
  },
  "bahis_t3": {
-  "bahis": 2347,
-  "kosu": 958,
+  "bahis": 2351,
+  "kosu": 959,
   "isabet": 254,
-  "roi": 0.668,
+  "roi": 0.666,
   "ga95": [
-   0.564,
-   0.802
+   0.563,
+   0.797
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "TRAVERTINE",
-   "q": 0.06,
-   "g": 40.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "STORMIEST",
-   "q": 0.037,
-   "g": 174.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "MAINSTREAM",
-   "q": 0.225,
-   "g": 5.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "MACCHIATO",
-   "q": 0.157,
-   "g": 11.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Turfway Park",
@@ -423,6 +387,42 @@
    "at": "TUTTS CLUMP",
    "q": 0.141,
    "g": 20.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "TRES LECHES",
+   "q": 0.049,
+   "g": 32.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "CAMBER",
+   "q": 0.071,
+   "g": 20.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "NO DIFFERENCE",
+   "q": 0.037,
+   "g": 47.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "CATHOLIC EDITION",
+   "q": 0.049,
+   "g": 31.5,
    "kazandi": false
   }
  ]
