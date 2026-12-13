@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 19:59 UTC",
- "kayitli_kosu": 3066,
- "eslesmeyen_kosu": 2033,
+ "uretim": "2026-12-13 20:13 UTC",
+ "kayitli_kosu": 3071,
+ "eslesmeyen_kosu": 2036,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1887,
- "kosu": 1033,
- "isabet": 121,
- "roi": 0.936,
+ "bahis": 1889,
+ "kosu": 1035,
+ "isabet": 122,
+ "roi": 0.939,
  "ga95": [
-  0.694,
-  1.199
+  0.697,
+  1.201
  ],
  "ulke": {
   "abd": {
-   "bahis": 1352,
-   "roi": 0.885
+   "bahis": 1354,
+   "roi": 0.889
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2352,
-  "kosu": 1012,
-  "isabet": 222,
-  "roi": 0.617,
+  "bahis": 2361,
+  "kosu": 1014,
+  "isabet": 225,
+  "roi": 0.62,
   "ga95": [
-   0.528,
-   0.711
+   0.532,
+   0.713
   ]
  },
  "bahis_t1": {
-  "bahis": 2400,
-  "kosu": 1000,
-  "isabet": 244,
-  "roi": 0.646,
+  "bahis": 2413,
+  "kosu": 1002,
+  "isabet": 245,
+  "roi": 0.647,
   "ga95": [
-   0.539,
+   0.54,
    0.775
   ]
  },
  "bahis_t3": {
-  "bahis": 2399,
-  "kosu": 979,
-  "isabet": 260,
-  "roi": 0.666,
+  "bahis": 2409,
+  "kosu": 981,
+  "isabet": 261,
+  "roi": 0.667,
   "ga95": [
-   0.566,
+   0.567,
    0.795
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "NO DIFFERENCE",
-   "q": 0.037,
-   "g": 47.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "CATHOLIC EDITION",
-   "q": 0.049,
-   "g": 31.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Belmont Park",
@@ -405,6 +387,24 @@
    "at": "MAIDSTONE",
    "q": 0.071,
    "g": 19.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "PETINGAS TWIN",
+   "q": 0.194,
+   "g": 7.75,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "TOP MANIPULATOR",
+   "q": 0.111,
+   "g": 14.3,
    "kazandi": false
   },
   {
