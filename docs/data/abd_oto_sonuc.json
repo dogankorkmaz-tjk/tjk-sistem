@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 19:45 UTC",
- "kayitli_kosu": 3063,
- "eslesmeyen_kosu": 2032,
+ "uretim": "2026-12-13 19:59 UTC",
+ "kayitli_kosu": 3066,
+ "eslesmeyen_kosu": 2033,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1878,
- "kosu": 1031,
+ "bahis": 1887,
+ "kosu": 1033,
  "isabet": 121,
- "roi": 0.94,
+ "roi": 0.936,
  "ga95": [
-  0.697,
-  1.204
+  0.694,
+  1.199
  ],
  "ulke": {
   "abd": {
-   "bahis": 1343,
-   "roi": 0.891
+   "bahis": 1352,
+   "roi": 0.885
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2345,
-  "kosu": 1010,
-  "isabet": 224,
-  "roi": 0.621,
+  "bahis": 2352,
+  "kosu": 1012,
+  "isabet": 222,
+  "roi": 0.617,
   "ga95": [
-   0.532,
-   0.715
+   0.528,
+   0.711
   ]
  },
  "bahis_t1": {
-  "bahis": 2395,
-  "kosu": 998,
+  "bahis": 2400,
+  "kosu": 1000,
   "isabet": 244,
-  "roi": 0.648,
+  "roi": 0.646,
   "ga95": [
-   0.541,
-   0.777
+   0.539,
+   0.775
   ]
  },
  "bahis_t3": {
-  "bahis": 2392,
-  "kosu": 977,
-  "isabet": 259,
-  "roi": 0.667,
+  "bahis": 2399,
+  "kosu": 979,
+  "isabet": 260,
+  "roi": 0.666,
   "ga95": [
-   0.567,
-   0.797
+   0.566,
+   0.795
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "SQUIFFY",
-   "q": 0.078,
-   "g": 17.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "ALL ABOUT GEORGE",
-   "q": 0.051,
-   "g": 25.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "BLUE HILL",
-   "q": 0.265,
-   "g": 9.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "PORT NOIR",
-   "q": 0.025,
-   "g": 60.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "WATCH THE KING",
-   "q": 0.148,
-   "g": 10.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "MERCI MONSIEUR",
-   "q": 0.161,
-   "g": 8.35,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "TUTTS CLUMP",
-   "q": 0.141,
-   "g": 20.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "TRES LECHES",
-   "q": 0.049,
-   "g": 32.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "CAMBER",
-   "q": 0.071,
-   "g": 20.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Belmont Park",
@@ -274,6 +193,60 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "GALLIPOLI GIRL",
+   "q": 0.037,
+   "g": 35.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "GIANT SENSE",
+   "q": 0.06,
+   "g": 24.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "PEGGIE CASTLE",
+   "q": 0.048,
+   "g": 61.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "DANCING MIRACLE",
+   "q": 0.172,
+   "g": 15.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "AVERY'S WONDERLAND",
+   "q": 0.086,
+   "g": 42.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "ANGIE'S ANGEL",
+   "q": 0.025,
+   "g": 69.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "LICENSE TO STEAL",
@@ -315,6 +288,33 @@
    "at": "CHARMING GAIL",
    "q": 0.181,
    "g": 32.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "TRUST THE PROCESS",
+   "q": 0.103,
+   "g": 26.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "ARRIVE ALIVE",
+   "q": 0.103,
+   "g": 16.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "COLDSPRING",
+   "q": 0.144,
+   "g": 12.15,
    "kazandi": false
   },
   {
