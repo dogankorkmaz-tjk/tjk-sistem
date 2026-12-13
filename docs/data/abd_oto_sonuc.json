@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 19:31 UTC",
- "kayitli_kosu": 3058,
- "eslesmeyen_kosu": 2030,
+ "uretim": "2026-12-13 19:45 UTC",
+ "kayitli_kosu": 3063,
+ "eslesmeyen_kosu": 2032,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1875,
- "kosu": 1028,
- "isabet": 120,
- "roi": 0.937,
+ "bahis": 1878,
+ "kosu": 1031,
+ "isabet": 121,
+ "roi": 0.94,
  "ga95": [
-  0.694,
-  1.201
+  0.697,
+  1.204
  ],
  "ulke": {
   "abd": {
-   "bahis": 1340,
-   "roi": 0.885
+   "bahis": 1343,
+   "roi": 0.891
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2332,
-  "kosu": 1007,
-  "isabet": 221,
-  "roi": 0.618,
+  "bahis": 2345,
+  "kosu": 1010,
+  "isabet": 224,
+  "roi": 0.621,
   "ga95": [
-   0.529,
-   0.712
+   0.532,
+   0.715
   ]
  },
  "bahis_t1": {
-  "bahis": 2381,
-  "kosu": 995,
-  "isabet": 243,
-  "roi": 0.647,
+  "bahis": 2395,
+  "kosu": 998,
+  "isabet": 244,
+  "roi": 0.648,
   "ga95": [
-   0.539,
+   0.541,
    0.777
   ]
  },
  "bahis_t3": {
-  "bahis": 2383,
-  "kosu": 974,
-  "isabet": 258,
-  "roi": 0.666,
+  "bahis": 2392,
+  "kosu": 977,
+  "isabet": 259,
+  "roi": 0.667,
   "ga95": [
-   0.565,
-   0.796
+   0.567,
+   0.797
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "UNCLE SAM",
-   "q": 0.249,
-   "g": 7.0,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "OUTER EDGE",
-   "q": 0.135,
-   "g": 10.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "GOLDTRADER",
-   "q": 0.346,
-   "g": 4.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Wolverhampton",
@@ -424,6 +397,33 @@
    "q": 0.06,
    "g": 26.55,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 6,
+   "at": "MAIDSTONE",
+   "q": 0.071,
+   "g": 19.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "BELONGTOTHENAVY",
+   "q": 0.123,
+   "g": 11.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "PHOTOGENIC",
+   "q": 0.308,
+   "g": 9.95,
+   "kazandi": true
   }
  ]
 }
