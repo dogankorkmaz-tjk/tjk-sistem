@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 18:38 UTC",
- "kayitli_kosu": 3046,
- "eslesmeyen_kosu": 2025,
+ "uretim": "2026-12-13 18:54 UTC",
+ "kayitli_kosu": 3050,
+ "eslesmeyen_kosu": 2027,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1858,
- "kosu": 1021,
+ "bahis": 1861,
+ "kosu": 1023,
  "isabet": 120,
- "roi": 0.945,
+ "roi": 0.944,
  "ga95": [
-  0.699,
-  1.21
+  0.698,
+  1.209
  ],
  "ulke": {
   "abd": {
-   "bahis": 1323,
-   "roi": 0.897
+   "bahis": 1326,
+   "roi": 0.895
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2315,
-  "kosu": 1000,
-  "isabet": 221,
-  "roi": 0.619,
+  "bahis": 2316,
+  "kosu": 1002,
+  "isabet": 219,
+  "roi": 0.616,
   "ga95": [
-   0.529,
-   0.714
+   0.526,
+   0.712
   ]
  },
  "bahis_t1": {
-  "bahis": 2364,
-  "kosu": 988,
+  "bahis": 2366,
+  "kosu": 990,
   "isabet": 241,
-  "roi": 0.647,
+  "roi": 0.646,
   "ga95": [
-   0.538,
+   0.536,
    0.777
   ]
  },
  "bahis_t3": {
-  "bahis": 2369,
-  "kosu": 967,
+  "bahis": 2376,
+  "kosu": 969,
   "isabet": 256,
-  "roi": 0.664,
+  "roi": 0.662,
   "ga95": [
-   0.56,
-   0.795
+   0.558,
+   0.793
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "NEAT",
-   "q": 0.057,
-   "g": 27.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "FREE ADVICE",
-   "q": 0.035,
-   "g": 58.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "OKIRO",
-   "q": 0.054,
-   "g": 91.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Turfway Park",
@@ -409,6 +382,24 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "DOWNTOWN CHANNEL",
+   "q": 0.173,
+   "g": 11.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "BROKEALLTHERULES",
+   "q": 0.142,
+   "g": 10.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Laurel Park",
    "kosu": 1,
    "at": "BOYZ KINGDOM",
@@ -424,6 +415,15 @@
    "q": 0.441,
    "g": 9.25,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 4,
+   "at": "MAD EYE'S HONOR",
+   "q": 0.087,
+   "g": 16.15,
+   "kazandi": false
   }
  ]
 }
