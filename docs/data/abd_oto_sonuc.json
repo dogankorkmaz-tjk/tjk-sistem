@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 18:24 UTC",
- "kayitli_kosu": 3041,
- "eslesmeyen_kosu": 2022,
+ "uretim": "2026-12-13 18:38 UTC",
+ "kayitli_kosu": 3046,
+ "eslesmeyen_kosu": 2025,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1855,
- "kosu": 1019,
+ "bahis": 1858,
+ "kosu": 1021,
  "isabet": 120,
- "roi": 0.947,
+ "roi": 0.945,
  "ga95": [
-  0.701,
-  1.212
+  0.699,
+  1.21
  ],
  "ulke": {
   "abd": {
-   "bahis": 1320,
-   "roi": 0.899
+   "bahis": 1323,
+   "roi": 0.897
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2308,
-  "kosu": 998,
-  "isabet": 218,
-  "roi": 0.618,
+  "bahis": 2315,
+  "kosu": 1000,
+  "isabet": 221,
+  "roi": 0.619,
   "ga95": [
-   0.527,
-   0.713
+   0.529,
+   0.714
   ]
  },
  "bahis_t1": {
-  "bahis": 2360,
-  "kosu": 986,
-  "isabet": 240,
+  "bahis": 2364,
+  "kosu": 988,
+  "isabet": 241,
   "roi": 0.647,
   "ga95": [
-   0.537,
+   0.538,
    0.777
   ]
  },
  "bahis_t3": {
-  "bahis": 2367,
-  "kosu": 965,
+  "bahis": 2369,
+  "kosu": 967,
   "isabet": 256,
-  "roi": 0.665,
+  "roi": 0.664,
   "ga95": [
-   0.561,
+   0.56,
    0.795
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "MIGHT COULD",
-   "q": 0.058,
-   "g": 37.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "AMERICA TWO FIFTY",
-   "q": 0.047,
-   "g": 42.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "WAGSTAFF",
-   "q": 0.046,
-   "g": 75.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Turfway Park",
@@ -405,6 +378,33 @@
    "at": "NANTZ",
    "q": 0.087,
    "g": 27.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "MORE CHAMPAGNE",
+   "q": 0.222,
+   "g": 6.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "QUEEN CELINE",
+   "q": 0.071,
+   "g": 19.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "AS PRETTY SHE IS",
+   "q": 0.037,
+   "g": 36.4,
    "kazandi": false
   },
   {
