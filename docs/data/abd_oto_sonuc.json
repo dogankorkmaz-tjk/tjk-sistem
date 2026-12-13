@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 18:54 UTC",
- "kayitli_kosu": 3050,
- "eslesmeyen_kosu": 2027,
+ "uretim": "2026-12-13 19:16 UTC",
+ "kayitli_kosu": 3054,
+ "eslesmeyen_kosu": 2028,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1861,
- "kosu": 1023,
+ "bahis": 1869,
+ "kosu": 1026,
  "isabet": 120,
- "roi": 0.944,
+ "roi": 0.94,
  "ga95": [
-  0.698,
-  1.209
+  0.696,
+  1.204
  ],
  "ulke": {
   "abd": {
-   "bahis": 1326,
-   "roi": 0.895
+   "bahis": 1334,
+   "roi": 0.889
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2316,
-  "kosu": 1002,
-  "isabet": 219,
-  "roi": 0.616,
+  "bahis": 2328,
+  "kosu": 1005,
+  "isabet": 223,
+  "roi": 0.622,
   "ga95": [
-   0.526,
-   0.712
+   0.532,
+   0.716
   ]
  },
  "bahis_t1": {
-  "bahis": 2366,
-  "kosu": 990,
-  "isabet": 241,
-  "roi": 0.646,
+  "bahis": 2378,
+  "kosu": 993,
+  "isabet": 243,
+  "roi": 0.649,
   "ga95": [
-   0.536,
-   0.777
+   0.54,
+   0.779
   ]
  },
  "bahis_t3": {
-  "bahis": 2376,
-  "kosu": 969,
-  "isabet": 256,
-  "roi": 0.662,
+  "bahis": 2384,
+  "kosu": 972,
+  "isabet": 258,
+  "roi": 0.665,
   "ga95": [
-   0.558,
-   0.793
+   0.564,
+   0.795
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "SHAPE NOTE",
-   "q": 0.174,
-   "g": 7.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "THE MIZEN QUEEN",
-   "q": 0.054,
-   "g": 74.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "STORM CLOUD RISING",
-   "q": 0.041,
-   "g": 99.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "MYSTIC REALM",
-   "q": 0.041,
-   "g": 340.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "DARE TO FLY",
-   "q": 0.078,
-   "g": 70.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "HELLO HELLO HELLO",
-   "q": 0.036,
-   "g": 69.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "PRINCESS ATTITUDE",
-   "q": 0.108,
-   "g": 15.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "JUST RUTHLESS",
-   "q": 0.125,
-   "g": 14.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Turfway Park",
@@ -400,6 +328,42 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "LICENSE TO STEAL",
+   "q": 0.139,
+   "g": 10.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "REBEL MOON",
+   "q": 0.279,
+   "g": 6.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "ALL LIGHT LONG",
+   "q": 0.087,
+   "g": 17.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "DEMERE ROAD",
+   "q": 0.175,
+   "g": 8.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Laurel Park",
    "kosu": 1,
    "at": "BOYZ KINGDOM",
@@ -423,6 +387,42 @@
    "at": "MAD EYE'S HONOR",
    "q": 0.087,
    "g": 16.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "PILOTE COMETE",
+   "q": 0.225,
+   "g": 6.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "FEELS SO RIGHT",
+   "q": 0.131,
+   "g": 25.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "HEAT CHECK",
+   "q": 0.143,
+   "g": 9.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "SET FOR LIFE",
+   "q": 0.06,
+   "g": 26.55,
    "kazandi": false
   }
  ]
