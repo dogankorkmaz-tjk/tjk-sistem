@@ -1,6 +1,6 @@
 {
  "gun": "2026-12-13",
- "olusturma": "2026-12-13 20:05 TR",
+ "olusturma": "2026-12-13 20:41 TR",
  "kural": "AGF sırası >=3 ve uyum sırası <=2 (T131, deneysel, bahis önerisi değil)",
  "kosular": [
   {
@@ -258,7 +258,7 @@
   {
    "hipodrom": "adana",
    "kosu": 6,
-   "saat": "20:00",
+   "saat": "20:30",
    "agf_saat": "09:16",
    "kayit_saati": "2026-12-13 09:25",
    "secimler": [
@@ -275,7 +275,7 @@
   {
    "hipodrom": "adana",
    "kosu": 7,
-   "saat": "20:30",
+   "saat": "21:00",
    "agf_saat": "09:16",
    "kayit_saati": "2026-12-13 09:25",
    "secimler": [
@@ -300,7 +300,7 @@
   {
    "hipodrom": "adana",
    "kosu": 8,
-   "saat": "21:00",
+   "saat": "21:30",
    "agf_saat": "09:16",
    "kayit_saati": "2026-12-13 09:25",
    "secimler": [
@@ -317,7 +317,7 @@
   {
    "hipodrom": "adana",
    "kosu": 9,
-   "saat": "21:30",
+   "saat": "22:00",
    "agf_saat": "09:16",
    "kayit_saati": "2026-12-13 09:25",
    "secimler": [
