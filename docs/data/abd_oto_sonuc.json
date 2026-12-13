@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 19:16 UTC",
- "kayitli_kosu": 3054,
- "eslesmeyen_kosu": 2028,
+ "uretim": "2026-12-13 19:31 UTC",
+ "kayitli_kosu": 3058,
+ "eslesmeyen_kosu": 2030,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1869,
- "kosu": 1026,
+ "bahis": 1875,
+ "kosu": 1028,
  "isabet": 120,
- "roi": 0.94,
+ "roi": 0.937,
  "ga95": [
-  0.696,
-  1.204
+  0.694,
+  1.201
  ],
  "ulke": {
   "abd": {
-   "bahis": 1334,
-   "roi": 0.889
+   "bahis": 1340,
+   "roi": 0.885
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2328,
-  "kosu": 1005,
-  "isabet": 223,
-  "roi": 0.622,
+  "bahis": 2332,
+  "kosu": 1007,
+  "isabet": 221,
+  "roi": 0.618,
   "ga95": [
-   0.532,
-   0.716
+   0.529,
+   0.712
   ]
  },
  "bahis_t1": {
-  "bahis": 2378,
-  "kosu": 993,
+  "bahis": 2381,
+  "kosu": 995,
   "isabet": 243,
-  "roi": 0.649,
+  "roi": 0.647,
   "ga95": [
-   0.54,
-   0.779
+   0.539,
+   0.777
   ]
  },
  "bahis_t3": {
-  "bahis": 2384,
-  "kosu": 972,
+  "bahis": 2383,
+  "kosu": 974,
   "isabet": 258,
-  "roi": 0.665,
+  "roi": 0.666,
   "ga95": [
-   0.564,
-   0.795
+   0.565,
+   0.796
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "ULTIMATE AUTHORITY",
-   "q": 0.047,
-   "g": 27.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "DEFIANT LASS",
-   "q": 0.068,
-   "g": 32.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "SHORE WAR",
-   "q": 0.024,
-   "g": 379.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "MAYBE GOLD",
-   "q": 0.124,
-   "g": 19.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "MISS MIT",
-   "q": 0.054,
-   "g": 30.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "A ROAD TO CONQUEST",
-   "q": 0.041,
-   "g": 90.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Wolverhampton",
@@ -328,6 +274,33 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "HANKSDIVININGROD",
+   "q": 0.13,
+   "g": 18.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "CAN GROUP",
+   "q": 0.213,
+   "g": 8.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "LEXINGTON PIKE",
+   "q": 0.038,
+   "g": 62.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Fair Grounds",
    "kosu": 1,
    "at": "LICENSE TO STEAL",
@@ -342,6 +315,33 @@
    "at": "REBEL MOON",
    "q": 0.279,
    "g": 6.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "ROSE JUBILEE",
+   "q": 0.117,
+   "g": 14.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "GOLDEN MIST",
+   "q": 0.233,
+   "g": 6.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "CHARMING GAIL",
+   "q": 0.181,
+   "g": 32.15,
    "kazandi": false
   },
   {
