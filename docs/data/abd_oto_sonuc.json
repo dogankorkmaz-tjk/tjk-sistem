@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 21:30 UTC",
- "kayitli_kosu": 3089,
- "eslesmeyen_kosu": 2042,
+ "uretim": "2026-12-13 22:53 UTC",
+ "kayitli_kosu": 3098,
+ "eslesmeyen_kosu": 2041,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1924,
- "kosu": 1047,
- "isabet": 127,
- "roi": 0.969,
+ "bahis": 1951,
+ "kosu": 1057,
+ "isabet": 130,
+ "roi": 0.972,
  "ga95": [
-  0.723,
+  0.728,
   1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1389,
-   "roi": 0.932
+   "bahis": 1416,
+   "roi": 0.937
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,216 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2389,
-  "kosu": 1026,
-  "isabet": 225,
-  "roi": 0.613,
+  "bahis": 2431,
+  "kosu": 1036,
+  "isabet": 231,
+  "roi": 0.618,
   "ga95": [
-   0.525,
-   0.707
+   0.532,
+   0.71
   ]
  },
  "bahis_t1": {
-  "bahis": 2439,
-  "kosu": 1014,
-  "isabet": 246,
-  "roi": 0.64,
+  "bahis": 2480,
+  "kosu": 1024,
+  "isabet": 251,
+  "roi": 0.644,
   "ga95": [
-   0.534,
-   0.769
+   0.54,
+   0.771
   ]
  },
  "bahis_t3": {
-  "bahis": 2441,
-  "kosu": 993,
-  "isabet": 265,
-  "roi": 0.662,
+  "bahis": 2477,
+  "kosu": 1003,
+  "isabet": 269,
+  "roi": 0.666,
   "ga95": [
-   0.562,
-   0.79
+   0.568,
+   0.792
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 5,
-   "at": "GRIT N GRACE",
-   "q": 0.203,
-   "g": 6.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "ALL LIGHT LONG",
-   "q": 0.087,
-   "g": 17.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "DEMERE ROAD",
-   "q": 0.175,
-   "g": 8.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "BERT'S KNOTY GIRL",
-   "q": 0.073,
-   "g": 24.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 1,
-   "at": "BOYZ KINGDOM",
-   "q": 0.202,
-   "g": 6.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 2,
-   "at": "PALMETTO FURY",
-   "q": 0.441,
-   "g": 9.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 4,
-   "at": "MAD EYE'S HONOR",
-   "q": 0.087,
-   "g": 16.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "PILOTE COMETE",
-   "q": 0.225,
-   "g": 6.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "FEELS SO RIGHT",
-   "q": 0.131,
-   "g": 25.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "HEAT CHECK",
-   "q": 0.143,
-   "g": 9.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "SET FOR LIFE",
-   "q": 0.06,
-   "g": 26.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 6,
-   "at": "MAIDSTONE",
-   "q": 0.071,
-   "g": 19.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "PETINGAS TWIN",
-   "q": 0.194,
-   "g": 7.75,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "TOP MANIPULATOR",
-   "q": 0.111,
-   "g": 14.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "CAPTAIN MOSLER",
-   "q": 0.05,
-   "g": 28.9,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "CAPTAIN O'SHEA",
-   "q": 0.134,
-   "g": 9.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "MARTONE",
-   "q": 0.146,
-   "g": 13.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "GOLDEN GAVIN",
-   "q": 0.179,
-   "g": 10.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "BELONGTOTHENAVY",
-   "q": 0.123,
-   "g": 11.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "PHOTOGENIC",
-   "q": 0.308,
-   "g": 9.95,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-13",
    "pist": "Oaklawn Park",
@@ -324,6 +144,78 @@
    "at": "MAP TO THE STARS",
    "q": 0.261,
    "g": 11.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "UPSIDE OUT",
+   "q": 0.153,
+   "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "HER ESSENCE",
+   "q": 0.059,
+   "g": 21.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "RINGTHEBELLEMSMARY",
+   "q": 0.11,
+   "g": 24.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "TRES JOLIE",
+   "q": 0.037,
+   "g": 116.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "MAKE HIM WAIT",
+   "q": 0.036,
+   "g": 38.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "TIZ CANDY",
+   "q": 0.036,
+   "g": 57.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "SOLDIER N DIPLOMAT",
+   "q": 0.145,
+   "g": 11.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "THE WARDEN",
+   "q": 0.333,
+   "g": 4.75,
    "kazandi": true
   },
   {
@@ -424,6 +316,114 @@
    "q": 0.14,
    "g": 46.0,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 9,
+   "at": "FOREVER FROSTY",
+   "q": 0.063,
+   "g": 25.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 9,
+   "at": "LITA MARIE",
+   "q": 0.074,
+   "g": 17.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 9,
+   "at": "STORMY CLOUD",
+   "q": 0.164,
+   "g": 7.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 9,
+   "at": "TRANQUILLO",
+   "q": 0.182,
+   "g": 10.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 9,
+   "at": "RADAR WOMAN",
+   "q": 0.074,
+   "g": 18.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 10,
+   "at": "YOU MULE",
+   "q": 0.146,
+   "g": 9.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 10,
+   "at": "TELEPORT",
+   "q": 0.293,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 10,
+   "at": "PROUD PAINTER",
+   "q": 0.064,
+   "g": 28.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 10,
+   "at": "NAMED FIREY",
+   "q": 0.049,
+   "g": 29.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 11,
+   "at": "WAR LEGEND",
+   "q": 0.086,
+   "g": 20.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 11,
+   "at": "PROUD RONIN",
+   "q": 0.086,
+   "g": 16.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 11,
+   "at": "FRACEN MACHO",
+   "q": 0.211,
+   "g": 9.0,
+   "kazandi": true
   }
  ]
 }
