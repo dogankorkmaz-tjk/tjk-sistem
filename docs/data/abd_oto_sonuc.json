@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-12 23:10 UTC",
- "kayitli_kosu": 2955,
- "eslesmeyen_kosu": 1958,
+ "uretim": "2026-12-13 01:36 UTC",
+ "kayitli_kosu": 2965,
+ "eslesmeyen_kosu": 1959,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1789,
- "kosu": 997,
+ "bahis": 1817,
+ "kosu": 1006,
  "isabet": 116,
- "roi": 0.958,
+ "roi": 0.943,
  "ga95": [
-  0.697,
-  1.232
+  0.683,
+  1.219
  ],
  "ulke": {
   "abd": {
-   "bahis": 1254,
-   "roi": 0.912
+   "bahis": 1282,
+   "roi": 0.892
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,207 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2238,
-  "kosu": 976,
+  "bahis": 2265,
+  "kosu": 985,
   "isabet": 217,
-  "roi": 0.634,
+  "roi": 0.627,
   "ga95": [
-   0.536,
-   0.735
+   0.533,
+   0.722
   ]
  },
  "bahis_t1": {
-  "bahis": 2289,
-  "kosu": 964,
+  "bahis": 2313,
+  "kosu": 973,
   "isabet": 236,
-  "roi": 0.66,
+  "roi": 0.653,
   "ga95": [
-   0.548,
-   0.794
+   0.54,
+   0.79
   ]
  },
  "bahis_t3": {
-  "bahis": 2300,
-  "kosu": 943,
-  "isabet": 251,
-  "roi": 0.675,
+  "bahis": 2326,
+  "kosu": 952,
+  "isabet": 252,
+  "roi": 0.669,
   "ga95": [
-   0.57,
-   0.808
+   0.565,
+   0.802
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "LESSAY",
-   "q": 0.15,
-   "g": 9.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "JKR COBBLER",
-   "q": 0.064,
-   "g": 29.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "SWORD",
-   "q": 0.099,
-   "g": 30.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "CAYMAN TAI",
-   "q": 0.212,
-   "g": 7.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "YES INDEED",
-   "q": 0.194,
-   "g": 8.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "CLEVER CLEMENTINE",
-   "q": 0.042,
-   "g": 190.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "FIERY SONGBIRD",
-   "q": 0.055,
-   "g": 26.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "EMMALLENE",
-   "q": 0.042,
-   "g": 30.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "MOON OVER CHOCTAW",
-   "q": 0.135,
-   "g": 13.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "REIGN CHAMPAGNE",
-   "q": 0.106,
-   "g": 19.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "TORCHED",
-   "q": 0.049,
-   "g": 41.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "HE HAS GAME",
-   "q": 0.072,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "LASTING LEGACY",
-   "q": 0.226,
-   "g": 8.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "COMES A TIME",
-   "q": 0.047,
-   "g": 37.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "MANSOURA",
-   "q": 0.036,
-   "g": 40.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SOUND OF VICTORY",
-   "q": 0.108,
-   "g": 29.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "TEXAS CYCLONE",
-   "q": 0.047,
-   "g": 56.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "GA MO TAK",
-   "q": 0.047,
-   "g": 36.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "BEN FRANKLIN",
-   "q": 0.049,
-   "g": 45.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Oaklawn Park",
@@ -333,6 +162,177 @@
    "at": "GOLD SWEEP",
    "q": 0.038,
    "g": 34.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "MASTER MULE",
+   "q": 0.291,
+   "g": 4.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "EGLISE",
+   "q": 0.145,
+   "g": 13.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "TRAVERTINE",
+   "q": 0.06,
+   "g": 40.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "STORMIEST",
+   "q": 0.037,
+   "g": 174.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "MAINSTREAM",
+   "q": 0.225,
+   "g": 5.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "MACCHIATO",
+   "q": 0.157,
+   "g": 11.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "REAL FAST",
+   "q": 0.136,
+   "g": 24.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "RAPOPORT",
+   "q": 0.149,
+   "g": 9.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "IN A JAM",
+   "q": 0.136,
+   "g": 32.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "CHARIANNA",
+   "q": 0.047,
+   "g": 70.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "R LAST LAUGH",
+   "q": 0.138,
+   "g": 11.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "KODERA GALE",
+   "q": 0.047,
+   "g": 31.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MIGHT COULD",
+   "q": 0.058,
+   "g": 37.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "AMERICA TWO FIFTY",
+   "q": 0.047,
+   "g": 42.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "WAGSTAFF",
+   "q": 0.046,
+   "g": 75.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "NEAT",
+   "q": 0.057,
+   "g": 27.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "FREE ADVICE",
+   "q": 0.035,
+   "g": 58.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "OKIRO",
+   "q": 0.054,
+   "g": 91.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "SHAPE NOTE",
+   "q": 0.174,
+   "g": 7.4,
    "kazandi": false
   },
   {
