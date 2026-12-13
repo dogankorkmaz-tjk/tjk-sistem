@@ -1,399 +1,341 @@
 {
- "gun": "2026-12-12",
- "olusturma": "2026-12-12 23:31 TR",
+ "gun": "2026-12-13",
+ "olusturma": "2026-12-13 09:25 TR",
  "kural": "AGF sırası >=3 ve uyum sırası <=2 (T131, deneysel, bahis önerisi değil)",
  "kosular": [
   {
-   "hipodrom": "adana",
+   "hipodrom": "izmir",
    "kosu": 1,
-   "saat": "14:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 9,
-     "at": "GÖKLERDE ESEN",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 6,
-     "agf": 5.77,
-     "U": -0.009
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 2,
    "saat": "14:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
    "secimler": [
     {
-     "no": 5,
-     "at": "ALÇİN SULTAN",
+     "no": 2,
+     "at": "QUEEN SEV",
      "uyum_sirasi": 1,
      "agf_sirasi": 5,
-     "agf": 5.38,
-     "U": 0.378
+     "agf": 5.68,
+     "U": 0.26
     },
-    {
-     "no": 4,
-     "at": "SERDENİZ",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 4,
-     "agf": 8.31,
-     "U": 0.224
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 3,
-   "saat": "15:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
     {
      "no": 1,
-     "at": "RÜZGAR UĞUR",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 4,
-     "agf": 12.25,
-     "U": 0.538
-    },
-    {
-     "no": 6,
-     "at": "BON CHEVAL",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 3,
-     "agf": 14.8,
-     "U": 0.412
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 4,
-   "saat": "15:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 6,
-     "at": "SILLAGE",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 7,
-     "agf": 5.45,
-     "U": 0.301
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 5,
-   "saat": "16:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 11,
-     "at": "GRACE OF SUN",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 6,
-     "agf": 7.87,
-     "U": -0.009
-    },
-    {
-     "no": 10,
-     "at": "FLASH OF POWER",
+     "at": "BOB VALDES",
      "uyum_sirasi": 2,
      "agf_sirasi": 8,
-     "agf": 1.27,
-     "U": -0.009
+     "agf": 2.25,
+     "U": 0.169
     }
    ]
   },
   {
-   "hipodrom": "adana",
-   "kosu": 6,
-   "saat": "16:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 1,
-     "at": "ÜNAL GÖZ",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 4,
-     "agf": 11.24,
-     "U": 0.598
-    },
-    {
-     "no": 12,
-     "at": "ATLAS HAN",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 12,
-     "agf": 0.74,
-     "U": 0.33
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 7,
-   "saat": "17:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 9,
-     "at": "ROLLER DEĞİŞTİ",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 6,
-     "agf": 8.73,
-     "U": 0.332
-    },
-    {
-     "no": 8,
-     "at": "BLACK AS NIGHT",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 3,
-     "agf": 13.51,
-     "U": 0.241
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
-   "kosu": 1,
-   "saat": "17:15",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 3,
-     "at": "ADALINEBOWMAN",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 6,
-     "agf": 3.27,
-     "U": 0.197
-    }
-   ]
-  },
-  {
-   "hipodrom": "adana",
-   "kosu": 8,
-   "saat": "17:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 12,
-     "at": "THAT BLOOD",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 12,
-     "agf": 0.08,
-     "U": -0.009
-    },
-    {
-     "no": 11,
-     "at": "NANOVİTSA",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 3,
-     "agf": 10.7,
-     "U": -0.009
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
+   "hipodrom": "izmir",
    "kosu": 2,
-   "saat": "17:45",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
+   "saat": "15:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
    "secimler": [
-    {
-     "no": 8,
-     "at": "GÖK MİLA",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 9,
-     "agf": 0.8,
-     "U": 0.072
-    },
     {
      "no": 5,
-     "at": "PELİTSIRTI",
+     "at": "NINJA QUEEN",
      "uyum_sirasi": 2,
-     "agf_sirasi": 6,
-     "agf": 2.23,
-     "U": -0.018
+     "agf_sirasi": 5,
+     "agf": 4.9,
+     "U": 0.193
     }
    ]
   },
   {
-   "hipodrom": "adana",
-   "kosu": 9,
-   "saat": "18:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 1,
-     "at": "SOUTHERN SECRET",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 11,
-     "agf": 1.52,
-     "U": 0.282
-    },
-    {
-     "no": 3,
-     "at": "SİGUEME",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 17,
-     "agf": 0.24,
-     "U": 0.074
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
+   "hipodrom": "izmir",
    "kosu": 3,
-   "saat": "18:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
+   "saat": "15:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
    "secimler": [
     {
      "no": 10,
-     "at": "TONCHI",
+     "at": "WALTZ WITH DREAMS",
      "uyum_sirasi": 1,
-     "agf_sirasi": 10,
-     "agf": 0.3,
-     "U": 0.225
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
-   "kosu": 4,
-   "saat": "19:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 6,
-     "at": "ELLİYEDİ",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 5,
-     "agf": 10.77,
-     "U": 0.263
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
-   "kosu": 5,
-   "saat": "19:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 11,
-     "at": "SECRET TIME",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 6,
-     "agf": 2.27,
-     "U": 0.097
-    },
-    {
-     "no": 4,
-     "at": "CRAFTY WARRIOR",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 4,
-     "agf": 3.85,
-     "U": 0.09
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
-   "kosu": 6,
-   "saat": "20:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 1,
-     "at": "DARK MONEY",
-     "uyum_sirasi": 1,
-     "agf_sirasi": 7,
-     "agf": 3.16,
-     "U": 0.306
+     "agf_sirasi": 9,
+     "agf": 5.17,
+     "U": 0.249
     },
     {
      "no": 8,
-     "at": "PRENS LAUTARO",
+     "at": "KUZEY EFESİ",
      "uyum_sirasi": 2,
-     "agf_sirasi": 3,
-     "agf": 20.61,
-     "U": 0.255
+     "agf_sirasi": 7,
+     "agf": 6.13,
+     "U": 0.245
     }
    ]
   },
   {
-   "hipodrom": "istanbul",
+   "hipodrom": "izmir",
+   "kosu": 4,
+   "saat": "16:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 1,
+     "at": "ALTIN KÜPELİ",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 11,
+     "agf": 0.7,
+     "U": 0.038
+    }
+   ]
+  },
+  {
+   "hipodrom": "izmir",
+   "kosu": 5,
+   "saat": "16:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 6,
+     "at": "KIVIRCIKKIZ",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 10,
+     "agf": 1.0,
+     "U": 0.005
+    }
+   ]
+  },
+  {
+   "hipodrom": "izmir",
+   "kosu": 6,
+   "saat": "17:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 1,
+     "at": "ASALETLİ ÇOCUK",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 8,
+     "agf": 1.49,
+     "U": 0.456
+    },
+    {
+     "no": 4,
+     "at": "KINDBERO",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 4,
+     "agf": 14.02,
+     "U": 0.399
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 1,
+   "saat": "17:15",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 2,
+     "at": "STAR WIZARD",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 8,
+     "agf": 2.32,
+     "U": 0.279
+    }
+   ]
+  },
+  {
+   "hipodrom": "izmir",
    "kosu": 7,
-   "saat": "20:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
+   "saat": "17:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 10,
+     "at": "DR ZELİHA",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 10,
+     "agf": 0.63,
+     "U": 0.102
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 2,
+   "saat": "17:45",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": []
+  },
+  {
+   "hipodrom": "izmir",
+   "kosu": 8,
+   "saat": "18:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 2,
+     "at": "AYGEZEN",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 3,
+     "agf": 7.17,
+     "U": 0.159
+    },
+    {
+     "no": 4,
+     "at": "EFSANEVİTAY",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 5,
+     "agf": 5.65,
+     "U": 0.073
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 3,
+   "saat": "18:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
    "secimler": [
     {
      "no": 5,
-     "at": "KARTAL",
+     "at": "TORPİL",
      "uyum_sirasi": 1,
      "agf_sirasi": 4,
-     "agf": 4.43,
-     "U": 0.384
+     "agf": 16.29,
+     "U": 0.482
     }
    ]
   },
   {
-   "hipodrom": "istanbul",
-   "kosu": 8,
-   "saat": "21:00",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
+   "hipodrom": "adana",
+   "kosu": 4,
+   "saat": "19:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
    "secimler": [
     {
-     "no": 7,
-     "at": "WINNER GETS IT ALL",
-     "uyum_sirasi": 2,
-     "agf_sirasi": 6,
-     "agf": 11.41,
-     "U": 0.134
-    }
-   ]
-  },
-  {
-   "hipodrom": "istanbul",
-   "kosu": 9,
-   "saat": "21:30",
-   "agf_saat": "09:32",
-   "kayit_saati": "2026-12-12 09:43",
-   "secimler": [
-    {
-     "no": 4,
-     "at": "ÇINARALTI KIZI",
+     "no": 5,
+     "at": "UMUTSER",
      "uyum_sirasi": 1,
-     "agf_sirasi": 11,
-     "agf": 1.61,
-     "U": 0.501
+     "agf_sirasi": 3,
+     "agf": 11.05,
+     "U": 0.071
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 5,
+   "saat": "19:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 12,
+     "at": "FRÜHLİNG",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 5,
+     "agf": 8.09,
+     "U": 0.224
     },
     {
-     "no": 3,
-     "at": "ESDRAGON",
+     "no": 1,
+     "at": "ERULİNA",
      "uyum_sirasi": 2,
-     "agf_sirasi": 3,
-     "agf": 5.1,
-     "U": 0.348
+     "agf_sirasi": 11,
+     "agf": 2.08,
+     "U": 0.159
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 6,
+   "saat": "20:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 1,
+     "at": "ETERNAL WOLF",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 4,
+     "agf": 13.92,
+     "U": 0.094
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 7,
+   "saat": "20:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 3,
+     "at": "İSKİT ALP",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 4,
+     "agf": 3.24,
+     "U": 0.067
+    },
+    {
+     "no": 6,
+     "at": "SİYAH PENÇE",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 6,
+     "agf": 1.02,
+     "U": -0.02
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 8,
+   "saat": "21:00",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 3,
+     "at": "SHINING FORCE",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 7,
+     "agf": 1.48,
+     "U": 0.358
+    }
+   ]
+  },
+  {
+   "hipodrom": "adana",
+   "kosu": 9,
+   "saat": "21:30",
+   "agf_saat": "09:16",
+   "kayit_saati": "2026-12-13 09:25",
+   "secimler": [
+    {
+     "no": 5,
+     "at": "HÜLYA ÇİÇEĞİ",
+     "uyum_sirasi": 1,
+     "agf_sirasi": 10,
+     "agf": 1.02,
+     "U": 0.113
+    },
+    {
+     "no": 4,
+     "at": "BITTERSWEET",
+     "uyum_sirasi": 2,
+     "agf_sirasi": 5,
+     "agf": 5.46,
+     "U": 0.103
     }
    ]
   }

@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 02:02 UTC",
- "kayitli_kosu": 2966,
- "eslesmeyen_kosu": 1958,
+ "uretim": "2026-12-13 06:25 UTC",
+ "kayitli_kosu": 2968,
+ "eslesmeyen_kosu": 1956,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1824,
- "kosu": 1008,
- "isabet": 116,
- "roi": 0.939,
+ "bahis": 1845,
+ "kosu": 1012,
+ "isabet": 119,
+ "roi": 0.947,
  "ga95": [
-  0.681,
+  0.692,
   1.219
  ],
  "ulke": {
   "abd": {
-   "bahis": 1289,
-   "roi": 0.887
+   "bahis": 1310,
+   "roi": 0.899
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2275,
-  "kosu": 987,
-  "isabet": 217,
-  "roi": 0.624,
+  "bahis": 2294,
+  "kosu": 991,
+  "isabet": 218,
+  "roi": 0.622,
   "ga95": [
    0.532,
-   0.718
+   0.715
   ]
  },
  "bahis_t1": {
-  "bahis": 2323,
-  "kosu": 975,
-  "isabet": 236,
+  "bahis": 2341,
+  "kosu": 979,
+  "isabet": 238,
   "roi": 0.65,
   "ga95": [
-   0.537,
-   0.79
+   0.538,
+   0.789
   ]
  },
  "bahis_t3": {
-  "bahis": 2336,
-  "kosu": 954,
-  "isabet": 252,
-  "roi": 0.666,
+  "bahis": 2347,
+  "kosu": 958,
+  "isabet": 254,
+  "roi": 0.668,
   "ga95": [
-   0.562,
-   0.801
+   0.564,
+   0.802
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "POSTMARK",
-   "q": 0.096,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "DARK SKY",
-   "q": 0.066,
-   "g": 36.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "PRAIRIE AVENUE",
-   "q": 0.034,
-   "g": 38.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "IRON SAND",
-   "q": 0.301,
-   "g": 4.6,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "CAT ON TIME",
-   "q": 0.089,
-   "g": 15.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "DOUBLECENTS",
-   "q": 0.178,
-   "g": 7.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "GOLD SWEEP",
-   "q": 0.038,
-   "g": 34.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "MASTER MULE",
-   "q": 0.291,
-   "g": 4.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-12",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "EGLISE",
-   "q": 0.145,
-   "g": 13.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-12",
    "pist": "Turfway Park",
@@ -333,6 +252,87 @@
    "at": "DARE TO FLY",
    "q": 0.078,
    "g": 70.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "HELLO HELLO HELLO",
+   "q": 0.036,
+   "g": 69.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "PRINCESS ATTITUDE",
+   "q": 0.108,
+   "g": 15.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "JUST RUTHLESS",
+   "q": 0.125,
+   "g": 14.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "ULTIMATE AUTHORITY",
+   "q": 0.047,
+   "g": 27.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "DEFIANT LASS",
+   "q": 0.068,
+   "g": 32.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 7,
+   "at": "SHORE WAR",
+   "q": 0.024,
+   "g": 379.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "MAYBE GOLD",
+   "q": 0.124,
+   "g": 19.85,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "MISS MIT",
+   "q": 0.054,
+   "g": 30.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-12",
+   "pist": "Turfway Park",
+   "kosu": 8,
+   "at": "A ROAD TO CONQUEST",
+   "q": 0.041,
+   "g": 90.65,
    "kazandi": false
   },
   {
