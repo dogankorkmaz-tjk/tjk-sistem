@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 20:27 UTC",
- "kayitli_kosu": 3074,
- "eslesmeyen_kosu": 2036,
+ "uretim": "2026-12-13 21:30 UTC",
+ "kayitli_kosu": 3089,
+ "eslesmeyen_kosu": 2042,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1898,
- "kosu": 1038,
- "isabet": 123,
- "roi": 0.937,
+ "bahis": 1924,
+ "kosu": 1047,
+ "isabet": 127,
+ "roi": 0.969,
  "ga95": [
-  0.696,
-  1.199
+  0.723,
+  1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1363,
-   "roi": 0.887
+   "bahis": 1389,
+   "roi": 0.932
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,206 +35,44 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2365,
-  "kosu": 1017,
-  "isabet": 223,
-  "roi": 0.617,
+  "bahis": 2389,
+  "kosu": 1026,
+  "isabet": 225,
+  "roi": 0.613,
   "ga95": [
-   0.529,
-   0.711
+   0.525,
+   0.707
   ]
  },
  "bahis_t1": {
-  "bahis": 2413,
-  "kosu": 1005,
-  "isabet": 245,
-  "roi": 0.646,
+  "bahis": 2439,
+  "kosu": 1014,
+  "isabet": 246,
+  "roi": 0.64,
   "ga95": [
-   0.539,
-   0.775
+   0.534,
+   0.769
   ]
  },
  "bahis_t3": {
-  "bahis": 2411,
-  "kosu": 984,
-  "isabet": 262,
-  "roi": 0.667,
+  "bahis": 2441,
+  "kosu": 993,
+  "isabet": 265,
+  "roi": 0.662,
   "ga95": [
-   0.567,
-   0.795
+   0.562,
+   0.79
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "HANKSDIVININGROD",
-   "q": 0.13,
-   "g": 18.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "CAN GROUP",
-   "q": 0.213,
-   "g": 8.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "LEXINGTON PIKE",
-   "q": 0.038,
-   "g": 62.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "GALLIPOLI GIRL",
-   "q": 0.037,
-   "g": 35.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "GIANT SENSE",
-   "q": 0.06,
-   "g": 24.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "PEGGIE CASTLE",
-   "q": 0.048,
-   "g": 61.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "DANCING MIRACLE",
-   "q": 0.172,
-   "g": 15.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "AVERY'S WONDERLAND",
-   "q": 0.086,
-   "g": 42.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "ANGIE'S ANGEL",
-   "q": 0.025,
-   "g": 69.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
    "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "LICENSE TO STEAL",
-   "q": 0.139,
-   "g": 10.55,
+   "kosu": 5,
+   "at": "GRIT N GRACE",
+   "q": 0.203,
+   "g": 6.9,
    "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "REBEL MOON",
-   "q": 0.279,
-   "g": 6.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "ROSE JUBILEE",
-   "q": 0.117,
-   "g": 14.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "GOLDEN MIST",
-   "q": 0.233,
-   "g": 6.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "CHARMING GAIL",
-   "q": 0.181,
-   "g": 32.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "TRUST THE PROCESS",
-   "q": 0.103,
-   "g": 26.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "ARRIVE ALIVE",
-   "q": 0.103,
-   "g": 16.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "COLDSPRING",
-   "q": 0.144,
-   "g": 12.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "LACEY'S ACE",
-   "q": 0.148,
-   "g": 12.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "CAIRO EMPRESS",
-   "q": 0.313,
-   "g": 4.85,
-   "kazandi": true
   },
   {
    "gun": "2026-12-13",
@@ -252,6 +90,15 @@
    "at": "DEMERE ROAD",
    "q": 0.175,
    "g": 8.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "BERT'S KNOTY GIRL",
+   "q": 0.073,
+   "g": 24.0,
    "kazandi": false
   },
   {
@@ -346,6 +193,42 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "CAPTAIN MOSLER",
+   "q": 0.05,
+   "g": 28.9,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "CAPTAIN O'SHEA",
+   "q": 0.134,
+   "g": 9.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "MARTONE",
+   "q": 0.146,
+   "g": 13.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "GOLDEN GAVIN",
+   "q": 0.179,
+   "g": 10.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Oaklawn Park",
    "kosu": 3,
    "at": "BELONGTOTHENAVY",
@@ -400,6 +283,51 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "MADETHEDEAN'SLIST",
+   "q": 0.053,
+   "g": 29.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "BUCK O FIVE",
+   "q": 0.155,
+   "g": 14.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "WAY UP NORTH",
+   "q": 0.122,
+   "g": 25.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "PALACE ROCK",
+   "q": 0.053,
+   "g": 29.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "MAP TO THE STARS",
+   "q": 0.261,
+   "g": 11.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Woodbine",
    "kosu": 6,
    "at": "BENNYS JETS",
@@ -423,6 +351,78 @@
    "at": "B THE KING",
    "q": 0.241,
    "g": 9.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 7,
+   "at": "GOLDFORSUMMER",
+   "q": 0.075,
+   "g": 80.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 7,
+   "at": "GOLDEN SUNSET",
+   "q": 0.039,
+   "g": 50.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "SUNNY'S RAINBOW",
+   "q": 0.197,
+   "g": 9.15,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "ROOKIE RISING",
+   "q": 0.089,
+   "g": 49.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "ON SCREEN",
+   "q": 0.076,
+   "g": 69.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "SOLO VERDICT",
+   "q": 0.061,
+   "g": 27.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "INFINITE DREAM",
+   "q": 0.047,
+   "g": 69.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 8,
+   "at": "WAR MARSHALL",
+   "q": 0.14,
+   "g": 46.0,
    "kazandi": false
   }
  ]
