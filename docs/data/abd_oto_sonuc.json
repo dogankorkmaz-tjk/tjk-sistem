@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 20:13 UTC",
- "kayitli_kosu": 3071,
+ "uretim": "2026-12-13 20:27 UTC",
+ "kayitli_kosu": 3074,
  "eslesmeyen_kosu": 2036,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1889,
- "kosu": 1035,
- "isabet": 122,
- "roi": 0.939,
+ "bahis": 1898,
+ "kosu": 1038,
+ "isabet": 123,
+ "roi": 0.937,
  "ga95": [
-  0.697,
-  1.201
+  0.696,
+  1.199
  ],
  "ulke": {
   "abd": {
-   "bahis": 1354,
-   "roi": 0.889
+   "bahis": 1363,
+   "roi": 0.887
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2361,
-  "kosu": 1014,
-  "isabet": 225,
-  "roi": 0.62,
+  "bahis": 2365,
+  "kosu": 1017,
+  "isabet": 223,
+  "roi": 0.617,
   "ga95": [
-   0.532,
-   0.713
+   0.529,
+   0.711
   ]
  },
  "bahis_t1": {
   "bahis": 2413,
-  "kosu": 1002,
+  "kosu": 1005,
   "isabet": 245,
-  "roi": 0.647,
+  "roi": 0.646,
   "ga95": [
-   0.54,
+   0.539,
    0.775
   ]
  },
  "bahis_t3": {
-  "bahis": 2409,
-  "kosu": 981,
-  "isabet": 261,
+  "bahis": 2411,
+  "kosu": 984,
+  "isabet": 262,
   "roi": 0.667,
   "ga95": [
    0.567,
@@ -65,87 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "STICKUPWITHOUTAGUN",
-   "q": 0.048,
-   "g": 54.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "FORTUNE HILL",
-   "q": 0.087,
-   "g": 21.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "SIN NOMBRE",
-   "q": 0.037,
-   "g": 65.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "NANTZ",
-   "q": 0.087,
-   "g": 27.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "MORE CHAMPAGNE",
-   "q": 0.222,
-   "g": 6.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "QUEEN CELINE",
-   "q": 0.071,
-   "g": 19.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "AS PRETTY SHE IS",
-   "q": 0.037,
-   "g": 36.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "DOWNTOWN CHANNEL",
-   "q": 0.173,
-   "g": 11.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "BROKEALLTHERULES",
-   "q": 0.142,
-   "g": 10.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Belmont Park",
@@ -301,6 +220,24 @@
   },
   {
    "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "LACEY'S ACE",
+   "q": 0.148,
+   "g": 12.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "CAIRO EMPRESS",
+   "q": 0.313,
+   "g": 4.85,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
    "pist": "Gulfstream",
    "kosu": 4,
    "at": "ALL LIGHT LONG",
@@ -424,6 +361,69 @@
    "q": 0.308,
    "g": 9.95,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "HERO'S MEDAL",
+   "q": 0.17,
+   "g": 11.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "RERALLY",
+   "q": 0.192,
+   "g": 8.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "SPEED BIAS",
+   "q": 0.219,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "AMEDEUS MUSIC",
+   "q": 0.085,
+   "g": 38.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 6,
+   "at": "BENNYS JETS",
+   "q": 0.046,
+   "g": 68.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 6,
+   "at": "FRAC RIGHT",
+   "q": 0.06,
+   "g": 45.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 6,
+   "at": "B THE KING",
+   "q": 0.241,
+   "g": 9.65,
+   "kazandi": false
   }
  ]
 }
