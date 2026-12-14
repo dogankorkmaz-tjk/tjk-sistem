@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-14 01:42 UTC",
+ "uretim": "2026-12-14 01:49 UTC",
  "kayitli_kosu": 3106,
- "eslesmeyen_kosu": 2041,
+ "eslesmeyen_kosu": 2040,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1974,
- "kosu": 1065,
- "isabet": 130,
+ "bahis": 1979,
+ "kosu": 1066,
+ "isabet": 131,
  "roi": 0.961,
  "ga95": [
-  0.722,
+  0.723,
   1.21
  ],
  "ulke": {
   "abd": {
-   "bahis": 1439,
-   "roi": 0.922
+   "bahis": 1444,
+   "roi": 0.923
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2463,
-  "kosu": 1044,
+  "bahis": 2470,
+  "kosu": 1045,
   "isabet": 234,
-  "roi": 0.618,
+  "roi": 0.617,
   "ga95": [
-   0.534,
-   0.709
+   0.532,
+   0.707
   ]
  },
  "bahis_t1": {
-  "bahis": 2510,
-  "kosu": 1032,
+  "bahis": 2517,
+  "kosu": 1033,
   "isabet": 254,
-  "roi": 0.645,
+  "roi": 0.643,
   "ga95": [
-   0.543,
-   0.77
+   0.541,
+   0.768
   ]
  },
  "bahis_t3": {
-  "bahis": 2512,
-  "kosu": 1011,
+  "bahis": 2519,
+  "kosu": 1012,
   "isabet": 271,
-  "roi": 0.662,
+  "roi": 0.66,
   "ga95": [
-   0.566,
-   0.785
+   0.564,
+   0.784
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "PAUL'S GUITAR",
-   "q": 0.036,
-   "g": 50.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "CHATTERFIELD",
-   "q": 0.053,
-   "g": 28.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "RICHIESONAROLL",
-   "q": 0.086,
-   "g": 18.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "VERSED",
-   "q": 0.141,
-   "g": 33.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "KUCH",
-   "q": 0.069,
-   "g": 20.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Turfway Park",
@@ -153,6 +108,51 @@
    "at": "SHEWONTBUDGE",
    "q": 0.125,
    "g": 11.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "SECRET OPERATION",
+   "q": 0.055,
+   "g": 27.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "INTO GOLDEN ROAD",
+   "q": 0.088,
+   "g": 37.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "PATTY'S GIRL",
+   "q": 0.164,
+   "g": 14.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "MISS PEABODY",
+   "q": 0.287,
+   "g": 5.85,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 6,
+   "at": "SHESMYHUCKLEBERRY",
+   "q": 0.055,
+   "g": 37.9,
    "kazandi": false
   },
   {
