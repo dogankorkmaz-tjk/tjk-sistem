@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 13:59 UTC",
- "kayitli_kosu": 3138,
- "eslesmeyen_kosu": 2065,
+ "uretim": "2026-12-14 14:19 UTC",
+ "kayitli_kosu": 3141,
+ "eslesmeyen_kosu": 2067,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1991,
- "kosu": 1073,
+ "bahis": 1993,
+ "kosu": 1074,
  "isabet": 133,
- "roi": 0.965,
+ "roi": 0.964,
  "ga95": [
   0.723,
-  1.212
+  1.211
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 307,
-   "roi": 1.055
+   "bahis": 309,
+   "roi": 1.048
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2504,
-  "kosu": 1052,
-  "isabet": 240,
+  "bahis": 2516,
+  "kosu": 1053,
+  "isabet": 241,
   "roi": 0.618,
   "ga95": [
    0.538,
-   0.703
+   0.702
   ]
  },
  "bahis_t1": {
-  "bahis": 2552,
-  "kosu": 1040,
-  "isabet": 260,
-  "roi": 0.644,
+  "bahis": 2564,
+  "kosu": 1041,
+  "isabet": 261,
+  "roi": 0.643,
   "ga95": [
-   0.544,
-   0.766
+   0.545,
+   0.765
   ]
  },
  "bahis_t3": {
-  "bahis": 2555,
-  "kosu": 1019,
-  "isabet": 276,
-  "roi": 0.659,
+  "bahis": 2567,
+  "kosu": 1020,
+  "isabet": 277,
+  "roi": 0.658,
   "ga95": [
    0.566,
-   0.776
+   0.775
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "MORMONEYTOSTART",
-   "q": 0.03,
-   "g": 48.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "CELTIC FLAME",
-   "q": 0.19,
-   "g": 7.1,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-13",
    "pist": "Turfway Park",
@@ -423,6 +405,24 @@
    "at": "TEUMESSIAS FOX",
    "q": 0.08,
    "g": 18.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "UZINCSO",
+   "q": 0.129,
+   "g": 14.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "INFANTRY OFFICER",
+   "q": 0.03,
+   "g": 42.8,
    "kazandi": false
   }
  ]
