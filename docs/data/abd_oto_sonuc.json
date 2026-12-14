@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-13 22:53 UTC",
- "kayitli_kosu": 3098,
+ "uretim": "2026-12-14 01:23 UTC",
+ "kayitli_kosu": 3106,
  "eslesmeyen_kosu": 2041,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1951,
- "kosu": 1057,
+ "bahis": 1974,
+ "kosu": 1065,
  "isabet": 130,
- "roi": 0.972,
+ "roi": 0.961,
  "ga95": [
-  0.728,
-  1.222
+  0.722,
+  1.21
  ],
  "ulke": {
   "abd": {
-   "bahis": 1416,
-   "roi": 0.937
+   "bahis": 1439,
+   "roi": 0.922
   },
   "birlesik-krallik": {
    "bahis": 302,
@@ -35,188 +35,125 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2431,
-  "kosu": 1036,
-  "isabet": 231,
+  "bahis": 2463,
+  "kosu": 1044,
+  "isabet": 234,
   "roi": 0.618,
   "ga95": [
-   0.532,
-   0.71
+   0.534,
+   0.709
   ]
  },
  "bahis_t1": {
-  "bahis": 2480,
-  "kosu": 1024,
-  "isabet": 251,
-  "roi": 0.644,
+  "bahis": 2510,
+  "kosu": 1032,
+  "isabet": 254,
+  "roi": 0.645,
   "ga95": [
-   0.54,
-   0.771
+   0.543,
+   0.77
   ]
  },
  "bahis_t3": {
-  "bahis": 2477,
-  "kosu": 1003,
-  "isabet": 269,
-  "roi": 0.666,
+  "bahis": 2512,
+  "kosu": 1011,
+  "isabet": 271,
+  "roi": 0.662,
   "ga95": [
-   0.568,
-   0.792
+   0.566,
+   0.785
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "HERO'S MEDAL",
-   "q": 0.17,
-   "g": 11.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "RERALLY",
-   "q": 0.192,
-   "g": 8.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "SPEED BIAS",
-   "q": 0.219,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "AMEDEUS MUSIC",
-   "q": 0.085,
-   "g": 38.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "MADETHEDEAN'SLIST",
-   "q": 0.053,
-   "g": 29.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "BUCK O FIVE",
-   "q": 0.155,
-   "g": 14.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "WAY UP NORTH",
-   "q": 0.122,
-   "g": 25.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "PALACE ROCK",
-   "q": 0.053,
-   "g": 29.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "MAP TO THE STARS",
-   "q": 0.261,
-   "g": 11.5,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "UPSIDE OUT",
-   "q": 0.153,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "HER ESSENCE",
-   "q": 0.059,
-   "g": 21.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "RINGTHEBELLEMSMARY",
-   "q": 0.11,
-   "g": 24.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "TRES JOLIE",
-   "q": 0.037,
-   "g": 116.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "MAKE HIM WAIT",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "PAUL'S GUITAR",
    "q": 0.036,
-   "g": 38.4,
+   "g": 50.55,
    "kazandi": false
   },
   {
    "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "TIZ CANDY",
-   "q": 0.036,
-   "g": 57.45,
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "CHATTERFIELD",
+   "q": 0.053,
+   "g": 28.75,
    "kazandi": false
   },
   {
    "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "SOLDIER N DIPLOMAT",
-   "q": 0.145,
-   "g": 11.05,
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "RICHIESONAROLL",
+   "q": 0.086,
+   "g": 18.75,
    "kazandi": false
   },
   {
    "gun": "2026-12-13",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "THE WARDEN",
-   "q": 0.333,
-   "g": 4.75,
-   "kazandi": true
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "VERSED",
+   "q": 0.141,
+   "g": 33.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "KUCH",
+   "q": 0.069,
+   "g": 20.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "WHATEVER",
+   "q": 0.084,
+   "g": 29.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "FOUR DIMES",
+   "q": 0.126,
+   "g": 16.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "UNCONNECTED",
+   "q": 0.047,
+   "g": 43.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 4,
+   "at": "JR BARTHOLOMEW",
+   "q": 0.084,
+   "g": 15.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Turfway Park",
+   "kosu": 5,
+   "at": "SHEWONTBUDGE",
+   "q": 0.125,
+   "g": 11.2,
+   "kazandi": false
   },
   {
    "gun": "2026-12-13",
@@ -424,6 +361,69 @@
    "q": 0.211,
    "g": 9.0,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 12,
+   "at": "COOL KISS",
+   "q": 0.246,
+   "g": 5.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 12,
+   "at": "MAGNA TIME",
+   "q": 0.191,
+   "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 12,
+   "at": "TWIN CITY",
+   "q": 0.078,
+   "g": 19.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 13,
+   "at": "POSTURING",
+   "q": 0.087,
+   "g": 17.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 13,
+   "at": "ARMINO",
+   "q": 0.037,
+   "g": 47.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 13,
+   "at": "TIGER TOWN",
+   "q": 0.037,
+   "g": 59.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-13",
+   "pist": "Woodbine",
+   "kosu": 13,
+   "at": "AMERICAN DECISION",
+   "q": 0.112,
+   "g": 14.6,
+   "kazandi": false
   }
  ]
 }
