@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 14:33 UTC",
- "kayitli_kosu": 3146,
- "eslesmeyen_kosu": 2072,
+ "uretim": "2026-12-14 14:48 UTC",
+ "kayitli_kosu": 3148,
+ "eslesmeyen_kosu": 2073,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1993,
- "kosu": 1074,
+ "bahis": 1995,
+ "kosu": 1075,
  "isabet": 133,
- "roi": 0.964,
+ "roi": 0.963,
  "ga95": [
-  0.723,
-  1.211
+  0.722,
+  1.21
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 309,
-   "roi": 1.048
+   "bahis": 311,
+   "roi": 1.041
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2516,
-  "kosu": 1053,
+  "bahis": 2520,
+  "kosu": 1054,
   "isabet": 241,
-  "roi": 0.618,
+  "roi": 0.617,
   "ga95": [
    0.538,
-   0.702
+   0.701
   ]
  },
  "bahis_t1": {
-  "bahis": 2564,
-  "kosu": 1041,
+  "bahis": 2568,
+  "kosu": 1042,
   "isabet": 261,
-  "roi": 0.643,
+  "roi": 0.642,
   "ga95": [
-   0.545,
-   0.765
+   0.544,
+   0.763
   ]
  },
  "bahis_t3": {
-  "bahis": 2567,
-  "kosu": 1020,
+  "bahis": 2576,
+  "kosu": 1021,
   "isabet": 277,
-  "roi": 0.658,
+  "roi": 0.656,
   "ga95": [
-   0.566,
-   0.775
+   0.563,
+   0.772
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "DISPERSION",
-   "q": 0.085,
-   "g": 15.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "RULOOKINFORRAYRAY",
-   "q": 0.109,
-   "g": 14.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Turfway Park",
@@ -423,6 +405,24 @@
    "at": "INFANTRY OFFICER",
    "q": 0.03,
    "g": 42.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "STANIEL CAY",
+   "q": 0.179,
+   "g": 7.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "SEDGEMOOR",
+   "q": 0.031,
+   "g": 46.6,
    "kazandi": false
   }
  ]
