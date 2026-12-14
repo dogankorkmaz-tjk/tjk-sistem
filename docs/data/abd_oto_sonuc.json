@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 12:28 UTC",
- "kayitli_kosu": 3121,
- "eslesmeyen_kosu": 2051,
+ "uretim": "2026-12-14 12:43 UTC",
+ "kayitli_kosu": 3124,
+ "eslesmeyen_kosu": 2053,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1987,
- "kosu": 1070,
+ "bahis": 1989,
+ "kosu": 1071,
  "isabet": 133,
- "roi": 0.967,
+ "roi": 0.966,
  "ga95": [
-  0.726,
-  1.214
+  0.725,
+  1.213
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 303,
-   "roi": 1.069
+   "bahis": 305,
+   "roi": 1.062
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2495,
-  "kosu": 1049,
-  "isabet": 237,
-  "roi": 0.617,
+  "bahis": 2497,
+  "kosu": 1050,
+  "isabet": 238,
+  "roi": 0.618,
   "ga95": [
-   0.537,
-   0.702
+   0.538,
+   0.703
   ]
  },
  "bahis_t1": {
-  "bahis": 2543,
-  "kosu": 1037,
-  "isabet": 257,
+  "bahis": 2546,
+  "kosu": 1038,
+  "isabet": 258,
   "roi": 0.643,
   "ga95": [
-   0.543,
+   0.544,
    0.766
   ]
  },
  "bahis_t3": {
-  "bahis": 2545,
-  "kosu": 1016,
-  "isabet": 274,
+  "bahis": 2548,
+  "kosu": 1017,
+  "isabet": 275,
   "roi": 0.66,
   "ga95": [
-   0.566,
-   0.777
+   0.567,
+   0.778
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "MISS PEABODY",
-   "q": 0.287,
-   "g": 5.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "SHESMYHUCKLEBERRY",
-   "q": 0.055,
-   "g": 37.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Turfway Park",
@@ -423,6 +405,24 @@
    "at": "QUAI LOUIS",
    "q": 0.11,
    "g": 20.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "CAPRICIOUS STAR",
+   "q": 0.288,
+   "g": 5.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "ZIRCONIC",
+   "q": 0.108,
+   "g": 14.65,
    "kazandi": false
   }
  ]
