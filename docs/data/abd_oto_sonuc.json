@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 18:18 UTC",
- "kayitli_kosu": 3172,
- "eslesmeyen_kosu": 2092,
+ "uretim": "2026-12-14 18:39 UTC",
+ "kayitli_kosu": 3174,
+ "eslesmeyen_kosu": 2093,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2006,
- "kosu": 1080,
- "isabet": 134,
- "roi": 0.965,
+ "bahis": 2008,
+ "kosu": 1081,
+ "isabet": 135,
+ "roi": 0.986,
  "ga95": [
-  0.726,
-  1.211
+  0.743,
+  1.232
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 322,
-   "roi": 1.051
+   "bahis": 324,
+   "roi": 1.18
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2538,
-  "kosu": 1059,
-  "isabet": 242,
-  "roi": 0.618,
+  "bahis": 2540,
+  "kosu": 1060,
+  "isabet": 243,
+  "roi": 0.635,
   "ga95": [
-   0.539,
-   0.702
+   0.549,
+   0.73
   ]
  },
  "bahis_t1": {
-  "bahis": 2586,
-  "kosu": 1047,
-  "isabet": 262,
-  "roi": 0.644,
+  "bahis": 2588,
+  "kosu": 1048,
+  "isabet": 263,
+  "roi": 0.66,
   "ga95": [
-   0.545,
-   0.764
+   0.554,
+   0.784
   ]
  },
  "bahis_t3": {
-  "bahis": 2592,
-  "kosu": 1026,
-  "isabet": 278,
-  "roi": 0.658,
+  "bahis": 2594,
+  "kosu": 1027,
+  "isabet": 279,
+  "roi": 0.674,
   "ga95": [
-   0.566,
-   0.772
+   0.578,
+   0.796
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "WAR MARSHALL",
-   "q": 0.14,
-   "g": 46.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "FOREVER FROSTY",
-   "q": 0.063,
-   "g": 25.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +405,24 @@
    "at": "PUZZLE HEAD",
    "q": 0.096,
    "g": 14.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "EASTON ARROW",
+   "q": 0.106,
+   "g": 18.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "TWO STEPS TWICE",
+   "q": 0.065,
+   "g": 43.85,
    "kazandi": true
   }
  ]
