@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-14 20:13 UTC",
+ "uretim": "2026-12-14 20:26 UTC",
  "kayitli_kosu": 3190,
- "eslesmeyen_kosu": 2106,
+ "eslesmeyen_kosu": 2105,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2011,
- "kosu": 1084,
+ "bahis": 2012,
+ "kosu": 1085,
  "isabet": 135,
  "roi": 0.984,
  "ga95": [
   0.743,
-  1.23
+  1.229
  ],
  "ulke": {
   "abd": {
-   "bahis": 1451,
+   "bahis": 1452,
    "roi": 0.931
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2544,
-  "kosu": 1063,
+  "bahis": 2552,
+  "kosu": 1064,
   "isabet": 244,
-  "roi": 0.635,
+  "roi": 0.633,
   "ga95": [
-   0.549,
-   0.73
+   0.548,
+   0.725
   ]
  },
  "bahis_t1": {
-  "bahis": 2592,
-  "kosu": 1051,
+  "bahis": 2598,
+  "kosu": 1052,
   "isabet": 264,
-  "roi": 0.66,
+  "roi": 0.658,
   "ga95": [
    0.554,
-   0.784
+   0.781
   ]
  },
  "bahis_t3": {
-  "bahis": 2596,
-  "kosu": 1030,
-  "isabet": 280,
-  "roi": 0.674,
+  "bahis": 2597,
+  "kosu": 1031,
+  "isabet": 281,
+  "roi": 0.675,
   "ga95": [
    0.578,
-   0.796
+   0.797
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "RADAR WOMAN",
-   "q": 0.074,
-   "g": 18.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +414,15 @@
    "at": "KIPP KELLY",
    "q": 0.191,
    "g": 7.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "HOLY BULLET",
+   "q": 0.081,
+   "g": 28.3,
    "kazandi": false
   }
  ]
