@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 18:39 UTC",
- "kayitli_kosu": 3174,
- "eslesmeyen_kosu": 2093,
+ "uretim": "2026-12-14 18:53 UTC",
+ "kayitli_kosu": 3177,
+ "eslesmeyen_kosu": 2095,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2008,
- "kosu": 1081,
+ "bahis": 2009,
+ "kosu": 1082,
  "isabet": 135,
- "roi": 0.986,
+ "roi": 0.985,
  "ga95": [
   0.743,
-  1.232
+  1.231
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 324,
-   "roi": 1.18
+   "bahis": 325,
+   "roi": 1.176
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2540,
-  "kosu": 1060,
-  "isabet": 243,
+  "bahis": 2541,
+  "kosu": 1061,
+  "isabet": 244,
   "roi": 0.635,
   "ga95": [
-   0.549,
-   0.73
+   0.55,
+   0.732
   ]
  },
  "bahis_t1": {
-  "bahis": 2588,
-  "kosu": 1048,
-  "isabet": 263,
-  "roi": 0.66,
+  "bahis": 2589,
+  "kosu": 1049,
+  "isabet": 264,
+  "roi": 0.661,
   "ga95": [
    0.554,
-   0.784
+   0.785
   ]
  },
  "bahis_t3": {
-  "bahis": 2594,
-  "kosu": 1027,
-  "isabet": 279,
-  "roi": 0.674,
+  "bahis": 2595,
+  "kosu": 1028,
+  "isabet": 280,
+  "roi": 0.675,
   "ga95": [
    0.578,
-   0.796
+   0.797
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "LITA MARIE",
-   "q": 0.074,
-   "g": 17.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -424,6 +415,15 @@
    "q": 0.065,
    "g": 43.85,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "LANDLORDTOTHESTARS",
+   "q": 0.107,
+   "g": 11.75,
+   "kazandi": false
   }
  ]
 }
