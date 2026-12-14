@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 16:45 UTC",
- "kayitli_kosu": 3160,
+ "uretim": "2026-12-14 17:00 UTC",
+ "kayitli_kosu": 3161,
  "eslesmeyen_kosu": 2083,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2000,
- "kosu": 1077,
+ "bahis": 2003,
+ "kosu": 1078,
  "isabet": 133,
- "roi": 0.961,
+ "roi": 0.959,
  "ga95": [
-  0.718,
-  1.207
+  0.717,
+  1.204
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 316,
-   "roi": 1.025
+   "bahis": 319,
+   "roi": 1.015
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2528,
-  "kosu": 1056,
+  "bahis": 2531,
+  "kosu": 1057,
   "isabet": 241,
-  "roi": 0.615,
+  "roi": 0.614,
   "ga95": [
-   0.535,
-   0.699
+   0.534,
+   0.698
   ]
  },
  "bahis_t1": {
-  "bahis": 2576,
-  "kosu": 1044,
+  "bahis": 2579,
+  "kosu": 1045,
   "isabet": 261,
   "roi": 0.64,
   "ga95": [
    0.542,
-   0.759
+   0.758
   ]
  },
  "bahis_t3": {
-  "bahis": 2584,
-  "kosu": 1023,
+  "bahis": 2585,
+  "kosu": 1024,
   "isabet": 277,
   "roi": 0.654,
   "ga95": [
-   0.561,
+   0.56,
    0.769
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "GOLDEN SUNSET",
-   "q": 0.039,
-   "g": 50.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "SUNNY'S RAINBOW",
-   "q": 0.197,
-   "g": 9.15,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "ROOKIE RISING",
-   "q": 0.089,
-   "g": 49.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +396,33 @@
    "at": "WAY TO DUBAI",
    "q": 0.181,
    "g": 6.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "HANDLE WITH CARE",
+   "q": 0.149,
+   "g": 8.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "MOONLIGHT MIRAGE",
+   "q": 0.255,
+   "g": 13.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "MOOSTAR",
+   "q": 0.127,
+   "g": 14.9,
    "kazandi": false
   }
  ]
