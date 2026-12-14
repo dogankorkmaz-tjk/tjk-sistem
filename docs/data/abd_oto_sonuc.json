@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-14 17:17 UTC",
- "kayitli_kosu": 3163,
- "eslesmeyen_kosu": 2085,
+ "uretim": "2026-12-14 17:32 UTC",
+ "kayitli_kosu": 3165,
+ "eslesmeyen_kosu": 2086,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2003,
- "kosu": 1078,
+ "bahis": 2005,
+ "kosu": 1079,
  "isabet": 133,
- "roi": 0.959,
+ "roi": 0.958,
  "ga95": [
-  0.717,
+  0.716,
   1.204
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 319,
-   "roi": 1.015
+   "bahis": 321,
+   "roi": 1.009
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2531,
-  "kosu": 1057,
+  "bahis": 2536,
+  "kosu": 1058,
   "isabet": 241,
-  "roi": 0.614,
+  "roi": 0.613,
   "ga95": [
-   0.534,
-   0.698
+   0.533,
+   0.697
   ]
  },
  "bahis_t1": {
-  "bahis": 2579,
-  "kosu": 1045,
+  "bahis": 2584,
+  "kosu": 1046,
   "isabet": 261,
-  "roi": 0.64,
+  "roi": 0.638,
   "ga95": [
-   0.542,
-   0.758
+   0.54,
+   0.756
   ]
  },
  "bahis_t3": {
-  "bahis": 2585,
-  "kosu": 1024,
+  "bahis": 2590,
+  "kosu": 1025,
   "isabet": 277,
-  "roi": 0.654,
+  "roi": 0.652,
   "ga95": [
-   0.56,
+   0.559,
    0.769
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "ON SCREEN",
-   "q": 0.076,
-   "g": 69.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 8,
-   "at": "SOLO VERDICT",
-   "q": 0.061,
-   "g": 27.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +405,24 @@
    "at": "MOOSTAR",
    "q": 0.127,
    "g": 14.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "ISSY'S GIFT",
+   "q": 0.065,
+   "g": 64.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "ALFANAAR",
+   "q": 0.056,
+   "g": 74.9,
    "kazandi": false
   }
  ]
