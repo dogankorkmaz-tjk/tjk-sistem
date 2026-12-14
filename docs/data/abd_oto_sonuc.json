@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 11:28 UTC",
- "kayitli_kosu": 3112,
- "eslesmeyen_kosu": 2044,
+ "uretim": "2026-12-14 11:42 UTC",
+ "kayitli_kosu": 3114,
+ "eslesmeyen_kosu": 2045,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1986,
- "kosu": 1068,
+ "bahis": 1987,
+ "kosu": 1069,
  "isabet": 133,
  "roi": 0.967,
  "ga95": [
-  0.728,
-  1.215
+  0.726,
+  1.214
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 302,
-   "roi": 1.073
+   "bahis": 303,
+   "roi": 1.069
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2485,
-  "kosu": 1047,
-  "isabet": 235,
+  "bahis": 2490,
+  "kosu": 1048,
+  "isabet": 236,
   "roi": 0.616,
   "ga95": [
-   0.532,
-   0.706
+   0.536,
+   0.702
   ]
  },
  "bahis_t1": {
-  "bahis": 2532,
-  "kosu": 1035,
-  "isabet": 255,
-  "roi": 0.642,
+  "bahis": 2537,
+  "kosu": 1036,
+  "isabet": 256,
+  "roi": 0.643,
   "ga95": [
-   0.54,
-   0.767
+   0.543,
+   0.766
   ]
  },
  "bahis_t3": {
-  "bahis": 2534,
-  "kosu": 1014,
-  "isabet": 272,
+  "bahis": 2539,
+  "kosu": 1015,
+  "isabet": 273,
   "roi": 0.659,
   "ga95": [
-   0.563,
-   0.782
+   0.565,
+   0.777
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "PATTY'S GIRL",
-   "q": 0.164,
-   "g": 14.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Turfway Park",
@@ -423,6 +414,15 @@
    "at": "AMERICAN DECISION",
    "q": 0.112,
    "g": 14.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "QUAI LOUIS",
+   "q": 0.11,
+   "g": 20.3,
    "kazandi": false
   }
  ]
