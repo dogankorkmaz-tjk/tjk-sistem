@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 14:54 UTC",
- "kayitli_kosu": 3148,
- "eslesmeyen_kosu": 2073,
+ "uretim": "2026-12-14 15:15 UTC",
+ "kayitli_kosu": 3151,
+ "eslesmeyen_kosu": 2075,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1995,
- "kosu": 1075,
+ "bahis": 1999,
+ "kosu": 1076,
  "isabet": 133,
- "roi": 0.963,
+ "roi": 0.961,
  "ga95": [
-  0.722,
-  1.21
+  0.719,
+  1.208
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 311,
-   "roi": 1.041
+   "bahis": 315,
+   "roi": 1.028
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2520,
-  "kosu": 1054,
+  "bahis": 2527,
+  "kosu": 1055,
   "isabet": 241,
-  "roi": 0.617,
+  "roi": 0.615,
   "ga95": [
-   0.538,
-   0.701
+   0.535,
+   0.699
   ]
  },
  "bahis_t1": {
-  "bahis": 2568,
-  "kosu": 1042,
+  "bahis": 2575,
+  "kosu": 1043,
   "isabet": 261,
-  "roi": 0.642,
+  "roi": 0.641,
   "ga95": [
-   0.544,
-   0.763
+   0.542,
+   0.76
   ]
  },
  "bahis_t3": {
-  "bahis": 2576,
-  "kosu": 1021,
+  "bahis": 2583,
+  "kosu": 1022,
   "isabet": 277,
-  "roi": 0.656,
+  "roi": 0.654,
   "ga95": [
-   0.563,
-   0.772
+   0.561,
+   0.769
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "TODO MEN",
-   "q": 0.152,
-   "g": 13.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "BENNYS JETS",
-   "q": 0.046,
-   "g": 68.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "FRAC RIGHT",
-   "q": 0.06,
-   "g": 45.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 6,
-   "at": "B THE KING",
-   "q": 0.241,
-   "g": 9.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +387,42 @@
    "at": "SEDGEMOOR",
    "q": 0.031,
    "g": 46.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "VIVIANA",
+   "q": 0.089,
+   "g": 28.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "DENBY'S DREAM",
+   "q": 0.054,
+   "g": 26.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "THE ORGANISER",
+   "q": 0.024,
+   "g": 70.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "PAROLE BOARD",
+   "q": 0.024,
+   "g": 60.1,
    "kazandi": false
   }
  ]
