@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 15:36 UTC",
- "kayitli_kosu": 3154,
- "eslesmeyen_kosu": 2078,
+ "uretim": "2026-12-14 15:54 UTC",
+ "kayitli_kosu": 3156,
+ "eslesmeyen_kosu": 2079,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 1999,
- "kosu": 1076,
+ "bahis": 2000,
+ "kosu": 1077,
  "isabet": 133,
  "roi": 0.961,
  "ga95": [
-  0.719,
-  1.208
+  0.718,
+  1.207
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 315,
-   "roi": 1.028
+   "bahis": 316,
+   "roi": 1.025
   },
   "fransa": {
    "bahis": 99,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2527,
-  "kosu": 1055,
+  "bahis": 2528,
+  "kosu": 1056,
   "isabet": 241,
   "roi": 0.615,
   "ga95": [
@@ -45,18 +45,18 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2575,
-  "kosu": 1043,
+  "bahis": 2576,
+  "kosu": 1044,
   "isabet": 261,
-  "roi": 0.641,
+  "roi": 0.64,
   "ga95": [
    0.542,
-   0.76
+   0.759
   ]
  },
  "bahis_t3": {
-  "bahis": 2583,
-  "kosu": 1022,
+  "bahis": 2584,
+  "kosu": 1023,
   "isabet": 277,
   "roi": 0.654,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 7,
-   "at": "GOLDFORSUMMER",
-   "q": 0.075,
-   "g": 80.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +414,15 @@
    "at": "PAROLE BOARD",
    "q": 0.024,
    "g": 60.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Lingfield",
+   "kosu": 9,
+   "at": "WAY TO DUBAI",
+   "q": 0.181,
+   "g": 6.9,
    "kazandi": false
   }
  ]
