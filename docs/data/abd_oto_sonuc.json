@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-14 19:25 UTC",
- "kayitli_kosu": 3182,
- "eslesmeyen_kosu": 2100,
+ "uretim": "2026-12-14 19:56 UTC",
+ "kayitli_kosu": 3187,
+ "eslesmeyen_kosu": 2103,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2009,
- "kosu": 1082,
+ "bahis": 2011,
+ "kosu": 1084,
  "isabet": 135,
- "roi": 0.985,
+ "roi": 0.984,
  "ga95": [
   0.743,
-  1.231
+  1.23
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.931
   },
   "birlesik-krallik": {
-   "bahis": 325,
-   "roi": 1.176
+   "bahis": 327,
+   "roi": 1.169
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2541,
-  "kosu": 1061,
+  "bahis": 2545,
+  "kosu": 1063,
   "isabet": 244,
-  "roi": 0.635,
+  "roi": 0.634,
   "ga95": [
-   0.55,
-   0.732
+   0.549,
+   0.729
   ]
  },
  "bahis_t1": {
-  "bahis": 2589,
-  "kosu": 1049,
+  "bahis": 2593,
+  "kosu": 1051,
   "isabet": 264,
-  "roi": 0.661,
+  "roi": 0.66,
   "ga95": [
    0.554,
-   0.785
+   0.783
   ]
  },
  "bahis_t3": {
-  "bahis": 2595,
-  "kosu": 1028,
+  "bahis": 2596,
+  "kosu": 1030,
   "isabet": 280,
-  "roi": 0.675,
+  "roi": 0.674,
   "ga95": [
    0.578,
-   0.797
+   0.796
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "STORMY CLOUD",
-   "q": 0.164,
-   "g": 7.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 9,
-   "at": "TRANQUILLO",
-   "q": 0.182,
-   "g": 10.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-13",
    "pist": "Woodbine",
@@ -423,6 +405,24 @@
    "at": "LANDLORDTOTHESTARS",
    "q": 0.107,
    "g": 11.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "SHOWTIME MAHOMES",
+   "q": 0.172,
+   "g": 7.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "KIPP KELLY",
+   "q": 0.191,
+   "g": 7.15,
    "kazandi": false
   }
  ]
