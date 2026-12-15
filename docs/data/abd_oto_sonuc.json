@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-15 20:57 UTC",
+ "uretim": "2026-12-15 21:11 UTC",
  "kayitli_kosu": 3256,
- "eslesmeyen_kosu": 2148,
+ "eslesmeyen_kosu": 2147,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2070,
- "kosu": 1108,
+ "bahis": 2073,
+ "kosu": 1109,
  "isabet": 142,
- "roi": 1.003,
+ "roi": 1.002,
  "ga95": [
-  0.766,
-  1.248
+  0.765,
+  1.246
  ],
  "ulke": {
   "abd": {
-   "bahis": 1493,
-   "roi": 0.963
+   "bahis": 1496,
+   "roi": 0.961
   },
   "birlesik-krallik": {
    "bahis": 344,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2614,
-  "kosu": 1087,
+  "bahis": 2624,
+  "kosu": 1088,
   "isabet": 251,
-  "roi": 0.647,
+  "roi": 0.644,
   "ga95": [
-   0.548,
-   0.757
+   0.545,
+   0.754
   ]
  },
  "bahis_t1": {
-  "bahis": 2658,
-  "kosu": 1075,
-  "isabet": 272,
-  "roi": 0.674,
+  "bahis": 2672,
+  "kosu": 1076,
+  "isabet": 273,
+  "roi": 0.672,
   "ga95": [
-   0.556,
-   0.817
+   0.555,
+   0.815
   ]
  },
  "bahis_t3": {
-  "bahis": 2663,
-  "kosu": 1054,
-  "isabet": 288,
-  "roi": 0.677,
+  "bahis": 2665,
+  "kosu": 1055,
+  "isabet": 289,
+  "roi": 0.679,
   "ga95": [
-   0.576,
-   0.802
+   0.579,
+   0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "BE A SPORT",
-   "q": 0.067,
-   "g": 20.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "MARK THE DREAM",
-   "q": 0.057,
-   "g": 37.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "D'LINDA",
-   "q": 0.082,
-   "g": 17.8,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-14",
    "pist": "Zia Park",
@@ -423,6 +396,33 @@
    "at": "MICKEYS GOLD",
    "q": 0.066,
    "g": 25.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "BYE BYE VICKI",
+   "q": 0.122,
+   "g": 18.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "MO MONEY TIME",
+   "q": 0.029,
+   "g": 119.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "TRUST ANABELLE",
+   "q": 0.029,
+   "g": 128.65,
    "kazandi": false
   }
  ]
