@@ -1,6 +1,21 @@
 {
  "tarih": "2026-12-15",
  "kuponlar": {},
- "yz": {},
+ "yz": {
+  "SPRINTMASTER|adana|5": {
+   "ad": "SPRINTMASTER",
+   "at": "SERAHİRA",
+   "hip": "adana",
+   "kosu": 5,
+   "ilk_gorulme": "10:36:32"
+  },
+  "BEYGİRBOOSTER|adana|5": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "MASTER OF RACE",
+   "hip": "adana",
+   "kosu": 5,
+   "ilk_gorulme": "10:36:32"
+  }
+ },
  "degisiklik": []
 }
