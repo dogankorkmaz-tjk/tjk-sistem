@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-15 21:57 UTC",
+ "uretim": "2026-12-15 22:02 UTC",
  "kayitli_kosu": 3260,
- "eslesmeyen_kosu": 2150,
+ "eslesmeyen_kosu": 2149,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2077,
- "kosu": 1110,
+ "bahis": 2081,
+ "kosu": 1111,
  "isabet": 142,
- "roi": 1.0,
+ "roi": 0.998,
  "ga95": [
-  0.763,
-  1.243
+  0.761,
+  1.239
  ],
  "ulke": {
   "abd": {
-   "bahis": 1500,
-   "roi": 0.959
+   "bahis": 1504,
+   "roi": 0.956
   },
   "birlesik-krallik": {
    "bahis": 344,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2623,
-  "kosu": 1089,
+  "bahis": 2625,
+  "kosu": 1090,
   "isabet": 252,
-  "roi": 0.646,
+  "roi": 0.645,
   "ga95": [
-   0.546,
+   0.547,
    0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2668,
-  "kosu": 1077,
+  "bahis": 2670,
+  "kosu": 1078,
   "isabet": 273,
-  "roi": 0.673,
+  "roi": 0.672,
   "ga95": [
-   0.555,
-   0.815
+   0.554,
+   0.814
   ]
  },
  "bahis_t3": {
-  "bahis": 2673,
-  "kosu": 1056,
+  "bahis": 2675,
+  "kosu": 1057,
   "isabet": 289,
-  "roi": 0.676,
+  "roi": 0.675,
   "ga95": [
-   0.575,
+   0.574,
    0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "GUT INSTINCT",
-   "q": 0.071,
-   "g": 19.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "GRITS N GRAVY",
-   "q": 0.139,
-   "g": 17.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "PROFESSOR NICK",
-   "q": 0.075,
-   "g": 23.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "SILVER IS A GIFT",
-   "q": 0.21,
-   "g": 28.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Mahoning Valley",
@@ -423,6 +387,42 @@
    "at": "EL CANTADOR",
    "q": 0.022,
    "g": 58.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 7,
+   "at": "CANDY'S CHROME",
+   "q": 0.06,
+   "g": 21.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 7,
+   "at": "DESERT PUNK",
+   "q": 0.025,
+   "g": 107.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 7,
+   "at": "PLEASEUSETHEPORTAL",
+   "q": 0.087,
+   "g": 17.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 7,
+   "at": "WINNING BIG",
+   "q": 0.195,
+   "g": 7.3,
    "kazandi": false
   }
  ]
