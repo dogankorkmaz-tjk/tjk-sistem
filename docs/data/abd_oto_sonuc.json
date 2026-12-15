@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-15 20:23 UTC",
- "kayitli_kosu": 3249,
- "eslesmeyen_kosu": 2145,
+ "uretim": "2026-12-15 20:44 UTC",
+ "kayitli_kosu": 3254,
+ "eslesmeyen_kosu": 2148,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2057,
- "kosu": 1104,
+ "bahis": 2064,
+ "kosu": 1106,
  "isabet": 141,
- "roi": 1.007,
+ "roi": 1.004,
  "ga95": [
-  0.769,
-  1.256
+  0.765,
+  1.25
  ],
  "ulke": {
   "abd": {
-   "bahis": 1488,
-   "roi": 0.963
+   "bahis": 1491,
+   "roi": 0.961
   },
   "birlesik-krallik": {
-   "bahis": 336,
-   "roi": 1.169
+   "bahis": 340,
+   "roi": 1.156
   },
   "fransa": {
    "bahis": 99,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2604,
-  "kosu": 1083,
+  "bahis": 2611,
+  "kosu": 1085,
   "isabet": 251,
-  "roi": 0.649,
+  "roi": 0.647,
   "ga95": [
-   0.55,
-   0.76
+   0.548,
+   0.758
   ]
  },
  "bahis_t1": {
-  "bahis": 2648,
-  "kosu": 1071,
-  "isabet": 271,
-  "roi": 0.673,
+  "bahis": 2659,
+  "kosu": 1073,
+  "isabet": 273,
+  "roi": 0.676,
   "ga95": [
-   0.555,
-   0.817
+   0.558,
+   0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2655,
-  "kosu": 1050,
-  "isabet": 288,
-  "roi": 0.679,
+  "bahis": 2657,
+  "kosu": 1052,
+  "isabet": 289,
+  "roi": 0.681,
   "ga95": [
-   0.578,
-   0.805
+   0.58,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "WHAT DO YOU MEAN",
-   "q": 0.031,
-   "g": 86.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "TESS OF HEMET",
-   "q": 0.22,
-   "g": 6.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 8,
-   "at": "HANK HILL",
-   "q": 0.165,
-   "g": 7.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "ZAP DANCER",
-   "q": 0.025,
-   "g": 59.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "DEALIN IN CASH",
-   "q": 0.049,
-   "g": 29.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "DASH N CASH",
-   "q": 0.025,
-   "g": 84.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "LA GRAN VICTORIA",
-   "q": 0.025,
-   "g": 79.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Zia Park",
@@ -423,6 +360,69 @@
    "at": "WARRNAMBOOL",
    "q": 0.026,
    "g": 136.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "MAN IS KING",
+   "q": 0.067,
+   "g": 51.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "FOZZY OSBOURNE",
+   "q": 0.041,
+   "g": 42.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "KING OF SPEED",
+   "q": 0.157,
+   "g": 15.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "NORTHERN CRACKSMAN",
+   "q": 0.017,
+   "g": 113.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "MO MONEY MOLLY",
+   "q": 0.176,
+   "g": 7.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "HOLDWHATYOUGOT",
+   "q": 0.234,
+   "g": 6.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 4,
+   "at": "MICKEYS GOLD",
+   "q": 0.066,
+   "g": 25.1,
    "kazandi": false
   }
  ]
