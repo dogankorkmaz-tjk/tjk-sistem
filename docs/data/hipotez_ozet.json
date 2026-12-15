@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T19:53",
+ "guncelleme": "2026-12-15T11:09",
  "sayim": {
   "Geçti": 19,
   "Elendi": 59,
@@ -7,7 +7,7 @@
   "Tanımlayıcı / keşif": 9,
   "Sonuç bekleniyor": 18,
   "Karma": 2,
-  "Aday / ileri takipte": 16
+  "Aday / ileri takipte": 17
  },
  "testler": [
   {
@@ -1602,6 +1602,15 @@
    "ozet": "(yurtdışı altılı + sıralı ikili, resmî ödemeli; data/analiz/t221_altili_sirali.py, çıktı t221_sonuc.txt; Bonferroni %97,5 GA) Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu git pull ile silinmişti → yen…",
    "neden": "KARAR: 'fark kanıtlanmadı' (M daha kötü); ROI adayı YOK. Yurtdışı altılı konusu KAPANDI (ileriye dönük izleme para olmadan sürer; sitedeki altılı kuponu kâğıt üstü ve geriye testte işe yaramadı). Teşhis: prize / Π(kazanan ganyanı) medyan 3,26 → ödeme birimi 1…",
    "satir": 2989
+  },
+  {
+   "id": "T250",
+   "konu": "(kullanıcı fikri: idman videosunu \"izleyip\" atın son durumunu okumak) — YALNIZ ÖLÇÜM GEÇERLİLİĞİ, modele ekle…",
+   "tarih": "2026-12-15",
+   "durum": "Aday / ileri takipte",
+   "ozet": "(2026-12-15 14:35): 24 klipten yalnız 4'ü okunabilir efor puanı alabildi (%17; 20'si 'okunamaz': at kadrajda çok küçük, gece/ışık patlaması, grup içinde, önden çekim, pist sisi). Okunabilen 4'ün puanı (kör): 3,4,3,3; resmî durum…",
+   "neden": "Karar: görsel okuma yöntemi KAPANDI ('yok' değil 'ölçülemedi'): idman klipleri sabit/standart kamera değil, atın efor işareti çoğu kliple okunamıyor. Model/canlıda değişiklik yok. Not: video-cdn.tjk.org bu oturuma açıldı (klip indirme çalışıyor). Açık yol: ef…",
+   "satir": 3196
   }
  ]
 }

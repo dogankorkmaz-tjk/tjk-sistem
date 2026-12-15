@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-04 19:53 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-15 11:09 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 16 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 19
 
@@ -93,7 +93,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 18 
 | T217 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
 | T218 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
 
-## Aday: ileri takipte (henüz kanıt değil) — 16
+## Aday: ileri takipte (henüz kanıt değil) — 17
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -113,6 +113,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 18 
 | T203 | → | Aday / ileri takipte | (2026-11-12 02:55; t203_sonuc.txt, t203.json; E kolu, 8.716 kazananlı koşu, 2025Q3→2026Q4; genel kazanç +0,0265 nats/koşu): | KARAR kuralına göre 18 bölüm 'ZAYIF PİYASA ADAYI' (Bonf. GA alt > 0 ve iki yarıda nokta > 0), 2 'işaret' (kocaeli, elazig), 1 'yok' (diyarbakir +0,005); toplam 21 bölüm. DÜZELTME/KURAL KUSURU (sonuç görüldükten sonra tespit): ön kayıtlı kural bölümün kazancın… |
 | T204 | bahis anı denetimi → | Aday / ileri takipte ~ | (2026-11-12 03:35; t204_sonuc.txt, t204.json; 23 gün, 297 yerli koşu (ANA ≥1 dk kala), 348 bahis; model 2026-10-15 öncesiyle fit; ödeme RESMÎ kapanış ganyanı): RB (bahis anı oranıyla seçim) ROI 0,873 [0,679; 1,051], 82 isabet; RC… | (açık karar satırı yok, son cümlelerden çıkarıldı) yeni ön kayıt, n ≥ 500): değer oranı hesabında bahis anı oranını beklenen kapanışa (≈ −%12) indirerek seçmek. Canlı kural DEĞİŞMEDİ. Betik yeni veriyle aynen yeniden koşulabilir (data/muh birikiyor). |
 | T212 | egzotik havuzlarda "numara kalabalığı" (ödeme tarafı; kullanıcı onayı: "Tamam yap") | Aday / ileri takipte ~ | (2026-11-15 03:15; yerelde; t212.json): SIRALI İKİLİ (n=18.627): popüler numaralı (7 veya ≤3) at başına log-ödeme β −0,022 [−0,030; −0,014]; 2023–24 −0,019 [−0,031; −0,008]; 2025+ −0,023 [−0,033; −0,013]. İki dönemde GA üst sınır… | (açık karar satırı yok, son cümlelerden çıkarıldı) kili olabilir (nedensellik kanıtlanmadı; yalnız log A ile kontrol edildi). Kural gereği aday değil; ileri kayıtta 5'li kupon seçiminde "popüler numara ağırlığı"nın etkisi ayrı ön kayıtla ölçülebilir. |
+| T250 | (kullanıcı fikri: idman videosunu "izleyip" atın son durumunu okumak) — YALNIZ ÖLÇÜM GEÇERLİLİĞİ, modele ekle… | Aday / ileri takipte | (2026-12-15 14:35): 24 klipten yalnız 4'ü okunabilir efor puanı alabildi (%17; 20'si 'okunamaz': at kadrajda çok küçük, gece/ışık patlaması, grup içinde, önden çekim, pist sisi). Okunabilen 4'ün puanı (kör): 3,4,3,3; resmî durum… | Karar: görsel okuma yöntemi KAPANDI ('yok' değil 'ölçülemedi'): idman klipleri sabit/standart kamera değil, atın efor işareti çoğu kliple okunamıyor. Model/canlıda değişiklik yok. Not: video-cdn.tjk.org bu oturuma açıldı (klip indirme çalışıyor). Açık yol: ef… |
 
 ## Karma sonuç (bir kısmı geçti, bir kısmı olmadı) — 2
 
