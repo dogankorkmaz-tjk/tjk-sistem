@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-15 19:52 UTC",
+ "uretim": "2026-12-15 20:02 UTC",
  "kayitli_kosu": 3245,
- "eslesmeyen_kosu": 2143,
+ "eslesmeyen_kosu": 2142,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2053,
- "kosu": 1102,
+ "bahis": 2055,
+ "kosu": 1103,
  "isabet": 141,
- "roi": 1.009,
+ "roi": 1.008,
  "ga95": [
-  0.77,
-  1.258
+  0.769,
+  1.257
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.965
   },
   "birlesik-krallik": {
-   "bahis": 334,
-   "roi": 1.176
+   "bahis": 336,
+   "roi": 1.169
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2604,
-  "kosu": 1081,
+  "bahis": 2602,
+  "kosu": 1082,
   "isabet": 251,
-  "roi": 0.649,
+  "roi": 0.65,
   "ga95": [
    0.55,
    0.76
   ]
  },
  "bahis_t1": {
-  "bahis": 2649,
-  "kosu": 1069,
-  "isabet": 272,
-  "roi": 0.675,
+  "bahis": 2647,
+  "kosu": 1070,
+  "isabet": 271,
+  "roi": 0.674,
   "ga95": [
-   0.557,
-   0.819
+   0.555,
+   0.818
   ]
  },
  "bahis_t3": {
-  "bahis": 2646,
-  "kosu": 1048,
+  "bahis": 2654,
+  "kosu": 1049,
   "isabet": 288,
-  "roi": 0.681,
+  "roi": 0.679,
   "ga95": [
-   0.58,
-   0.807
+   0.578,
+   0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "PRACTICAL SEVEN",
-   "q": 0.027,
-   "g": 51.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "UNBRIDLED BEAUTY",
-   "q": 0.262,
-   "g": 5.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Zia Park",
@@ -423,6 +405,24 @@
    "at": "ON KEY",
    "q": 0.135,
    "g": 13.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "BASHOLO",
+   "q": 0.079,
+   "g": 121.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "WARRNAMBOOL",
+   "q": 0.026,
+   "g": 136.7,
    "kazandi": false
   }
  ]
