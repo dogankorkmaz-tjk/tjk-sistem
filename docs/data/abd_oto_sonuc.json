@@ -1,5 +1,5 @@
 {
- "uretim": "2026-12-15 21:36 UTC",
+ "uretim": "2026-12-15 21:41 UTC",
  "kayitli_kosu": 3258,
  "eslesmeyen_kosu": 2148,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
@@ -40,7 +40,7 @@
   "isabet": 252,
   "roi": 0.645,
   "ga95": [
-   0.547,
+   0.546,
    0.755
   ]
  },
