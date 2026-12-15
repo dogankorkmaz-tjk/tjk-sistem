@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-15 21:30 UTC",
+ "uretim": "2026-12-15 21:31 UTC",
  "kayitli_kosu": 3258,
- "eslesmeyen_kosu": 2149,
+ "eslesmeyen_kosu": 2148,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2073,
- "kosu": 1109,
+ "bahis": 2077,
+ "kosu": 1110,
  "isabet": 142,
- "roi": 1.002,
+ "roi": 1.0,
  "ga95": [
-  0.765,
-  1.246
+  0.763,
+  1.243
  ],
  "ulke": {
   "abd": {
-   "bahis": 1496,
-   "roi": 0.961
+   "bahis": 1500,
+   "roi": 0.959
   },
   "birlesik-krallik": {
    "bahis": 344,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2621,
-  "kosu": 1088,
-  "isabet": 251,
-  "roi": 0.645,
+  "bahis": 2623,
+  "kosu": 1089,
+  "isabet": 252,
+  "roi": 0.646,
   "ga95": [
-   0.546,
+   0.547,
    0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2665,
-  "kosu": 1076,
-  "isabet": 272,
-  "roi": 0.672,
+  "bahis": 2668,
+  "kosu": 1077,
+  "isabet": 273,
+  "roi": 0.673,
   "ga95": [
    0.554,
    0.815
   ]
  },
  "bahis_t3": {
-  "bahis": 2670,
-  "kosu": 1055,
-  "isabet": 288,
-  "roi": 0.675,
+  "bahis": 2673,
+  "kosu": 1056,
+  "isabet": 289,
+  "roi": 0.676,
   "ga95": [
-   0.574,
+   0.575,
    0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "MOVIN' MARIAH",
-   "q": 0.024,
-   "g": 68.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "CONSTANT CHAOS",
-   "q": 0.272,
-   "g": 5.6,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "LOONY",
-   "q": 0.037,
-   "g": 52.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "TRY TRY AGAIN",
-   "q": 0.06,
-   "g": 52.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Mahoning Valley",
@@ -423,6 +387,42 @@
    "at": "TRUST ANABELLE",
    "q": 0.029,
    "g": 128.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 6,
+   "at": "TIZ MONEY",
+   "q": 0.076,
+   "g": 23.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 6,
+   "at": "YIELD CURVE",
+   "q": 0.043,
+   "g": 132.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 6,
+   "at": "CANNEIHAVEADRINK",
+   "q": 0.137,
+   "g": 15.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 6,
+   "at": "EL CANTADOR",
+   "q": 0.022,
+   "g": 58.7,
    "kazandi": false
   }
  ]
