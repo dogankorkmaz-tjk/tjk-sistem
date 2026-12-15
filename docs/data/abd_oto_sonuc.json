@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-15 19:31 UTC",
- "kayitli_kosu": 3241,
- "eslesmeyen_kosu": 2140,
+ "uretim": "2026-12-15 19:46 UTC",
+ "kayitli_kosu": 3244,
+ "eslesmeyen_kosu": 2142,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2047,
- "kosu": 1101,
- "isabet": 140,
- "roi": 1.0,
+ "bahis": 2053,
+ "kosu": 1102,
+ "isabet": 141,
+ "roi": 1.009,
  "ga95": [
-  0.76,
-  1.248
+  0.77,
+  1.258
  ],
  "ulke": {
   "abd": {
-   "bahis": 1480,
-   "roi": 0.952
+   "bahis": 1486,
+   "roi": 0.965
   },
   "birlesik-krallik": {
    "bahis": 334,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2601,
-  "kosu": 1080,
+  "bahis": 2604,
+  "kosu": 1081,
   "isabet": 251,
-  "roi": 0.65,
+  "roi": 0.649,
   "ga95": [
    0.55,
    0.76
   ]
  },
  "bahis_t1": {
-  "bahis": 2646,
-  "kosu": 1068,
+  "bahis": 2649,
+  "kosu": 1069,
   "isabet": 272,
-  "roi": 0.676,
+  "roi": 0.675,
   "ga95": [
    0.557,
    0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2645,
-  "kosu": 1047,
+  "bahis": 2646,
+  "kosu": 1048,
   "isabet": 288,
   "roi": 0.681,
   "ga95": [
    0.58,
-   0.808
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "TWO STEPS TWICE",
-   "q": 0.065,
-   "g": 43.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "LANDLORDTOTHESTARS",
-   "q": 0.107,
-   "g": 11.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "SHOWTIME MAHOMES",
-   "q": 0.172,
-   "g": 7.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "KIPP KELLY",
-   "q": 0.191,
-   "g": 7.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "HOLY BULLET",
-   "q": 0.081,
-   "g": 28.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "KISS FOR LULU",
-   "q": 0.052,
-   "g": 29.55,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-14",
    "pist": "Zia Park",
@@ -360,6 +306,60 @@
    "at": "PROFESSOR NICK",
    "q": 0.075,
    "g": 23.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "SILVER IS A GIFT",
+   "q": 0.21,
+   "g": 28.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "OL' NELSON",
+   "q": 0.052,
+   "g": 23.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "TAP THE WIND",
+   "q": 0.093,
+   "g": 24.35,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "SPECTACULAR D'ORO",
+   "q": 0.12,
+   "g": 10.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "RASCAL FLASH",
+   "q": 0.168,
+   "g": 24.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "MOBIL MISSION",
+   "q": 0.076,
+   "g": 31.6,
    "kazandi": false
   },
   {
