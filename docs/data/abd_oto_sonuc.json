@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-14 20:42 UTC",
- "kayitli_kosu": 3193,
- "eslesmeyen_kosu": 2108,
+ "uretim": "2026-12-15 01:34 UTC",
+ "kayitli_kosu": 3199,
+ "eslesmeyen_kosu": 2107,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2012,
- "kosu": 1085,
- "isabet": 135,
- "roi": 0.984,
+ "bahis": 2034,
+ "kosu": 1092,
+ "isabet": 138,
+ "roi": 0.999,
  "ga95": [
-  0.743,
-  1.229
+  0.755,
+  1.246
  ],
  "ulke": {
   "abd": {
-   "bahis": 1452,
-   "roi": 0.931
+   "bahis": 1474,
+   "roi": 0.952
   },
   "birlesik-krallik": {
    "bahis": 327,
@@ -35,234 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2552,
-  "kosu": 1064,
-  "isabet": 244,
-  "roi": 0.633,
+  "bahis": 2577,
+  "kosu": 1071,
+  "isabet": 249,
+  "roi": 0.65,
   "ga95": [
-   0.548,
-   0.725
+   0.554,
+   0.764
   ]
  },
  "bahis_t1": {
-  "bahis": 2598,
-  "kosu": 1052,
-  "isabet": 264,
-  "roi": 0.658,
+  "bahis": 2619,
+  "kosu": 1059,
+  "isabet": 269,
+  "roi": 0.676,
   "ga95": [
-   0.554,
-   0.781
+   0.56,
+   0.812
   ]
  },
  "bahis_t3": {
-  "bahis": 2597,
-  "kosu": 1031,
-  "isabet": 281,
-  "roi": 0.675,
+  "bahis": 2618,
+  "kosu": 1038,
+  "isabet": 284,
+  "roi": 0.68,
   "ga95": [
-   0.578,
-   0.797
+   0.581,
+   0.804
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "YOU MULE",
-   "q": 0.146,
-   "g": 9.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "TELEPORT",
-   "q": 0.293,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "PROUD PAINTER",
-   "q": 0.064,
-   "g": 28.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 10,
-   "at": "NAMED FIREY",
-   "q": 0.049,
-   "g": 29.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 11,
-   "at": "WAR LEGEND",
-   "q": 0.086,
-   "g": 20.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 11,
-   "at": "PROUD RONIN",
-   "q": 0.086,
-   "g": 16.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 11,
-   "at": "FRACEN MACHO",
-   "q": 0.211,
-   "g": 9.0,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 12,
-   "at": "COOL KISS",
-   "q": 0.246,
-   "g": 5.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 12,
-   "at": "MAGNA TIME",
-   "q": 0.191,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 12,
-   "at": "TWIN CITY",
-   "q": 0.078,
-   "g": 19.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 13,
-   "at": "POSTURING",
-   "q": 0.087,
-   "g": 17.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 13,
-   "at": "ARMINO",
-   "q": 0.037,
-   "g": 47.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 13,
-   "at": "TIGER TOWN",
-   "q": 0.037,
-   "g": 59.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-13",
-   "pist": "Woodbine",
-   "kosu": 13,
-   "at": "AMERICAN DECISION",
-   "q": 0.112,
-   "g": 14.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "QUAI LOUIS",
-   "q": 0.11,
-   "g": 20.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "CAPRICIOUS STAR",
-   "q": 0.288,
-   "g": 5.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "ZIRCONIC",
-   "q": 0.108,
-   "g": 14.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "APPLE'S ANGEL",
-   "q": 0.138,
-   "g": 12.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 5,
-   "at": "TEUMESSIAS FOX",
-   "q": 0.08,
-   "g": 18.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "UZINCSO",
-   "q": 0.129,
-   "g": 14.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "INFANTRY OFFICER",
-   "q": 0.03,
-   "g": 42.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 7,
-   "at": "STANIEL CAY",
-   "q": 0.179,
-   "g": 7.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Lingfield",
@@ -423,6 +225,204 @@
    "at": "HOLY BULLET",
    "q": 0.081,
    "g": 28.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "KISS FOR LULU",
+   "q": 0.052,
+   "g": 29.55,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 5,
+   "at": "PRACTICAL SEVEN",
+   "q": 0.027,
+   "g": 51.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 6,
+   "at": "UNBRIDLED BEAUTY",
+   "q": 0.262,
+   "g": 5.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 7,
+   "at": "KIRBY DERBY",
+   "q": 0.264,
+   "g": 7.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "MENDELSSOHNS MUSIC",
+   "q": 0.031,
+   "g": 51.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "WHAT DO YOU MEAN",
+   "q": 0.031,
+   "g": 86.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "TESS OF HEMET",
+   "q": 0.22,
+   "g": 6.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "HANK HILL",
+   "q": 0.165,
+   "g": 7.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "ZAP DANCER",
+   "q": 0.025,
+   "g": 59.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "DEALIN IN CASH",
+   "q": 0.049,
+   "g": 29.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "DASH N CASH",
+   "q": 0.025,
+   "g": 84.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "LA GRAN VICTORIA",
+   "q": 0.025,
+   "g": 79.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "MISS MADAME",
+   "q": 0.142,
+   "g": 10.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "DAVES LIL CIERVA",
+   "q": 0.087,
+   "g": 44.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "DRAGONESSA",
+   "q": 0.079,
+   "g": 17.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "SUPER CONNECTION",
+   "q": 0.31,
+   "g": 4.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "RUN LIKE A GIRL",
+   "q": 0.184,
+   "g": 8.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "DADDYS FAVORITE",
+   "q": 0.147,
+   "g": 16.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "BE A SPORT",
+   "q": 0.067,
+   "g": 20.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "MARK THE DREAM",
+   "q": 0.057,
+   "g": 37.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "D'LINDA",
+   "q": 0.082,
+   "g": 17.8,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-14",
+   "pist": "Zia Park",
+   "kosu": 11,
+   "at": "MOVIN' MARIAH",
+   "q": 0.024,
+   "g": 68.55,
    "kazandi": false
   }
  ]
