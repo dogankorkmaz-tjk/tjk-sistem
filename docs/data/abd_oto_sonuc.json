@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-15 19:01 UTC",
- "kayitli_kosu": 3237,
- "eslesmeyen_kosu": 2138,
+ "uretim": "2026-12-15 19:31 UTC",
+ "kayitli_kosu": 3241,
+ "eslesmeyen_kosu": 2140,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2044,
- "kosu": 1099,
+ "bahis": 2047,
+ "kosu": 1101,
  "isabet": 140,
- "roi": 1.002,
+ "roi": 1.0,
  "ga95": [
-  0.761,
-  1.25
+  0.76,
+  1.248
  ],
  "ulke": {
   "abd": {
-   "bahis": 1478,
-   "roi": 0.953
+   "bahis": 1480,
+   "roi": 0.952
   },
   "birlesik-krallik": {
-   "bahis": 333,
-   "roi": 1.18
+   "bahis": 334,
+   "roi": 1.176
   },
   "fransa": {
    "bahis": 99,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2598,
-  "kosu": 1078,
+  "bahis": 2601,
+  "kosu": 1080,
   "isabet": 251,
-  "roi": 0.651,
+  "roi": 0.65,
   "ga95": [
-   0.551,
-   0.762
+   0.55,
+   0.76
   ]
  },
  "bahis_t1": {
-  "bahis": 2643,
-  "kosu": 1066,
+  "bahis": 2646,
+  "kosu": 1068,
   "isabet": 272,
-  "roi": 0.677,
+  "roi": 0.676,
   "ga95": [
-   0.558,
-   0.821
+   0.557,
+   0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2641,
-  "kosu": 1045,
-  "isabet": 287,
+  "bahis": 2645,
+  "kosu": 1047,
+  "isabet": 288,
   "roi": 0.681,
   "ga95": [
    0.58,
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "ALFANAAR",
-   "q": 0.056,
-   "g": 74.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "PUZZLE HEAD",
-   "q": 0.096,
-   "g": 14.5,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "EASTON ARROW",
-   "q": 0.106,
-   "g": 18.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Wolverhampton",
@@ -373,6 +346,24 @@
   },
   {
    "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "GRITS N GRAVY",
+   "q": 0.139,
+   "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "PROFESSOR NICK",
+   "q": 0.075,
+   "g": 23.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
    "pist": "Wolverhampton",
    "kosu": 3,
    "at": "AINTNOSTOPPINUSNOW",
@@ -423,6 +414,15 @@
    "at": "INDY'S ANGEL",
    "q": 0.074,
    "g": 17.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "ON KEY",
+   "q": 0.135,
+   "g": 13.75,
    "kazandi": false
   }
  ]
