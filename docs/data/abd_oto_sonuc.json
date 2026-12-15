@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-15 18:09 UTC",
- "kayitli_kosu": 3230,
- "eslesmeyen_kosu": 2135,
+ "uretim": "2026-12-15 18:25 UTC",
+ "kayitli_kosu": 3233,
+ "eslesmeyen_kosu": 2136,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2036,
- "kosu": 1095,
- "isabet": 138,
- "roi": 0.998,
+ "bahis": 2039,
+ "kosu": 1097,
+ "isabet": 140,
+ "roi": 1.004,
  "ga95": [
-  0.755,
-  1.246
+  0.762,
+  1.253
  ],
  "ulke": {
   "abd": {
-   "bahis": 1474,
-   "roi": 0.952
+   "bahis": 1475,
+   "roi": 0.955
   },
   "birlesik-krallik": {
-   "bahis": 329,
-   "roi": 1.162
+   "bahis": 331,
+   "roi": 1.187
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2584,
-  "kosu": 1074,
-  "isabet": 249,
-  "roi": 0.648,
+  "bahis": 2590,
+  "kosu": 1076,
+  "isabet": 251,
+  "roi": 0.653,
   "ga95": [
-   0.548,
-   0.76
+   0.553,
+   0.764
   ]
  },
  "bahis_t1": {
-  "bahis": 2625,
-  "kosu": 1062,
-  "isabet": 269,
-  "roi": 0.674,
+  "bahis": 2632,
+  "kosu": 1064,
+  "isabet": 270,
+  "roi": 0.676,
   "ga95": [
-   0.554,
-   0.819
+   0.557,
+   0.821
   ]
  },
  "bahis_t3": {
-  "bahis": 2624,
-  "kosu": 1041,
-  "isabet": 284,
-  "roi": 0.678,
+  "bahis": 2634,
+  "kosu": 1043,
+  "isabet": 286,
+  "roi": 0.682,
   "ga95": [
-   0.576,
-   0.806
+   0.58,
+   0.809
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "DENBY'S DREAM",
-   "q": 0.054,
-   "g": 26.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "THE ORGANISER",
-   "q": 0.024,
-   "g": 70.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "PAROLE BOARD",
-   "q": 0.024,
-   "g": 60.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Lingfield",
@@ -409,6 +382,15 @@
   },
   {
    "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "CONSTANT CHAOS",
+   "q": 0.272,
+   "g": 5.6,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-15",
    "pist": "Wolverhampton",
    "kosu": 3,
    "at": "AINTNOSTOPPINUSNOW",
@@ -423,6 +405,24 @@
    "at": "HOLY ROMAN STAR",
    "q": 0.246,
    "g": 6.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "SLACK BOB",
+   "q": 0.137,
+   "g": 10.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "RIBBLE EMPEROR",
+   "q": 0.149,
+   "g": 9.25,
    "kazandi": false
   }
  ]
