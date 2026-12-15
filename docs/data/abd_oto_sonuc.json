@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-15 20:44 UTC",
+ "uretim": "2026-12-15 20:49 UTC",
  "kayitli_kosu": 3254,
- "eslesmeyen_kosu": 2148,
+ "eslesmeyen_kosu": 2146,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2064,
- "kosu": 1106,
- "isabet": 141,
- "roi": 1.004,
+ "bahis": 2070,
+ "kosu": 1108,
+ "isabet": 142,
+ "roi": 1.003,
  "ga95": [
-  0.765,
-  1.25
+  0.766,
+  1.248
  ],
  "ulke": {
   "abd": {
-   "bahis": 1491,
-   "roi": 0.961
+   "bahis": 1493,
+   "roi": 0.963
   },
   "birlesik-krallik": {
-   "bahis": 340,
-   "roi": 1.156
+   "bahis": 344,
+   "roi": 1.142
   },
   "fransa": {
    "bahis": 99,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2611,
-  "kosu": 1085,
+  "bahis": 2617,
+  "kosu": 1087,
   "isabet": 251,
-  "roi": 0.647,
+  "roi": 0.646,
   "ga95": [
-   0.548,
-   0.758
+   0.547,
+   0.756
   ]
  },
  "bahis_t1": {
-  "bahis": 2659,
-  "kosu": 1073,
+  "bahis": 2665,
+  "kosu": 1075,
   "isabet": 273,
-  "roi": 0.676,
+  "roi": 0.674,
   "ga95": [
-   0.558,
-   0.819
+   0.557,
+   0.817
   ]
  },
  "bahis_t3": {
-  "bahis": 2657,
-  "kosu": 1052,
+  "bahis": 2658,
+  "kosu": 1054,
   "isabet": 289,
   "roi": 0.681,
   "ga95": [
@@ -65,60 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "MISS MADAME",
-   "q": 0.142,
-   "g": 10.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 9,
-   "at": "DAVES LIL CIERVA",
-   "q": 0.087,
-   "g": 44.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "DRAGONESSA",
-   "q": 0.079,
-   "g": 17.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 10,
-   "at": "SUPER CONNECTION",
-   "q": 0.31,
-   "g": 4.65,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "RUN LIKE A GIRL",
-   "q": 0.184,
-   "g": 8.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-14",
-   "pist": "Zia Park",
-   "kosu": 11,
-   "at": "DADDYS FAVORITE",
-   "q": 0.147,
-   "g": 16.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-14",
    "pist": "Zia Park",
@@ -283,6 +229,24 @@
   },
   {
    "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 8,
+   "at": "THE SWEATY FOX",
+   "q": 0.273,
+   "g": 4.9,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Mahoning Valley",
+   "kosu": 8,
+   "at": "UNCHAINED SPIRIT",
+   "q": 0.205,
+   "g": 6.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
    "pist": "Wolverhampton",
    "kosu": 3,
    "at": "AINTNOSTOPPINUSNOW",
@@ -396,6 +360,42 @@
    "at": "NORTHERN CRACKSMAN",
    "q": 0.017,
    "g": 113.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 9,
+   "at": "IMOLA",
+   "q": 0.11,
+   "g": 22.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 9,
+   "at": "BLUENOSE BELLE",
+   "q": 0.032,
+   "g": 74.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 9,
+   "at": "LATE CLAIM",
+   "q": 0.064,
+   "g": 26.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Wolverhampton",
+   "kosu": 9,
+   "at": "BLAZING GADEN",
+   "q": 0.032,
+   "g": 69.0,
    "kazandi": false
   },
   {
