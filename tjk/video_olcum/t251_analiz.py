@@ -1,6 +1,11 @@
 import json,sys,numpy as np,collections
 from scipy.stats import spearmanr
-rows=[json.loads(l) for l in open('data/analiz/t251_sonuc.jsonl')]
+import glob
+rows={}
+for f in glob.glob('data/analiz/t251_sonuc.jsonl')+glob.glob('data/analiz/t251/*.jsonl'):
+    for l in open(f):
+        o=json.loads(l); rows[o['video']]=o
+rows=list(rows.values())
 def ok(o): return (o.get('det',0)>=0.8 and o.get('f_w') and abs(o['f_w']-o['f_cy'])<0.15 and min(o['snr_w'],o['snr_cy'])>=20 and (o['f_w']+o['f_cy'])/2>=1.6)
 U=[o for o in rows if 'hata' not in o and ok(o)]
 for o in U: o['hz']=(o['f_w']+o['f_cy'])/2; o['v']=400/float(o['p400'])
