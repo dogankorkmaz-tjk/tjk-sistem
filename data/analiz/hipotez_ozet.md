@@ -1,11 +1,11 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-15 11:24 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-15 17:46 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 19 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
-## Geçenler (kural sağlandı) — 19
+## Geçenler (kural sağlandı) — 20
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 19 
 | T184-C | yan konumun sıra/perspektif etkisinden arındırılması (kullanıcı: "Yap") | Geçti | (t184c_sonuc.txt; 562 koşu) Birincil LAT (x'e göre artık log h) ~ FM: −0,048 [−0,076; −0,021]; kapı kontrollü −0,047; taban konumu artığı −0,037 [−0,067; −0,005]; öndelik kontrollü −0,039. | KARAR: ÖLÇÜLEMEDİ. Sıra/perspektif etkisi çıkarılınca kutu ölçülerinde yan konum bilgisi kalmıyor (\|r\| < 0,05). SONUÇ (T184/B/C birlikte): Bu yayın görüntüsünden 2B at kutularıyla (tek kamera, sürekli zoom/pan, kamera konumu bilinmiyor) fazladan mesafe ölçüle… |
 | T219 | yurtdışı atlar için ayrı model (piyasaya karşı, kapanış ganyanıyla, yürüyen test) | Geçti | (yurtdışı atlar, kapanış ganyanına karşı; ön kayıt + düzeltmeye göre, tek koşu; data/analiz/t219_yabanci_model.py, çıktı t219_sonuc.txt) Veri: 42.001 koşu / 377.111 at (2023-06-01..2026-12-03; 1.276 gün); yürüyen test 2025-01..20… | KARAR (ön kayıtlı kural: A ve B'nin ikisinde alt sınır > 0): SAĞLANDI. Etki küçük (yurtiçi Benter +0,016'nın ~üçte biri); kaynak: jokey/baba geçmiş artığı (+), handikap (+), at geçmişi (hafif −), son eğitim katsayıları standartlaştırılmış: lp 0,865; hnd_r 0,0… |
 | T221 | (kullanıcı: "test et geriye dönük"): yurtdışı ALTILI ve SIRALI İKİLİ kuponları, resmî ödemelerle | Geçti | (yurtdışı altılı + sıralı ikili, resmî ödemeli; data/analiz/t221_altili_sirali.py, çıktı t221_sonuc.txt; Bonferroni %97,5 GA) Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu git pull ile silinmişti → yen… | KARAR: 'fark kanıtlanmadı' (M daha kötü); ROI adayı YOK. Yurtdışı altılı konusu KAPANDI (ileriye dönük izleme para olmadan sürer; sitedeki altılı kuponu kâğıt üstü ve geriye testte işe yaramadı). Teşhis: prize / Π(kazanan ganyanı) medyan 3,26 → ödeme birimi 1… |
+| T251 | (kullanıcı: "idman görüntülerini millet izliyor, demek önemli; doğru yöntemi bul") — idman videosundan KOD İL… | Geçti | (2026-12-15 20:50, 298 klip, 100 at; Actions): (a) kullanılabilir oran %18,1 (54/298) → eşik %25 GEÇMEDİ. (b) Spearman(adım sıklığı, 400/p400) = +0,424, at-kümeli bootstrap %95 GA [0,137; 0,639], 41 at → geçti. (c) ICC(1) adım sı… | KARAR (ön kayıt gereği, 'hepsi geçmeli'): ölçüt (a) geçmediği için bu yöntem T251 haliyle KAPANDI; ama ölçümün KENDİSİ okunabildiği kliplerde GEÇERLİ ve ata özgü (b, c geçti). Sorun kapsam (%18). Model/canlıda değişiklik yok. Sonraki adım ancak AYRI ön kayıtl… |
 
 ## Elenenler (modele eklenmedi / kural sağlanmadı) — 59
 
@@ -195,7 +196,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 19 
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 | T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Karar belirsiz | (A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 [… |  |
 
-## Ön kayıtlı, sonucu henüz yok — 19
+## Ön kayıtlı, sonucu henüz yok — 18
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -217,4 +218,3 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 19 · Sonuç bekleniyor: 19 
 | T188 | sıralı ikili 'yüksek eşik' ileriye dönük kâğıt kaydı (kullanıcı: "o kuponları da canlı sekmesine ekle" | Sonuç bekleniyor |  |  |
 | T190 | kamçı gözlemi (kullanıcı: "Tamam test edelim"; fikir: yorumcunun "2 numaralı at 7 kamçı yedi" şüphesi, Bursa… | Sonuç bekleniyor |  |  |
 | T205 | pist gecikmesi → | Sonuç bekleniyor |  |  |
-| T251 | (kullanıcı: "idman görüntülerini millet izliyor, demek önemli; doğru yöntemi bul") — idman videosundan KOD İL… | Sonuç bekleniyor |  |  |
