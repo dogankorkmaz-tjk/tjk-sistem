@@ -1,0 +1,24 @@
+name: t251
+# T251 ön kayıtlı doğrulama: idman videosundan adım sıklığı (kod dondurulmuş: tjk/video_olcum)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  olc:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+        timeout-minutes: 10
+      - run: pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q ultralytics opencv-python-headless scipy
+        timeout-minutes: 15
+      - run: python3 tjk/video_olcum/drive_actions.py ${{ matrix.shard }} 4
