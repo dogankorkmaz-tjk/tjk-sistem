@@ -1,1 +1,1 @@
-{}
+{"adana|1":{"hipodrom":"adana","ad":"Adana","kosu":1,"saat":"14:30","uretim":"14:24","goruntu":"14:24:01","dk":6.0,"ikili_liste_dk":6.0,"at_sayisi":9,"cins":"SATIŞ 1","kuponlar":[{"tur":"si_kombine","atlar":[5,1],"n":2,"misli":10,"bedel":20.0},{"tur":"si_virgul","sets":[[5],[9,1]],"n":2,"misli":10,"bedel":20.0},{"tur":"ik_kombine","atlar":[5,1],"n":1,"misli":20,"bedel":20.0},{"tur":"si_e13","pairs":[[5,1],[5,2],[1,5]],"n":3,"misli":1,"p_model":0.1011,"p_piyasa":0.0745,"bedel":3.0}]}}
