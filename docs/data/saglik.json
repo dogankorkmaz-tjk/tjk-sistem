@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-16",
- "zaman": "2026-12-16 14:16 TR",
+ "zaman": "2026-12-16 14:30 TR",
  "genel": "uyari",
  "kontroller": [
   {
@@ -21,7 +21,7 @@
   {
    "ad": "veri: odeme",
    "durum": "ok",
-   "detay": "son gün 2026-12-15 (1 gün önce)"
+   "detay": "son gün 2026-12-16 (0 gün önce)"
   },
   {
    "ad": "veri: agf",
