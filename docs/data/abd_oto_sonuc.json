@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-16 14:08 UTC",
- "kayitli_kosu": 3305,
- "eslesmeyen_kosu": 2189,
+ "uretim": "2026-12-16 14:29 UTC",
+ "kayitli_kosu": 3308,
+ "eslesmeyen_kosu": 2191,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2089,
- "kosu": 1116,
+ "bahis": 2090,
+ "kosu": 1117,
  "isabet": 142,
  "roi": 0.994,
  "ga95": [
@@ -18,8 +18,8 @@
    "roi": 0.953
   },
   "birlesik-krallik": {
-   "bahis": 347,
-   "roi": 1.132
+   "bahis": 348,
+   "roi": 1.129
   },
   "fransa": {
    "bahis": 99,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 2652,
-  "kosu": 1095,
+  "kosu": 1096,
   "isabet": 255,
   "roi": 0.644,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2702,
-  "kosu": 1083,
+  "bahis": 2703,
+  "kosu": 1084,
   "isabet": 276,
   "roi": 0.67,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 2696,
-  "kosu": 1062,
+  "bahis": 2698,
+  "kosu": 1063,
   "isabet": 292,
   "roi": 0.676,
   "ga95": [
    0.576,
-   0.801
+   0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "UNCHAINED SPIRIT",
-   "q": 0.205,
-   "g": 6.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Wolverhampton",
@@ -423,6 +414,15 @@
    "at": "DADAWADA",
    "q": 0.132,
    "g": 11.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "FLETCHER'S FLIGHT",
+   "q": 0.292,
+   "g": 4.45,
    "kazandi": false
   }
  ]
