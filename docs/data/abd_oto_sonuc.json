@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-16 17:04 UTC",
- "kayitli_kosu": 3330,
- "eslesmeyen_kosu": 2208,
+ "uretim": "2026-12-16 17:22 UTC",
+ "kayitli_kosu": 3335,
+ "eslesmeyen_kosu": 2212,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2101,
- "kosu": 1122,
+ "bahis": 2105,
+ "kosu": 1123,
  "isabet": 142,
- "roi": 0.989,
+ "roi": 0.987,
  "ga95": [
-  0.755,
-  1.24
+  0.752,
+  1.238
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.953
   },
   "birlesik-krallik": {
-   "bahis": 357,
-   "roi": 1.101
+   "bahis": 361,
+   "roi": 1.088
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2664,
-  "kosu": 1101,
-  "isabet": 256,
-  "roi": 0.642,
+  "bahis": 2667,
+  "kosu": 1102,
+  "isabet": 255,
+  "roi": 0.64,
   "ga95": [
-   0.547,
-   0.753
+   0.544,
+   0.751
   ]
  },
  "bahis_t1": {
-  "bahis": 2715,
-  "kosu": 1089,
-  "isabet": 277,
-  "roi": 0.667,
+  "bahis": 2720,
+  "kosu": 1090,
+  "isabet": 276,
+  "roi": 0.665,
   "ga95": [
-   0.551,
+   0.55,
    0.8
   ]
  },
  "bahis_t3": {
-  "bahis": 2708,
-  "kosu": 1068,
+  "bahis": 2711,
+  "kosu": 1069,
   "isabet": 293,
-  "roi": 0.674,
+  "roi": 0.673,
   "ga95": [
-   0.575,
-   0.799
+   0.574,
+   0.797
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "KING OF SPEED",
-   "q": 0.157,
-   "g": 15.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "NORTHERN CRACKSMAN",
-   "q": 0.017,
-   "g": 113.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 9,
-   "at": "IMOLA",
-   "q": 0.11,
-   "g": 22.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 9,
-   "at": "BLUENOSE BELLE",
-   "q": 0.032,
-   "g": 74.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Wolverhampton",
@@ -423,6 +387,42 @@
    "at": "TWO OF A KIND",
    "q": 0.302,
    "g": 4.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 7,
+   "at": "MASTER OF ENTROPY",
+   "q": 0.115,
+   "g": 24.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 7,
+   "at": "DREAM ILLUSION",
+   "q": 0.054,
+   "g": 25.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 7,
+   "at": "INFINITY BLUE",
+   "q": 0.038,
+   "g": 32.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 7,
+   "at": "MUSIC AND SONG",
+   "q": 0.012,
+   "g": 114.8,
    "kazandi": false
   }
  ]
