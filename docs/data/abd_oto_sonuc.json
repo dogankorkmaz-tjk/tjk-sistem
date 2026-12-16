@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-16 21:13 UTC",
+ "uretim": "2026-12-16 21:18 UTC",
  "kayitli_kosu": 3370,
- "eslesmeyen_kosu": 2233,
+ "eslesmeyen_kosu": 2232,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2145,
- "kosu": 1137,
- "isabet": 144,
- "roi": 0.993,
+ "bahis": 2147,
+ "kosu": 1138,
+ "isabet": 145,
+ "roi": 1.0,
  "ga95": [
-  0.764,
-  1.24
+  0.769,
+  1.245
  ],
  "ulke": {
   "abd": {
-   "bahis": 1524,
-   "roi": 0.967
+   "bahis": 1526,
+   "roi": 0.977
   },
   "birlesik-krallik": {
    "bahis": 368,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2703,
-  "kosu": 1116,
+  "bahis": 2704,
+  "kosu": 1117,
   "isabet": 258,
   "roi": 0.669,
   "ga95": [
    0.565,
-   0.795
+   0.794
   ]
  },
  "bahis_t1": {
-  "bahis": 2761,
-  "kosu": 1104,
+  "bahis": 2762,
+  "kosu": 1105,
   "isabet": 280,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
    0.572,
-   0.841
+   0.84
   ]
  },
  "bahis_t3": {
-  "bahis": 2756,
-  "kosu": 1083,
-  "isabet": 295,
-  "roi": 0.682,
+  "bahis": 2759,
+  "kosu": 1084,
+  "isabet": 296,
+  "roi": 0.687,
   "ga95": [
-   0.583,
-   0.803
+   0.587,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 7,
-   "at": "KIGALIENNE",
-   "q": 0.11,
-   "g": 12.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Southwell",
-   "kosu": 1,
-   "at": "MYSTIC UNICORN",
-   "q": 0.099,
-   "g": 38.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Southwell",
@@ -423,6 +405,24 @@
    "at": "CADENCED",
    "q": 0.209,
    "g": 14.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 8,
+   "at": "LADY HATHOR",
+   "q": 0.085,
+   "g": 16.7,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 8,
+   "at": "TOSCA",
+   "q": 0.19,
+   "g": 7.5,
    "kazandi": false
   }
  ]
