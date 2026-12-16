@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-16 13:47 UTC",
- "kayitli_kosu": 3303,
- "eslesmeyen_kosu": 2188,
+ "uretim": "2026-12-16 14:08 UTC",
+ "kayitli_kosu": 3305,
+ "eslesmeyen_kosu": 2189,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2086,
- "kosu": 1115,
+ "bahis": 2089,
+ "kosu": 1116,
  "isabet": 142,
- "roi": 0.996,
+ "roi": 0.994,
  "ga95": [
   0.76,
-  1.236
+  1.245
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.953
   },
   "birlesik-krallik": {
-   "bahis": 344,
-   "roi": 1.142
+   "bahis": 347,
+   "roi": 1.132
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2642,
-  "kosu": 1094,
-  "isabet": 254,
-  "roi": 0.645,
+  "bahis": 2652,
+  "kosu": 1095,
+  "isabet": 255,
+  "roi": 0.644,
   "ga95": [
-   0.547,
-   0.754
+   0.549,
+   0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2692,
-  "kosu": 1082,
-  "isabet": 275,
-  "roi": 0.671,
+  "bahis": 2702,
+  "kosu": 1083,
+  "isabet": 276,
+  "roi": 0.67,
   "ga95": [
    0.554,
-   0.812
+   0.803
   ]
  },
  "bahis_t3": {
-  "bahis": 2685,
-  "kosu": 1061,
-  "isabet": 291,
-  "roi": 0.678,
+  "bahis": 2696,
+  "kosu": 1062,
+  "isabet": 292,
+  "roi": 0.676,
   "ga95": [
-   0.577,
+   0.576,
    0.801
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "KIDDIE COCKTAIL",
-   "q": 0.132,
-   "g": 12.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "LESOTHO",
-   "q": 0.088,
-   "g": 15.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "THE SWEATY FOX",
-   "q": 0.273,
-   "g": 4.9,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-15",
    "pist": "Mahoning Valley",
@@ -423,6 +396,33 @@
    "at": "MARQUIS LIGHTS",
    "q": 0.23,
    "g": 6.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "MYSTIC UNICORN",
+   "q": 0.099,
+   "g": 38.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "DEBUTANTE",
+   "q": 0.088,
+   "g": 30.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "DADAWADA",
+   "q": 0.132,
+   "g": 11.15,
    "kazandi": false
   }
  ]
