@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-16 19:00 UTC",
- "kayitli_kosu": 3351,
- "eslesmeyen_kosu": 2220,
+ "uretim": "2026-12-16 19:21 UTC",
+ "kayitli_kosu": 3355,
+ "eslesmeyen_kosu": 2223,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2129,
- "kosu": 1131,
+ "bahis": 2133,
+ "kosu": 1132,
  "isabet": 143,
- "roi": 0.984,
+ "roi": 0.982,
  "ga95": [
-  0.752,
-  1.231
+  0.75,
+  1.228
  ],
  "ulke": {
   "abd": {
-   "bahis": 1514,
-   "roi": 0.95
+   "bahis": 1518,
+   "roi": 0.947
   },
   "birlesik-krallik": {
    "bahis": 368,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2685,
-  "kosu": 1110,
+  "bahis": 2688,
+  "kosu": 1111,
   "isabet": 256,
   "roi": 0.642,
   "ga95": [
-   0.548,
-   0.753
+   0.547,
+   0.752
   ]
  },
  "bahis_t1": {
-  "bahis": 2742,
-  "kosu": 1098,
+  "bahis": 2746,
+  "kosu": 1099,
   "isabet": 278,
-  "roi": 0.669,
+  "roi": 0.668,
   "ga95": [
-   0.554,
+   0.553,
    0.8
   ]
  },
  "bahis_t3": {
-  "bahis": 2733,
-  "kosu": 1077,
+  "bahis": 2738,
+  "kosu": 1078,
   "isabet": 294,
-  "roi": 0.674,
+  "roi": 0.673,
   "ga95": [
-   0.576,
-   0.797
+   0.575,
+   0.796
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 2,
-   "at": "SHAFTERS LEGACY",
-   "q": 0.028,
-   "g": 99.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 2,
-   "at": "SILENT PROMISE",
-   "q": 0.034,
-   "g": 40.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 2,
-   "at": "SE PER CASO",
-   "q": 0.08,
-   "g": 59.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 2,
-   "at": "CUDAWUDASHUDA",
-   "q": 0.065,
-   "g": 19.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
@@ -423,6 +387,42 @@
    "at": "FOREVER AGAIN",
    "q": 0.082,
    "g": 21.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "WINOOSKI",
+   "q": 0.023,
+   "g": 60.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "STRONG EAGLE",
+   "q": 0.03,
+   "g": 166.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "FROSTY THE SOLDIER",
+   "q": 0.104,
+   "g": 20.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "CITY PANDA",
+   "q": 0.03,
+   "g": 88.35,
    "kazandi": false
   }
  ]
