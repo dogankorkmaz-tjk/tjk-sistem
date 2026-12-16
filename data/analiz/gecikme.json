@@ -6628,5 +6628,77 @@
 "acik_son_dk": 4.7,
 "kapali_ilk_dk": 8.3,
 "n": 7
+},
+"2026-12-15|GAVEA-1": {
+"saat": "00:00",
+"acik_son_dk": 1439.4,
+"kapali_ilk_dk": 10.4,
+"n": 7
+},
+"2026-12-15|GAVEA-2": {
+"saat": "00:30",
+"acik_son_dk": 0.2,
+"kapali_ilk_dk": 3.9,
+"n": 5
+},
+"2026-12-15|GAVEA-3": {
+"saat": "01:00",
+"acik_son_dk": 2.7,
+"kapali_ilk_dk": 6.3,
+"n": 6
+},
+"2026-12-15|GAVEA-4": {
+"saat": "01:30",
+"acik_son_dk": 3.8,
+"kapali_ilk_dk": 7.4,
+"n": 6
+},
+"2026-12-15|GAVEA-5": {
+"saat": "02:00",
+"acik_son_dk": 1.2,
+"kapali_ilk_dk": 4.8,
+"n": 5
+},
+"2026-12-15|GAVEA-6": {
+"saat": "02:30",
+"acik_son_dk": 3.8,
+"kapali_ilk_dk": 7.5,
+"n": 6
+},
+"2026-12-15|GAVEA-7": {
+"saat": "03:00",
+"acik_son_dk": 3.9,
+"kapali_ilk_dk": 5.3,
+"n": 18
+},
+"2026-12-15|GAVEA-8": {
+"saat": "03:30",
+"acik_son_dk": 1.7,
+"kapali_ilk_dk": 5.4,
+"n": 6
+},
+"2026-12-15|GAVEA-9": {
+"saat": "04:00",
+"acik_son_dk": 6.7,
+"kapali_ilk_dk": 9.7,
+"n": 19
+},
+"2026-12-16|ISTANBUL-1": {
+"saat": "14:00",
+"acik_son_dk": 1.1,
+"kapali_ilk_dk": 3.9,
+"n": 28
+},
+"2026-12-16|ISTANBUL-2": {
+"saat": "14:30",
+"acik_son_dk": 2.6,
+"kapali_ilk_dk": 5.6,
+"n": 29
+},
+"2026-12-16|ISTANBUL-3": {
+"saat": "15:00",
+"acik_son_dk": -10.7,
+"kapali_ilk_dk": null,
+"n": 8
 }
 }
