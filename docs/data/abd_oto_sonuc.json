@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-16 17:22 UTC",
- "kayitli_kosu": 3335,
- "eslesmeyen_kosu": 2212,
+ "uretim": "2026-12-16 17:44 UTC",
+ "kayitli_kosu": 3338,
+ "eslesmeyen_kosu": 2213,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2105,
- "kosu": 1123,
- "isabet": 142,
- "roi": 0.987,
+ "bahis": 2118,
+ "kosu": 1125,
+ "isabet": 143,
+ "roi": 0.989,
  "ga95": [
-  0.752,
-  1.238
+  0.757,
+  1.239
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.953
   },
   "birlesik-krallik": {
-   "bahis": 361,
-   "roi": 1.088
+   "bahis": 368,
+   "roi": 1.068
   },
   "fransa": {
    "bahis": 99,
@@ -30,158 +30,41 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 65,
-   "roi": 1.66
+   "bahis": 71,
+   "roi": 1.763
   }
  },
  "bahis_ani": {
-  "bahis": 2667,
-  "kosu": 1102,
-  "isabet": 255,
-  "roi": 0.64,
+  "bahis": 2677,
+  "kosu": 1104,
+  "isabet": 257,
+  "roi": 0.645,
   "ga95": [
-   0.544,
-   0.751
+   0.552,
+   0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2720,
-  "kosu": 1090,
-  "isabet": 276,
-  "roi": 0.665,
+  "bahis": 2728,
+  "kosu": 1092,
+  "isabet": 278,
+  "roi": 0.67,
   "ga95": [
-   0.55,
-   0.8
+   0.557,
+   0.803
   ]
  },
  "bahis_t3": {
-  "bahis": 2711,
-  "kosu": 1069,
+  "bahis": 2724,
+  "kosu": 1071,
   "isabet": 293,
-  "roi": 0.673,
+  "roi": 0.67,
   "ga95": [
-   0.574,
-   0.797
+   0.57,
+   0.793
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 9,
-   "at": "LATE CLAIM",
-   "q": 0.064,
-   "g": 26.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 9,
-   "at": "BLAZING GADEN",
-   "q": 0.032,
-   "g": 69.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "MO MONEY MOLLY",
-   "q": 0.176,
-   "g": 7.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "HOLDWHATYOUGOT",
-   "q": 0.234,
-   "g": 6.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 4,
-   "at": "MICKEYS GOLD",
-   "q": 0.066,
-   "g": 25.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "BYE BYE VICKI",
-   "q": 0.122,
-   "g": 18.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "MO MONEY TIME",
-   "q": 0.029,
-   "g": 119.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 5,
-   "at": "TRUST ANABELLE",
-   "q": 0.029,
-   "g": 128.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "TIZ MONEY",
-   "q": 0.076,
-   "g": 23.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "YIELD CURVE",
-   "q": 0.043,
-   "g": 132.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "CANNEIHAVEADRINK",
-   "q": 0.137,
-   "g": 15.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 6,
-   "at": "EL CANTADOR",
-   "q": 0.022,
-   "g": 58.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 7,
-   "at": "CANDY'S CHROME",
-   "q": 0.06,
-   "g": 21.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Zia Park",
@@ -270,6 +153,60 @@
    "at": "LUMINESSA",
    "q": 0.048,
    "g": 37.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "PROPER NAUGHTY",
+   "q": 0.111,
+   "g": 17.3,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "SHAFTERS LEGACY",
+   "q": 0.028,
+   "g": 99.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "SILENT PROMISE",
+   "q": 0.034,
+   "g": 40.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "SE PER CASO",
+   "q": 0.08,
+   "g": 59.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "CUDAWUDASHUDA",
+   "q": 0.065,
+   "g": 19.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 2,
+   "at": "EVIE'S DELIGHT",
+   "q": 0.028,
+   "g": 537.7,
    "kazandi": false
   },
   {
@@ -423,6 +360,69 @@
    "at": "MUSIC AND SONG",
    "q": 0.012,
    "g": 114.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "BEAUTY CHOICE",
+   "q": 0.134,
+   "g": 16.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "ELECTRIC AVENUE",
+   "q": 0.062,
+   "g": 42.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "WHATEVER BRUCE",
+   "q": 0.101,
+   "g": 19.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "MOLLSTAR",
+   "q": 0.054,
+   "g": 45.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "REAL JACK",
+   "q": 0.073,
+   "g": 29.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "SPEAR FIR",
+   "q": 0.024,
+   "g": 94.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 8,
+   "at": "MY BOY JACK",
+   "q": 0.047,
+   "g": 158.4,
    "kazandi": false
   }
  ]
