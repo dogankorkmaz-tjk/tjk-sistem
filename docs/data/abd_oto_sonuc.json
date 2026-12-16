@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-16 16:49 UTC",
- "kayitli_kosu": 3329,
+ "uretim": "2026-12-16 17:04 UTC",
+ "kayitli_kosu": 3330,
  "eslesmeyen_kosu": 2208,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2099,
- "kosu": 1121,
+ "bahis": 2101,
+ "kosu": 1122,
  "isabet": 142,
  "roi": 0.989,
  "ga95": [
-  0.756,
-  1.241
+  0.755,
+  1.24
  ],
  "ulke": {
   "abd": {
@@ -30,14 +30,14 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 63,
-   "roi": 1.713
+   "bahis": 65,
+   "roi": 1.66
   }
  },
  "bahis_ani": {
-  "bahis": 2660,
-  "kosu": 1100,
-  "isabet": 255,
+  "bahis": 2664,
+  "kosu": 1101,
+  "isabet": 256,
   "roi": 0.642,
   "ga95": [
    0.547,
@@ -46,8 +46,8 @@
  },
  "bahis_t1": {
   "bahis": 2715,
-  "kosu": 1088,
-  "isabet": 276,
+  "kosu": 1089,
+  "isabet": 277,
   "roi": 0.667,
   "ga95": [
    0.551,
@@ -55,34 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 2706,
-  "kosu": 1067,
+  "bahis": 2708,
+  "kosu": 1068,
   "isabet": 293,
-  "roi": 0.675,
+  "roi": 0.674,
   "ga95": [
    0.575,
    0.799
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "MAN IS KING",
-   "q": 0.067,
-   "g": 51.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "FOZZY OSBOURNE",
-   "q": 0.041,
-   "g": 42.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Wolverhampton",
@@ -306,6 +288,24 @@
    "at": "MARQUIS LIGHTS",
    "q": 0.23,
    "g": 6.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 1,
+   "at": "MY CUBBY BEAR",
+   "q": 0.117,
+   "g": 14.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 1,
+   "at": "LUMINESSA",
+   "q": 0.048,
+   "g": 37.05,
    "kazandi": false
   },
   {
