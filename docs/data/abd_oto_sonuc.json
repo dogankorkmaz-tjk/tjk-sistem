@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-15 22:02 UTC",
- "kayitli_kosu": 3260,
- "eslesmeyen_kosu": 2149,
+ "uretim": "2026-12-16 02:18 UTC",
+ "kayitli_kosu": 3279,
+ "eslesmeyen_kosu": 2164,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2081,
- "kosu": 1111,
+ "bahis": 2086,
+ "kosu": 1115,
  "isabet": 142,
- "roi": 0.998,
+ "roi": 0.996,
  "ga95": [
-  0.761,
-  1.239
+  0.76,
+  1.236
  ],
  "ulke": {
   "abd": {
-   "bahis": 1504,
-   "roi": 0.956
+   "bahis": 1509,
+   "roi": 0.953
   },
   "birlesik-krallik": {
    "bahis": 344,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2625,
-  "kosu": 1090,
-  "isabet": 252,
+  "bahis": 2642,
+  "kosu": 1094,
+  "isabet": 254,
   "roi": 0.645,
   "ga95": [
    0.547,
-   0.755
+   0.754
   ]
  },
  "bahis_t1": {
-  "bahis": 2670,
-  "kosu": 1078,
-  "isabet": 273,
-  "roi": 0.672,
+  "bahis": 2692,
+  "kosu": 1082,
+  "isabet": 275,
+  "roi": 0.671,
   "ga95": [
    0.554,
-   0.814
+   0.812
   ]
  },
  "bahis_t3": {
-  "bahis": 2675,
-  "kosu": 1057,
-  "isabet": 289,
-  "roi": 0.675,
+  "bahis": 2685,
+  "kosu": 1061,
+  "isabet": 291,
+  "roi": 0.678,
   "ga95": [
-   0.574,
-   0.8
+   0.577,
+   0.801
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "OL' NELSON",
-   "q": 0.052,
-   "g": 23.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "TAP THE WIND",
-   "q": 0.093,
-   "g": 24.35,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "SPECTACULAR D'ORO",
-   "q": 0.12,
-   "g": 10.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "RASCAL FLASH",
-   "q": 0.168,
-   "g": 24.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "MOBIL MISSION",
-   "q": 0.076,
-   "g": 31.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Mahoning Valley",
@@ -423,6 +378,51 @@
    "at": "WINNING BIG",
    "q": 0.195,
    "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "MAGICAL MARK",
+   "q": 0.042,
+   "g": 46.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 8,
+   "at": "LONZO WHO",
+   "q": 0.123,
+   "g": 10.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "BROCK ON BY",
+   "q": 0.139,
+   "g": 20.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 9,
+   "at": "SPINNING BLACK",
+   "q": 0.208,
+   "g": 25.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-15",
+   "pist": "Zia Park",
+   "kosu": 10,
+   "at": "MARQUIS LIGHTS",
+   "q": 0.23,
+   "g": 6.35,
    "kazandi": false
   }
  ]
