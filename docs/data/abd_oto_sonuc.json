@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-16 17:44 UTC",
- "kayitli_kosu": 3338,
- "eslesmeyen_kosu": 2213,
+ "uretim": "2026-12-16 18:06 UTC",
+ "kayitli_kosu": 3342,
+ "eslesmeyen_kosu": 2215,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2118,
- "kosu": 1125,
+ "bahis": 2120,
+ "kosu": 1127,
  "isabet": 143,
- "roi": 0.989,
+ "roi": 0.988,
  "ga95": [
-  0.757,
-  1.239
+  0.756,
+  1.237
  ],
  "ulke": {
   "abd": {
-   "bahis": 1509,
-   "roi": 0.953
+   "bahis": 1510,
+   "roi": 0.952
   },
   "birlesik-krallik": {
    "bahis": 368,
@@ -30,59 +30,41 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 71,
-   "roi": 1.763
+   "bahis": 72,
+   "roi": 1.739
   }
  },
  "bahis_ani": {
   "bahis": 2677,
-  "kosu": 1104,
-  "isabet": 257,
-  "roi": 0.645,
+  "kosu": 1106,
+  "isabet": 256,
+  "roi": 0.644,
   "ga95": [
-   0.552,
+   0.551,
    0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2728,
-  "kosu": 1092,
+  "bahis": 2732,
+  "kosu": 1094,
   "isabet": 278,
-  "roi": 0.67,
+  "roi": 0.671,
   "ga95": [
    0.557,
    0.803
   ]
  },
  "bahis_t3": {
-  "bahis": 2724,
-  "kosu": 1071,
-  "isabet": 293,
-  "roi": 0.67,
+  "bahis": 2723,
+  "kosu": 1073,
+  "isabet": 294,
+  "roi": 0.677,
   "ga95": [
-   0.57,
-   0.793
+   0.578,
+   0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 7,
-   "at": "DESERT PUNK",
-   "q": 0.025,
-   "g": 107.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Zia Park",
-   "kosu": 7,
-   "at": "PLEASEUSETHEPORTAL",
-   "q": 0.087,
-   "g": 17.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Zia Park",
@@ -207,6 +189,15 @@
    "at": "EVIE'S DELIGHT",
    "q": 0.028,
    "g": 537.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Dundalk",
+   "kosu": 3,
+   "at": "WILTSHIRE",
+   "q": 0.074,
+   "g": 81.1,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "MY BOY JACK",
    "q": 0.047,
    "g": 158.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 1,
+   "at": "BAND SWEETHEART",
+   "q": 0.028,
+   "g": 83.7,
    "kazandi": false
   }
  ]
