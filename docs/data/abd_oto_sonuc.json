@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-16 19:58 UTC",
- "kayitli_kosu": 3360,
- "eslesmeyen_kosu": 2226,
+ "uretim": "2026-12-16 20:15 UTC",
+ "kayitli_kosu": 3364,
+ "eslesmeyen_kosu": 2228,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2135,
- "kosu": 1134,
+ "bahis": 2142,
+ "kosu": 1136,
  "isabet": 143,
- "roi": 0.981,
+ "roi": 0.978,
  "ga95": [
-  0.749,
-  1.228
+  0.747,
+  1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1520,
+   "bahis": 1521,
    "roi": 0.946
   },
   "birlesik-krallik": {
@@ -30,84 +30,75 @@
    "roi": 1.249
   },
   "irlanda": {
-   "bahis": 77,
-   "roi": 1.626
+   "bahis": 83,
+   "roi": 1.508
   }
  },
  "bahis_ani": {
-  "bahis": 2690,
-  "kosu": 1113,
-  "isabet": 256,
-  "roi": 0.641,
+  "bahis": 2698,
+  "kosu": 1115,
+  "isabet": 257,
+  "roi": 0.657,
   "ga95": [
-   0.547,
-   0.751
+   0.561,
+   0.771
   ]
  },
  "bahis_t1": {
-  "bahis": 2748,
-  "kosu": 1101,
-  "isabet": 278,
-  "roi": 0.667,
+  "bahis": 2756,
+  "kosu": 1103,
+  "isabet": 279,
+  "roi": 0.683,
   "ga95": [
-   0.553,
-   0.8
+   0.566,
+   0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2741,
-  "kosu": 1080,
+  "bahis": 2748,
+  "kosu": 1082,
   "isabet": 294,
-  "roi": 0.672,
+  "roi": 0.671,
   "ga95": [
-   0.574,
-   0.795
+   0.571,
+   0.792
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
-   "kosu": 4,
-   "at": "ONE COOL BEAR",
-   "q": 0.134,
-   "g": 9.4,
+   "kosu": 7,
+   "at": "THEORIST",
+   "q": 0.22,
+   "g": 8.35,
    "kazandi": false
   },
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
-   "kosu": 4,
-   "at": "BALLYSAX BOO",
-   "q": 0.022,
-   "g": 129.3,
+   "kosu": 7,
+   "at": "LILANNBEE",
+   "q": 0.052,
+   "g": 34.55,
    "kazandi": false
   },
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
-   "kosu": 4,
-   "at": "HASIYNA",
-   "q": 0.022,
-   "g": 64.65,
+   "kosu": 7,
+   "at": "DONNA TIME",
+   "q": 0.176,
+   "g": 11.0,
    "kazandi": false
   },
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
-   "kosu": 5,
-   "at": "FOUR BLONDES",
-   "q": 0.076,
-   "g": 21.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 5,
-   "at": "LEANNESPOUR",
-   "q": 0.062,
-   "g": 23.75,
+   "kosu": 7,
+   "at": "KIGALIENNE",
+   "q": 0.11,
+   "g": 12.55,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "MINDFUL OF YOU",
    "q": 0.106,
    "g": 13.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 6,
+   "at": "GLOBES",
+   "q": 0.208,
+   "g": 6.15,
    "kazandi": false
   }
  ]
