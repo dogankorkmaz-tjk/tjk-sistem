@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-16 20:42 UTC",
+ "uretim": "2026-12-16 20:51 UTC",
  "kayitli_kosu": 3368,
- "eslesmeyen_kosu": 2232,
+ "eslesmeyen_kosu": 2231,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2142,
- "kosu": 1136,
- "isabet": 143,
- "roi": 0.978,
+ "bahis": 2145,
+ "kosu": 1137,
+ "isabet": 144,
+ "roi": 0.993,
  "ga95": [
-  0.747,
-  1.222
+  0.764,
+  1.24
  ],
  "ulke": {
   "abd": {
-   "bahis": 1521,
-   "roi": 0.946
+   "bahis": 1524,
+   "roi": 0.967
   },
   "birlesik-krallik": {
    "bahis": 368,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2698,
-  "kosu": 1115,
-  "isabet": 257,
-  "roi": 0.657,
+  "bahis": 2701,
+  "kosu": 1116,
+  "isabet": 258,
+  "roi": 0.67,
   "ga95": [
-   0.561,
-   0.771
+   0.566,
+   0.797
   ]
  },
  "bahis_t1": {
-  "bahis": 2756,
-  "kosu": 1103,
-  "isabet": 279,
-  "roi": 0.683,
+  "bahis": 2759,
+  "kosu": 1104,
+  "isabet": 280,
+  "roi": 0.695,
   "ga95": [
-   0.566,
-   0.819
+   0.573,
+   0.842
   ]
  },
  "bahis_t3": {
-  "bahis": 2748,
-  "kosu": 1082,
-  "isabet": 294,
-  "roi": 0.671,
+  "bahis": 2753,
+  "kosu": 1083,
+  "isabet": 295,
+  "roi": 0.683,
   "ga95": [
-   0.571,
-   0.792
+   0.583,
+   0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 7,
-   "at": "THEORIST",
-   "q": 0.22,
-   "g": 8.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 7,
-   "at": "LILANNBEE",
-   "q": 0.052,
-   "g": 34.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Dundalk",
-   "kosu": 7,
-   "at": "DONNA TIME",
-   "q": 0.176,
-   "g": 11.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Dundalk",
@@ -423,6 +396,33 @@
    "at": "GLOBES",
    "q": 0.208,
    "g": 6.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 7,
+   "at": "AZARIO",
+   "q": 0.052,
+   "g": 25.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 7,
+   "at": "GIVE IT TIME",
+   "q": 0.04,
+   "g": 36.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Tampa Bay Downs",
+   "kosu": 7,
+   "at": "CADENCED",
+   "q": 0.209,
+   "g": 14.1,
    "kazandi": false
   }
  ]
