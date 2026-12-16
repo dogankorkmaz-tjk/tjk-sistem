@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-16 14:45 UTC",
- "kayitli_kosu": 3311,
- "eslesmeyen_kosu": 2194,
+ "uretim": "2026-12-16 15:02 UTC",
+ "kayitli_kosu": 3313,
+ "eslesmeyen_kosu": 2195,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2090,
- "kosu": 1117,
+ "bahis": 2094,
+ "kosu": 1118,
  "isabet": 142,
- "roi": 0.994,
+ "roi": 0.992,
  "ga95": [
-  0.76,
+  0.758,
   1.245
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 0.953
   },
   "birlesik-krallik": {
-   "bahis": 348,
-   "roi": 1.129
+   "bahis": 352,
+   "roi": 1.116
   },
   "fransa": {
    "bahis": 99,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2652,
-  "kosu": 1096,
-  "isabet": 255,
+  "bahis": 2656,
+  "kosu": 1097,
+  "isabet": 256,
   "roi": 0.644,
   "ga95": [
-   0.549,
+   0.548,
    0.755
   ]
  },
  "bahis_t1": {
-  "bahis": 2703,
-  "kosu": 1084,
-  "isabet": 276,
-  "roi": 0.67,
+  "bahis": 2707,
+  "kosu": 1085,
+  "isabet": 277,
+  "roi": 0.669,
   "ga95": [
-   0.554,
-   0.803
+   0.553,
+   0.802
   ]
  },
  "bahis_t3": {
-  "bahis": 2698,
-  "kosu": 1063,
-  "isabet": 292,
+  "bahis": 2700,
+  "kosu": 1064,
+  "isabet": 293,
   "roi": 0.676,
   "ga95": [
    0.576,
@@ -65,42 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "AINTNOSTOPPINUSNOW",
-   "q": 0.264,
-   "g": 5.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "HOLY ROMAN STAR",
-   "q": 0.246,
-   "g": 6.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "SLACK BOB",
-   "q": 0.137,
-   "g": 10.65,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-15",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "RIBBLE EMPEROR",
-   "q": 0.149,
-   "g": 9.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-15",
    "pist": "Wolverhampton",
@@ -423,6 +387,42 @@
    "at": "FLETCHER'S FLIGHT",
    "q": 0.292,
    "g": 4.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "APPIER",
+   "q": 0.063,
+   "g": 38.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "FITZROY GARDENS",
+   "q": 0.074,
+   "g": 29.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "DANCE TIME",
+   "q": 0.136,
+   "g": 10.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-16",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "THANKYOU BARONESS",
+   "q": 0.039,
+   "g": 60.45,
    "kazandi": false
   }
  ]
