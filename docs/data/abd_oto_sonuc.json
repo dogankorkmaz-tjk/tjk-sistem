@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 20:05 UTC",
- "kayitli_kosu": 3468,
- "eslesmeyen_kosu": 2302,
+ "uretim": "2026-12-17 20:20 UTC",
+ "kayitli_kosu": 3473,
+ "eslesmeyen_kosu": 2305,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2207,
- "kosu": 1166,
- "isabet": 149,
- "roi": 0.997,
+ "bahis": 2210,
+ "kosu": 1168,
+ "isabet": 150,
+ "roi": 0.998,
  "ga95": [
-  0.774,
+  0.775,
   1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1576,
-   "roi": 0.98
+   "bahis": 1579,
+   "roi": 0.981
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2812,
-  "kosu": 1145,
+  "bahis": 2819,
+  "kosu": 1147,
   "isabet": 267,
-  "roi": 0.679,
+  "roi": 0.678,
   "ga95": [
-   0.575,
-   0.794
+   0.573,
+   0.792
   ]
  },
  "bahis_t1": {
-  "bahis": 2877,
-  "kosu": 1133,
-  "isabet": 288,
-  "roi": 0.701,
+  "bahis": 2872,
+  "kosu": 1135,
+  "isabet": 286,
+  "roi": 0.695,
   "ga95": [
-   0.58,
-   0.839
+   0.576,
+   0.831
   ]
  },
  "bahis_t3": {
-  "bahis": 2880,
-  "kosu": 1112,
-  "isabet": 307,
-  "roi": 0.697,
+  "bahis": 2876,
+  "kosu": 1114,
+  "isabet": 305,
+  "roi": 0.694,
   "ga95": [
-   0.595,
-   0.821
+   0.593,
+   0.815
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "WHISKEY FLYERS",
-   "q": 0.111,
-   "g": 12.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "DARK MOMENT",
-   "q": 0.155,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "GIFT OF GAB",
-   "q": 0.112,
-   "g": 19.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Belmont Park",
@@ -238,6 +211,24 @@
   },
   {
    "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "LADY AUTHENTIC",
+   "q": 0.074,
+   "g": 60.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "A RUNNIN AFLEET",
+   "q": 0.181,
+   "g": 15.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "GIDDYUPLILMOMMA",
@@ -334,6 +325,15 @@
    "q": 0.028,
    "g": 53.5,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 6,
+   "at": "TEOFIMO",
+   "q": 0.257,
+   "g": 5.4,
+   "kazandi": true
   },
   {
    "gun": "2026-12-17",
