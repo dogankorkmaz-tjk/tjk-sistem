@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 20:51 UTC",
- "kayitli_kosu": 3477,
+ "uretim": "2026-12-17 20:56 UTC",
+ "kayitli_kosu": 3478,
  "eslesmeyen_kosu": 2306,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2217,
- "kosu": 1171,
- "isabet": 151,
- "roi": 0.999,
+ "bahis": 2221,
+ "kosu": 1172,
+ "isabet": 152,
+ "roi": 1.001,
  "ga95": [
-  0.777,
-  1.223
+  0.782,
+  1.224
  ],
  "ulke": {
   "abd": {
-   "bahis": 1586,
-   "roi": 0.983
+   "bahis": 1590,
+   "roi": 0.986
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2827,
-  "kosu": 1150,
+  "bahis": 2834,
+  "kosu": 1151,
   "isabet": 267,
-  "roi": 0.676,
+  "roi": 0.674,
   "ga95": [
    0.571,
-   0.789
+   0.788
   ]
  },
  "bahis_t1": {
-  "bahis": 2880,
-  "kosu": 1138,
+  "bahis": 2887,
+  "kosu": 1139,
   "isabet": 286,
-  "roi": 0.693,
+  "roi": 0.691,
   "ga95": [
-   0.574,
+   0.572,
    0.828
   ]
  },
  "bahis_t3": {
-  "bahis": 2885,
-  "kosu": 1117,
+  "bahis": 2893,
+  "kosu": 1118,
   "isabet": 305,
-  "roi": 0.692,
+  "roi": 0.69,
   "ga95": [
    0.592,
-   0.811
+   0.809
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "MAX CAP",
-   "q": 0.06,
-   "g": 57.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "MADDENBLEU",
-   "q": 0.037,
-   "g": 56.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "OLDFIELDS STAR",
-   "q": 0.174,
-   "g": 7.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "IMMENSE GUILT",
-   "q": 0.117,
-   "g": 16.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Belmont Park",
@@ -126,6 +90,42 @@
    "at": "PAIR OF SOCKS",
    "q": 0.205,
    "g": 8.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "LIBERTY'S SECRET",
+   "q": 0.217,
+   "g": 8.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "KAATERSKILL",
+   "q": 0.041,
+   "g": 34.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "ARINATA",
+   "q": 0.158,
+   "g": 8.35,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "TURRIGA",
+   "q": 0.096,
+   "g": 18.85,
    "kazandi": false
   },
   {
