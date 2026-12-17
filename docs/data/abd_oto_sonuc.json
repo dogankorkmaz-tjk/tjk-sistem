@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 19:26 UTC",
- "kayitli_kosu": 3463,
+ "uretim": "2026-12-17 19:43 UTC",
+ "kayitli_kosu": 3466,
  "eslesmeyen_kosu": 2301,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2195,
- "kosu": 1162,
+ "bahis": 2205,
+ "kosu": 1165,
  "isabet": 149,
- "roi": 1.002,
+ "roi": 0.998,
  "ga95": [
-  0.779,
-  1.228
+  0.775,
+  1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1564,
-   "roi": 0.987
+   "bahis": 1574,
+   "roi": 0.981
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,126 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2794,
-  "kosu": 1141,
-  "isabet": 265,
-  "roi": 0.676,
+  "bahis": 2806,
+  "kosu": 1144,
+  "isabet": 267,
+  "roi": 0.681,
   "ga95": [
-   0.571,
-   0.791
+   0.575,
+   0.797
   ]
  },
  "bahis_t1": {
-  "bahis": 2849,
-  "kosu": 1129,
-  "isabet": 286,
-  "roi": 0.7,
+  "bahis": 2868,
+  "kosu": 1132,
+  "isabet": 288,
+  "roi": 0.703,
   "ga95": [
-   0.579,
-   0.839
+   0.581,
+   0.841
   ]
  },
  "bahis_t3": {
-  "bahis": 2851,
-  "kosu": 1108,
-  "isabet": 304,
-  "roi": 0.696,
+  "bahis": 2871,
+  "kosu": 1111,
+  "isabet": 307,
+  "roi": 0.699,
   "ga95": [
-   0.594,
-   0.821
+   0.597,
+   0.824
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "VIGIROSO",
-   "q": 0.091,
-   "g": 25.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "MCILROY",
-   "q": 0.194,
-   "g": 7.05,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "WILLING N ABLED",
-   "q": 0.221,
-   "g": 7.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 6,
-   "at": "AWESOME DREW",
-   "q": 0.025,
-   "g": 60.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "MCKINZIE'S GLORY",
-   "q": 0.115,
-   "g": 15.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "ONCE MORE",
-   "q": 0.05,
-   "g": 43.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "SMOKIN HOT BLONDE",
-   "q": 0.16,
-   "g": 24.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 7,
-   "at": "HEART SPIN",
-   "q": 0.201,
-   "g": 14.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "BELLE OF THE BARN",
-   "q": 0.036,
-   "g": 42.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 8,
-   "at": "BEST GIRL MAGIC",
-   "q": 0.036,
-   "g": 38.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Turfway Park",
@@ -256,6 +166,78 @@
   },
   {
    "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "ADHIRAJ",
+   "q": 0.037,
+   "g": 46.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "MAX CAP",
+   "q": 0.06,
+   "g": 57.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "MADDENBLEU",
+   "q": 0.037,
+   "g": 56.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "OLDFIELDS STAR",
+   "q": 0.174,
+   "g": 7.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "NOVA NOVA NOVA",
+   "q": 0.202,
+   "g": 12.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "OUR CASTLE QUEEN",
+   "q": 0.073,
+   "g": 33.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "ROYAL COAST",
+   "q": 0.073,
+   "g": 29.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "OLDFASHLOVESONG",
+   "q": 0.202,
+   "g": 7.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "GIDDYUPLILMOMMA",
@@ -333,6 +315,24 @@
    "at": "RISING MOON",
    "q": 0.261,
    "g": 5.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "NO HAY MOON",
+   "q": 0.097,
+   "g": 20.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "THE BURNER",
+   "q": 0.028,
+   "g": 53.5,
    "kazandi": false
   },
   {
