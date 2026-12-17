@@ -1,7 +1,7 @@
 {
- "uretim": "2026-12-17 10:51 UTC",
- "kayitli_kosu": 3383,
- "eslesmeyen_kosu": 2236,
+ "uretim": "2026-12-17 11:12 UTC",
+ "kayitli_kosu": 3384,
+ "eslesmeyen_kosu": 2237,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
  "bahis": 2167,
