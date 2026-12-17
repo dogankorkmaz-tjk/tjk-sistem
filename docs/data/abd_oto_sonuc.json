@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 18:25 UTC",
- "kayitli_kosu": 3453,
- "eslesmeyen_kosu": 2295,
+ "uretim": "2026-12-17 18:46 UTC",
+ "kayitli_kosu": 3456,
+ "eslesmeyen_kosu": 2296,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2185,
- "kosu": 1158,
+ "bahis": 2189,
+ "kosu": 1160,
  "isabet": 148,
- "roi": 0.997,
+ "roi": 0.995,
  "ga95": [
-  0.77,
-  1.223
+  0.767,
+  1.222
  ],
  "ulke": {
   "abd": {
-   "bahis": 1554,
-   "roi": 0.979
+   "bahis": 1558,
+   "roi": 0.977
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2775,
-  "kosu": 1137,
-  "isabet": 261,
-  "roi": 0.665,
+  "bahis": 2778,
+  "kosu": 1139,
+  "isabet": 263,
+  "roi": 0.669,
   "ga95": [
-   0.56,
-   0.781
+   0.565,
+   0.785
   ]
  },
  "bahis_t1": {
-  "bahis": 2834,
-  "kosu": 1125,
-  "isabet": 283,
-  "roi": 0.691,
+  "bahis": 2840,
+  "kosu": 1127,
+  "isabet": 284,
+  "roi": 0.692,
   "ga95": [
-   0.57,
-   0.828
+   0.571,
+   0.829
   ]
  },
  "bahis_t3": {
-  "bahis": 2840,
-  "kosu": 1104,
-  "isabet": 301,
-  "roi": 0.686,
+  "bahis": 2847,
+  "kosu": 1106,
+  "isabet": 304,
+  "roi": 0.69,
   "ga95": [
-   0.585,
-   0.808
+   0.591,
+   0.811
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 8,
-   "at": "LADY HATHOR",
-   "q": 0.085,
-   "g": 16.7,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 8,
-   "at": "TOSCA",
-   "q": 0.19,
-   "g": 7.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "HARRY HOUDINI",
-   "q": 0.188,
-   "g": 10.7,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "RED ROCKER",
-   "q": 0.094,
-   "g": 16.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Turfway Park",
@@ -283,6 +247,24 @@
   },
   {
    "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "GIFT OF GAB",
+   "q": 0.112,
+   "g": 19.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "LES REYS",
+   "q": 0.071,
+   "g": 22.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "GIDDYUPLILMOMMA",
@@ -333,6 +315,24 @@
    "at": "FULL TANK",
    "q": 0.431,
    "g": 2.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "COSSATOT",
+   "q": 0.163,
+   "g": 10.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "LOBO GO",
+   "q": 0.054,
+   "g": 30.8,
    "kazandi": false
   },
   {
