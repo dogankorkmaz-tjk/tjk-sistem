@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 20:20 UTC",
- "kayitli_kosu": 3473,
+ "uretim": "2026-12-17 20:42 UTC",
+ "kayitli_kosu": 3475,
  "eslesmeyen_kosu": 2305,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2210,
- "kosu": 1168,
- "isabet": 150,
- "roi": 0.998,
+ "bahis": 2216,
+ "kosu": 1170,
+ "isabet": 151,
+ "roi": 1.0,
  "ga95": [
-  0.775,
-  1.222
+  0.778,
+  1.223
  ],
  "ulke": {
   "abd": {
-   "bahis": 1579,
-   "roi": 0.981
+   "bahis": 1585,
+   "roi": 0.984
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2819,
-  "kosu": 1147,
+  "bahis": 2826,
+  "kosu": 1149,
   "isabet": 267,
-  "roi": 0.678,
+  "roi": 0.676,
   "ga95": [
-   0.573,
-   0.792
+   0.572,
+   0.789
   ]
  },
  "bahis_t1": {
-  "bahis": 2872,
-  "kosu": 1135,
+  "bahis": 2879,
+  "kosu": 1137,
   "isabet": 286,
-  "roi": 0.695,
+  "roi": 0.693,
   "ga95": [
-   0.576,
-   0.831
+   0.574,
+   0.828
   ]
  },
  "bahis_t3": {
-  "bahis": 2876,
-  "kosu": 1114,
+  "bahis": 2885,
+  "kosu": 1116,
   "isabet": 305,
-  "roi": 0.694,
+  "roi": 0.692,
   "ga95": [
-   0.593,
-   0.815
+   0.592,
+   0.811
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "LES REYS",
-   "q": 0.071,
-   "g": 22.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "PERFECT DREAM",
-   "q": 0.112,
-   "g": 21.75,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "OCALA GOLD",
-   "q": 0.071,
-   "g": 60.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "BATTLEFIELD HERO",
-   "q": 0.175,
-   "g": 13.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "RAINONTHESCARECROW",
-   "q": 0.049,
-   "g": 49.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "PAPA VEGAS",
-   "q": 0.025,
-   "g": 90.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Belmont Park",
@@ -175,6 +121,24 @@
   },
   {
    "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "JUNGLE GLOW",
+   "q": 0.23,
+   "g": 18.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 6,
+   "at": "PAIR OF SOCKS",
+   "q": 0.205,
+   "g": 8.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
    "pist": "Fair Grounds",
    "kosu": 2,
    "at": "NOVA NOVA NOVA",
@@ -225,6 +189,42 @@
    "at": "A RUNNIN AFLEET",
    "q": 0.181,
    "g": 15.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "FAST CONNECTION",
+   "q": 0.128,
+   "g": 9.9,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "UNSHAKEABLE PROOF",
+   "q": 0.085,
+   "g": 17.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "A G'S CHARLIE",
+   "q": 0.11,
+   "g": 14.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "MORE THAN CUTE",
+   "q": 0.11,
+   "g": 14.85,
    "kazandi": false
   },
   {
