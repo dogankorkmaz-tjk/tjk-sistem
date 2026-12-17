@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-17 12:02 UTC",
- "kayitli_kosu": 3390,
- "eslesmeyen_kosu": 2243,
+ "uretim": "2026-12-17 12:19 UTC",
+ "kayitli_kosu": 3393,
+ "eslesmeyen_kosu": 2245,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2167,
- "kosu": 1147,
+ "bahis": 2169,
+ "kosu": 1148,
  "isabet": 148,
- "roi": 1.005,
+ "roi": 1.004,
  "ga95": [
-  0.775,
-  1.247
+  0.777,
+  1.234
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.984
   },
   "birlesik-krallik": {
-   "bahis": 368,
-   "roi": 1.068
+   "bahis": 370,
+   "roi": 1.062
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2753,
-  "kosu": 1126,
+  "bahis": 2758,
+  "kosu": 1127,
   "isabet": 260,
-  "roi": 0.669,
+  "roi": 0.668,
   "ga95": [
-   0.566,
-   0.79
+   0.564,
+   0.785
   ]
  },
  "bahis_t1": {
-  "bahis": 2812,
-  "kosu": 1114,
+  "bahis": 2817,
+  "kosu": 1115,
   "isabet": 282,
-  "roi": 0.694,
+  "roi": 0.692,
   "ga95": [
-   0.573,
-   0.834
+   0.57,
+   0.833
   ]
  },
  "bahis_t3": {
-  "bahis": 2810,
-  "kosu": 1093,
+  "bahis": 2815,
+  "kosu": 1094,
   "isabet": 299,
-  "roi": 0.69,
+  "roi": 0.689,
   "ga95": [
-   0.59,
-   0.809
+   0.588,
+   0.812
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Southwell",
-   "kosu": 8,
-   "at": "REAL JACK",
-   "q": 0.073,
-   "g": 29.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Southwell",
-   "kosu": 8,
-   "at": "SPEAR FIR",
-   "q": 0.024,
-   "g": 94.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Southwell",
@@ -423,6 +405,24 @@
    "at": "SHIRLEY ANN",
    "q": 0.15,
    "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "BLUE ODYSSEY",
+   "q": 0.052,
+   "g": 32.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "MINZAAL EUTHENIA",
+   "q": 0.08,
+   "g": 29.8,
    "kazandi": false
   }
  ]
