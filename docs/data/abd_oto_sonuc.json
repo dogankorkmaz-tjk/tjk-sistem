@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 21:39 UTC",
+ "uretim": "2026-12-17 21:43 UTC",
  "kayitli_kosu": 3481,
- "eslesmeyen_kosu": 2307,
+ "eslesmeyen_kosu": 2305,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2224,
- "kosu": 1174,
- "isabet": 152,
- "roi": 1.0,
+ "bahis": 2226,
+ "kosu": 1176,
+ "isabet": 153,
+ "roi": 1.003,
  "ga95": [
-  0.78,
-  1.223
+  0.785,
+  1.226
  ],
  "ulke": {
   "abd": {
-   "bahis": 1593,
-   "roi": 0.984
+   "bahis": 1595,
+   "roi": 0.989
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2838,
-  "kosu": 1153,
-  "isabet": 268,
-  "roi": 0.674,
+  "bahis": 2849,
+  "kosu": 1155,
+  "isabet": 269,
+  "roi": 0.672,
   "ga95": [
-   0.571,
-   0.787
+   0.569,
+   0.785
   ]
  },
  "bahis_t1": {
-  "bahis": 2891,
-  "kosu": 1141,
+  "bahis": 2899,
+  "kosu": 1143,
   "isabet": 287,
-  "roi": 0.691,
+  "roi": 0.689,
   "ga95": [
-   0.572,
-   0.827
+   0.57,
+   0.824
   ]
  },
  "bahis_t3": {
-  "bahis": 2895,
-  "kosu": 1120,
+  "bahis": 2905,
+  "kosu": 1122,
   "isabet": 306,
-  "roi": 0.69,
+  "roi": 0.688,
   "ga95": [
-   0.592,
-   0.809
+   0.591,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "LIBERTY'S SECRET",
-   "q": 0.217,
-   "g": 8.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "KAATERSKILL",
-   "q": 0.041,
-   "g": 34.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Belmont Park",
@@ -99,6 +81,24 @@
    "at": "TURRIGA",
    "q": 0.096,
    "g": 18.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "GANYMEDE",
+   "q": 0.154,
+   "g": 9.95,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "BOCAGE BELLE",
+   "q": 0.11,
+   "g": 15.45,
    "kazandi": false
   },
   {
