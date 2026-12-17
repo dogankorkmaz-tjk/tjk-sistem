@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-17 13:54 UTC",
- "kayitli_kosu": 3415,
- "eslesmeyen_kosu": 2264,
+ "uretim": "2026-12-17 14:10 UTC",
+ "kayitli_kosu": 3419,
+ "eslesmeyen_kosu": 2267,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2174,
- "kosu": 1151,
+ "bahis": 2175,
+ "kosu": 1152,
  "isabet": 148,
- "roi": 1.002,
+ "roi": 1.001,
  "ga95": [
   0.775,
-  1.231
+  1.23
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.984
   },
   "birlesik-krallik": {
-   "bahis": 375,
-   "roi": 1.048
+   "bahis": 376,
+   "roi": 1.045
   },
   "fransa": {
    "bahis": 99,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2763,
-  "kosu": 1130,
+  "bahis": 2766,
+  "kosu": 1131,
   "isabet": 261,
-  "roi": 0.668,
+  "roi": 0.667,
   "ga95": [
    0.563,
-   0.784
+   0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 2821,
-  "kosu": 1118,
+  "bahis": 2824,
+  "kosu": 1119,
   "isabet": 282,
   "roi": 0.691,
   "ga95": [
-   0.57,
-   0.831
+   0.569,
+   0.829
   ]
  },
  "bahis_t3": {
-  "bahis": 2822,
-  "kosu": 1097,
+  "bahis": 2824,
+  "kosu": 1098,
   "isabet": 300,
   "roi": 0.688,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 3,
-   "at": "FOREVER AGAIN",
-   "q": 0.082,
-   "g": 21.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Tampa Bay Downs",
@@ -423,6 +414,15 @@
    "at": "TIME TO TRY",
    "q": 0.161,
    "g": 10.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "BROSNA TOWN",
+   "q": 0.109,
+   "g": 15.05,
    "kazandi": false
   }
  ]
