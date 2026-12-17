@@ -1,0 +1,219 @@
+{
+ "tarih": "2026-12-17",
+ "kuponlar": {
+  "fenomen-tilki|izmir|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "BABA KUNTER",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     2,
+     3,
+     6,
+     4,
+     10,
+     5,
+     9,
+     8,
+     7,
+     11,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     4,
+     8,
+     2,
+     10,
+     5,
+     9,
+     3,
+     1,
+     12,
+     7,
+     11
+    ],
+    [
+     2
+    ],
+    [
+     4,
+     5,
+     3,
+     2,
+     7,
+     1,
+     6,
+     8
+    ],
+    [
+     3,
+     1,
+     6,
+     2,
+     4,
+     5,
+     11,
+     9,
+     10,
+     12
+    ]
+   ],
+   "ilk_gorulme": "17:38:18"
+  },
+  "editorun-kuponu|izmir|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "CALEDONIE",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     2,
+     6,
+     4,
+     3,
+     10,
+     7,
+     8,
+     5,
+     11,
+     9,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     4,
+     10,
+     8,
+     2,
+     9,
+     5,
+     1,
+     12,
+     3,
+     7,
+     11
+    ],
+    [
+     2,
+     1,
+     4,
+     6,
+     5,
+     3,
+     8,
+     7,
+     9
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     1,
+     2,
+     6,
+     4,
+     5,
+     11,
+     9,
+     10,
+     12
+    ]
+   ],
+   "ilk_gorulme": "17:38:18"
+  },
+  "hipodrom-guzeli|izmir|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "DAUGHTER OF GODDES",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     3,
+     2,
+     6,
+     4,
+     9,
+     10,
+     5,
+     1,
+     8,
+     11,
+     7
+    ],
+    [
+     1,
+     5,
+     4,
+     2,
+     3,
+     6,
+     10,
+     8,
+     11,
+     12
+    ],
+    [
+     4,
+     8,
+     2,
+     5,
+     3,
+     9,
+     10,
+     12,
+     1,
+     7,
+     11
+    ],
+    [
+     6,
+     4,
+     2,
+     1,
+     5,
+     3,
+     8,
+     7,
+     9
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "ilk_gorulme": "17:38:18"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|izmir|7": {
+   "ad": "SPRINTMASTER",
+   "at": "SERTTAYKUT",
+   "hip": "izmir",
+   "kosu": 7,
+   "ilk_gorulme": "17:38:18"
+  },
+  "BEYGİRBOOSTER|izmir|5": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "HÜRKAL",
+   "hip": "izmir",
+   "kosu": 5,
+   "ilk_gorulme": "17:38:18"
+  }
+ },
+ "degisiklik": []
+}
