@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 19:10 UTC",
- "kayitli_kosu": 3461,
- "eslesmeyen_kosu": 2300,
+ "uretim": "2026-12-17 19:26 UTC",
+ "kayitli_kosu": 3463,
+ "eslesmeyen_kosu": 2301,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2194,
- "kosu": 1161,
+ "bahis": 2195,
+ "kosu": 1162,
  "isabet": 149,
- "roi": 1.003,
+ "roi": 1.002,
  "ga95": [
-  0.78,
-  1.229
+  0.779,
+  1.228
  ],
  "ulke": {
   "abd": {
-   "bahis": 1563,
-   "roi": 0.988
+   "bahis": 1564,
+   "roi": 0.987
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2785,
-  "kosu": 1140,
-  "isabet": 264,
-  "roi": 0.675,
+  "bahis": 2794,
+  "kosu": 1141,
+  "isabet": 265,
+  "roi": 0.676,
   "ga95": [
    0.571,
-   0.79
+   0.791
   ]
  },
  "bahis_t1": {
-  "bahis": 2847,
-  "kosu": 1128,
-  "isabet": 285,
-  "roi": 0.698,
+  "bahis": 2849,
+  "kosu": 1129,
+  "isabet": 286,
+  "roi": 0.7,
   "ga95": [
-   0.577,
-   0.836
+   0.579,
+   0.839
   ]
  },
  "bahis_t3": {
-  "bahis": 2854,
-  "kosu": 1107,
-  "isabet": 305,
+  "bahis": 2851,
+  "kosu": 1108,
+  "isabet": 304,
   "roi": 0.696,
   "ga95": [
    0.594,
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "JACK WINFIELD",
-   "q": 0.039,
-   "g": 40.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Turfway Park",
@@ -333,6 +324,15 @@
    "at": "LOBO GO",
    "q": 0.054,
    "g": 30.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "RISING MOON",
+   "q": 0.261,
+   "g": 5.3,
    "kazandi": false
   },
   {
