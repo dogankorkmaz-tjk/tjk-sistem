@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 17:46 UTC",
- "kayitli_kosu": 3449,
- "eslesmeyen_kosu": 2293,
+ "uretim": "2026-12-17 18:08 UTC",
+ "kayitli_kosu": 3451,
+ "eslesmeyen_kosu": 2294,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2182,
- "kosu": 1156,
+ "bahis": 2184,
+ "kosu": 1157,
  "isabet": 148,
- "roi": 0.998,
+ "roi": 0.997,
  "ga95": [
-  0.772,
-  1.225
+  0.77,
+  1.224
  ],
  "ulke": {
   "abd": {
-   "bahis": 1551,
-   "roi": 0.981
+   "bahis": 1553,
+   "roi": 0.98
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2769,
-  "kosu": 1135,
+  "bahis": 2774,
+  "kosu": 1136,
   "isabet": 261,
-  "roi": 0.666,
+  "roi": 0.665,
   "ga95": [
-   0.563,
-   0.783
+   0.561,
+   0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 2827,
-  "kosu": 1123,
-  "isabet": 282,
-  "roi": 0.69,
+  "bahis": 2833,
+  "kosu": 1124,
+  "isabet": 283,
+  "roi": 0.691,
   "ga95": [
-   0.569,
+   0.57,
    0.828
   ]
  },
  "bahis_t3": {
-  "bahis": 2834,
-  "kosu": 1102,
-  "isabet": 300,
-  "roi": 0.685,
+  "bahis": 2840,
+  "kosu": 1103,
+  "isabet": 301,
+  "roi": 0.686,
   "ga95": [
-   0.584,
-   0.807
+   0.585,
+   0.808
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 7,
-   "at": "AZARIO",
-   "q": 0.052,
-   "g": 25.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 7,
-   "at": "GIVE IT TIME",
-   "q": 0.04,
-   "g": 36.25,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-16",
    "pist": "Tampa Bay Downs",
@@ -288,6 +270,24 @@
    "at": "SHIRLEY ANN",
    "q": 0.15,
    "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "WHISKEY FLYERS",
+   "q": 0.111,
+   "g": 12.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "DARK MOMENT",
+   "q": 0.155,
+   "g": 8.45,
    "kazandi": false
   },
   {
