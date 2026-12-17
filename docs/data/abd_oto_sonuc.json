@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 18:46 UTC",
- "kayitli_kosu": 3456,
- "eslesmeyen_kosu": 2296,
+ "uretim": "2026-12-17 18:54 UTC",
+ "kayitli_kosu": 3459,
+ "eslesmeyen_kosu": 2298,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2189,
- "kosu": 1160,
- "isabet": 148,
- "roi": 0.995,
+ "bahis": 2194,
+ "kosu": 1161,
+ "isabet": 149,
+ "roi": 1.003,
  "ga95": [
-  0.767,
-  1.222
+  0.78,
+  1.229
  ],
  "ulke": {
   "abd": {
-   "bahis": 1558,
-   "roi": 0.977
+   "bahis": 1563,
+   "roi": 0.988
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2778,
-  "kosu": 1139,
-  "isabet": 263,
-  "roi": 0.669,
+  "bahis": 2792,
+  "kosu": 1140,
+  "isabet": 264,
+  "roi": 0.673,
   "ga95": [
-   0.565,
-   0.785
+   0.569,
+   0.789
   ]
  },
  "bahis_t1": {
-  "bahis": 2840,
-  "kosu": 1127,
-  "isabet": 284,
-  "roi": 0.692,
+  "bahis": 2847,
+  "kosu": 1128,
+  "isabet": 285,
+  "roi": 0.698,
   "ga95": [
-   0.571,
-   0.829
+   0.577,
+   0.836
   ]
  },
  "bahis_t3": {
-  "bahis": 2847,
-  "kosu": 1106,
-  "isabet": 304,
-  "roi": 0.69,
+  "bahis": 2850,
+  "kosu": 1107,
+  "isabet": 303,
+  "roi": 0.693,
   "ga95": [
-   0.591,
-   0.811
+   0.592,
+   0.815
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "FRANKEL BABY",
-   "q": 0.111,
-   "g": 13.1,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "LYRIC STREET",
-   "q": 0.167,
-   "g": 11.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "RIBADEO",
-   "q": 0.137,
-   "g": 10.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 4,
-   "at": "STEADY MY HEART",
-   "q": 0.036,
-   "g": 39.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Turfway Park",
-   "kosu": 5,
-   "at": "CANTKEEPAGOODMNDWN",
-   "q": 0.051,
-   "g": 24.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Turfway Park",
@@ -261,6 +216,51 @@
    "at": "LES REYS",
    "q": 0.071,
    "g": 22.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "PERFECT DREAM",
+   "q": 0.112,
+   "g": 21.75,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "OCALA GOLD",
+   "q": 0.071,
+   "g": 60.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "BATTLEFIELD HERO",
+   "q": 0.175,
+   "g": 13.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "RAINONTHESCARECROW",
+   "q": 0.049,
+   "g": 49.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "PAPA VEGAS",
+   "q": 0.025,
+   "g": 90.85,
    "kazandi": false
   },
   {
