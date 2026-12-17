@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 17:16 UTC",
- "kayitli_kosu": 3445,
- "eslesmeyen_kosu": 2290,
+ "uretim": "2026-12-17 17:46 UTC",
+ "kayitli_kosu": 3449,
+ "eslesmeyen_kosu": 2293,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2177,
- "kosu": 1155,
+ "bahis": 2182,
+ "kosu": 1156,
  "isabet": 148,
- "roi": 1.0,
+ "roi": 0.998,
  "ga95": [
-  0.775,
-  1.228
+  0.772,
+  1.225
  ],
  "ulke": {
   "abd": {
-   "bahis": 1546,
-   "roi": 0.984
+   "bahis": 1551,
+   "roi": 0.981
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 2769,
-  "kosu": 1134,
+  "kosu": 1135,
   "isabet": 261,
   "roi": 0.666,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2826,
-  "kosu": 1122,
+  "bahis": 2827,
+  "kosu": 1123,
   "isabet": 282,
   "roi": 0.69,
   "ga95": [
@@ -55,61 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 2828,
-  "kosu": 1101,
+  "bahis": 2834,
+  "kosu": 1102,
   "isabet": 300,
-  "roi": 0.687,
+  "roi": 0.685,
   "ga95": [
-   0.585,
-   0.809
+   0.584,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 4,
-   "at": "FROSTY THE SOLDIER",
-   "q": 0.104,
-   "g": 20.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 4,
-   "at": "CITY PANDA",
-   "q": 0.03,
-   "g": 88.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "CITRA TIME",
-   "q": 0.031,
-   "g": 54.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "MINDFUL OF YOU",
-   "q": 0.106,
-   "g": 13.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "GLOBES",
-   "q": 0.208,
-   "g": 6.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Tampa Bay Downs",
@@ -333,6 +288,51 @@
    "at": "SHIRLEY ANN",
    "q": 0.15,
    "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "GIDDYUPLILMOMMA",
+   "q": 0.259,
+   "g": 5.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "BEAUTIFUL TAPDANCE",
+   "q": 0.037,
+   "g": 40.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "ST MARGARET'S BAY",
+   "q": 0.086,
+   "g": 33.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "NIC'S AND NAT'S",
+   "q": 0.06,
+   "g": 34.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "POSITANO PRINCESS",
+   "q": 0.049,
+   "g": 38.45,
    "kazandi": false
   },
   {
