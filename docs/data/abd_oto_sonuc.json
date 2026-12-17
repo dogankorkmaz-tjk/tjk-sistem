@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 18:08 UTC",
- "kayitli_kosu": 3451,
- "eslesmeyen_kosu": 2294,
+ "uretim": "2026-12-17 18:25 UTC",
+ "kayitli_kosu": 3453,
+ "eslesmeyen_kosu": 2295,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2184,
- "kosu": 1157,
+ "bahis": 2185,
+ "kosu": 1158,
  "isabet": 148,
  "roi": 0.997,
  "ga95": [
   0.77,
-  1.224
+  1.223
  ],
  "ulke": {
   "abd": {
-   "bahis": 1553,
-   "roi": 0.98
+   "bahis": 1554,
+   "roi": 0.979
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2774,
-  "kosu": 1136,
+  "bahis": 2775,
+  "kosu": 1137,
   "isabet": 261,
   "roi": 0.665,
   "ga95": [
-   0.561,
+   0.56,
    0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 2833,
-  "kosu": 1124,
+  "bahis": 2834,
+  "kosu": 1125,
   "isabet": 283,
   "roi": 0.691,
   "ga95": [
@@ -56,7 +56,7 @@
  },
  "bahis_t3": {
   "bahis": 2840,
-  "kosu": 1103,
+  "kosu": 1104,
   "isabet": 301,
   "roi": 0.686,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-16",
-   "pist": "Tampa Bay Downs",
-   "kosu": 7,
-   "at": "CADENCED",
-   "q": 0.209,
-   "g": 14.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-16",
    "pist": "Tampa Bay Downs",
@@ -333,6 +324,15 @@
    "at": "POSITANO PRINCESS",
    "q": 0.049,
    "g": 38.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "FULL TANK",
+   "q": 0.431,
+   "g": 2.95,
    "kazandi": false
   },
   {
