@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-17 21:00 UTC",
+ "uretim": "2026-12-17 21:15 UTC",
  "kayitli_kosu": 3478,
- "eslesmeyen_kosu": 2306,
+ "eslesmeyen_kosu": 2305,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2221,
- "kosu": 1172,
+ "bahis": 2224,
+ "kosu": 1173,
  "isabet": 152,
- "roi": 1.001,
+ "roi": 1.0,
  "ga95": [
-  0.782,
-  1.224
+  0.78,
+  1.223
  ],
  "ulke": {
   "abd": {
-   "bahis": 1590,
-   "roi": 0.986
+   "bahis": 1593,
+   "roi": 0.984
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2834,
-  "kosu": 1151,
-  "isabet": 267,
+  "bahis": 2837,
+  "kosu": 1152,
+  "isabet": 268,
   "roi": 0.674,
   "ga95": [
    0.571,
@@ -45,19 +45,19 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 2887,
-  "kosu": 1139,
-  "isabet": 286,
+  "bahis": 2890,
+  "kosu": 1140,
+  "isabet": 287,
   "roi": 0.691,
   "ga95": [
    0.572,
-   0.828
+   0.827
   ]
  },
  "bahis_t3": {
-  "bahis": 2893,
-  "kosu": 1118,
-  "isabet": 305,
+  "bahis": 2894,
+  "kosu": 1119,
+  "isabet": 306,
   "roi": 0.69,
   "ga95": [
    0.592,
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "CHRYSALISM",
-   "q": 0.091,
-   "g": 20.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "JUNGLE GLOW",
-   "q": 0.23,
-   "g": 18.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "PAIR OF SOCKS",
-   "q": 0.205,
-   "g": 8.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Belmont Park",
@@ -216,6 +189,33 @@
    "at": "MORE THAN CUTE",
    "q": 0.11,
    "g": 14.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "MCZ",
+   "q": 0.086,
+   "g": 16.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "CENTER",
+   "q": 0.13,
+   "g": 10.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-17",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "ISLAND CABANA",
+   "q": 0.141,
+   "g": 9.6,
    "kazandi": false
   },
   {
