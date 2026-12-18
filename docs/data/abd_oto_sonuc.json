@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-18 21:36 UTC",
+ "uretim": "2026-12-18 21:40 UTC",
  "kayitli_kosu": 3610,
- "eslesmeyen_kosu": 2399,
+ "eslesmeyen_kosu": 2397,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2284,
- "kosu": 1211,
+ "bahis": 2286,
+ "kosu": 1213,
  "isabet": 159,
- "roi": 1.005,
+ "roi": 1.004,
  "ga95": [
   0.794,
-  1.219
+  1.218
  ],
  "ulke": {
   "abd": {
-   "bahis": 1653,
-   "roi": 0.991
+   "bahis": 1655,
+   "roi": 0.99
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2933,
-  "kosu": 1190,
+  "bahis": 2932,
+  "kosu": 1192,
   "isabet": 275,
-  "roi": 0.666,
+  "roi": 0.667,
   "ga95": [
    0.569,
    0.775
   ]
  },
  "bahis_t1": {
-  "bahis": 2981,
-  "kosu": 1178,
+  "bahis": 2985,
+  "kosu": 1180,
   "isabet": 296,
-  "roi": 0.687,
+  "roi": 0.686,
   "ga95": [
    0.575,
    0.817
   ]
  },
  "bahis_t3": {
-  "bahis": 2992,
-  "kosu": 1157,
+  "bahis": 2996,
+  "kosu": 1159,
   "isabet": 318,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
    0.598,
    0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "SPRINGTIME DIVA",
-   "q": 0.051,
-   "g": 33.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "MILLFORD LASS",
-   "q": 0.063,
-   "g": 35.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-18",
    "pist": "Belmont Park",
@@ -283,6 +265,15 @@
   },
   {
    "gun": "2026-12-18",
+   "pist": "Fair Grounds",
+   "kosu": 6,
+   "at": "DANCIN IN OLD TOWN",
+   "q": 0.145,
+   "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "ALERION",
@@ -396,6 +387,15 @@
    "at": "MOTOWN DIVA",
    "q": 0.174,
    "g": 7.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 9,
+   "at": "RARIFIED",
+   "q": 0.117,
+   "g": 11.4,
    "kazandi": false
   },
   {
