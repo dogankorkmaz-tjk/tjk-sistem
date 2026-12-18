@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-18 18:54 UTC",
- "kayitli_kosu": 3571,
- "eslesmeyen_kosu": 2379,
+ "uretim": "2026-12-18 19:09 UTC",
+ "kayitli_kosu": 3579,
+ "eslesmeyen_kosu": 2384,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2249,
- "kosu": 1192,
+ "bahis": 2257,
+ "kosu": 1195,
  "isabet": 155,
- "roi": 1.003,
+ "roi": 1.0,
  "ga95": [
-  0.789,
-  1.22
+  0.787,
+  1.217
  ],
  "ulke": {
   "abd": {
-   "bahis": 1618,
-   "roi": 0.989
+   "bahis": 1626,
+   "roi": 0.984
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2890,
-  "kosu": 1171,
+  "bahis": 2898,
+  "kosu": 1174,
   "isabet": 272,
-  "roi": 0.669,
+  "roi": 0.667,
   "ga95": [
-   0.57,
-   0.781
+   0.568,
+   0.778
   ]
  },
  "bahis_t1": {
-  "bahis": 2934,
-  "kosu": 1159,
+  "bahis": 2941,
+  "kosu": 1162,
   "isabet": 292,
-  "roi": 0.69,
+  "roi": 0.689,
   "ga95": [
-   0.576,
-   0.822
+   0.575,
+   0.82
   ]
  },
  "bahis_t3": {
-  "bahis": 2940,
-  "kosu": 1138,
-  "isabet": 311,
+  "bahis": 2946,
+  "kosu": 1141,
+  "isabet": 312,
   "roi": 0.689,
   "ga95": [
    0.595,
@@ -65,78 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "FULL TANK",
-   "q": 0.431,
-   "g": 2.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "COSSATOT",
-   "q": 0.163,
-   "g": 10.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "LOBO GO",
-   "q": 0.054,
-   "g": 30.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "RISING MOON",
-   "q": 0.261,
-   "g": 5.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "NO HAY MOON",
-   "q": 0.097,
-   "g": 20.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "THE BURNER",
-   "q": 0.028,
-   "g": 53.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "TEOFIMO",
-   "q": 0.257,
-   "g": 5.4,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "CLASSY LASS",
-   "q": 0.156,
-   "g": 11.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Lingfield",
@@ -400,6 +328,42 @@
   },
   {
    "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "LATIN REBEL",
+   "q": 0.049,
+   "g": 70.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "DOLLY'S BANK",
+   "q": 0.037,
+   "g": 79.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "TRANSACTIONAL",
+   "q": 0.025,
+   "g": 61.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "SUPERPOWER",
+   "q": 0.049,
+   "g": 45.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
    "pist": "Charles Town",
    "kosu": 1,
    "at": "RUN CHACHY RUN",
@@ -418,11 +382,47 @@
   },
   {
    "gun": "2026-12-18",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "DRIFTIN DADDY",
+   "q": 0.149,
+   "g": 9.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "ALERION",
    "q": 0.101,
    "g": 16.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "MUSICAL DESIGN",
+   "q": 0.214,
+   "g": 5.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "TAKE CHARGE BOO",
+   "q": 0.095,
+   "g": 17.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "WINDRUSH",
+   "q": 0.041,
+   "g": 36.15,
    "kazandi": false
   }
  ]
