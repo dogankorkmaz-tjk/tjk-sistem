@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-18 18:23 UTC",
- "kayitli_kosu": 3562,
- "eslesmeyen_kosu": 2372,
+ "uretim": "2026-12-18 18:32 UTC",
+ "kayitli_kosu": 3568,
+ "eslesmeyen_kosu": 2376,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2246,
- "kosu": 1190,
+ "bahis": 2249,
+ "kosu": 1192,
  "isabet": 155,
- "roi": 1.004,
+ "roi": 1.003,
  "ga95": [
-  0.79,
-  1.221
+  0.789,
+  1.22
  ],
  "ulke": {
   "abd": {
-   "bahis": 1615,
-   "roi": 0.991
+   "bahis": 1618,
+   "roi": 0.989
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2887,
-  "kosu": 1169,
+  "bahis": 2890,
+  "kosu": 1171,
   "isabet": 272,
-  "roi": 0.67,
+  "roi": 0.669,
   "ga95": [
-   0.571,
-   0.782
+   0.57,
+   0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 2932,
-  "kosu": 1157,
+  "bahis": 2934,
+  "kosu": 1159,
   "isabet": 292,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
-   0.577,
+   0.576,
    0.822
   ]
  },
  "bahis_t3": {
-  "bahis": 2939,
-  "kosu": 1136,
+  "bahis": 2940,
+  "kosu": 1138,
   "isabet": 311,
   "roi": 0.689,
   "ga95": [
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "ST MARGARET'S BAY",
-   "q": 0.086,
-   "g": 33.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "NIC'S AND NAT'S",
-   "q": 0.06,
-   "g": 34.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "POSITANO PRINCESS",
-   "q": 0.049,
-   "g": 38.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Gulfstream",
@@ -409,6 +382,24 @@
   },
   {
    "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "SPRINGTIME DIVA",
+   "q": 0.051,
+   "g": 33.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "MILLFORD LASS",
+   "q": 0.063,
+   "g": 35.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
    "pist": "Charles Town",
    "kosu": 1,
    "at": "RUN CHACHY RUN",
@@ -424,6 +415,15 @@
    "q": 0.258,
    "g": 11.1,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "ALERION",
+   "q": 0.101,
+   "g": 16.35,
+   "kazandi": false
   }
  ]
 }
