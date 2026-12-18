@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-18 20:15 UTC",
- "kayitli_kosu": 3597,
+ "uretim": "2026-12-18 20:28 UTC",
+ "kayitli_kosu": 3598,
  "eslesmeyen_kosu": 2394,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2270,
- "kosu": 1203,
+ "bahis": 2272,
+ "kosu": 1204,
  "isabet": 157,
- "roi": 1.006,
+ "roi": 1.005,
  "ga95": [
   0.794,
-  1.221
+  1.22
  ],
  "ulke": {
   "abd": {
-   "bahis": 1639,
-   "roi": 0.993
+   "bahis": 1641,
+   "roi": 0.992
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2924,
-  "kosu": 1182,
-  "isabet": 275,
-  "roi": 0.671,
+  "bahis": 2915,
+  "kosu": 1183,
+  "isabet": 274,
+  "roi": 0.669,
   "ga95": [
-   0.574,
-   0.782
+   0.572,
+   0.78
   ]
  },
  "bahis_t1": {
-  "bahis": 2961,
-  "kosu": 1170,
+  "bahis": 2966,
+  "kosu": 1171,
   "isabet": 294,
-  "roi": 0.688,
+  "roi": 0.689,
   "ga95": [
-   0.575,
-   0.82
+   0.576,
+   0.819
   ]
  },
  "bahis_t3": {
-  "bahis": 2963,
-  "kosu": 1149,
-  "isabet": 313,
-  "roi": 0.686,
+  "bahis": 2979,
+  "kosu": 1150,
+  "isabet": 315,
+  "roi": 0.691,
   "ga95": [
-   0.592,
-   0.802
+   0.599,
+   0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Penn National",
-   "kosu": 3,
-   "at": "MANTUA MAN",
-   "q": 0.112,
-   "g": 16.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "SHE'S FASCINATING",
-   "q": 0.193,
-   "g": 9.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Turfway Park",
@@ -306,6 +288,24 @@
    "at": "MO TOWN MOUSSE",
    "q": 0.048,
    "g": 28.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "QUIET CONFIDENCE",
+   "q": 0.112,
+   "g": 17.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "DELIGHTFUL FLAME",
+   "q": 0.131,
+   "g": 10.05,
    "kazandi": false
   },
   {
