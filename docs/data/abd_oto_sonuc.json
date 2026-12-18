@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-18 21:02 UTC",
- "kayitli_kosu": 3605,
+ "uretim": "2026-12-18 21:22 UTC",
+ "kayitli_kosu": 3606,
  "eslesmeyen_kosu": 2397,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2282,
- "kosu": 1208,
+ "bahis": 2283,
+ "kosu": 1209,
  "isabet": 158,
  "roi": 1.004,
  "ga95": [
@@ -14,7 +14,7 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 1651,
+   "bahis": 1652,
    "roi": 0.99
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2926,
-  "kosu": 1187,
+  "bahis": 2928,
+  "kosu": 1188,
   "isabet": 274,
-  "roi": 0.667,
+  "roi": 0.666,
   "ga95": [
    0.569,
-   0.776
+   0.775
   ]
  },
  "bahis_t1": {
-  "bahis": 2978,
-  "kosu": 1175,
+  "bahis": 2980,
+  "kosu": 1176,
   "isabet": 295,
-  "roi": 0.687,
+  "roi": 0.686,
   "ga95": [
    0.574,
    0.817
   ]
  },
  "bahis_t3": {
-  "bahis": 2988,
-  "kosu": 1154,
+  "bahis": 2990,
+  "kosu": 1155,
   "isabet": 317,
-  "roi": 0.692,
+  "roi": 0.691,
   "ga95": [
-   0.599,
+   0.598,
    0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "SWEET MONTREAL",
-   "q": 0.195,
-   "g": 9.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-18",
    "pist": "Belmont Park",
@@ -405,6 +396,15 @@
    "at": "VISIONHEIRESS",
    "q": 0.037,
    "g": 119.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "MOTOWN DIVA",
+   "q": 0.174,
+   "g": 7.9,
    "kazandi": false
   },
   {
