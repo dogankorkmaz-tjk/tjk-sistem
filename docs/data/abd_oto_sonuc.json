@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-18 20:28 UTC",
- "kayitli_kosu": 3598,
- "eslesmeyen_kosu": 2394,
+ "uretim": "2026-12-18 20:32 UTC",
+ "kayitli_kosu": 3600,
+ "eslesmeyen_kosu": 2395,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2272,
- "kosu": 1204,
+ "bahis": 2275,
+ "kosu": 1205,
  "isabet": 157,
- "roi": 1.005,
+ "roi": 1.004,
  "ga95": [
-  0.794,
-  1.22
+  0.793,
+  1.219
  ],
  "ulke": {
   "abd": {
-   "bahis": 1641,
-   "roi": 0.992
+   "bahis": 1644,
+   "roi": 0.99
   },
   "birlesik-krallik": {
    "bahis": 378,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2915,
-  "kosu": 1183,
+  "bahis": 2918,
+  "kosu": 1184,
   "isabet": 274,
   "roi": 0.669,
   "ga95": [
-   0.572,
-   0.78
+   0.57,
+   0.778
   ]
  },
  "bahis_t1": {
-  "bahis": 2966,
-  "kosu": 1171,
-  "isabet": 294,
+  "bahis": 2968,
+  "kosu": 1172,
+  "isabet": 295,
   "roi": 0.689,
   "ga95": [
    0.576,
-   0.819
+   0.82
   ]
  },
  "bahis_t3": {
-  "bahis": 2979,
-  "kosu": 1150,
-  "isabet": 315,
-  "roi": 0.691,
+  "bahis": 2981,
+  "kosu": 1151,
+  "isabet": 316,
+  "roi": 0.692,
   "ga95": [
    0.599,
    0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-17",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "SECRET FLAME",
-   "q": 0.041,
-   "g": 51.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "C V HOLLY",
-   "q": 0.095,
-   "g": 19.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-17",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "BLUE NORTHERN",
-   "q": 0.041,
-   "g": 44.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-17",
    "pist": "Turfway Park",
@@ -351,6 +324,33 @@
    "at": "IN B. J.'S HONOR",
    "q": 0.074,
    "g": 31.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "AMAVIDA",
+   "q": 0.203,
+   "g": 10.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "SWEET LEXTHEFLEX",
+   "q": 0.135,
+   "g": 9.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-18",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "BRAND LIAM",
+   "q": 0.135,
+   "g": 40.15,
    "kazandi": false
   },
   {
