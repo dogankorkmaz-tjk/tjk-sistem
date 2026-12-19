@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 20:40 UTC",
- "kayitli_kosu": 3751,
- "eslesmeyen_kosu": 2496,
+ "uretim": "2026-12-19 20:44 UTC",
+ "kayitli_kosu": 3752,
+ "eslesmeyen_kosu": 2495,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2378,
- "kosu": 1255,
+ "bahis": 2382,
+ "kosu": 1257,
  "isabet": 164,
- "roi": 1.017,
+ "roi": 1.015,
  "ga95": [
-  0.81,
-  1.233
+  0.809,
+  1.23
  ],
  "ulke": {
   "abd": {
-   "bahis": 1714,
-   "roi": 1.02
+   "bahis": 1718,
+   "roi": 1.017
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3048,
-  "kosu": 1234,
-  "isabet": 289,
-  "roi": 0.694,
+  "bahis": 3052,
+  "kosu": 1236,
+  "isabet": 290,
+  "roi": 0.695,
   "ga95": [
    0.593,
-   0.812
+   0.813
   ]
  },
  "bahis_t1": {
-  "bahis": 3107,
-  "kosu": 1222,
-  "isabet": 309,
-  "roi": 0.705,
+  "bahis": 3108,
+  "kosu": 1224,
+  "isabet": 310,
+  "roi": 0.706,
   "ga95": [
-   0.594,
-   0.838
+   0.595,
+   0.84
   ]
  },
  "bahis_t3": {
-  "bahis": 3118,
-  "kosu": 1201,
-  "isabet": 329,
-  "roi": 0.708,
+  "bahis": 3119,
+  "kosu": 1203,
+  "isabet": 331,
+  "roi": 0.71,
   "ga95": [
-   0.615,
-   0.822
+   0.616,
+   0.825
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "CARAQUENO",
-   "q": 0.074,
-   "g": 23.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Gulfstream",
@@ -99,6 +90,15 @@
    "at": "BLOSSOMING ERUDITE",
    "q": 0.144,
    "g": 12.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "DAS IST ALLES ALLY",
+   "q": 0.225,
+   "g": 6.2,
    "kazandi": false
   },
   {
