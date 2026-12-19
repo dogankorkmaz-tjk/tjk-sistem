@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-19 13:57 UTC",
- "kayitli_kosu": 3658,
- "eslesmeyen_kosu": 2433,
+ "uretim": "2026-12-19 14:13 UTC",
+ "kayitli_kosu": 3664,
+ "eslesmeyen_kosu": 2438,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2314,
- "kosu": 1225,
+ "bahis": 2316,
+ "kosu": 1226,
  "isabet": 160,
- "roi": 1.007,
+ "roi": 1.006,
  "ga95": [
-  0.799,
-  1.218
+  0.793,
+  1.225
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.994
   },
   "birlesik-krallik": {
-   "bahis": 378,
-   "roi": 1.039
+   "bahis": 380,
+   "roi": 1.034
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2975,
-  "kosu": 1204,
+  "bahis": 2976,
+  "kosu": 1205,
   "isabet": 279,
   "roi": 0.671,
   "ga95": [
    0.575,
-   0.78
+   0.782
   ]
  },
  "bahis_t1": {
-  "bahis": 3036,
-  "kosu": 1192,
+  "bahis": 3039,
+  "kosu": 1193,
   "isabet": 300,
-  "roi": 0.689,
+  "roi": 0.688,
   "ga95": [
-   0.579,
-   0.817
+   0.578,
+   0.818
   ]
  },
  "bahis_t3": {
-  "bahis": 3043,
-  "kosu": 1171,
+  "bahis": 3046,
+  "kosu": 1172,
   "isabet": 322,
   "roi": 0.698,
   "ga95": [
-   0.606,
-   0.81
+   0.607,
+   0.812
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "WINDRUSH",
-   "q": 0.041,
-   "g": 36.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "MILITIA",
-   "q": 0.112,
-   "g": 12.05,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-18",
    "pist": "Gulfstream",
@@ -423,6 +405,24 @@
    "at": "SLIP STRIKE",
    "q": 0.146,
    "g": 19.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "ARKENFORCE",
+   "q": 0.332,
+   "g": 3.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "STORM FORCE TEN",
+   "q": 0.138,
+   "g": 11.65,
    "kazandi": false
   }
  ]
