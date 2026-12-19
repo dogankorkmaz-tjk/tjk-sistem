@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 20:44 UTC",
- "kayitli_kosu": 3752,
- "eslesmeyen_kosu": 2495,
+ "uretim": "2026-12-19 20:54 UTC",
+ "kayitli_kosu": 3754,
+ "eslesmeyen_kosu": 2496,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2382,
- "kosu": 1257,
+ "bahis": 2385,
+ "kosu": 1258,
  "isabet": 164,
- "roi": 1.015,
+ "roi": 1.014,
  "ga95": [
   0.809,
-  1.23
+  1.227
  ],
  "ulke": {
   "abd": {
-   "bahis": 1718,
-   "roi": 1.017
+   "bahis": 1721,
+   "roi": 1.015
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -36,60 +36,42 @@
  },
  "bahis_ani": {
   "bahis": 3052,
-  "kosu": 1236,
-  "isabet": 290,
-  "roi": 0.695,
+  "kosu": 1237,
+  "isabet": 289,
+  "roi": 0.693,
   "ga95": [
-   0.593,
-   0.813
+   0.592,
+   0.81
   ]
  },
  "bahis_t1": {
-  "bahis": 3108,
-  "kosu": 1224,
+  "bahis": 3111,
+  "kosu": 1225,
   "isabet": 310,
-  "roi": 0.706,
+  "roi": 0.705,
   "ga95": [
-   0.595,
-   0.84
+   0.594,
+   0.839
   ]
  },
  "bahis_t3": {
-  "bahis": 3119,
-  "kosu": 1203,
-  "isabet": 331,
-  "roi": 0.71,
+  "bahis": 3122,
+  "kosu": 1204,
+  "isabet": 330,
+  "roi": 0.708,
   "ga95": [
    0.616,
-   0.825
+   0.822
   ]
  },
  "bahisler": [
   {
    "gun": "2026-12-19",
    "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "LOS MACHITOS",
-   "q": 0.107,
-   "g": 16.35,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "NOQUESTIONABOUTIT",
-   "q": 0.192,
-   "g": 6.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "BLOSSOMING ERUDITE",
-   "q": 0.144,
-   "g": 12.8,
+   "kosu": 7,
+   "at": "DAS IST ALLES ALLY",
+   "q": 0.225,
+   "g": 6.2,
    "kazandi": false
   },
   {
@@ -243,6 +225,33 @@
    "at": "BOURBON BASH",
    "q": 0.136,
    "g": 12.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "PEYTON'S LEGACY",
+   "q": 0.036,
+   "g": 41.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "MONADNOCK",
+   "q": 0.025,
+   "g": 87.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "ROYAL IRISH",
+   "q": 0.059,
+   "g": 25.7,
    "kazandi": false
   },
   {
