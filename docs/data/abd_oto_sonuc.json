@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-19 14:50 UTC",
- "kayitli_kosu": 3671,
- "eslesmeyen_kosu": 2444,
+ "uretim": "2026-12-19 15:05 UTC",
+ "kayitli_kosu": 3676,
+ "eslesmeyen_kosu": 2448,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2319,
- "kosu": 1227,
+ "bahis": 2320,
+ "kosu": 1228,
  "isabet": 160,
  "roi": 1.004,
  "ga95": [
@@ -18,8 +18,8 @@
    "roi": 0.994
   },
   "birlesik-krallik": {
-   "bahis": 383,
-   "roi": 1.026
+   "bahis": 384,
+   "roi": 1.023
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2980,
-  "kosu": 1206,
+  "bahis": 2981,
+  "kosu": 1207,
   "isabet": 280,
-  "roi": 0.677,
+  "roi": 0.676,
   "ga95": [
    0.582,
    0.788
   ]
  },
  "bahis_t1": {
-  "bahis": 3043,
-  "kosu": 1194,
+  "bahis": 3044,
+  "kosu": 1195,
   "isabet": 301,
   "roi": 0.693,
   "ga95": [
-   0.584,
+   0.583,
    0.826
   ]
  },
  "bahis_t3": {
-  "bahis": 3050,
-  "kosu": 1173,
+  "bahis": 3052,
+  "kosu": 1174,
   "isabet": 323,
   "roi": 0.703,
   "ga95": [
    0.612,
-   0.82
+   0.819
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "BIRCH RUN",
-   "q": 0.259,
-   "g": 7.2,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-18",
    "pist": "Gulfstream",
@@ -423,6 +414,15 @@
    "at": "YOU'RE SENSATIONAL",
    "q": 0.106,
    "g": 14.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "AY UP DUCK",
+   "q": 0.228,
+   "g": 11.75,
    "kazandi": false
   }
  ]
