@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-19 20:16 UTC",
- "kayitli_kosu": 3745,
- "eslesmeyen_kosu": 2492,
+ "uretim": "2026-12-19 20:31 UTC",
+ "kayitli_kosu": 3749,
+ "eslesmeyen_kosu": 2494,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2377,
- "kosu": 1253,
+ "bahis": 2378,
+ "kosu": 1255,
  "isabet": 164,
  "roi": 1.017,
  "ga95": [
   0.81,
-  1.234
+  1.233
  ],
  "ulke": {
   "abd": {
-   "bahis": 1713,
+   "bahis": 1714,
    "roi": 1.02
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3046,
-  "kosu": 1232,
+  "bahis": 3049,
+  "kosu": 1234,
   "isabet": 289,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
    0.593,
-   0.814
+   0.812
   ]
  },
  "bahis_t1": {
-  "bahis": 3101,
-  "kosu": 1220,
+  "bahis": 3105,
+  "kosu": 1222,
   "isabet": 309,
-  "roi": 0.706,
+  "roi": 0.705,
   "ga95": [
-   0.595,
-   0.842
+   0.594,
+   0.839
   ]
  },
  "bahis_t3": {
-  "bahis": 3112,
-  "kosu": 1199,
+  "bahis": 3116,
+  "kosu": 1201,
   "isabet": 330,
-  "roi": 0.711,
+  "roi": 0.71,
   "ga95": [
    0.616,
-   0.826
+   0.824
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "SOURCE CODE",
-   "q": 0.074,
-   "g": 30.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Gulfstream",
@@ -243,6 +234,15 @@
    "at": "TREBLE CLEF",
    "q": 0.043,
    "g": 44.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "BOURBON BASH",
+   "q": 0.136,
+   "g": 12.05,
    "kazandi": false
   },
   {
