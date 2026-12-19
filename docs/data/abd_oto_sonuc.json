@@ -1,7 +1,7 @@
 {
- "uretim": "2026-12-19 20:31 UTC",
- "kayitli_kosu": 3749,
- "eslesmeyen_kosu": 2494,
+ "uretim": "2026-12-19 20:35 UTC",
+ "kayitli_kosu": 3750,
+ "eslesmeyen_kosu": 2495,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
  "bahis": 2378,
@@ -35,7 +35,7 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3049,
+  "bahis": 3048,
   "kosu": 1234,
   "isabet": 289,
   "roi": 0.694,
@@ -45,23 +45,23 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3105,
+  "bahis": 3107,
   "kosu": 1222,
   "isabet": 309,
   "roi": 0.705,
   "ga95": [
    0.594,
-   0.839
+   0.838
   ]
  },
  "bahis_t3": {
-  "bahis": 3116,
+  "bahis": 3118,
   "kosu": 1201,
-  "isabet": 330,
-  "roi": 0.71,
+  "isabet": 329,
+  "roi": 0.708,
   "ga95": [
-   0.616,
-   0.824
+   0.615,
+   0.822
   ]
  },
  "bahisler": [
