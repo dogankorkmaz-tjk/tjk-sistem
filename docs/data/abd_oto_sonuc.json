@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-19 16:44 UTC",
- "kayitli_kosu": 3696,
+ "uretim": "2026-12-19 17:05 UTC",
+ "kayitli_kosu": 3698,
  "eslesmeyen_kosu": 2463,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2332,
- "kosu": 1233,
+ "bahis": 2335,
+ "kosu": 1235,
  "isabet": 160,
- "roi": 0.999,
+ "roi": 0.998,
  "ga95": [
   0.788,
-  1.216
+  1.215
  ],
  "ulke": {
   "abd": {
-   "bahis": 1683,
+   "bahis": 1684,
    "roi": 0.994
   },
   "birlesik-krallik": {
-   "bahis": 396,
-   "roi": 0.992
+   "bahis": 398,
+   "roi": 0.987
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2990,
-  "kosu": 1212,
-  "isabet": 282,
-  "roi": 0.679,
+  "bahis": 2996,
+  "kosu": 1214,
+  "isabet": 281,
+  "roi": 0.674,
   "ga95": [
-   0.584,
-   0.792
+   0.581,
+   0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 3050,
-  "kosu": 1200,
+  "bahis": 3060,
+  "kosu": 1202,
   "isabet": 302,
-  "roi": 0.693,
+  "roi": 0.691,
   "ga95": [
-   0.583,
-   0.825
+   0.582,
+   0.821
   ]
  },
  "bahis_t3": {
-  "bahis": 3060,
-  "kosu": 1179,
+  "bahis": 3068,
+  "kosu": 1181,
   "isabet": 323,
-  "roi": 0.701,
+  "roi": 0.699,
   "ga95": [
-   0.61,
-   0.815
+   0.609,
+   0.813
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "CHAD ALLAN",
-   "q": 0.141,
-   "g": 9.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Penn National",
-   "kosu": 2,
-   "at": "PRINCESS GLADYS",
-   "q": 0.157,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Penn National",
-   "kosu": 3,
-   "at": "TROPHY ROOM",
-   "q": 0.086,
-   "g": 17.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-18",
    "pist": "Penn National",
@@ -265,6 +238,15 @@
   },
   {
    "gun": "2026-12-19",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "BISHOP MOON",
+   "q": 0.06,
+   "g": 24.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "MANEUVER",
@@ -423,6 +405,24 @@
    "at": "TATTERSTALL",
    "q": 0.096,
    "g": 17.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "ROGUE MESSIAH",
+   "q": 0.095,
+   "g": 19.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "GHISA",
+   "q": 0.156,
+   "g": 8.75,
    "kazandi": false
   }
  ]
