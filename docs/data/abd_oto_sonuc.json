@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-19 15:21 UTC",
- "kayitli_kosu": 3679,
- "eslesmeyen_kosu": 2451,
+ "uretim": "2026-12-19 15:37 UTC",
+ "kayitli_kosu": 3684,
+ "eslesmeyen_kosu": 2455,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2320,
- "kosu": 1228,
+ "bahis": 2322,
+ "kosu": 1229,
  "isabet": 160,
- "roi": 1.004,
+ "roi": 1.003,
  "ga95": [
-  0.793,
-  1.225
+  0.792,
+  1.223
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.994
   },
   "birlesik-krallik": {
-   "bahis": 384,
-   "roi": 1.023
+   "bahis": 386,
+   "roi": 1.018
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2981,
-  "kosu": 1207,
-  "isabet": 280,
-  "roi": 0.676,
+  "bahis": 2984,
+  "kosu": 1208,
+  "isabet": 281,
+  "roi": 0.677,
   "ga95": [
    0.582,
-   0.788
+   0.789
   ]
  },
  "bahis_t1": {
-  "bahis": 3044,
-  "kosu": 1195,
-  "isabet": 301,
-  "roi": 0.693,
+  "bahis": 3047,
+  "kosu": 1196,
+  "isabet": 302,
+  "roi": 0.694,
   "ga95": [
-   0.583,
+   0.584,
    0.826
   ]
  },
  "bahis_t3": {
-  "bahis": 3052,
-  "kosu": 1174,
+  "bahis": 3053,
+  "kosu": 1175,
   "isabet": 323,
-  "roi": 0.703,
+  "roi": 0.702,
   "ga95": [
-   0.612,
+   0.611,
    0.819
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "ADSILA",
-   "q": 0.129,
-   "g": 16.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "FLASHY AVIATOR",
-   "q": 0.086,
-   "g": 33.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-18",
    "pist": "Gulfstream",
@@ -369,6 +351,24 @@
    "at": "SLIP STRIKE",
    "q": 0.146,
    "g": 19.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "MANEUVER",
+   "q": 0.286,
+   "g": 6.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "PHANTOM SHADOW",
+   "q": 0.066,
+   "g": 19.1,
    "kazandi": false
   },
   {
