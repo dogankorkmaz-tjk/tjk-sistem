@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-19 15:51 UTC",
- "kayitli_kosu": 3687,
- "eslesmeyen_kosu": 2457,
+ "uretim": "2026-12-19 16:13 UTC",
+ "kayitli_kosu": 3690,
+ "eslesmeyen_kosu": 2459,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2326,
- "kosu": 1230,
+ "bahis": 2329,
+ "kosu": 1231,
  "isabet": 160,
- "roi": 1.001,
+ "roi": 1.0,
  "ga95": [
-  0.791,
-  1.22
+  0.789,
+  1.219
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.994
   },
   "birlesik-krallik": {
-   "bahis": 390,
-   "roi": 1.007
+   "bahis": 393,
+   "roi": 1.0
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 2985,
-  "kosu": 1209,
+  "bahis": 2986,
+  "kosu": 1210,
   "isabet": 281,
-  "roi": 0.677,
+  "roi": 0.676,
   "ga95": [
    0.582,
    0.788
   ]
  },
  "bahis_t1": {
-  "bahis": 3050,
-  "kosu": 1197,
+  "bahis": 3051,
+  "kosu": 1198,
   "isabet": 302,
   "roi": 0.693,
   "ga95": [
    0.583,
-   0.825
+   0.824
   ]
  },
  "bahis_t3": {
-  "bahis": 3056,
-  "kosu": 1176,
+  "bahis": 3057,
+  "kosu": 1177,
   "isabet": 323,
-  "roi": 0.702,
+  "roi": 0.701,
   "ga95": [
    0.611,
    0.817
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-18",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "STEP THAT WAY",
-   "q": 0.025,
-   "g": 66.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "FINALLY NO DRAMA",
-   "q": 0.326,
-   "g": 3.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-18",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "TRUE PRINCESS",
-   "q": 0.129,
-   "g": 17.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-18",
    "pist": "Oaklawn Park",
@@ -333,6 +306,33 @@
    "at": "PHANTOM SHADOW",
    "q": 0.066,
    "g": 19.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "ASANDER",
+   "q": 0.174,
+   "g": 21.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "SEETHINGSASTHEYARE",
+   "q": 0.026,
+   "g": 52.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "VALERIE ROSE",
+   "q": 0.042,
+   "g": 43.2,
    "kazandi": false
   },
   {
