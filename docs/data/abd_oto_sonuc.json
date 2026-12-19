@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 21:17 UTC",
- "kayitli_kosu": 3758,
- "eslesmeyen_kosu": 2499,
+ "uretim": "2026-12-19 21:22 UTC",
+ "kayitli_kosu": 3762,
+ "eslesmeyen_kosu": 2500,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2393,
- "kosu": 1259,
- "isabet": 165,
- "roi": 1.016,
+ "bahis": 2401,
+ "kosu": 1262,
+ "isabet": 166,
+ "roi": 1.017,
  "ga95": [
-  0.81,
+  0.812,
   1.231
  ],
  "ulke": {
   "abd": {
-   "bahis": 1729,
-   "roi": 1.019
+   "bahis": 1737,
+   "roi": 1.02
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3054,
-  "kosu": 1238,
-  "isabet": 289,
+  "bahis": 3069,
+  "kosu": 1241,
+  "isabet": 290,
   "roi": 0.693,
   "ga95": [
    0.592,
-   0.809
+   0.807
   ]
  },
  "bahis_t1": {
-  "bahis": 3113,
-  "kosu": 1226,
-  "isabet": 310,
+  "bahis": 3127,
+  "kosu": 1229,
+  "isabet": 311,
   "roi": 0.705,
   "ga95": [
-   0.594,
-   0.838
+   0.595,
+   0.837
   ]
  },
  "bahis_t3": {
-  "bahis": 3125,
-  "kosu": 1205,
+  "bahis": 3138,
+  "kosu": 1208,
   "isabet": 330,
-  "roi": 0.708,
+  "roi": 0.705,
   "ga95": [
    0.615,
-   0.821
+   0.817
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "DAS IST ALLES ALLY",
-   "q": 0.225,
-   "g": 6.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "MANEUVER",
-   "q": 0.286,
-   "g": 6.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "PHANTOM SHADOW",
-   "q": 0.066,
-   "g": 19.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Newcastle",
@@ -243,6 +216,33 @@
    "at": "ROYAL IRISH",
    "q": 0.059,
    "g": 25.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SISTER WIFE",
+   "q": 0.07,
+   "g": 24.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SHOT AT PERFECTION",
+   "q": 0.139,
+   "g": 12.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SAN ANTONIO SARA",
+   "q": 0.048,
+   "g": 31.35,
    "kazandi": false
   },
   {
