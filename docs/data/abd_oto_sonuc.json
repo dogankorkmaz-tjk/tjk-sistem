@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 19:29 UTC",
- "kayitli_kosu": 3735,
+ "uretim": "2026-12-19 19:45 UTC",
+ "kayitli_kosu": 3738,
  "eslesmeyen_kosu": 2487,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2359,
- "kosu": 1248,
- "isabet": 162,
- "roi": 1.004,
+ "bahis": 2366,
+ "kosu": 1251,
+ "isabet": 164,
+ "roi": 1.022,
  "ga95": [
-  0.796,
-  1.22
+  0.814,
+  1.24
  ],
  "ulke": {
   "abd": {
-   "bahis": 1695,
-   "roi": 1.003
+   "bahis": 1702,
+   "roi": 1.027
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3030,
-  "kosu": 1227,
-  "isabet": 288,
-  "roi": 0.688,
+  "bahis": 3038,
+  "kosu": 1230,
+  "isabet": 289,
+  "roi": 0.697,
   "ga95": [
-   0.59,
-   0.803
+   0.593,
+   0.818
   ]
  },
  "bahis_t1": {
-  "bahis": 3092,
-  "kosu": 1215,
-  "isabet": 308,
-  "roi": 0.703,
+  "bahis": 3099,
+  "kosu": 1218,
+  "isabet": 309,
+  "roi": 0.707,
   "ga95": [
-   0.593,
-   0.836
+   0.595,
+   0.842
   ]
  },
  "bahis_t3": {
-  "bahis": 3100,
-  "kosu": 1194,
-  "isabet": 328,
-  "roi": 0.707,
+  "bahis": 3109,
+  "kosu": 1197,
+  "isabet": 330,
+  "roi": 0.711,
   "ga95": [
-   0.615,
-   0.821
+   0.616,
+   0.827
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "PEEK",
-   "q": 0.088,
-   "g": 24.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "MANOAH'S GLORY",
-   "q": 0.072,
-   "g": 22.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "FEVER NIGHT",
-   "q": 0.061,
-   "g": 22.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "J J MONET",
-   "q": 0.06,
-   "g": 21.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "ROLE PLAY",
-   "q": 0.141,
-   "g": 14.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Gulfstream",
@@ -127,6 +82,33 @@
    "q": 0.037,
    "g": 63.3,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "SOURCE CODE",
+   "q": 0.074,
+   "g": 30.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "CARAQUENO",
+   "q": 0.074,
+   "g": 23.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "LOS MACHITOS",
+   "q": 0.107,
+   "g": 16.35,
+   "kazandi": true
   },
   {
    "gun": "2026-12-19",
@@ -243,6 +225,24 @@
    "at": "DARK KESTREL",
    "q": 0.063,
    "g": 23.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "EXCEL CALCULATOR",
+   "q": 0.199,
+   "g": 6.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "TREBLE CLEF",
+   "q": 0.043,
+   "g": 44.1,
    "kazandi": false
   },
   {
