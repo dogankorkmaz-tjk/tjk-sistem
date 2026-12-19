@@ -1,7 +1,7 @@
 {
- "uretim": "2026-12-19 20:54 UTC",
- "kayitli_kosu": 3754,
- "eslesmeyen_kosu": 2496,
+ "uretim": "2026-12-19 20:58 UTC",
+ "kayitli_kosu": 3756,
+ "eslesmeyen_kosu": 2498,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
  "bahis": 2385,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3052,
+  "bahis": 3053,
   "kosu": 1237,
-  "isabet": 289,
-  "roi": 0.693,
+  "isabet": 290,
+  "roi": 0.695,
   "ga95": [
-   0.592,
-   0.81
+   0.593,
+   0.812
   ]
  },
  "bahis_t1": {
-  "bahis": 3111,
+  "bahis": 3109,
   "kosu": 1225,
   "isabet": 310,
   "roi": 0.705,
   "ga95": [
-   0.594,
+   0.595,
    0.839
   ]
  },
  "bahis_t3": {
-  "bahis": 3122,
+  "bahis": 3120,
   "kosu": 1204,
-  "isabet": 330,
-  "roi": 0.708,
+  "isabet": 331,
+  "roi": 0.71,
   "ga95": [
    0.616,
    0.822
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "DAS IST ALLES ALLY",
-   "q": 0.225,
-   "g": 6.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Gulfstream",
