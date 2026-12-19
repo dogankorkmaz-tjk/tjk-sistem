@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 22:05 UTC",
- "kayitli_kosu": 3768,
- "eslesmeyen_kosu": 2502,
+ "uretim": "2026-12-19 22:31 UTC",
+ "kayitli_kosu": 3771,
+ "eslesmeyen_kosu": 2503,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2410,
- "kosu": 1266,
+ "bahis": 2412,
+ "kosu": 1268,
  "isabet": 167,
- "roi": 1.017,
+ "roi": 1.016,
  "ga95": [
-  0.813,
-  1.229
+  0.812,
+  1.228
  ],
  "ulke": {
   "abd": {
-   "bahis": 1746,
-   "roi": 1.02
+   "bahis": 1748,
+   "roi": 1.019
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3084,
-  "kosu": 1245,
+  "bahis": 3087,
+  "kosu": 1247,
   "isabet": 292,
-  "roi": 0.693,
+  "roi": 0.692,
   "ga95": [
-   0.593,
-   0.807
+   0.592,
+   0.806
   ]
  },
  "bahis_t1": {
   "bahis": 3144,
-  "kosu": 1233,
+  "kosu": 1235,
   "isabet": 313,
   "roi": 0.705,
   "ga95": [
@@ -55,34 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3148,
-  "kosu": 1212,
-  "isabet": 332,
+  "bahis": 3158,
+  "kosu": 1214,
+  "isabet": 333,
   "roi": 0.706,
   "ga95": [
-   0.614,
-   0.815
+   0.615,
+   0.818
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "TITAINIUM",
-   "q": 0.158,
-   "g": 9.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "ICE SHOW",
-   "q": 0.092,
-   "g": 20.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Newcastle",
@@ -243,6 +225,24 @@
    "at": "JOHN ELNEIGH",
    "q": 0.048,
    "g": 42.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "RADAR LOCK",
+   "q": 0.191,
+   "g": 6.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "CHISHOLM'S GRIT",
+   "q": 0.036,
+   "g": 44.05,
    "kazandi": false
   },
   {
