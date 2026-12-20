@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-20 20:17 UTC",
- "kayitli_kosu": 3869,
- "eslesmeyen_kosu": 2560,
+ "uretim": "2026-12-20 20:33 UTC",
+ "kayitli_kosu": 3873,
+ "eslesmeyen_kosu": 2563,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2480,
- "kosu": 1309,
+ "bahis": 2481,
+ "kosu": 1310,
  "isabet": 171,
  "roi": 1.005,
  "ga95": [
-  0.806,
+  0.805,
   1.21
  ],
  "ulke": {
   "abd": {
-   "bahis": 1808,
+   "bahis": 1809,
    "roi": 1.008
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3230,
-  "kosu": 1288,
-  "isabet": 312,
-  "roi": 0.688,
+  "bahis": 3231,
+  "kosu": 1289,
+  "isabet": 313,
+  "roi": 0.69,
   "ga95": [
-   0.59,
-   0.798
+   0.592,
+   0.8
   ]
  },
  "bahis_t1": {
-  "bahis": 3286,
-  "kosu": 1276,
-  "isabet": 331,
-  "roi": 0.698,
+  "bahis": 3287,
+  "kosu": 1277,
+  "isabet": 332,
+  "roi": 0.7,
   "ga95": [
-   0.587,
-   0.822
+   0.589,
+   0.824
   ]
  },
  "bahis_t3": {
-  "bahis": 3298,
-  "kosu": 1255,
-  "isabet": 352,
-  "roi": 0.702,
+  "bahis": 3299,
+  "kosu": 1256,
+  "isabet": 353,
+  "roi": 0.704,
   "ga95": [
-   0.612,
-   0.803
+   0.615,
+   0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "REGENERATION",
-   "q": 0.07,
-   "g": 25.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Belmont Park",
@@ -117,6 +108,15 @@
    "at": "SHENANIGANS BUCK",
    "q": 0.042,
    "g": 35.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 8,
+   "at": "COUNTER MOVE",
+   "q": 0.12,
+   "g": 10.95,
    "kazandi": false
   },
   {
