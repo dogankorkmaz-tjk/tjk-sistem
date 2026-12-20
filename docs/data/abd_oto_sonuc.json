@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 19:08 UTC",
- "kayitli_kosu": 3854,
- "eslesmeyen_kosu": 2557,
+ "uretim": "2026-12-20 19:25 UTC",
+ "kayitli_kosu": 3859,
+ "eslesmeyen_kosu": 2560,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2460,
- "kosu": 1297,
- "isabet": 170,
+ "bahis": 2465,
+ "kosu": 1299,
+ "isabet": 171,
  "roi": 1.011,
  "ga95": [
-  0.811,
+  0.813,
   1.214
  ],
  "ulke": {
   "abd": {
-   "bahis": 1788,
-   "roi": 1.016
+   "bahis": 1793,
+   "roi": 1.017
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,19 +35,19 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3190,
-  "kosu": 1276,
-  "isabet": 304,
-  "roi": 0.689,
+  "bahis": 3201,
+  "kosu": 1278,
+  "isabet": 307,
+  "roi": 0.69,
   "ga95": [
-   0.589,
+   0.591,
    0.8
   ]
  },
  "bahis_t1": {
-  "bahis": 3249,
-  "kosu": 1264,
-  "isabet": 326,
+  "bahis": 3259,
+  "kosu": 1266,
+  "isabet": 328,
   "roi": 0.701,
   "ga95": [
    0.589,
@@ -55,61 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3266,
-  "kosu": 1243,
-  "isabet": 345,
-  "roi": 0.699,
+  "bahis": 3276,
+  "kosu": 1245,
+  "isabet": 349,
+  "roi": 0.704,
   "ga95": [
-   0.607,
-   0.801
+   0.614,
+   0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "SHEIK YERBOUTI",
-   "q": 0.258,
-   "g": 12.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "LAW OF AVERAGE",
-   "q": 0.172,
-   "g": 10.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "ATOMIC FORCE",
-   "q": 0.096,
-   "g": 13.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "TATTERSTALL",
-   "q": 0.096,
-   "g": 17.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "ROGUE MESSIAH",
-   "q": 0.095,
-   "g": 19.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Wolverhampton",
@@ -292,6 +247,15 @@
   },
   {
    "gun": "2026-12-20",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "LITTLE BIT O STORM",
+   "q": 0.112,
+   "g": 68.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
    "pist": "Gulfstream",
    "kosu": 3,
    "at": "ONE MORE DUKE",
@@ -423,6 +387,42 @@
    "at": "SPURIOUS",
    "q": 0.038,
    "g": 35.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "PALACE BOSS",
+   "q": 0.287,
+   "g": 6.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "RED MILLER",
+   "q": 0.161,
+   "g": 11.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "FREEDOM GLIDER",
+   "q": 0.134,
+   "g": 15.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "RUNNINGONHIGHLEVEL",
+   "q": 0.038,
+   "g": 70.0,
    "kazandi": false
   }
  ]
