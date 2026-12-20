@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-19 22:34 UTC",
- "kayitli_kosu": 3771,
- "eslesmeyen_kosu": 2503,
+ "uretim": "2026-12-20 05:37 UTC",
+ "kayitli_kosu": 3785,
+ "eslesmeyen_kosu": 2507,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2412,
- "kosu": 1268,
- "isabet": 167,
- "roi": 1.016,
+ "bahis": 2432,
+ "kosu": 1278,
+ "isabet": 169,
+ "roi": 1.015,
  "ga95": [
-  0.812,
-  1.228
+  0.815,
+  1.221
  ],
  "ulke": {
   "abd": {
-   "bahis": 1748,
-   "roi": 1.019
+   "bahis": 1768,
+   "roi": 1.017
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,135 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3088,
-  "kosu": 1247,
-  "isabet": 292,
-  "roi": 0.692,
+  "bahis": 3132,
+  "kosu": 1257,
+  "isabet": 298,
+  "roi": 0.694,
   "ga95": [
-   0.592,
-   0.805
+   0.593,
+   0.807
   ]
  },
  "bahis_t1": {
-  "bahis": 3147,
-  "kosu": 1235,
-  "isabet": 313,
-  "roi": 0.704,
+  "bahis": 3191,
+  "kosu": 1245,
+  "isabet": 319,
+  "roi": 0.706,
   "ga95": [
-   0.594,
-   0.835
+   0.591,
+   0.832
   ]
  },
  "bahis_t3": {
-  "bahis": 3151,
-  "kosu": 1214,
-  "isabet": 332,
-  "roi": 0.705,
+  "bahis": 3204,
+  "kosu": 1224,
+  "isabet": 338,
+  "roi": 0.704,
   "ga95": [
-   0.615,
-   0.817
+   0.612,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "ARC LA SHARI",
-   "q": 0.064,
-   "g": 23.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "BRAZEN IDOL",
-   "q": 0.134,
-   "g": 10.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "BRIGHT",
-   "q": 0.115,
-   "g": 13.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "DARK KESTREL",
-   "q": 0.063,
-   "g": 23.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "EXCEL CALCULATOR",
-   "q": 0.199,
-   "g": 6.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "TREBLE CLEF",
-   "q": 0.043,
-   "g": 44.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "BOURBON BASH",
-   "q": 0.136,
-   "g": 12.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "PEYTON'S LEGACY",
-   "q": 0.036,
-   "g": 41.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "MONADNOCK",
-   "q": 0.025,
-   "g": 87.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "ROYAL IRISH",
-   "q": 0.059,
-   "g": 25.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SISTER WIFE",
-   "q": 0.07,
-   "g": 24.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Oaklawn Park",
@@ -243,6 +144,96 @@
    "at": "CHISHOLM'S GRIT",
    "q": 0.036,
    "g": 44.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "STANDOUTSENSATION",
+   "q": 0.071,
+   "g": 18.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "POKERKNIGHTATVEES",
+   "q": 0.336,
+   "g": 3.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "BORN FLASHY",
+   "q": 0.075,
+   "g": 23.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "LOOKOUT KID",
+   "q": 0.112,
+   "g": 18.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "RACHMAN",
+   "q": 0.096,
+   "g": 42.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "KAMAINA CRUISER",
+   "q": 0.032,
+   "g": 76.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "CASH APP MIKE",
+   "q": 0.096,
+   "g": 16.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "DESSERT FIRST",
+   "q": 0.058,
+   "g": 37.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "CAUSE IMA ROSE",
+   "q": 0.036,
+   "g": 42.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-19",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "SWEET MAGNOLIA",
+   "q": 0.084,
+   "g": 25.2,
    "kazandi": false
   },
   {
@@ -424,6 +415,15 @@
    "q": 0.091,
    "g": 13.75,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Charles Town",
+   "kosu": 1,
+   "at": "HAMDOUN",
+   "q": 0.146,
+   "g": 8.7,
+   "kazandi": false
   }
  ]
 }
