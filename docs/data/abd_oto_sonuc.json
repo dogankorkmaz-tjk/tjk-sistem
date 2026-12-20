@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-20 11:13 UTC",
+ "uretim": "2026-12-20 11:30 UTC",
  "kayitli_kosu": 3788,
- "eslesmeyen_kosu": 2510,
+ "eslesmeyen_kosu": 2509,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2432,
- "kosu": 1278,
+ "bahis": 2435,
+ "kosu": 1279,
  "isabet": 169,
- "roi": 1.015,
+ "roi": 1.014,
  "ga95": [
-  0.815,
-  1.221
+  0.813,
+  1.22
  ],
  "ulke": {
   "abd": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 71,
-   "roi": 1.249
+   "bahis": 74,
+   "roi": 1.199
   },
   "irlanda": {
    "bahis": 83,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3132,
-  "kosu": 1257,
-  "isabet": 298,
+  "bahis": 3137,
+  "kosu": 1258,
+  "isabet": 299,
   "roi": 0.694,
   "ga95": [
-   0.593,
-   0.807
+   0.592,
+   0.806
   ]
  },
  "bahis_t1": {
-  "bahis": 3191,
-  "kosu": 1245,
-  "isabet": 319,
-  "roi": 0.706,
+  "bahis": 3197,
+  "kosu": 1246,
+  "isabet": 320,
+  "roi": 0.705,
   "ga95": [
    0.591,
-   0.832
+   0.831
   ]
  },
  "bahis_t3": {
-  "bahis": 3204,
-  "kosu": 1224,
+  "bahis": 3206,
+  "kosu": 1225,
   "isabet": 338,
   "roi": 0.704,
   "ga95": [
-   0.612,
+   0.611,
    0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SHOT AT PERFECTION",
-   "q": 0.139,
-   "g": 12.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SAN ANTONIO SARA",
-   "q": 0.048,
-   "g": 31.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "YOU AND R US",
-   "q": 0.037,
-   "g": 38.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Oaklawn Park",
@@ -423,6 +396,33 @@
    "at": "HAMDOUN",
    "q": 0.146,
    "g": 8.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Kenilworth",
+   "kosu": 1,
+   "at": "EVA'S DIGNITY",
+   "q": 0.082,
+   "g": 18.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Kenilworth",
+   "kosu": 1,
+   "at": "PRINCESS WARRIOR",
+   "q": 0.134,
+   "g": 9.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Kenilworth",
+   "kosu": 1,
+   "at": "REI OF LIGHT",
+   "q": 0.134,
+   "g": 15.95,
    "kazandi": false
   }
  ]
