@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 16:43 UTC",
- "kayitli_kosu": 3829,
+ "uretim": "2026-12-20 16:58 UTC",
+ "kayitli_kosu": 3830,
  "eslesmeyen_kosu": 2543,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2440,
- "kosu": 1286,
+ "bahis": 2445,
+ "kosu": 1287,
  "isabet": 169,
- "roi": 1.012,
+ "roi": 1.01,
  "ga95": [
-  0.809,
-  1.216
+  0.807,
+  1.214
  ],
  "ulke": {
   "abd": {
-   "bahis": 1768,
-   "roi": 1.017
+   "bahis": 1773,
+   "roi": 1.014
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3154,
-  "kosu": 1265,
+  "bahis": 3159,
+  "kosu": 1266,
   "isabet": 302,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
-   0.594,
-   0.806
+   0.593,
+   0.805
   ]
  },
  "bahis_t1": {
-  "bahis": 3212,
-  "kosu": 1253,
+  "bahis": 3218,
+  "kosu": 1254,
   "isabet": 323,
-  "roi": 0.706,
+  "roi": 0.705,
   "ga95": [
-   0.593,
-   0.832
+   0.591,
+   0.83
   ]
  },
  "bahis_t3": {
-  "bahis": 3226,
-  "kosu": 1232,
+  "bahis": 3231,
+  "kosu": 1233,
   "isabet": 342,
-  "roi": 0.705,
+  "roi": 0.704,
   "ga95": [
-   0.613,
-   0.807
+   0.612,
+   0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "CHISHOLM'S GRIT",
-   "q": 0.036,
-   "g": 44.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "STANDOUTSENSATION",
-   "q": 0.071,
-   "g": 18.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "POKERKNIGHTATVEES",
-   "q": 0.336,
-   "g": 3.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "BORN FLASHY",
-   "q": 0.075,
-   "g": 23.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "LOOKOUT KID",
-   "q": 0.112,
-   "g": 18.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Turfway Park",
@@ -343,6 +298,51 @@
    "q": 0.091,
    "g": 13.75,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "AUTHENTIC GAL",
+   "q": 0.049,
+   "g": 60.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "MEGA MOXIE",
+   "q": 0.071,
+   "g": 27.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "MIA ON TAP",
+   "q": 0.06,
+   "g": 65.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "SHE'S GONNA WIN",
+   "q": 0.06,
+   "g": 97.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "SOPHIA'S MAGIC",
+   "q": 0.071,
+   "g": 25.25,
+   "kazandi": false
   },
   {
    "gun": "2026-12-20",
