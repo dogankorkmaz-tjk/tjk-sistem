@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 21:02 UTC",
- "kayitli_kosu": 3878,
+ "uretim": "2026-12-20 21:16 UTC",
+ "kayitli_kosu": 3881,
  "eslesmeyen_kosu": 2564,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2490,
- "kosu": 1314,
- "isabet": 171,
- "roi": 1.001,
+ "bahis": 2505,
+ "kosu": 1317,
+ "isabet": 173,
+ "roi": 1.002,
  "ga95": [
-  0.8,
+  0.803,
   1.208
  ],
  "ulke": {
   "abd": {
-   "bahis": 1818,
-   "roi": 1.003
+   "bahis": 1833,
+   "roi": 1.004
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3247,
-  "kosu": 1293,
-  "isabet": 315,
-  "roi": 0.691,
+  "bahis": 3259,
+  "kosu": 1296,
+  "isabet": 314,
+  "roi": 0.687,
   "ga95": [
-   0.593,
-   0.8
+   0.59,
+   0.797
   ]
  },
  "bahis_t1": {
-  "bahis": 3298,
-  "kosu": 1281,
+  "bahis": 3312,
+  "kosu": 1284,
   "isabet": 334,
-  "roi": 0.702,
+  "roi": 0.701,
   "ga95": [
-   0.591,
-   0.824
+   0.59,
+   0.823
   ]
  },
  "bahis_t3": {
-  "bahis": 3311,
-  "kosu": 1260,
-  "isabet": 354,
-  "roi": 0.703,
+  "bahis": 3324,
+  "kosu": 1263,
+  "isabet": 357,
+  "roi": 0.708,
   "ga95": [
-   0.613,
-   0.804
+   0.62,
+   0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "VISTAZO",
-   "q": 0.111,
-   "g": 13.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "TICKLE ME UNCLEMO",
-   "q": 0.113,
-   "g": 18.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "MAX S",
-   "q": 0.072,
-   "g": 87.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "FORT CAMPBELL",
-   "q": 0.113,
-   "g": 17.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "ONE MORE DUKE",
-   "q": 0.112,
-   "g": 13.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "STONEY DADDY",
-   "q": 0.183,
-   "g": 20.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "SAVE OUR SOUL",
-   "q": 0.15,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "LIBERTY RINGS",
-   "q": 0.074,
-   "g": 49.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Gulfstream",
@@ -199,6 +127,15 @@
    "q": 0.07,
    "g": 21.55,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "GAME FOR IT",
+   "q": 0.276,
+   "g": 6.6,
+   "kazandi": true
   },
   {
    "gun": "2026-12-20",
@@ -423,6 +360,69 @@
    "at": "HAPPY TEARS",
    "q": 0.09,
    "g": 15.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "KICK 'EM ZENNY",
+   "q": 0.025,
+   "g": 99.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "COSMIC ANGEL",
+   "q": 0.19,
+   "g": 9.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "ROCKIN KATELYN",
+   "q": 0.169,
+   "g": 8.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "WILL'S TOUR",
+   "q": 0.036,
+   "g": 42.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "COUNTRY MUSIC GAL",
+   "q": 0.109,
+   "g": 12.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SPEAKER'S GAL",
+   "q": 0.059,
+   "g": 40.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "LAZIE EMPIRE",
+   "q": 0.048,
+   "g": 30.3,
    "kazandi": false
   }
  ]
