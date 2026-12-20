@@ -1,0 +1,201 @@
+{
+ "tarih": "2026-12-20",
+ "kuponlar": {
+  "fenomen-tilki|izmir|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "WALTZ WITH DREAMS",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     1,
+     6,
+     5,
+     3,
+     4,
+     8,
+     7,
+     2
+    ],
+    [
+     1,
+     3,
+     2,
+     6,
+     8,
+     10,
+     5,
+     7,
+     4,
+     9
+    ],
+    [
+     4,
+     6,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     7,
+     3,
+     1,
+     4,
+     5,
+     6,
+     8,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "ilk_gorulme": "16:48:18"
+  },
+  "editorun-kuponu|izmir|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "WARDENCLYFFE",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     6,
+     1,
+     5,
+     4,
+     7,
+     3,
+     8,
+     2
+    ],
+    [
+     1,
+     3,
+     2,
+     6,
+     7,
+     5,
+     10,
+     8,
+     4,
+     9
+    ],
+    [
+     4,
+     1,
+     6,
+     3,
+     2,
+     5
+    ],
+    [
+     7
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     8,
+     1,
+     5,
+     4,
+     7,
+     12,
+     6,
+     9,
+     11,
+     10
+    ]
+   ],
+   "ilk_gorulme": "16:48:18"
+  },
+  "hipodrom-guzeli|izmir|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "PAŞOT",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     1,
+     6,
+     3,
+     8,
+     4,
+     5,
+     2,
+     7
+    ],
+    [
+     1,
+     3,
+     2,
+     6,
+     8,
+     7,
+     5,
+     10,
+     4,
+     9
+    ],
+    [
+     4
+    ],
+    [
+     7,
+     3,
+     1,
+     4,
+     2,
+     6,
+     5,
+     8
+    ],
+    [
+     4
+    ],
+    [
+     8,
+     2,
+     1,
+     7,
+     3,
+     4,
+     5,
+     9,
+     11,
+     6,
+     10
+    ]
+   ],
+   "ilk_gorulme": "16:48:18"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|izmir|8": {
+   "ad": "SPRINTMASTER",
+   "at": "BABY ARYA",
+   "hip": "izmir",
+   "kosu": 8,
+   "ilk_gorulme": "16:48:18"
+  },
+  "BEYGİRBOOSTER|izmir|7": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "DREAM FOR VICTORY",
+   "hip": "izmir",
+   "kosu": 7,
+   "ilk_gorulme": "16:48:18"
+  }
+ },
+ "degisiklik": []
+}
