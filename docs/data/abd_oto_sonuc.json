@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-20 13:05 UTC",
- "kayitli_kosu": 3800,
- "eslesmeyen_kosu": 2519,
+ "uretim": "2026-12-20 13:21 UTC",
+ "kayitli_kosu": 3804,
+ "eslesmeyen_kosu": 2522,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2435,
- "kosu": 1281,
+ "bahis": 2436,
+ "kosu": 1282,
  "isabet": 169,
- "roi": 1.014,
+ "roi": 1.013,
  "ga95": [
-  0.813,
+  0.812,
   1.22
  ],
  "ulke": {
@@ -26,8 +26,8 @@
    "roi": 0.498
   },
   "guney-afrika": {
-   "bahis": 74,
-   "roi": 1.199
+   "bahis": 75,
+   "roi": 1.183
   },
   "irlanda": {
    "bahis": 83,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3141,
-  "kosu": 1260,
-  "isabet": 299,
-  "roi": 0.693,
+  "bahis": 3144,
+  "kosu": 1261,
+  "isabet": 300,
+  "roi": 0.694,
   "ga95": [
    0.592,
-   0.805
+   0.806
   ]
  },
  "bahis_t1": {
-  "bahis": 3200,
-  "kosu": 1248,
-  "isabet": 320,
-  "roi": 0.704,
+  "bahis": 3203,
+  "kosu": 1249,
+  "isabet": 321,
+  "roi": 0.705,
   "ga95": [
-   0.59,
-   0.83
+   0.591,
+   0.831
   ]
  },
  "bahis_t3": {
-  "bahis": 3213,
-  "kosu": 1227,
-  "isabet": 338,
-  "roi": 0.702,
+  "bahis": 3216,
+  "kosu": 1228,
+  "isabet": 339,
+  "roi": 0.703,
   "ga95": [
-   0.61,
+   0.611,
    0.806
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "SARGENT BILKO",
-   "q": 0.059,
-   "g": 29.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Oaklawn Park",
@@ -423,6 +414,15 @@
    "at": "REI OF LIGHT",
    "q": 0.134,
    "g": 15.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Kenilworth",
+   "kosu": 4,
+   "at": "DIFFERENT WORLD",
+   "q": 0.121,
+   "g": 11.0,
    "kazandi": false
   }
  ]
