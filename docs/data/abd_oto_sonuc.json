@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 19:46 UTC",
- "kayitli_kosu": 3862,
- "eslesmeyen_kosu": 2559,
+ "uretim": "2026-12-20 20:01 UTC",
+ "kayitli_kosu": 3866,
+ "eslesmeyen_kosu": 2561,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2470,
- "kosu": 1303,
+ "bahis": 2473,
+ "kosu": 1305,
  "isabet": 171,
- "roi": 1.009,
+ "roi": 1.008,
  "ga95": [
-  0.809,
+  0.808,
   1.213
  ],
  "ulke": {
   "abd": {
-   "bahis": 1798,
-   "roi": 1.014
+   "bahis": 1801,
+   "roi": 1.012
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,19 +35,19 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3213,
-  "kosu": 1282,
-  "isabet": 308,
-  "roi": 0.689,
+  "bahis": 3218,
+  "kosu": 1284,
+  "isabet": 309,
+  "roi": 0.688,
   "ga95": [
    0.59,
    0.799
   ]
  },
  "bahis_t1": {
-  "bahis": 3271,
-  "kosu": 1270,
-  "isabet": 328,
+  "bahis": 3276,
+  "kosu": 1272,
+  "isabet": 329,
   "roi": 0.699,
   "ga95": [
    0.587,
@@ -55,43 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3283,
-  "kosu": 1249,
-  "isabet": 349,
+  "bahis": 3288,
+  "kosu": 1251,
+  "isabet": 350,
   "roi": 0.703,
   "ga95": [
    0.613,
-   0.805
+   0.804
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "POWER CUT",
-   "q": 0.091,
-   "g": 13.75,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "AUTHENTIC GAL",
-   "q": 0.049,
-   "g": 60.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "MEGA MOXIE",
-   "q": 0.071,
-   "g": 27.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Belmont Park",
@@ -189,6 +162,24 @@
    "at": "SHOCK THERAPY",
    "q": 0.05,
    "g": 37.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "PROFESSOR PROTON",
+   "q": 0.098,
+   "g": 13.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "SHENANIGANS BUCK",
+   "q": 0.042,
+   "g": 35.4,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "ALOHA EAST",
    "q": 0.036,
    "g": 209.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "JETWAY",
+   "q": 0.05,
+   "g": 35.35,
    "kazandi": false
   }
  ]
