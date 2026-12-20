@@ -1,0 +1,17 @@
+ayak-koşu: 933 gün: 50
+1. altılı ayak-koşu: 452 | 2. altılı (betimsel): 481 Benter kaybı ort -0.0016
+=== 1) Canlı bilgi kaybı: kazanan log-olabilirliği, kapanış − ilk ayak öncesi AGF (nats/koşu; büyük = kapanış daha iyi)
+  1. ayak (72 koşu): Benter +0.0474 [-0.0497; +0.1533] | piyasa tek +0.0719 [-0.0550; +0.2183]
+  2. ayak (77 koşu): Benter +0.0939 [-0.0234; +0.2140] | piyasa tek +0.1247 [-0.0150; +0.2613]
+  3. ayak (76 koşu): Benter +0.2053 [+0.0603; +0.3625] | piyasa tek +0.2826 [+0.0966; +0.4810]
+  4. ayak (79 koşu): Benter +0.2213 [+0.0804; +0.3771] | piyasa tek +0.2358 [+0.0668; +0.4187]
+  5. ayak (74 koşu): Benter +0.1728 [-0.0247; +0.4428] | piyasa tek +0.1470 [-0.0331; +0.3677]
+  6. ayak (74 koşu): Benter +0.1235 [-0.0048; +0.2592] | piyasa tek +0.1799 [+0.0275; +0.3453]
+  TÜMÜ (452): Benter +0.1453 [+0.0687; +0.2272] | eğilim (ayak ~ kayıp) Spearman -0.014
+=== 2) AGF momentumu p' ∝ p_AGF × (agf/agf0)^λ
+momentum için agf_zaman koşusu: 421 gün 49 bölme 2026-11-18
+  λ (eğitim 213 koşu) = +0.784 | test (208 koşu): +0.2319 nats/koşu [+0.1337; +0.3401] → ADAY | kapanış bilgisinin ne kadarını geri alır: %80
+=== 3) Ayak belirsizliği göstergeleri ile kayıp ilişkisi (Spearman)
+  kl: rho +0.051 (p 0.284)
+  oyn: rho +nan (p nan)
+  n: rho +0.027 (p 0.572)
