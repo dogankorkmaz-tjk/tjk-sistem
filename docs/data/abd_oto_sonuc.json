@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 21:44 UTC",
- "kayitli_kosu": 3883,
+ "uretim": "2026-12-20 21:57 UTC",
+ "kayitli_kosu": 3884,
  "eslesmeyen_kosu": 2564,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2507,
- "kosu": 1319,
+ "bahis": 2511,
+ "kosu": 1320,
  "isabet": 173,
- "roi": 1.001,
+ "roi": 0.999,
  "ga95": [
-  0.802,
-  1.207
+  0.8,
+  1.205
  ],
  "ulke": {
   "abd": {
-   "bahis": 1835,
-   "roi": 1.003
+   "bahis": 1839,
+   "roi": 1.0
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,19 +35,19 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3265,
-  "kosu": 1298,
+  "bahis": 3270,
+  "kosu": 1299,
   "isabet": 315,
-  "roi": 0.688,
+  "roi": 0.687,
   "ga95": [
    0.59,
    0.797
   ]
  },
  "bahis_t1": {
-  "bahis": 3318,
-  "kosu": 1286,
-  "isabet": 335,
+  "bahis": 3323,
+  "kosu": 1287,
+  "isabet": 336,
   "roi": 0.701,
   "ga95": [
    0.591,
@@ -55,52 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3327,
-  "kosu": 1265,
-  "isabet": 357,
-  "roi": 0.707,
+  "bahis": 3331,
+  "kosu": 1266,
+  "isabet": 358,
+  "roi": 0.708,
   "ga95": [
    0.62,
    0.807
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "ROYAL COMPANION",
-   "q": 0.163,
-   "g": 18.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "TORQUE OF HONOR",
-   "q": 0.05,
-   "g": 36.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "AWESOME SPEED",
-   "q": 0.149,
-   "g": 18.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "URIEL'S DECREE",
-   "q": 0.086,
-   "g": 15.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Gulfstream",
@@ -423,6 +387,42 @@
    "at": "LAZIE EMPIRE",
    "q": 0.048,
    "g": 30.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "GO WEST",
+   "q": 0.085,
+   "g": 15.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "MISTER BANDERAS",
+   "q": 0.11,
+   "g": 23.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "DR FENN",
+   "q": 0.085,
+   "g": 18.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "GOLDEN LUNA",
+   "q": 0.037,
+   "g": 46.55,
    "kazandi": false
   }
  ]
