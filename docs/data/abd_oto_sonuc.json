@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 22:03 UTC",
- "kayitli_kosu": 3885,
- "eslesmeyen_kosu": 2565,
+ "uretim": "2026-12-20 22:53 UTC",
+ "kayitli_kosu": 3887,
+ "eslesmeyen_kosu": 2562,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2511,
- "kosu": 1320,
+ "bahis": 2529,
+ "kosu": 1325,
  "isabet": 173,
- "roi": 0.999,
+ "roi": 0.992,
  "ga95": [
-  0.8,
-  1.205
+  0.795,
+  1.2
  ],
  "ulke": {
   "abd": {
-   "bahis": 1839,
-   "roi": 1.0
+   "bahis": 1857,
+   "roi": 0.991
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,144 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3270,
-  "kosu": 1299,
-  "isabet": 318,
-  "roi": 0.692,
+  "bahis": 3281,
+  "kosu": 1304,
+  "isabet": 316,
+  "roi": 0.687,
   "ga95": [
-   0.594,
-   0.8
+   0.59,
+   0.796
   ]
  },
  "bahis_t1": {
-  "bahis": 3321,
-  "kosu": 1287,
-  "isabet": 337,
-  "roi": 0.702,
+  "bahis": 3339,
+  "kosu": 1292,
+  "isabet": 338,
+  "roi": 0.701,
   "ga95": [
-   0.593,
-   0.824
+   0.591,
+   0.822
   ]
  },
  "bahis_t3": {
-  "bahis": 3333,
-  "kosu": 1266,
-  "isabet": 357,
-  "roi": 0.704,
+  "bahis": 3347,
+  "kosu": 1271,
+  "isabet": 359,
+  "roi": 0.705,
   "ga95": [
-   0.616,
+   0.617,
    0.805
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "TOLSTOY",
-   "q": 0.258,
-   "g": 5.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "LORD HENRY",
-   "q": 0.141,
-   "g": 22.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "COLONEL DUKE",
-   "q": 0.07,
-   "g": 21.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "GAME FOR IT",
-   "q": 0.276,
-   "g": 6.6,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 1,
-   "at": "EVA'S DIGNITY",
-   "q": 0.082,
-   "g": 18.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 1,
-   "at": "PRINCESS WARRIOR",
-   "q": 0.134,
-   "g": 9.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 1,
-   "at": "REI OF LIGHT",
-   "q": 0.134,
-   "g": 15.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 4,
-   "at": "DIFFERENT WORLD",
-   "q": 0.121,
-   "g": 11.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 5,
-   "at": "GOLD INDEX",
-   "q": 0.12,
-   "g": 11.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 6,
-   "at": "MAN OF CONSEQUENCE",
-   "q": 0.071,
-   "g": 87.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 6,
-   "at": "OLD HARRY ROCKS",
-   "q": 0.036,
-   "g": 50.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Kenilworth",
-   "kosu": 8,
-   "at": "AYZAL",
-   "q": 0.046,
-   "g": 39.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Laurel Park",
@@ -423,6 +315,114 @@
    "at": "GOLDEN LUNA",
    "q": 0.037,
    "g": 46.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "STREET PAINTER",
+   "q": 0.046,
+   "g": 56.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "DANCE MY WAY",
+   "q": 0.046,
+   "g": 108.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "QUEEN OF SALSA",
+   "q": 0.046,
+   "g": 35.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "LOOKATMYBUCKLE",
+   "q": 0.148,
+   "g": 14.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "GRACE THE KINGDOM",
+   "q": 0.035,
+   "g": 292.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "MERCY WARREN",
+   "q": 0.057,
+   "g": 49.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "LEFTOVER SUSHI",
+   "q": 0.106,
+   "g": 12.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "GIFT GIVING",
+   "q": 0.046,
+   "g": 105.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "SINGING EMMA",
+   "q": 0.067,
+   "g": 82.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "STRING THEORY",
+   "q": 0.058,
+   "g": 38.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "AMORE",
+   "q": 0.024,
+   "g": 53.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "WAR MULE",
+   "q": 0.047,
+   "g": 33.9,
    "kazandi": false
   }
  ]
