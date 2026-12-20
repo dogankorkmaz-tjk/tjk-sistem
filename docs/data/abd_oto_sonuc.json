@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 18:53 UTC",
- "kayitli_kosu": 3851,
- "eslesmeyen_kosu": 2556,
+ "uretim": "2026-12-20 19:08 UTC",
+ "kayitli_kosu": 3854,
+ "eslesmeyen_kosu": 2557,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2456,
- "kosu": 1295,
+ "bahis": 2460,
+ "kosu": 1297,
  "isabet": 170,
- "roi": 1.012,
+ "roi": 1.011,
  "ga95": [
-  0.813,
-  1.216
+  0.811,
+  1.214
  ],
  "ulke": {
   "abd": {
-   "bahis": 1784,
-   "roi": 1.018
+   "bahis": 1788,
+   "roi": 1.016
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3193,
-  "kosu": 1274,
-  "isabet": 305,
+  "bahis": 3190,
+  "kosu": 1276,
+  "isabet": 304,
   "roi": 0.689,
   "ga95": [
-   0.59,
+   0.589,
    0.8
   ]
  },
  "bahis_t1": {
-  "bahis": 3248,
-  "kosu": 1262,
+  "bahis": 3249,
+  "kosu": 1264,
   "isabet": 326,
   "roi": 0.701,
   "ga95": [
@@ -55,52 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3263,
-  "kosu": 1241,
-  "isabet": 346,
-  "roi": 0.701,
+  "bahis": 3266,
+  "kosu": 1243,
+  "isabet": 345,
+  "roi": 0.699,
   "ga95": [
-   0.61,
-   0.804
+   0.607,
+   0.801
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "AY UP DUCK",
-   "q": 0.228,
-   "g": 11.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "JAX EDGE",
-   "q": 0.148,
-   "g": 13.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "SAM'S HOPE",
-   "q": 0.115,
-   "g": 15.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-19",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "PRINCE OF PILLO",
-   "q": 0.061,
-   "g": 27.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-19",
    "pist": "Wolverhampton",
@@ -301,6 +265,24 @@
   },
   {
    "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "CYBER CLOUD",
+   "q": 0.073,
+   "g": 36.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "SHOCK THERAPY",
+   "q": 0.05,
+   "g": 37.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
    "pist": "Charles Town",
    "kosu": 1,
    "at": "HAMDOUN",
@@ -315,6 +297,24 @@
    "at": "ONE MORE DUKE",
    "q": 0.112,
    "g": 13.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "STONEY DADDY",
+   "q": 0.183,
+   "g": 20.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "SAVE OUR SOUL",
+   "q": 0.15,
+   "g": 9.25,
    "kazandi": false
   },
   {
