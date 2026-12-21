@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-21 18:19 UTC",
- "kayitli_kosu": 3940,
- "eslesmeyen_kosu": 2605,
+ "uretim": "2026-12-21 18:35 UTC",
+ "kayitli_kosu": 3942,
+ "eslesmeyen_kosu": 2606,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2552,
- "kosu": 1335,
+ "bahis": 2553,
+ "kosu": 1336,
  "isabet": 175,
  "roi": 0.994,
  "ga95": [
   0.799,
-  1.196
+  1.195
  ],
  "ulke": {
   "abd": {
-   "bahis": 1872,
-   "roi": 0.983
+   "bahis": 1873,
+   "roi": 0.982
   },
   "birlesik-krallik": {
    "bahis": 419,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3300,
-  "kosu": 1313,
-  "isabet": 317,
-  "roi": 0.684,
+  "bahis": 3299,
+  "kosu": 1314,
+  "isabet": 318,
+  "roi": 0.687,
   "ga95": [
-   0.588,
-   0.791
+   0.591,
+   0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 3356,
-  "kosu": 1301,
+  "bahis": 3357,
+  "kosu": 1302,
   "isabet": 340,
   "roi": 0.699,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3367,
-  "kosu": 1280,
+  "bahis": 3365,
+  "kosu": 1281,
   "isabet": 362,
   "roi": 0.705,
   "ga95": [
-   0.617,
-   0.802
+   0.618,
+   0.803
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "LAZIE EMPIRE",
-   "q": 0.048,
-   "g": 30.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -351,6 +342,15 @@
    "at": "COLLATOR",
    "q": 0.144,
    "g": 20.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "LITTLE VALUE ADDED",
+   "q": 0.153,
+   "g": 11.6,
    "kazandi": false
   },
   {
