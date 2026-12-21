@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-21 17:13 UTC",
- "kayitli_kosu": 3932,
+ "uretim": "2026-12-21 17:30 UTC",
+ "kayitli_kosu": 3934,
  "eslesmeyen_kosu": 2602,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2545,
- "kosu": 1330,
+ "bahis": 2547,
+ "kosu": 1332,
  "isabet": 174,
- "roi": 0.994,
+ "roi": 0.993,
  "ga95": [
-  0.799,
-  1.196
+  0.798,
+  1.195
  ],
  "ulke": {
   "abd": {
-   "bahis": 1868,
-   "roi": 0.985
+   "bahis": 1869,
+   "roi": 0.984
   },
   "birlesik-krallik": {
-   "bahis": 416,
-   "roi": 1.026
+   "bahis": 417,
+   "roi": 1.024
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3293,
-  "kosu": 1308,
+  "bahis": 3295,
+  "kosu": 1310,
   "isabet": 317,
-  "roi": 0.686,
+  "roi": 0.685,
   "ga95": [
    0.59,
-   0.793
+   0.792
   ]
  },
  "bahis_t1": {
-  "bahis": 3351,
-  "kosu": 1296,
+  "bahis": 3353,
+  "kosu": 1298,
   "isabet": 339,
-  "roi": 0.7,
+  "roi": 0.699,
   "ga95": [
    0.593,
-   0.814
+   0.813
   ]
  },
  "bahis_t3": {
-  "bahis": 3357,
-  "kosu": 1275,
-  "isabet": 360,
-  "roi": 0.704,
+  "bahis": 3361,
+  "kosu": 1277,
+  "isabet": 361,
+  "roi": 0.705,
   "ga95": [
-   0.616,
-   0.802
+   0.618,
+   0.804
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "HAPPY TEARS",
-   "q": 0.09,
-   "g": 15.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "KICK 'EM ZENNY",
-   "q": 0.025,
-   "g": 99.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -382,6 +364,15 @@
   },
   {
    "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 1,
+   "at": "WHATNOWDADDY",
+   "q": 0.231,
+   "g": 6.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "HARLINGTON",
@@ -423,6 +414,15 @@
    "at": "CONCERT PARTY",
    "q": 0.089,
    "g": 30.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "JAMIE SOMMERS",
+   "q": 0.198,
+   "g": 9.8,
    "kazandi": false
   }
  ]
