@@ -1,0 +1,219 @@
+{
+ "tarih": "2026-12-21",
+ "kuponlar": {
+  "fenomen-tilki|None|None": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "BALKI TAY",
+   "altili": "Bursa Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [
+     2,
+     3,
+     5,
+     6,
+     1,
+     7,
+     9,
+     10,
+     4,
+     8,
+     11
+    ],
+    [
+     4,
+     5,
+     2,
+     7,
+     3,
+     1,
+     6,
+     8,
+     9,
+     11,
+     10
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     5,
+     2,
+     1,
+     6,
+     3,
+     4,
+     7,
+     8
+    ],
+    [
+     1,
+     9,
+     2,
+     7,
+     3,
+     6,
+     4,
+     8,
+     11,
+     5,
+     12
+    ]
+   ],
+   "ilk_gorulme": "20:13:43"
+  },
+  "editorun-kuponu|None|None": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "DUCENS MULIER",
+   "altili": "Bursa Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [
+     1
+    ],
+    [
+     4,
+     2,
+     1,
+     5,
+     3,
+     7,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     3,
+     2,
+     7,
+     5,
+     10,
+     9,
+     11,
+     4,
+     6,
+     8
+    ],
+    [
+     1,
+     9,
+     3,
+     6,
+     2,
+     7,
+     5,
+     4,
+     8
+    ],
+    [
+     5,
+     2,
+     1,
+     4,
+     3,
+     6,
+     7,
+     8
+    ],
+    [
+     1
+    ]
+   ],
+   "ilk_gorulme": "20:13:43"
+  },
+  "hipodrom-guzeli|None|None": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "ROGER KING",
+   "altili": "Bursa Altılı Ganyan",
+   "hip": null,
+   "altili_no": null,
+   "ayaklar": [
+    [
+     2,
+     3,
+     5,
+     1,
+     6,
+     7,
+     9,
+     4,
+     10,
+     8,
+     11
+    ],
+    [
+     4,
+     2,
+     5,
+     1,
+     3,
+     7,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     3,
+     9,
+     2,
+     6,
+     7,
+     5,
+     4,
+     8
+    ],
+    [
+     5
+    ],
+    [
+     1,
+     9,
+     2,
+     7,
+     3,
+     6,
+     4,
+     8,
+     5,
+     12,
+     11
+    ]
+   ],
+   "ilk_gorulme": "20:13:43"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|bursa|5": {
+   "ad": "SPRINTMASTER",
+   "at": "IŞIK GECE",
+   "hip": "bursa",
+   "kosu": 5,
+   "ilk_gorulme": "20:13:43"
+  },
+  "BEYGİRBOOSTER|bursa|2": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "ESKİ TOPRAK",
+   "hip": "bursa",
+   "kosu": 2,
+   "ilk_gorulme": "20:13:43"
+  }
+ },
+ "degisiklik": []
+}
