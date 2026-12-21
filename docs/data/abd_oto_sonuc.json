@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-21 17:46 UTC",
- "kayitli_kosu": 3936,
+ "uretim": "2026-12-21 18:05 UTC",
+ "kayitli_kosu": 3938,
  "eslesmeyen_kosu": 2604,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2547,
- "kosu": 1332,
- "isabet": 174,
- "roi": 0.993,
+ "bahis": 2551,
+ "kosu": 1334,
+ "isabet": 175,
+ "roi": 0.995,
  "ga95": [
-  0.798,
-  1.195
+  0.799,
+  1.196
  ],
  "ulke": {
   "abd": {
-   "bahis": 1869,
-   "roi": 0.984
+   "bahis": 1872,
+   "roi": 0.983
   },
   "birlesik-krallik": {
-   "bahis": 417,
-   "roi": 1.024
+   "bahis": 418,
+   "roi": 1.041
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3294,
-  "kosu": 1310,
-  "isabet": 317,
-  "roi": 0.685,
+  "bahis": 3298,
+  "kosu": 1312,
+  "isabet": 318,
+  "roi": 0.687,
   "ga95": [
-   0.59,
+   0.592,
    0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 3353,
-  "kosu": 1298,
+  "bahis": 3356,
+  "kosu": 1300,
   "isabet": 339,
   "roi": 0.699,
   "ga95": [
-   0.593,
+   0.592,
    0.813
   ]
  },
  "bahis_t3": {
-  "bahis": 3361,
-  "kosu": 1277,
+  "bahis": 3364,
+  "kosu": 1279,
   "isabet": 361,
   "roi": 0.705,
   "ga95": [
-   0.618,
-   0.804
+   0.617,
+   0.803
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "COSMIC ANGEL",
-   "q": 0.19,
-   "g": 9.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "ROCKIN KATELYN",
-   "q": 0.169,
-   "g": 8.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "WILL'S TOUR",
-   "q": 0.036,
-   "g": 42.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "COUNTRY MUSIC GAL",
-   "q": 0.109,
-   "g": 12.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -373,6 +337,33 @@
   },
   {
    "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "INDIAN FEVER",
+   "q": 0.072,
+   "g": 20.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "TRIKITRAKI",
+   "q": 0.177,
+   "g": 10.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "COLLATOR",
+   "q": 0.144,
+   "g": 20.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "HARLINGTON",
@@ -424,6 +415,15 @@
    "q": 0.198,
    "g": 9.8,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "CALEF",
+   "q": 0.29,
+   "g": 8.0,
+   "kazandi": true
   }
  ]
 }
