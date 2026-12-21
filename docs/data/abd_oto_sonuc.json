@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-20 22:55 UTC",
- "kayitli_kosu": 3889,
- "eslesmeyen_kosu": 2564,
+ "uretim": "2026-12-21 06:07 UTC",
+ "kayitli_kosu": 3891,
+ "eslesmeyen_kosu": 2562,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2529,
- "kosu": 1325,
+ "bahis": 2540,
+ "kosu": 1329,
  "isabet": 173,
- "roi": 0.992,
+ "roi": 0.988,
  "ga95": [
-  0.795,
-  1.2
+  0.79,
+  1.196
  ],
  "ulke": {
   "abd": {
-   "bahis": 1857,
-   "roi": 0.991
+   "bahis": 1868,
+   "roi": 0.985
   },
   "birlesik-krallik": {
    "bahis": 411,
@@ -35,135 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3286,
-  "kosu": 1304,
-  "isabet": 320,
-  "roi": 0.691,
+  "bahis": 3291,
+  "kosu": 1307,
+  "isabet": 317,
+  "roi": 0.686,
   "ga95": [
-   0.594,
-   0.799
+   0.59,
+   0.796
   ]
  },
  "bahis_t1": {
-  "bahis": 3338,
-  "kosu": 1292,
-  "isabet": 338,
-  "roi": 0.699,
+  "bahis": 3349,
+  "kosu": 1295,
+  "isabet": 339,
+  "roi": 0.7,
   "ga95": [
-   0.589,
+   0.591,
    0.821
   ]
  },
  "bahis_t3": {
-  "bahis": 3343,
-  "kosu": 1271,
-  "isabet": 357,
-  "roi": 0.702,
+  "bahis": 3355,
+  "kosu": 1274,
+  "isabet": 360,
+  "roi": 0.705,
   "ga95": [
-   0.614,
-   0.802
+   0.617,
+   0.804
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 1,
-   "at": "PRINCESS HOPPER",
-   "q": 0.037,
-   "g": 38.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 1,
-   "at": "VIRGINIA FAB",
-   "q": 0.071,
-   "g": 22.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "MASTER NIBBLES",
-   "q": 0.212,
-   "g": 6.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "SPURIOUS",
-   "q": 0.038,
-   "g": 35.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "PALACE BOSS",
-   "q": 0.287,
-   "g": 6.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "RED MILLER",
-   "q": 0.161,
-   "g": 11.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "FREEDOM GLIDER",
-   "q": 0.134,
-   "g": 15.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "RUNNINGONHIGHLEVEL",
-   "q": 0.038,
-   "g": 70.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 6,
-   "at": "ASHER",
-   "q": 0.036,
-   "g": 74.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 6,
-   "at": "ALOHA EAST",
-   "q": 0.036,
-   "g": 209.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "MAJESTIC BLUE",
-   "q": 0.072,
-   "g": 18.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -423,6 +324,105 @@
    "at": "WAR MULE",
    "q": 0.047,
    "g": 33.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "TEXAS HOLDEM",
+   "q": 0.109,
+   "g": 13.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "FIRE IN MY SUL",
+   "q": 0.069,
+   "g": 40.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Oaklawn Park",
+   "kosu": 10,
+   "at": "CHROME'S ECHO",
+   "q": 0.069,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "SPLENDOR GLOW",
+   "q": 0.191,
+   "g": 6.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "VALIANT AWARD",
+   "q": 0.048,
+   "g": 39.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "ESSENTIAL WILD CAT",
+   "q": 0.059,
+   "g": 46.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "LINE OF REASON",
+   "q": 0.059,
+   "g": 30.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "SHE'S CHLOE",
+   "q": 0.16,
+   "g": 24.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "HAZIEL",
+   "q": 0.133,
+   "g": 10.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "FLOWERED",
+   "q": 0.05,
+   "g": 72.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-20",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "NEW YORK JUSTIN",
+   "q": 0.049,
+   "g": 30.2,
    "kazandi": false
   }
  ]
