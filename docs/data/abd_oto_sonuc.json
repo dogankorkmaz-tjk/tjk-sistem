@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-21 19:38 UTC",
- "kayitli_kosu": 3946,
- "eslesmeyen_kosu": 2606,
+ "uretim": "2026-12-21 19:54 UTC",
+ "kayitli_kosu": 3949,
+ "eslesmeyen_kosu": 2607,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2558,
- "kosu": 1340,
+ "bahis": 2562,
+ "kosu": 1342,
  "isabet": 175,
- "roi": 0.992,
+ "roi": 0.991,
  "ga95": [
-  0.797,
-  1.192
+  0.795,
+  1.189
  ],
  "ulke": {
   "abd": {
-   "bahis": 1877,
+   "bahis": 1878,
    "roi": 0.98
   },
   "birlesik-krallik": {
-   "bahis": 420,
-   "roi": 1.036
+   "bahis": 423,
+   "roi": 1.028
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3304,
-  "kosu": 1318,
+  "bahis": 3305,
+  "kosu": 1320,
   "isabet": 318,
   "roi": 0.686,
   "ga95": [
    0.59,
-   0.793
+   0.792
   ]
  },
  "bahis_t1": {
-  "bahis": 3364,
-  "kosu": 1306,
+  "bahis": 3365,
+  "kosu": 1308,
   "isabet": 340,
   "roi": 0.697,
   "ga95": [
    0.591,
-   0.813
+   0.812
   ]
  },
  "bahis_t3": {
-  "bahis": 3368,
-  "kosu": 1285,
+  "bahis": 3369,
+  "kosu": 1287,
   "isabet": 362,
   "roi": 0.704,
   "ga95": [
-   0.617,
-   0.802
+   0.616,
+   0.801
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "DANCE MY WAY",
-   "q": 0.046,
-   "g": 108.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "QUEEN OF SALSA",
-   "q": 0.046,
-   "g": 35.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "LOOKATMYBUCKLE",
-   "q": 0.148,
-   "g": 14.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "GRACE THE KINGDOM",
-   "q": 0.035,
-   "g": 292.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -346,6 +310,15 @@
   },
   {
    "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "CHANEL SPIRIT",
+   "q": 0.131,
+   "g": 15.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "HARLINGTON",
@@ -423,6 +396,33 @@
    "at": "OUR PLANET",
    "q": 0.12,
    "g": 14.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "HASITA",
+   "q": 0.196,
+   "g": 7.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "AL GHARIYA",
+   "q": 0.08,
+   "g": 16.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "VISHAKA",
+   "q": 0.098,
+   "g": 13.95,
    "kazandi": false
   }
  ]
