@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-21 16:33 UTC",
- "kayitli_kosu": 3928,
- "eslesmeyen_kosu": 2599,
+ "uretim": "2026-12-21 16:54 UTC",
+ "kayitli_kosu": 3930,
+ "eslesmeyen_kosu": 2600,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2540,
- "kosu": 1329,
- "isabet": 173,
- "roi": 0.988,
+ "bahis": 2545,
+ "kosu": 1330,
+ "isabet": 174,
+ "roi": 0.994,
  "ga95": [
-  0.79,
+  0.799,
   1.196
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 0.985
   },
   "birlesik-krallik": {
-   "bahis": 411,
-   "roi": 0.989
+   "bahis": 416,
+   "roi": 1.026
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3291,
-  "kosu": 1307,
+  "bahis": 3293,
+  "kosu": 1308,
   "isabet": 317,
   "roi": 0.686,
   "ga95": [
    0.59,
-   0.796
+   0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 3349,
-  "kosu": 1295,
+  "bahis": 3351,
+  "kosu": 1296,
   "isabet": 339,
   "roi": 0.7,
   "ga95": [
-   0.591,
-   0.821
+   0.593,
+   0.814
   ]
  },
  "bahis_t3": {
-  "bahis": 3355,
-  "kosu": 1274,
+  "bahis": 3357,
+  "kosu": 1275,
   "isabet": 360,
-  "roi": 0.705,
+  "roi": 0.704,
   "ga95": [
-   0.617,
-   0.804
+   0.616,
+   0.802
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "JETWAY",
-   "q": 0.05,
-   "g": 35.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "PROWESS",
-   "q": 0.037,
-   "g": 101.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "ELECTRIFYING LADY",
-   "q": 0.049,
-   "g": 68.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "UNFAITHFUL ROSE",
-   "q": 0.141,
-   "g": 12.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "EXTREMIST",
-   "q": 0.073,
-   "g": 51.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -423,6 +378,51 @@
    "at": "NEW YORK JUSTIN",
    "q": 0.049,
    "g": 30.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "HARLINGTON",
+   "q": 0.073,
+   "g": 20.3,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "PULSAR STAR",
+   "q": 0.16,
+   "g": 11.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "JACK ANDREA",
+   "q": 0.089,
+   "g": 19.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "RAIDER",
+   "q": 0.1,
+   "g": 22.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "CONCERT PARTY",
+   "q": 0.089,
+   "g": 30.45,
    "kazandi": false
   }
  ]
