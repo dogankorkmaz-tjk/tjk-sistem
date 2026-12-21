@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-21 18:55 UTC",
- "kayitli_kosu": 3943,
+ "uretim": "2026-12-21 19:17 UTC",
+ "kayitli_kosu": 3945,
  "eslesmeyen_kosu": 2607,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2553,
- "kosu": 1336,
+ "bahis": 2557,
+ "kosu": 1338,
  "isabet": 175,
- "roi": 0.994,
+ "roi": 0.992,
  "ga95": [
-  0.799,
-  1.195
+  0.798,
+  1.192
  ],
  "ulke": {
   "abd": {
-   "bahis": 1873,
-   "roi": 0.982
+   "bahis": 1877,
+   "roi": 0.98
   },
   "birlesik-krallik": {
    "bahis": 419,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3301,
-  "kosu": 1314,
-  "isabet": 317,
-  "roi": 0.684,
+  "bahis": 3303,
+  "kosu": 1316,
+  "isabet": 319,
+  "roi": 0.686,
   "ga95": [
-   0.588,
-   0.791
+   0.591,
+   0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 3357,
-  "kosu": 1302,
+  "bahis": 3359,
+  "kosu": 1304,
   "isabet": 340,
-  "roi": 0.699,
+  "roi": 0.698,
   "ga95": [
-   0.593,
+   0.592,
    0.813
   ]
  },
  "bahis_t3": {
   "bahis": 3367,
-  "kosu": 1281,
+  "kosu": 1283,
   "isabet": 362,
   "roi": 0.705,
   "ga95": [
@@ -65,42 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "GO WEST",
-   "q": 0.085,
-   "g": 15.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "MISTER BANDERAS",
-   "q": 0.11,
-   "g": 23.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "DR FENN",
-   "q": 0.085,
-   "g": 18.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "GOLDEN LUNA",
-   "q": 0.037,
-   "g": 46.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -351,6 +315,42 @@
    "at": "LITTLE VALUE ADDED",
    "q": 0.153,
    "g": 11.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "PLAYFULASITGETS",
+   "q": 0.037,
+   "g": 36.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "MOONSHINE JOE",
+   "q": 0.037,
+   "g": 39.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "THOUSAND CUTS",
+   "q": 0.049,
+   "g": 36.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-21",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "COUSIN JOE",
+   "q": 0.087,
+   "g": 17.95,
    "kazandi": false
   },
   {
