@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-22 22:04 UTC",
- "kayitli_kosu": 4013,
+ "uretim": "2026-12-22 22:26 UTC",
+ "kayitli_kosu": 4014,
  "eslesmeyen_kosu": 2650,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2595,
- "kosu": 1363,
+ "bahis": 2597,
+ "kosu": 1364,
  "isabet": 177,
- "roi": 0.984,
+ "roi": 0.983,
  "ga95": [
   0.787,
-  1.188
+  1.187
  ],
  "ulke": {
   "abd": {
-   "bahis": 1895,
-   "roi": 0.976
+   "bahis": 1897,
+   "roi": 0.975
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3365,
-  "kosu": 1341,
+  "bahis": 3361,
+  "kosu": 1342,
   "isabet": 323,
-  "roi": 0.681,
+  "roi": 0.684,
   "ga95": [
-   0.586,
-   0.786
+   0.589,
+   0.79
   ]
  },
  "bahis_t1": {
-  "bahis": 3424,
-  "kosu": 1329,
-  "isabet": 346,
-  "roi": 0.693,
+  "bahis": 3420,
+  "kosu": 1330,
+  "isabet": 344,
+  "roi": 0.691,
   "ga95": [
-   0.587,
-   0.814
+   0.584,
+   0.812
   ]
  },
  "bahis_t3": {
   "bahis": 3429,
-  "kosu": 1308,
+  "kosu": 1309,
   "isabet": 367,
-  "roi": 0.697,
+  "roi": 0.698,
   "ga95": [
    0.611,
    0.794
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-21",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "JAMIE SOMMERS",
-   "q": 0.198,
-   "g": 9.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-21",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "CALEF",
-   "q": 0.29,
-   "g": 8.0,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-21",
    "pist": "Wolverhampton",
@@ -279,6 +261,24 @@
    "at": "VULIN",
    "q": 0.059,
    "g": 21.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "RYON'S CHANCE",
+   "q": 0.13,
+   "g": 15.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "LIVIN RIGHT",
+   "q": 0.174,
+   "g": 7.7,
    "kazandi": false
   },
   {
