@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-22 21:14 UTC",
+ "uretim": "2026-12-22 21:18 UTC",
  "kayitli_kosu": 4011,
- "eslesmeyen_kosu": 2650,
+ "eslesmeyen_kosu": 2649,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2592,
- "kosu": 1361,
+ "bahis": 2594,
+ "kosu": 1362,
  "isabet": 177,
- "roi": 0.985,
+ "roi": 0.984,
  "ga95": [
-  0.788,
-  1.189
+  0.787,
+  1.188
  ],
  "ulke": {
   "abd": {
-   "bahis": 1892,
-   "roi": 0.978
+   "bahis": 1894,
+   "roi": 0.976
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3359,
-  "kosu": 1339,
+  "bahis": 3361,
+  "kosu": 1340,
   "isabet": 323,
   "roi": 0.682,
   "ga95": [
    0.587,
-   0.788
+   0.787
   ]
  },
  "bahis_t1": {
-  "bahis": 3418,
-  "kosu": 1327,
+  "bahis": 3420,
+  "kosu": 1328,
   "isabet": 346,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
-   0.588,
-   0.816
+   0.587,
+   0.815
   ]
  },
  "bahis_t3": {
-  "bahis": 3421,
-  "kosu": 1306,
+  "bahis": 3425,
+  "kosu": 1307,
   "isabet": 367,
-  "roi": 0.7,
+  "roi": 0.698,
   "ga95": [
-   0.613,
-   0.795
+   0.612,
+   0.794
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-21",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "JACK ANDREA",
-   "q": 0.089,
-   "g": 19.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-21",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "RAIDER",
-   "q": 0.1,
-   "g": 22.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-21",
    "pist": "Wolverhampton",
@@ -279,6 +261,24 @@
    "at": "KNOCK WOOD",
    "q": 0.061,
    "g": 24.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "CHOCOLATE FRECKLES",
+   "q": 0.142,
+   "g": 9.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "ARIZONA LINDY",
+   "q": 0.077,
+   "g": 22.45,
    "kazandi": false
   },
   {
