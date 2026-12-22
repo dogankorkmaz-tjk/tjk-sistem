@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-22 18:07 UTC",
- "kayitli_kosu": 3993,
- "eslesmeyen_kosu": 2643,
+ "uretim": "2026-12-22 18:21 UTC",
+ "kayitli_kosu": 3995,
+ "eslesmeyen_kosu": 2644,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2570,
- "kosu": 1350,
+ "bahis": 2572,
+ "kosu": 1351,
  "isabet": 175,
  "roi": 0.987,
  "ga95": [
-  0.79,
-  1.194
+  0.788,
+  1.192
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.977
   },
   "birlesik-krallik": {
-   "bahis": 426,
-   "roi": 1.021
+   "bahis": 428,
+   "roi": 1.016
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3319,
-  "kosu": 1328,
+  "bahis": 3320,
+  "kosu": 1329,
   "isabet": 320,
   "roi": 0.684,
   "ga95": [
    0.588,
-   0.793
+   0.792
   ]
  },
  "bahis_t1": {
-  "bahis": 3381,
-  "kosu": 1316,
+  "bahis": 3383,
+  "kosu": 1317,
   "isabet": 343,
   "roi": 0.696,
   "ga95": [
-   0.589,
-   0.819
+   0.588,
+   0.818
   ]
  },
  "bahis_t3": {
-  "bahis": 3388,
-  "kosu": 1295,
+  "bahis": 3390,
+  "kosu": 1296,
   "isabet": 365,
-  "roi": 0.704,
+  "roi": 0.703,
   "ga95": [
    0.616,
-   0.801
+   0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "FIRE IN MY SUL",
-   "q": 0.069,
-   "g": 40.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "CHROME'S ECHO",
-   "q": 0.069,
-   "g": 24.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Turfway Park",
@@ -423,6 +405,24 @@
    "at": "LUNELLA",
    "q": 0.181,
    "g": 11.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "MACARONE",
+   "q": 0.057,
+   "g": 22.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Wolverhampton",
+   "kosu": 4,
+   "at": "GUERNSEY ANGEL",
+   "q": 0.264,
+   "g": 7.25,
    "kazandi": false
   }
  ]
