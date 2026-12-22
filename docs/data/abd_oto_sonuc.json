@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-22 18:21 UTC",
- "kayitli_kosu": 3995,
- "eslesmeyen_kosu": 2644,
+ "uretim": "2026-12-22 18:40 UTC",
+ "kayitli_kosu": 3997,
+ "eslesmeyen_kosu": 2645,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2572,
- "kosu": 1351,
+ "bahis": 2573,
+ "kosu": 1352,
  "isabet": 175,
- "roi": 0.987,
+ "roi": 0.986,
  "ga95": [
   0.788,
-  1.192
+  1.191
  ],
  "ulke": {
   "abd": {
-   "bahis": 1883,
-   "roi": 0.977
+   "bahis": 1884,
+   "roi": 0.976
   },
   "birlesik-krallik": {
    "bahis": 428,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3320,
-  "kosu": 1329,
-  "isabet": 320,
+  "bahis": 3331,
+  "kosu": 1330,
+  "isabet": 321,
   "roi": 0.684,
   "ga95": [
    0.588,
-   0.792
+   0.791
   ]
  },
  "bahis_t1": {
-  "bahis": 3383,
-  "kosu": 1317,
-  "isabet": 343,
+  "bahis": 3391,
+  "kosu": 1318,
+  "isabet": 344,
   "roi": 0.696,
   "ga95": [
-   0.588,
+   0.589,
    0.818
   ]
  },
  "bahis_t3": {
-  "bahis": 3390,
-  "kosu": 1296,
+  "bahis": 3396,
+  "kosu": 1297,
   "isabet": 365,
-  "roi": 0.703,
+  "roi": 0.702,
   "ga95": [
-   0.616,
-   0.8
+   0.614,
+   0.798
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "SPLENDOR GLOW",
-   "q": 0.191,
-   "g": 6.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Turfway Park",
@@ -378,6 +369,15 @@
    "at": "BEACHGLASS",
    "q": 0.088,
    "g": 35.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "TALL GIRL",
+   "q": 0.04,
+   "g": 36.9,
    "kazandi": false
   },
   {
