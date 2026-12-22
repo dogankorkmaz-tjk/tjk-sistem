@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-22 17:46 UTC",
- "kayitli_kosu": 3992,
- "eslesmeyen_kosu": 2644,
+ "uretim": "2026-12-22 18:07 UTC",
+ "kayitli_kosu": 3993,
+ "eslesmeyen_kosu": 2643,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2563,
- "kosu": 1348,
+ "bahis": 2570,
+ "kosu": 1350,
  "isabet": 175,
- "roi": 0.99,
+ "roi": 0.987,
  "ga95": [
-  0.792,
-  1.198
+  0.79,
+  1.194
  ],
  "ulke": {
   "abd": {
-   "bahis": 1878,
-   "roi": 0.98
+   "bahis": 1883,
+   "roi": 0.977
   },
   "birlesik-krallik": {
-   "bahis": 424,
-   "roi": 1.026
+   "bahis": 426,
+   "roi": 1.021
   },
   "fransa": {
    "bahis": 99,
@@ -35,19 +35,19 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3315,
-  "kosu": 1326,
+  "bahis": 3319,
+  "kosu": 1328,
   "isabet": 320,
-  "roi": 0.685,
+  "roi": 0.684,
   "ga95": [
-   0.589,
-   0.795
+   0.588,
+   0.793
   ]
  },
  "bahis_t1": {
-  "bahis": 3377,
-  "kosu": 1314,
-  "isabet": 342,
+  "bahis": 3381,
+  "kosu": 1316,
+  "isabet": 343,
   "roi": 0.696,
   "ga95": [
    0.589,
@@ -55,9 +55,9 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3383,
-  "kosu": 1293,
-  "isabet": 364,
+  "bahis": 3388,
+  "kosu": 1295,
+  "isabet": 365,
   "roi": 0.704,
   "ga95": [
    0.616,
@@ -65,69 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "LEFTOVER SUSHI",
-   "q": 0.106,
-   "g": 12.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "GIFT GIVING",
-   "q": 0.046,
-   "g": 105.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 8,
-   "at": "SINGING EMMA",
-   "q": 0.067,
-   "g": 82.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "STRING THEORY",
-   "q": 0.058,
-   "g": 38.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "AMORE",
-   "q": 0.024,
-   "g": 53.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "WAR MULE",
-   "q": 0.047,
-   "g": 33.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-20",
-   "pist": "Oaklawn Park",
-   "kosu": 10,
-   "at": "TEXAS HOLDEM",
-   "q": 0.109,
-   "g": 13.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-20",
    "pist": "Oaklawn Park",
@@ -418,11 +355,74 @@
   },
   {
    "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "TIER ONES LEGACY",
+   "q": 0.113,
+   "g": 15.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "CAT'S CRADLE",
+   "q": 0.144,
+   "g": 11.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "FORTHELOVEOFBONNIE",
+   "q": 0.198,
+   "g": 17.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "INSTANT WINNER",
+   "q": 0.226,
+   "g": 9.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "BEACHGLASS",
+   "q": 0.088,
+   "g": 35.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
    "pist": "Wolverhampton",
    "kosu": 2,
    "at": "CHARLIE'S CHOICE",
    "q": 0.076,
    "g": 21.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "SIBLING RIVELRY",
+   "q": 0.129,
+   "g": 10.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-22",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "LUNELLA",
+   "q": 0.181,
+   "g": 11.3,
    "kazandi": false
   }
  ]
