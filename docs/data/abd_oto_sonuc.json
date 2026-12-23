@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-23 19:04 UTC",
- "kayitli_kosu": 4046,
- "eslesmeyen_kosu": 2676,
+ "uretim": "2026-12-23 19:20 UTC",
+ "kayitli_kosu": 4049,
+ "eslesmeyen_kosu": 2678,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2611,
- "kosu": 1370,
+ "bahis": 2612,
+ "kosu": 1371,
  "isabet": 178,
  "roi": 0.98,
  "ga95": [
   0.792,
-  1.184
+  1.183
  ],
  "ulke": {
   "abd": {
-   "bahis": 1911,
-   "roi": 0.971
+   "bahis": 1912,
+   "roi": 0.97
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3381,
-  "kosu": 1348,
-  "isabet": 325,
-  "roi": 0.682,
+  "bahis": 3384,
+  "kosu": 1349,
+  "isabet": 324,
+  "roi": 0.68,
   "ga95": [
-   0.589,
-   0.786
+   0.587,
+   0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 3441,
-  "kosu": 1336,
-  "isabet": 347,
-  "roi": 0.69,
+  "bahis": 3443,
+  "kosu": 1337,
+  "isabet": 346,
+  "roi": 0.689,
   "ga95": [
-   0.584,
-   0.806
+   0.583,
+   0.804
   ]
  },
  "bahis_t3": {
-  "bahis": 3451,
-  "kosu": 1315,
-  "isabet": 370,
-  "roi": 0.696,
+  "bahis": 3452,
+  "kosu": 1316,
+  "isabet": 369,
+  "roi": 0.695,
   "ga95": [
-   0.609,
+   0.608,
    0.798
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "GOLDEN HURRICANE",
-   "q": 0.104,
-   "g": 15.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Mahoning Valley",
@@ -424,6 +415,15 @@
    "q": 0.225,
    "g": 6.05,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "JUANSINMIEDO",
+   "q": 0.053,
+   "g": 43.75,
+   "kazandi": false
   }
  ]
 }
