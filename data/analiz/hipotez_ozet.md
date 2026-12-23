@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-20 09:03 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-23 11:08 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 18 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 20
 
@@ -196,7 +196,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 18 
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 | T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Karar belirsiz | (A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 [… |  |
 
-## Ön kayıtlı, sonucu henüz yok — 18
+## Ön kayıtlı, sonucu henüz yok — 20
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -218,3 +218,5 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 18 
 | T188 | sıralı ikili 'yüksek eşik' ileriye dönük kâğıt kaydı (kullanıcı: "o kuponları da canlı sekmesine ekle" | Sonuç bekleniyor |  |  |
 | T190 | kamçı gözlemi (kullanıcı: "Tamam test edelim"; fikir: yorumcunun "2 numaralı at 7 kamçı yedi" şüphesi, Bursa… | Sonuç bekleniyor |  |  |
 | T205 | pist gecikmesi → | Sonuç bekleniyor |  |  |
+| T258 | – | Sonuç bekleniyor |  |  |
+| T262 | (sonuç görülmeden) | Sonuç bekleniyor |  |  |
