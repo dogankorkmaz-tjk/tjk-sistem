@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-23T11:23",
+ "guncelleme": "2026-12-23T12:06",
  "sayim": {
   "Geçti": 20,
   "Elendi": 60,
   "Karar belirsiz": 54,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 23,
+  "Sonuç bekleniyor": 24,
   "Karma": 2,
   "Aday / ileri takipte": 17
  },
@@ -1669,6 +1669,15 @@
   {
    "id": "T265",
    "konu": "sonucu görülmeden)",
+   "tarih": "2026-12-23",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T266",
+   "konu": "AGF'li olasılıkla ikili değer kâğıt testi, İLERİYE DÖNÜK (kullanıcı: \"Yap\"; sonuç görülmeden)",
    "tarih": "2026-12-23",
    "durum": "Sonuç bekleniyor",
    "ozet": "",
