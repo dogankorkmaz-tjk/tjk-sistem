@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-23 19:54 UTC",
- "kayitli_kosu": 4052,
- "eslesmeyen_kosu": 2681,
+ "uretim": "2026-12-23 20:14 UTC",
+ "kayitli_kosu": 4055,
+ "eslesmeyen_kosu": 2683,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2612,
- "kosu": 1371,
+ "bahis": 2618,
+ "kosu": 1372,
  "isabet": 178,
- "roi": 0.98,
+ "roi": 0.977,
  "ga95": [
-  0.792,
-  1.183
+  0.79,
+  1.179
  ],
  "ulke": {
   "abd": {
-   "bahis": 1912,
-   "roi": 0.97
+   "bahis": 1918,
+   "roi": 0.967
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3384,
-  "kosu": 1349,
+  "bahis": 3387,
+  "kosu": 1350,
   "isabet": 325,
-  "roi": 0.681,
+  "roi": 0.68,
   "ga95": [
-   0.588,
-   0.786
+   0.587,
+   0.785
   ]
  },
  "bahis_t1": {
   "bahis": 3442,
-  "kosu": 1337,
+  "kosu": 1338,
   "isabet": 347,
   "roi": 0.69,
   "ga95": [
@@ -56,7 +56,7 @@
  },
  "bahis_t3": {
   "bahis": 3452,
-  "kosu": 1316,
+  "kosu": 1317,
   "isabet": 370,
   "roi": 0.696,
   "ga95": [
@@ -65,60 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "TALLDRINKOFWATER",
-   "q": 0.045,
-   "g": 39.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "TROPHY HUSBAND",
-   "q": 0.113,
-   "g": 16.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "SCAREDY CATNESS",
-   "q": 0.158,
-   "g": 9.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "KNOCK WOOD",
-   "q": 0.061,
-   "g": 24.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "CHOCOLATE FRECKLES",
-   "q": 0.142,
-   "g": 9.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "ARIZONA LINDY",
-   "q": 0.077,
-   "g": 22.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Turf Paradise",
@@ -423,6 +369,60 @@
    "at": "JUANSINMIEDO",
    "q": 0.053,
    "g": 43.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "LA RODADA",
+   "q": 0.069,
+   "g": 29.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "BONITA BREEZE",
+   "q": 0.047,
+   "g": 49.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "LADY ON THE NILE",
+   "q": 0.069,
+   "g": 19.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "NICKY JOLENE",
+   "q": 0.036,
+   "g": 62.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "MS BRIGHTSIDE",
+   "q": 0.036,
+   "g": 86.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "TAKE DAT",
+   "q": 0.036,
+   "g": 54.7,
    "kazandi": false
   }
  ]
