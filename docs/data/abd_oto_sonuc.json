@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-23 21:51 UTC",
- "kayitli_kosu": 4062,
+ "uretim": "2026-12-23 21:53 UTC",
+ "kayitli_kosu": 4063,
  "eslesmeyen_kosu": 2687,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2624,
- "kosu": 1375,
+ "bahis": 2625,
+ "kosu": 1376,
  "isabet": 179,
  "roi": 0.98,
  "ga95": [
@@ -14,7 +14,7 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 1924,
+   "bahis": 1925,
    "roi": 0.971
   },
   "birlesik-krallik": {
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3388,
-  "kosu": 1353,
+  "bahis": 3389,
+  "kosu": 1354,
   "isabet": 325,
   "roi": 0.683,
   "ga95": [
    0.59,
-   0.788
+   0.787
   ]
  },
  "bahis_t1": {
-  "bahis": 3448,
-  "kosu": 1341,
+  "bahis": 3449,
+  "kosu": 1342,
   "isabet": 347,
   "roi": 0.691,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3457,
-  "kosu": 1320,
+  "bahis": 3458,
+  "kosu": 1321,
   "isabet": 371,
   "roi": 0.698,
   "ga95": [
    0.612,
-   0.801
+   0.8
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 6,
-   "at": "ARIZONA MOON BEAM",
-   "q": 0.061,
-   "g": 43.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Turf Paradise",
@@ -424,6 +415,15 @@
    "q": 0.177,
    "g": 12.9,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "DAME GINA MARIE",
+   "q": 0.186,
+   "g": 7.15,
+   "kazandi": false
   }
  ]
 }
