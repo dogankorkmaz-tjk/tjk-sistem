@@ -2597,9 +2597,9 @@ function besliTest(){
   el.innerHTML=h; try{ BS_HTML=h; if($('s5Takip')) $('s5Takip').innerHTML=h; }catch(e){}
 }
 let BS_HTML='';
-let TUYO_DON={}, TUYO_YUK=null;
+let TUYO_DON={}, TUYO_YUK=null, TUYO_TOP=null;
 function tuyoYukle(){ const g=(VERI&&VERI.guncelleme)||''; if(TUYO_YUK===g) return; TUYO_YUK=g;
-  getJSON('data/tuyo.json?'+Date.now()).then(d=>{ const m={}; (d.bugun||[]).forEach(c=>m[c.hipodrom+'|'+c.kosu+'|'+c.no]=c); const e=JSON.stringify(Object.keys(m)); if(e!==JSON.stringify(Object.keys(TUYO_DON))){ TUYO_DON=m; try{oynaCiz();}catch(x){} } else TUYO_DON=m; }).catch(()=>{}); }
+  getJSON('data/tuyo.json?'+Date.now()).then(d=>{ const m={}; { const ilk=!TUYO_TOP; TUYO_TOP=d.toplam||null; if(ilk&&TUYO_TOP) setTimeout(()=>{ try{oynaCiz();}catch(x){} },0); } (d.bugun||[]).forEach(c=>m[c.hipodrom+'|'+c.kosu+'|'+c.no]=c); const e=JSON.stringify(Object.keys(m)); if(e!==JSON.stringify(Object.keys(TUYO_DON))){ TUYO_DON=m; try{oynaCiz();}catch(x){} } else TUYO_DON=m; }).catch(()=>{}); }
 function tuyolar(){ tuyoYukle();
   const R=[], HASDON=Object.keys(TUYO_DON).length>0; if(!VERI||GUN!==trBugun()||VERI.w0_aday==null) return R;
   const simdi=new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'});
@@ -2607,23 +2607,26 @@ function tuyolar(){ tuyoYukle();
     // biten koşuda tüyo kaybolmaz: sonuçla karşılaştırılır; saati geçip sonucu gelmemişse "sonuç bekleniyor" yazar
     const out=k.sonuc?null:hesapla(h,k); if(!k.sonuc&&!out) return;
     k.atlar.forEach((a,i)=>{
-      let pj,pp,pm; const so=k.sonuc?k.sonuc[String(a.no)]:null, don=TUYO_DON[h.id+'|'+k.kosu+'|'+a.no];
+      let pj,pp,pm,sj=null,sp=null; const so=k.sonuc?k.sonuc[String(a.no)]:null, don=TUYO_DON[h.id+'|'+k.kosu+'|'+a.no];
       if(HASDON&&!don) return;                      // Bugün sekmesi: yalnız DONDURULMUŞ tüyolar (değişen kısım Jason sekmesinde)
       if(k.sonuc){ if(!so||!don) return; pj=don.pj; pp=don.pp; pm=so.pm; }   // biten koşu: tüyo ilk görüldüğündeki (dondurulmuş) değerle gösterilir
-      else { const x=out.map[i]; if(!x) return; pm=x.pm; if(don){ pj=don.pj; pp=don.pp; } else { pj=x.pj; pp=x.pp; } }   // donmuşsa dondurulduğu andaki Jason/piyasa değeri
+      else { const x=out.map[i]; if(!x) return; pm=x.pm; if(don){ pj=don.pj; pp=don.pp; sj=x.pj; sp=x.pp; } else { pj=x.pj; pp=x.pp; } }   // donmuşsa dondurulduğu andaki Jason/piyasa değeri
       if(pj==null||!(pp>0)) return;
       const r=pj/pp; if(!k.sonuc&&!don&&(pj<0.06||r<1.30)) return;
-      const c=[`Jason %${pct(pj)} veriyor, piyasa %${pct(pp)} (${f2(r)} kat)`];
-      c.push(pm/pp>=1.25?'Bolton da aynı yönde':'sadece Jason görüyor, Bolton piyasayla hemfikir');
+      // güncel durum (23 Aralık 2026): kayıt dondurulmuş kalır, ama tüyonun şu an hâlâ geçerli olup olmadığı yazılır
+      const gun=don&&!k.sonuc&&sj!=null&&sp>0, gec=gun&&sj>=0.06&&sj/sp>=1.30, ad=gun?1/sj:1/pj;
+      const c=[`${gun?'İlk görüldüğünde ':''}Jason %${pct(pj)}, piyasa %${pct(pp)} (${f2(r)} kat)`];
+      c.push((gun?pm/sp:pm/pp)>=1.25?'Bolton da aynı yönde':'sadece Jason görüyor, Bolton piyasayla hemfikir');
       if(a.agf0>0&&a.agf>0){ const d=a.agf/a.agf0; if(d>=1.15) c.push(`AGF %${f2(a.agf0)} → %${f2(a.agf)}, para geliyor`); else if(d<=0.85) c.push(`AGF %${f2(a.agf0)} → %${f2(a.agf)}, piyasa soğudu`); }
       if(a.jokey) c.push('jokey '+esc(a.jokey)+(a.apr?' (apranti)':''));
-      c.push(`Jason'a göre adil ganyan ${f2(1/pj)}: makinede ganyan <b>${f2(1/pj)}</b> ve üstüyse değer var, altındaysa geç`);
+      c.push(`Jason'a göre adil ganyan <b>${f2(ad)}</b>${gun?' (güncel)':''}: makinede bunun altındaysa geç`);
       let dur='';
       if(k.sonuc){ const sr=so.sira;
         dur=sr===1?`<b style="color:var(--good,#3fb950)">✓ KAZANDI</b> (ganyan ${String(so.g).replace('.',',')})`:(sr!=null&&sr<=3?`<b>${sr}. oldu</b> (ilk üçte, kazanmadı)`:`<b style="color:var(--bad,#f85149)">✗ ${sr!=null?sr+'. oldu':'tutmadı'}</b>`); }
       else if(k.saat&&simdi>=k.saat) dur='<b>⏳ sonuç bekleniyor</b>';
       const rozet=k.sonuc?'':(don&&don.gor?` <span class="note">🔒 ${esc(don.gor)}'de donduruldu</span>`:(don?' <span class="note">🔒 donduruldu</span>':' <span class="note">⏳ henüz kayda girmedi (sonraki turda donar)</span>'));
-      R.push({t:(k.saat||'99:99')+String(h.ad), h:`<div><b>${esc(k.saat||'')} · ${esc(h.ad)} ${k.kosu}. koşu, ${a.no} numaralı ${esc(a.at)}</b>${rozet}${dur?'<div class="sub">'+dur+'</div>':''}<div class="sub">${c.join(' · ')}</div></div>`});
+      const simdiki=gun?`<div style="font-size:13px;margin-top:2px;font-weight:600;color:${gec?'var(--good,#3fb950)':'var(--muted)'}">${gec?'● Şu an da geçerli':'○ Şu an eşiğin altında'} · Jason %${pct(sj)}, piyasa %${pct(sp)}</div>`:'';
+      R.push({t:(k.saat||'99:99')+String(h.ad), h:`<div><b>${esc(k.saat||'')} · ${esc(h.ad)} ${k.kosu}. koşu, ${a.no} numaralı ${esc(a.at)}</b>${rozet}${simdiki}${dur?'<div class="sub">'+dur+'</div>':''}<div class="sub">${c.join(' · ')}</div></div>`});
     });
   }));
   return R.sort((u,v)=>u.t<v.t?-1:u.t>v.t?1:0).slice(0,24).map(x=>x.h);
@@ -2664,7 +2667,7 @@ function degerOneri(){
 let OYNA_L=[], oynaT=null;
 function oynaCiz(){ try{ guvenCiz(); }catch(e){ console.error(e); }
   const el=$('oynaKutu'); if(!el) return; const L=degerOneri();
-  el.innerHTML='<h2>Sistemin bugün "oyna" dedikleri</h2>'+(L.length?'<div class="card">'+L.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Yalnız geriye testte kanıt eşiğini geçen kurallar, koşuya ~15 dk kala canlı oranla. Kâr garantisi yoktur.</div></div>':'<div class="card empty">Şu an değerli bahis yok. Burada yalnız geriye testte kanıtlı kurallar (sıralı ikili kombine; 11+ atlı koşuda ikili kombine) koşuya ~15 dk kala canlı oranla değer bulursa görünür.</div>')+(()=>{const T=tuyolar(); return '<h2>Jason\'ın tüyoları: bunlara dikkat</h2>'+(T.length?'<div class="card">'+T.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Jason\'ın piyasadan belirgin yüksek gördüğü atlar. Yorumlar otomatik, sayılardan çıkar. Tüyo bahis önerisi değil, bakılacak at demek; oynamadan önce Bolton/Jason sekmesindeki min ganyana bak.</div></div>':'<div class="card empty">Jason şu an piyasanın gözden kaçırdığı belirgin bir at görmüyor.</div>');})();
+  el.innerHTML='<h2>Sistemin bugün "oyna" dedikleri</h2>'+(L.length?'<div class="card">'+L.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Yalnız geriye testte kanıt eşiğini geçen kurallar, koşuya ~15 dk kala canlı oranla. Kâr garantisi yoktur.</div></div>':'<div class="card empty">Şu an değerli bahis yok. Burada yalnız geriye testte kanıtlı kurallar (sıralı ikili kombine; 11+ atlı koşuda ikili kombine) koşuya ~15 dk kala canlı oranla değer bulursa görünür.</div>')+(()=>{const T=tuyolar(); return '<h2>Jason\'ın tüyoları: bunlara dikkat</h2>'+(T.length?'<div class="card">'+T.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Jason\'ın piyasadan belirgin yüksek gördüğü atlar; liste ilk görüldüğü değerle kayıtlı kalır, güncel durum yanında yazar.'+(TUYO_TOP&&TUYO_TOP.n&&TUYO_TOP.aralik?' <b>Karne:</b> '+TUYO_TOP.n+' tüyo, '+TUYO_TOP.kazanan+' kazandı, 1 TL\'ye dönüş '+f2(TUYO_TOP.geri_donus)+' (%95 aralık '+f2(TUYO_TOP.aralik[0])+'–'+f2(TUYO_TOP.aralik[1])+')'+(TUYO_TOP.aralik[0]>1?'.':', kâr kanıtı yok.'):'')+' Tüyo bahis önerisi değil, bakılacak at demek.</div></div>':'<div class="card empty">Jason şu an piyasanın gözden kaçırdığı belirgin bir at görmüyor.</div>');})();
 }
 oynaOzet();
 // Açıklama metinleri katlı (6 Kasım 2026, Doğan): 140+ karakterlik açıklama blokları (.bolum-not/.note/.sub) "Açıklama" altında kapalı başlar.

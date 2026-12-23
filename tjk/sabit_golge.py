@@ -172,6 +172,8 @@ def _kazandi(c, sonuc):
         return int(s <= 2)
     if tur == "P3":
         return int(s <= 3)
+    if tur == "P4":                                  # 23 Aralık 2026: eksikti, İlk 4 yalnız 1. olunca kazandı sayılıyordu
+        return int(s <= 4)
     if tur == "FH":
         h = {str(x) for x in c.get("haric", [])}
         sr = [v["sira"] for n, v in sonuc.items() if n not in h and v and v.get("sira") is not None]

@@ -70,5 +70,46 @@ def onar(bas="2026-10-08"):
     return n, atla
 
 
+def kagit_kapat(bugun=None):
+    """Açık kalmış kâğıt kayıtları resmî tam sonuçla kapatır (tüyo, tüyo son durum, sabit ihtimalli tek at türleri). 23 Aralık 2026:
+    sonuç kaydında yalnız ilk 5 at olduğunda 6. ve sonrası biten seçimler hiç sayılmıyordu → geri dönüş şişiyordu. Seçim kuralı ve dondurulmuş değerler DEĞİŞMEZ."""
+    from . import sabit_golge as SG, tuyo as TY
+    bugun = bugun or O.tr_simdi().date().isoformat(); S = {}
+    for p in sorted(glob.glob(os.path.join(KOK, "data", "sonuclar", "*.csv.gz"))):
+        if os.path.basename(p)[:7] >= "2026-10":
+            for r in pd.read_csv(p, low_memory=False).itertuples():
+                S.setdefault((str(r.tarih), r.hipodrom, int(r.kosu)), {})[int(r.no)] = r
+    say = {}
+    for kl in ("tuyo", "tuyo_son", "sabit_golge"):
+        for y in sorted(glob.glob(os.path.join(KOK, "data", kl, "20*.json"))):
+            t = os.path.basename(y)[:10]
+            if t >= bugun:
+                continue
+            kay = json.load(open(y, encoding="utf-8")); deg = 0
+            for key, c in kay.items():
+                if key.startswith("_") or "no2" in c or c.get("iptal"):
+                    continue
+                p4 = kl == "sabit_golge" and SG._taban(c.get("tur", "G")) == "P4"
+                if "sira" in c and not p4:
+                    continue
+                R = S.get((t, c["hipodrom"], c["kosu"])); r = (R or {}).get(int(c["no"]))
+                if r is None or str(r.at).strip() != str(c["at"]).strip() or not any(x.sira == 1 for x in R.values()):
+                    continue
+                if str(r.kosmadi) == "True" or not (r.ganyan == r.ganyan and r.ganyan > 0):
+                    c["iptal"] = True; deg += 1; continue            # koşmadı: iade
+                ns = int(r.sira) if r.sira == r.sira and r.sira > 0 else 99; eski = (c.get("sira"), c.get("k"))
+                c["sira"] = ns; c["g"] = float(r.ganyan)
+                if kl == "sabit_golge":
+                    c["k"] = SG._kazandi(c, {str(n): {"sira": int(x.sira)} for n, x in R.items() if x.sira == x.sira and x.sira > 0})
+                deg += eski != (c["sira"], c.get("k"))
+            if deg:
+                say[kl] = say.get(kl, 0) + deg
+                with open(y, "w", encoding="utf-8") as f:
+                    json.dump(kay, f, ensure_ascii=False, separators=(",", ":"))
+    TY.ozet_yaz(bugun); SG.ozet_yaz(bugun)
+    print("kâğıt kayıt kapatma:", say or "eksik yok")
+    return say
+
+
 if __name__ == "__main__":
-    onar()
+    onar(); kagit_kapat()

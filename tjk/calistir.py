@@ -1190,6 +1190,7 @@ def gece(bugun):
     try:                                                # 23 Aralık 2026: yalnız ilk 5 atla yazılmış sonuç kayıtlarını resmî tam alanla düzelt (skor/golge'den ÖNCE)
         from . import karne as _KR
         _KR.onar()
+        _KR.kagit_kapat()                                # 6. ve sonrası biten kâğıt seçimleri de sayılsın
     except Exception as e:
         print("karne onarım hatası:", repr(e))
     try:                                                # Benter-A gölgesi: canlı ganyan + AGF (T263)
