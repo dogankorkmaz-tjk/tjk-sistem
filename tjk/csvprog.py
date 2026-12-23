@@ -181,6 +181,7 @@ def program_satirlari(tarih):
     """Program siteleri (agftablosu) erişilemezse (Cloudflare engeli, 23 Ekim 2026) günün programı doğrudan TJK program CSV'lerinden kurulur.
     Döner: (satırlar [parse_prog biçiminde], {hipodrom: {"saat": {koşu: SS:DD}, "bilgi": {koşu: metin}}}, {(hipodrom, koşu, no): AGF %})"""
     from .sonuccsv import _ad_kod
+    from .atyarisi_gecmis import _baba              # geçmişle aynı baba yazımı (23 Aralık 2026)
     satirlar, programlar, agf = [], {}, {}
     try:
         from . import atyapi
@@ -217,7 +218,7 @@ def program_satirlari(tarih):
             no = int(f[0])
             satirlar.append({"tarih": tarih, "hipodrom": hip, "kosu": kn, "no": no, "p_at": ad, "p_jokey": jok, "p_apranti": apr,
                              "p_kilo": float(km.group(1).replace(",", ".")) if km else None,
-                             "yas_ham": re.sub(r"\s+", " ", f[2]).strip(), "baba": f"{f[3].strip()} - {f[4].strip()}", "sahip": f[7].strip(), "antrenor": f[8].strip(),
+                             "yas_ham": re.sub(r"\s+", " ", f[2]).strip(), "baba": _baba(f[3]), "sahip": f[7].strip(), "antrenor": f[8].strip(),
                              "st": _sayi(f[9]), "hk": _sayi(f[11]), "son6": f[12].strip(), "kgs": _sayi(f[13])})
             ag = re.match(r"^\s*%\s*([\d.,]+)", f[10])
             if ag:

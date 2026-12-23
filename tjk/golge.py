@@ -19,6 +19,7 @@ YOL_K = os.path.join(VERI, "model_aday_k.json")
 YOL_S = os.path.join(VERI, "model_aday_s.json")
 YOL_F = os.path.join(VERI, "model_aday_f.json")
 FK = ["kfz", "kfz_pos"]   # Jason-F: Jason + handikap fazla-kilo (taban etkisi) (20 Ekim 2026, dördüncü gölge; Jason değişmedi)
+K_BAS = "2026-12-24"   # Jason-K ileri sayacı bu günden başlar (öncesi ağırlık hatası + w0_k çakışması nedeniyle geçersiz; hipotez_defteri 23 Aralık 2026)
 KAPI = ["f_kapi"]   # Jason-K: Jason + kapı yanlılığı (12 Ekim 2026, ikinci gölge model; Jason değişmedi)
 
 
@@ -191,8 +192,10 @@ def egit_s(son=None):
 
 def z2(d, A):
     """hazirla çıktısındaki satırlar için aday modelin form puanı."""
-    feat = [f for f in A["feat"] if f not in LPEK]; mu, sd = pd.Series(A["mu"]), pd.Series(A["sd"]); w = np.array(A["w"])
-    return ((d[feat] - mu[feat]) / sd[feat]).values @ w[1:1 + len(feat)]
+    # 23 Aralık 2026: ağırlık özellik ADIYLA eşlenir; eskiden LPEK listenin sonunda sayılıyordu, Jason-K/F'de ek özellik yanlış ağırlık alıyordu
+    ix = [i for i, f in enumerate(A["feat"]) if f not in LPEK]; feat = [A["feat"][i] for i in ix]
+    mu, sd = pd.Series(A["mu"]), pd.Series(A["sd"]); w = np.array(A["w"])[1:][ix]
+    return ((d[feat] - mu[feat]) / sd[feat]).values @ w
 
 
 def skor():
@@ -210,7 +213,7 @@ def skor():
                     continue
                 v = kz[0]
                 L.append((o["tarih"], h["id"], k["kosu"], np.log(v["pp"]), np.log(v["pm"]), np.log(v["pm2"])))
-                if "pm3" in v:
+                if "pm3" in v and o["tarih"] >= K_BAS:
                     LK.append(np.log(v["pm3"]) - np.log(v["pp"]) - (np.log(v["pm2"]) - np.log(v["pp"])))
     out = {"guncelleme": O.tr_simdi().strftime("%Y-%m-%d %H:%M"), "kosu": len(L), "ad_v1": "Bolton", "ad_aday": "Jason"}
     A = yukle()

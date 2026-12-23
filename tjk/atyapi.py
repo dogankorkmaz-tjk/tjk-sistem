@@ -52,6 +52,17 @@ def gun(tarih, yenile=False):
     return out
 
 
+def _kisa(x):
+    """sahip/antrenör: geçmiş veri (atyarisi_gecmis, agftablosu) ile aynı kısa ad; yoksa tam ad."""
+    x = x or {}
+    return str(x.get("shortName") or x.get("name") or "").strip()
+
+
+def _AGB(s):
+    from .atyarisi_gecmis import _baba
+    return _baba(s)
+
+
 def _pist_harf(p):
     return {"Kum": "K", "Çim": "Ç", "Sentetik": "S"}.get(p, "K")
 
@@ -73,8 +84,8 @@ def program_satirlari(tarih):
                 satirlar.append({"tarih": tarih, "hipodrom": hip, "kosu": kn, "no": no, "p_at": a["name"].strip(),
                                  "p_jokey": (j.get("name") or "").strip(), "p_apranti": bool(j.get("apprentice")),
                                  "p_kilo": a.get("weight"), "yas_ham": re.sub(r"\s+", " ", a.get("age") or "").strip(),
-                                 "baba": f"{(p.get('father') or {}).get('name','')} - {(p.get('mother') or {}).get('name','')}",
-                                 "sahip": (a.get("owner") or {}).get("name", ""), "antrenor": (a.get("coach") or {}).get("name", ""),
+                                 "baba": _AGB((p.get("father") or {}).get("name")),      # 23 Aralık 2026: geçmişle AYNI yazım (yalnız baba adı; sahip/antrenör kısa ad), yoksa f_bwin/f_swin/f_twin canlıda 0 kalıyordu
+                                 "sahip": _kisa(a.get("owner")), "antrenor": _kisa(a.get("coach")),
                                  "st": float(a["start"]) if a.get("start") is not None else float("nan"),
                                  "hk": float(a["handicap"]) if str(a.get("handicap") or "").isdigit() else float("nan"),
                                  "son6": son6, "kgs": float(a["kgs"]) if a.get("kgs") is not None else float("nan")})

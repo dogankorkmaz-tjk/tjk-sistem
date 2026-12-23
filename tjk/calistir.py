@@ -180,7 +180,7 @@ def sabah(t):
         AS = None
     obj = {"tarih": tarih, "model": M.get("surum", "v1"), "w0": float(M["w"][0]),
            **({"w0_aday": float(A["w"][0]), "lp2_aday": float(A.get("lp2_a", 0.0)), "aday_egitim_son": A["egitim_son_tarih"]} if A else {}),
-           **({"w0_k": float(AK["w"][0]), "lp2_k": float(AK.get("lp2_a", 0.0))} if AK else {}),
+           **({"w0_jk": float(AK["w"][0]), "lp2_jk": float(AK.get("lp2_a", 0.0))} if AK else {}),
            **({"w0_f": float(AF["w"][0]), "lp2_f": float(AF.get("lp2_a", 0.0))} if AF else {}),
            **({"w0_s": float(AS["w"][0]), "lp2_s": float(AS.get("lp2_a", 0.0)), "a_s": [round(float(x), 4) for x in AS["a"]]} if AS else {}),
            "guncelleme": O.tr_simdi().strftime("%H:%M"), "hipodromlar": []}
@@ -884,10 +884,10 @@ def sonuclari_isle(obj, t, w0=None):
             r["z2"] = r.no.map(z2)
             if obj.get("w0_aday") is not None and r.z2.notna().all():
                 r["p_aday"] = model_olasilik(r.p_piyasa.values, r.z2.values, obj["w0_aday"], obj.get("lp2_aday", 0.0))
-            if obj.get("w0_k") is not None and r.z2.notna().all():
+            if obj.get("w0_jk") is not None and r.z2.notna().all():
                 z3 = {a["no"]: a.get("z3") for a in k["atlar"]}; r["z3"] = r.no.map(z3)
                 if r.z3.notna().all():
-                    r["p_k"] = model_olasilik(r.p_piyasa.values, r.z3.values, obj["w0_k"], obj.get("lp2_k", 0.0))
+                    r["p_k"] = model_olasilik(r.p_piyasa.values, r.z3.values, obj["w0_jk"], obj.get("lp2_jk", 0.0))
             if obj.get("w0_s") is not None and r.z2.notna().all():
                 z4 = {a["no"]: a.get("z4") for a in k["atlar"]}; r["z4"] = r.no.map(z4)
                 if r.z4.notna().all():
@@ -1182,6 +1182,16 @@ def gece(bugun):
         _AG.mp_tablo_yaz()                              # resmî mesafe/pist tablosu (tjk.mesafe.tablo kaynağı)
     except Exception as e:
         print("atyarisi yedek hatası:", repr(e))
+    try:                                                # 23 Aralık 2026: yalnız ilk 5 atla yazılmış sonuç kayıtlarını resmî tam alanla düzelt (skor/golge'den ÖNCE)
+        from . import karne as _KR
+        _KR.onar()
+    except Exception as e:
+        print("karne onarım hatası:", repr(e))
+    try:                                                # Benter-A gölgesi: canlı ganyan + AGF (T263)
+        from . import agf_golge as _AGG
+        print("AGF gölgesi:", _AGG.hesapla())
+    except Exception as e:
+        print("AGF gölge hatası:", repr(e))
     skor()
     try:
         GL.egit()                                   # aday model: dünün sonuna kadar yeniden eğit

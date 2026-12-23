@@ -1,0 +1,16 @@
+koşu 659 gün 59 sabit oranı olan at payı 0.999
+sabit oran kesintisi (medyan) 0.261 n 658
+PM tüm atlar ROI 0.684 [0.623; 0.756] bahis=4817
+   EV 0 0.5 0.365 [0.167; 0.613] bahis=430
+   EV 0.5 0.7 0.666 [0.460; 0.931] bahis=1122
+   EV 0.7 0.9 0.767 [0.694; 0.842] bahis=2723
+   EV 0.9 1.05 0.591 [0.312; 0.938] bahis=492
+  EV>= 1.05 ROI 0.280 [0.000; 0.918] bahis=50 isabet 1 beklenen 2.7 medyan oran 30.0
+  EV>= 1.2 ROI 0.000 [0.000; 0.000] bahis=3 isabet 0 beklenen 0.4 medyan oran 18.0
+B2 tüm atlar ROI 0.682 [0.617; 0.758] bahis=4288
+   EV 0 0.5 0.445 [0.208; 0.838] bahis=671
+   EV 0.5 0.7 0.602 [0.430; 0.812] bahis=1335
+   EV 0.7 0.9 0.733 [0.639; 0.820] bahis=1434
+   EV 0.9 1.05 0.911 [0.644; 1.188] bahis=518
+  EV>= 1.05 ROI 0.905 [0.512; 1.365] bahis=330 isabet 25 beklenen 35.9 medyan oran 14.0
+  EV>= 1.2 ROI 0.621 [0.122; 1.216] bahis=126 isabet 6 beklenen 12.7 medyan oran 18.0
