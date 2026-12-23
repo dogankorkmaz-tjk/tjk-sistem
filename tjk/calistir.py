@@ -354,6 +354,19 @@ def pist_uygula(obj):
             p = l.split(",")
             if len(p) >= 4 and p[0] == t and p[3].strip().isdigit():
                 mdeg[(p[1], int(p[2]))] = p[3].strip()
+    # tek seferlik toplu yeniden puanlama: data/yeniden_puan.json {"tarih": "etiket"}; başlamamış koşular, aynı etiket bir kez (23 Aralık 2026)
+    etiket = None
+    try:
+        etiket = json.load(open(os.path.join(VERI, "yeniden_puan.json"), encoding="utf-8")).get(t)
+    except Exception:
+        pass
+    if etiket and obj.get("yeniden_puan_etiket") != etiket:
+        for h in obj["hipodromlar"]:
+            for k in h["kosular"]:
+                if not k.get("sonuc") and not (k.get("saat") and simdi >= k["saat"]):
+                    k["yeniden_puan"] = True
+    else:
+        etiket = None
     hedef = set()
     for h in obj["hipodromlar"]:
         for k in h["kosular"]:
@@ -403,7 +416,7 @@ def pist_uygula(obj):
             try:
                 from . import g1v3 as _V3; G3 = _V3.yukle()
                 if G3:
-                    from . import elo as _EL; dj = _EL.ekle(d2); _DJT = dj; _SUP.ozellik_yaz(dj, t.isoformat()); dj = dj[dj.yeni].copy(); dj["zj"] = _V3.zj(dj, G3); dj["ze"] = _V3.ze(dj, G3); bzj = dj.set_index(["hipodrom", "kosu", "no"]).zj.to_dict(); bze = dj.set_index(["hipodrom", "kosu", "no"]).ze.to_dict(); _GN = _V3.yukle_n(); bzn = (dj.assign(zn=_V3.zn(dj, _GN)).set_index(["hipodrom", "kosu", "no"]).zn.to_dict() if _GN else {})
+                    from . import elo as _EL; dj = _EL.ekle(d2); _DJT = dj; _SUP.ozellik_yaz(dj, t); dj = dj[dj.yeni].copy(); dj["zj"] = _V3.zj(dj, G3); dj["ze"] = _V3.ze(dj, G3); bzj = dj.set_index(["hipodrom", "kosu", "no"]).zj.to_dict(); bze = dj.set_index(["hipodrom", "kosu", "no"]).ze.to_dict(); _GN = _V3.yukle_n(); bzn = (dj.assign(zn=_V3.zn(dj, _GN)).set_index(["hipodrom", "kosu", "no"]).zn.to_dict() if _GN else {})
             except Exception as e:
                 print("v3 zj hatası:", repr(e))
             try:                                       # Benter-K gölge (T155, 6 Kasım 2026): ek özellikler + sıraya özgü δ; ana Benter'e dokunmaz
@@ -432,6 +445,7 @@ def pist_uygula(obj):
                     for ad, bzx in (("z", bz), ("z2", bz2), ("z3", bz3), ("z4", bz4), ("z5", bz5), ("zj", bzj), ("ze", bze), ("zn", bzn)):
                         if key in bzx and ad in a:
                             a[ad] = round(float(bzx[key]), 4)
+                    a.pop("z6b", None)
                     a.pop("z6", None)                   # G1-S puanı (z6) yeni özelliklerle yeniden hesaplanır
                     a.pop("zk6", None)                  # Benter-K gölge puanı da (doldur yeniden yazar)
                     if key in bzk:
@@ -439,6 +453,8 @@ def pist_uygula(obj):
                 k.pop("yeniden_puan", None)
                 n += 1
         print("pist değişikliği işlendi: koşu", n, sorted(hedef))
+        if etiket and n:
+            obj["yeniden_puan_etiket"] = etiket
         obj.pop("_kilo", None)
     except Exception as e:
         print("pist değişikliği hatası:", repr(e))
