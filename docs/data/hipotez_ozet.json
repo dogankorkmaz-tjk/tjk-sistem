@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-23T11:08",
+ "guncelleme": "2026-12-23T11:23",
  "sayim": {
   "Geçti": 20,
-  "Elendi": 59,
+  "Elendi": 60,
   "Karar belirsiz": 54,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 20,
+  "Sonuç bekleniyor": 23,
   "Karma": 2,
   "Aday / ileri takipte": 17
  },
@@ -1625,6 +1625,15 @@
    "id": "T258",
    "konu": "–",
    "tarih": "2026-12-23",
+   "durum": "Elendi ~",
+   "ozet": "–T265 (betikler data/analiz/t258_kesinti_agf.py, t262_sabit.py, t263_agf_sirali.py, t264_kupon.py, t265_deger_agf.py; çıktılar *_sonuc.txt) - T258 (kesintiye duyarlı temizlik; temiz koşu 22.010 → 25.351): kazanan +0,0010 [−0,0003…",
+   "neden": "(açık karar satırı yok, son cümlelerden çıkarıldı) ,5): sıralı ikili kap 0,979 → kap+agf 0,944 [0,727; 1,201]; ikili 0,906 → 1,042 [0,819; 1,283] → ölçüt SAĞLANMADI. Betimsel: ikili EV≥1,0'da fark +0,142 [+0,047; +0,236] (çoklu bakış; kanıt sayılmaz).",
+   "satir": 3245
+  },
+  {
+   "id": "T259",
+   "konu": "sonucu görüldükten sonra",
+   "tarih": "2026-12-23",
    "durum": "Sonuç bekleniyor",
    "ozet": "",
    "neden": "",
@@ -1633,6 +1642,33 @@
   {
    "id": "T262",
    "konu": "(sonuç görülmeden)",
+   "tarih": "2026-12-23",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T263",
+   "konu": "sonucu görülmeden)",
+   "tarih": "2026-12-23",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T264",
+   "konu": "AGF terimi kuponda işe yarıyor mu? (sonuç görülmeden)",
+   "tarih": "2026-12-23",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T265",
+   "konu": "sonucu görülmeden)",
    "tarih": "2026-12-23",
    "durum": "Sonuç bekleniyor",
    "ozet": "",

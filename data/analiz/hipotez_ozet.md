@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-23 11:08 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-23 11:23 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 60 · Karar belirsiz: 54 · Sonuç bekleniyor: 23 · Geçti: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 20
 
@@ -30,7 +30,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 
 | T221 | (kullanıcı: "test et geriye dönük"): yurtdışı ALTILI ve SIRALI İKİLİ kuponları, resmî ödemelerle | Geçti | (yurtdışı altılı + sıralı ikili, resmî ödemeli; data/analiz/t221_altili_sirali.py, çıktı t221_sonuc.txt; Bonferroni %97,5 GA) Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu git pull ile silinmişti → yen… | KARAR: 'fark kanıtlanmadı' (M daha kötü); ROI adayı YOK. Yurtdışı altılı konusu KAPANDI (ileriye dönük izleme para olmadan sürer; sitedeki altılı kuponu kâğıt üstü ve geriye testte işe yaramadı). Teşhis: prize / Π(kazanan ganyanı) medyan 3,26 → ödeme birimi 1… |
 | T251 | (kullanıcı: "idman görüntülerini millet izliyor, demek önemli; doğru yöntemi bul") — idman videosundan KOD İL… | Geçti | (2026-12-15 20:50, 298 klip, 100 at; Actions): (a) kullanılabilir oran %18,1 (54/298) → eşik %25 GEÇMEDİ. (b) Spearman(adım sıklığı, 400/p400) = +0,424, at-kümeli bootstrap %95 GA [0,137; 0,639], 41 at → geçti. (c) ICC(1) adım sı… | KARAR (ön kayıt gereği, 'hepsi geçmeli'): ölçüt (a) geçmediği için bu yöntem T251 haliyle KAPANDI; ama ölçümün KENDİSİ okunabildiği kliplerde GEÇERLİ ve ata özgü (b, c geçti). Sorun kapsam (%18). Model/canlıda değişiklik yok. Sonraki adım ancak AYRI ön kayıtl… |
 
-## Elenenler (modele eklenmedi / kural sağlanmadı) — 59
+## Elenenler (modele eklenmedi / kural sağlanmadı) — 60
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -93,6 +93,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 
 | T211 | gün içi pist/kapı yanlılığı piyasada eksik mi fiyatlanıyor? (kullanıcı onayı: "Başlat") | Elendi (yeniden test planlı) | (2026-11-15 02:55; yerelde; t211.json; 13.368 koşu, gün-kümeli bootstrap): β tüm dönem +0,56 [0,17; 0,92]; 2023–24 +0,39 [−0,16; 0,92]; 2025–26 +0,71 [0,21; 1,21]; koşu≥6 +0,84 [0,34; 1,36]. NLL kazancı yalnız +0,0004 nats/koşu (… | KARAR (önkayıtlı kural: iki dönemde de GA alt sınırı >0): 2023–24'te GA 0'ı kapsıyor → kural SAĞLANMADI → "yeterli kanıt yok; fiyatlanmış/etki ihmal edilebilir". Not: yön tutarlı pozitif ve birleşik/2025–26 anlamlı; etki küçük (tipik B=±0,2, uç kapıda oran ~%… |
 | T217 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
 | T218 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
+| T258 | – | Elendi ~ | –T265 (betikler data/analiz/t258_kesinti_agf.py, t262_sabit.py, t263_agf_sirali.py, t264_kupon.py, t265_deger_agf.py; çıktılar *_sonuc.txt) - T258 (kesintiye duyarlı temizlik; temiz koşu 22.010 → 25.351): kazanan +0,0010 [−0,0003… | (açık karar satırı yok, son cümlelerden çıkarıldı) ,5): sıralı ikili kap 0,979 → kap+agf 0,944 [0,727; 1,201]; ikili 0,906 → 1,042 [0,819; 1,283] → ölçüt SAĞLANMADI. Betimsel: ikili EV≥1,0'da fark +0,142 [+0,047; +0,236] (çoklu bakış; kanıt sayılmaz). |
 
 ## Aday: ileri takipte (henüz kanıt değil) — 17
 
@@ -196,7 +197,7 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 | T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Karar belirsiz | (A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 [… |  |
 
-## Ön kayıtlı, sonucu henüz yok — 20
+## Ön kayıtlı, sonucu henüz yok — 23
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -218,5 +219,8 @@ Toplam: Elendi: 59 · Karar belirsiz: 54 · Geçti: 20 · Sonuç bekleniyor: 20 
 | T188 | sıralı ikili 'yüksek eşik' ileriye dönük kâğıt kaydı (kullanıcı: "o kuponları da canlı sekmesine ekle" | Sonuç bekleniyor |  |  |
 | T190 | kamçı gözlemi (kullanıcı: "Tamam test edelim"; fikir: yorumcunun "2 numaralı at 7 kamçı yedi" şüphesi, Bursa… | Sonuç bekleniyor |  |  |
 | T205 | pist gecikmesi → | Sonuç bekleniyor |  |  |
-| T258 | – | Sonuç bekleniyor |  |  |
+| T259 | sonucu görüldükten sonra | Sonuç bekleniyor |  |  |
 | T262 | (sonuç görülmeden) | Sonuç bekleniyor |  |  |
+| T263 | sonucu görülmeden) | Sonuç bekleniyor |  |  |
+| T264 | AGF terimi kuponda işe yarıyor mu? (sonuç görülmeden) | Sonuç bekleniyor |  |  |
+| T265 | sonucu görülmeden) | Sonuç bekleniyor |  |  |
