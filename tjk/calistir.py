@@ -983,6 +983,11 @@ def canli(t):
     n = sonuclari_isle(obj, t)
     print("yeni sonuçlanan koşu:", n)
     try:
+        from . import kesinti as _KS                  # ganyan kesintisi basamağı (canlı ganyandan, aynı gün)
+        _KS.guncelle(t.isoformat())
+    except Exception as e:
+        print("kesinti hatası:", repr(e))
+    try:
         KP.guncelle(obj)
     except Exception as e:                       # kupon kaydı isteğe bağlı; ana işi durdurmasın
         print("kupon hatası:", repr(e))
@@ -1192,6 +1197,11 @@ def gece(bugun):
         print("AGF gölgesi:", _AGG.hesapla())
     except Exception as e:
         print("AGF gölge hatası:", repr(e))
+    try:                                                # T266: ikili değer kâğıt testi (AGF'li olasılık)
+        from . import ikili_agf as _IA
+        print("ikili AGF kâğıt testi, yeni gün:", _IA.guncelle()[0])
+    except Exception as e:
+        print("ikili AGF hatası:", repr(e))
     skor()
     try:
         GL.egit()                                   # aday model: dünün sonuna kadar yeniden eğit

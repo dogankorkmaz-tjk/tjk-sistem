@@ -234,6 +234,11 @@ def z6_doldur(obj):
                                 a["z6b"] = round(zz[a["no"]] - c2 * math.log(max(a["agf"] / tot_, 1e-6)) ** 2, 4)
     except Exception as e:
         print("z6 doldurma hatası:", repr(e))
+    try:                                                       # 23 Aralık 2026 (T259/T263, kullanıcı onayı): site Benter olasılığı = ganyan + AGF + z6b; katsayılar donmuş [ln p, ln²p, ln AGF, z6b]
+        from . import agf_golge as _AGG
+        obj["agf_fm"] = [round(float(x), 5) for x in json.load(open(_AGG.KATSAYI))["2026-07-01|kap+agf"][0]]
+    except Exception as e:
+        print("AGF formül katsayısı yazılamadı:", repr(e))
     try:
         from . import g1v3 as _V3N; _V3N.z7_doldur(obj)          # piyasasız puan (z7): AGF/canlı oran yokken yedek tahmin (T49)
     except Exception as e:
