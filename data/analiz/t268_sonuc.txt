@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/tjk-sistem/tjk-sistem/data/analiz/t268_video_ek.py", line 7, in <module>
+    from tjk.golge import _oku
+  File "/home/runner/work/tjk-sistem/tjk-sistem/tjk/golge.py", line 7, in <module>
+    from . import ortak as O
+  File "/home/runner/work/tjk-sistem/tjk-sistem/tjk/ortak.py", line 5, in <module>
+    from bs4 import BeautifulSoup
+ModuleNotFoundError: No module named 'bs4'
