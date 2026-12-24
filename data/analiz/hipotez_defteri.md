@@ -3266,3 +3266,6 @@ Neden: sonuç kaydında yalnız ilk 5 at olan koşularda 6. ve sonrası biten se
 
 ## 2026-12-23 15:49 — UYGULAMA: bugünün kalan koşuları baba/antrenör/sahip düzeltmesiyle yeniden puanlanıyor (kullanıcı isteği)
 data/yeniden_puan.json etiketiyle tek seferlik; yalnız başlamamış koşular (z, z2.., z6b). Önceden dondurulmuş tüyo ve kuponlar DEĞİŞMEZ; yeni eşiği geçen at varsa yeni tüyo olarak o anki saatle donar. Ek hata düzeltmesi: calistir.pist_uygula metin tarihe isoformat çağırdığı için pist/kilo değişikliğinde Benter özellik puanı (zj) sessizce yenilenmiyordu.
+
+### Ekran notu — 24 Aralık 2026 (Canlı, değer kuponu)
+Benter-A (AGF'li) Canlı'ya alınınca değer kuponu seyrekleşti: 7 Kasım'dan beri 546 koşuda sıralı ikili %85 → %45, ikili %87 → %58 koşuda kupon çıkıyor. Arıza değil; formül piyasaya daha yakın. Doğan'ın bildirimi üzerine Canlı'da eski ve yeni formülün kuponu yan yana gösteriliyor. Yalnız ekran değişikliği: donmuş kurallar, eşik (1,2) ve kâğıt kayıtları değişmedi. T169-B geçmiş getirisi yalnız eski formülündür.
