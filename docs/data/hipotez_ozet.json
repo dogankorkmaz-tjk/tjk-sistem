@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-23T12:06",
+ "guncelleme": "2026-12-24T12:51",
  "sayim": {
   "Geçti": 20,
   "Elendi": 60,
-  "Karar belirsiz": 54,
+  "Karar belirsiz": 55,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 24,
+  "Sonuç bekleniyor": 25,
   "Karma": 2,
   "Aday / ileri takipte": 17
  },
@@ -1679,6 +1679,24 @@
    "id": "T266",
    "konu": "AGF'li olasılıkla ikili değer kâğıt testi, İLERİYE DÖNÜK (kullanıcı: \"Yap\"; sonuç görülmeden)",
    "tarih": "2026-12-23",
+   "durum": "Sonuç bekleniyor",
+   "ozet": "",
+   "neden": "",
+   "satir": 0
+  },
+  {
+   "id": "T267",
+   "konu": "fazla kamçı → sonraki koşu (kullanıcı fikri",
+   "tarih": "2026-12-24",
+   "durum": "Karar belirsiz",
+   "ozet": "(2026-12-24; t267_sonuc.txt): DAR n=147: kazanma %12,9, piyasa beklentisi %12,2; ANA-1 +0,008 [−0,047; +0,069]; ANA-2 +0,009 [−0,042; +0,057] →",
+   "neden": "KARAR: YOK (yön de eksi değil). GENİŞ n=188: −0,004 / +0,003, aynı. İlk 21 gün n=121: −0,012 [−0,067; +0,049]. SINIR: n küçük; kazanma olasılığında ~5 puandan küçük etki ayırt edilemez. Cezalandırılan = sınırı aşan binici; her atın kamçı SAYISI yok. T194 ile…",
+   "satir": 3279
+  },
+  {
+   "id": "T268",
+   "konu": "(kullanıcı: \"video çalışmalarımızı geliştirip verimli hale getir\")",
+   "tarih": "2026-12-24",
    "durum": "Sonuç bekleniyor",
    "ozet": "",
    "neden": "",
