@@ -1,5 +1,5 @@
 {
- "uretim": "2026-12-24 21:23 UTC",
+ "uretim": "2026-12-24 21:39 UTC",
  "kayitli_kosu": 4103,
  "eslesmeyen_kosu": 2708,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
@@ -35,33 +35,33 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3429,
+  "bahis": 3425,
   "kosu": 1373,
   "isabet": 326,
-  "roi": 0.676,
+  "roi": 0.677,
   "ga95": [
-   0.58,
+   0.581,
    0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 3481,
+  "bahis": 3486,
   "kosu": 1361,
-  "isabet": 347,
+  "isabet": 348,
   "roi": 0.685,
   "ga95": [
-   0.578,
+   0.579,
    0.799
   ]
  },
  "bahis_t3": {
-  "bahis": 3493,
+  "bahis": 3487,
   "kosu": 1340,
-  "isabet": 372,
-  "roi": 0.693,
+  "isabet": 371,
+  "roi": 0.692,
   "ga95": [
-   0.605,
-   0.789
+   0.604,
+   0.788
   ]
  },
  "bahisler": [
