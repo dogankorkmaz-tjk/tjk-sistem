@@ -1,0 +1,12 @@
+/usr/local/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (7.7.0)/charset_normalizer (3.5.1) doesn't match a supported version!
+  warnings.warn(
+olay {'DAR': 183, 'GENIS': 58}
+['sira', 'no', 'at', 'ganyan']
+/home/claude/tjk-sistem/data/analiz/t267_kamci.py:31: FutureWarning: Logical ops (and, or, xor) between Pandas objects and dtype-less sequences (e.g. list, tuple) are deprecated and will raise in a future version. Wrap the object in a Series, Index, or np.array before operating instead.
+  esl=w.s.isna()|[ad(a)[:6]==ad(b)[:6] for a,b in zip(w["at"],w.oat)]; print("ad uyuşmayan",int((~esl).sum()),flush=True); w.loc[~esl,"s"]=None
+ad uyuşmayan 2
+DAR {"n": 147, "kazanma": 0.1293, "piyasa": 0.1215, "getiri1TL": 1.016, "onceki_sira_ort": 4.49, "ANA1_%97.5": [0.008, -0.0465, 0.0688], "ANA2_%97.5": [0.0086, -0.0417, 0.057]}
+GENIS {"n": 188, "kazanma": 0.117, "piyasa": 0.1209, "getiri1TL": 0.852, "onceki_sira_ort": 4.4, "ANA1_%97.5": [-0.0038, -0.0491, 0.0479], "ANA2_%97.5": [0.0032, -0.0406, 0.0467]}
+DAR_21gun {"n": 121, "kazanma": 0.1074, "piyasa": 0.1196, "getiri1TL": 0.571, "onceki_sira_ort": 4.45, "ANA1_%97.5": [-0.0122, -0.0666, 0.049], "ANA2_%97.5": [-0.0048, -0.0598, 0.0473]}
+DAR_gec22+ {"n": 26, "kazanma": 0.2308, "piyasa": 0.13, "getiri1TL": 3.083, "onceki_sira_ort": 4.65, "ANA1_%97.5": [0.102, -0.0722, 0.3035], "ANA2_%97.5": [0.0712, -0.059, 0.2039]}
+kontrol n 101421 getiri 0.645

@@ -3269,3 +3269,17 @@ data/yeniden_puan.json etiketiyle tek seferlik; yalnız başlamamış koşular (
 
 ### Ekran notu — 24 Aralık 2026 (Canlı, değer kuponu)
 Benter-A (AGF'li) Canlı'ya alınınca değer kuponu seyrekleşti: 7 Kasım'dan beri 546 koşuda sıralı ikili %85 → %45, ikili %87 → %58 koşuda kupon çıkıyor. Arıza değil; formül piyasaya daha yakın. Doğan'ın bildirimi üzerine Canlı'da eski ve yeni formülün kuponu yan yana gösteriliyor. Yalnız ekran değişikliği: donmuş kurallar, eşik (1,2) ve kâğıt kayıtları değişmedi. T169-B geçmiş getirisi yalnız eski formülündür.
+
+## 2026-12-24 — ÖN KAYIT T267 fazla kamçı → sonraki koşu (kullanıcı fikri; T194 kamci_ceza'nın TEMİZLENMİŞ tekrarı)
+Neden yeniden: (1) arşiv 999 → 1.499 rapor (2025-01..2026-12-23); (2) T194 bayrağı "kamçı" geçen her cümleyi alıyordu (kamçısını düşüren, elle teşvik eden, kamçısını veren dahil). Cümleler sonuçlara bakılmadan okundu.
+DAR = cümlede kamçı + ("fazla" | "gereksiz" | "usulsüz kamçı"). GENİŞ = DAR + "kamçı kullanım(ı) ile ilgili / daha dikkatli" (savunma istenen, yönü yazılmayan). İkisinde de DIŞARI: düşür-, elle/gözlükle teşvik, kamçısını vermek, kulvar değişikliği, yalnız "kamçı ile dokundurmadan". At adı da eşleşmeli (T194 yalnız numaraya bakıyordu).
+Ölçü (sonraki start ≤90 gün): ANA-1 kazanma − p_piyasa; ANA-2 yüzdelik bitiriş artığı = bitiriş yüzdeliği (1=birinci, 0=sonuncu) − aynı p_piyasa diliminin (20 dilim) ortalaması. İkisi de aynı pencerede ÖNCEKİ koşudaki bitiriş bandı (1,2,3,4-6,7+) eşlenmiş bayraksız atlara fark. Gün kümeli bootstrap 10.000, seed 2670. Birincil 2 ölçü × DAR → %97,5 GA. GENİŞ, ilk 21 gün ve 1 TL ganyan getirisi yalnız bilgi.
+KARAR: yön eksi VE %97,5 GA 0'ı dışlarsa 'işaret' (ileri kayıt); aksi 'yok'. Canlı model değişmez.
+
+SONUÇ T267 (2026-12-24; t267_sonuc.txt): DAR n=147: kazanma %12,9, piyasa beklentisi %12,2; ANA-1 +0,008 [−0,047; +0,069]; ANA-2 +0,009 [−0,042; +0,057] → KARAR: YOK (yön de eksi değil). GENİŞ n=188: −0,004 / +0,003, aynı. İlk 21 gün n=121: −0,012 [−0,067; +0,049]. SINIR: n küçük; kazanma olasılığında ~5 puandan küçük etki ayırt edilemez. Cezalandırılan = sınırı aşan binici; her atın kamçı SAYISI yok. T194 ile aynı sonuç, daha temiz tanımla. Canlı model değişmedi.
+
+## 2026-12-24 — VİDEO KAPSAM GENİŞLETME + ÖN KAYIT T268 (kullanıcı: "video çalışmalarımızı geliştirip verimli hale getir")
+Bulgu: (1) Antalya (kod 10) KOD listesinde yoktu; tam şerit yayında 2025-01'den beri var. (2) Şanlıurfa'da tam şerit Kasım 2026'da geldi (30 Kasım ve 23 Aralık'ta var; 26 Ekim ve 2 Kasım'da yok), kod hâlâ "şeritsiz" diye atlıyordu. (3) Altı ana hipodromda 1.252 koşu eksik; gece işi kaçanı yeniden denemiyordu. Elazığ/Diyarbakır yayında yalnız ilk 3 → dışarıda.
+Uygulama: tjk/video_ek.py → AYRI klasör data/video_seyir_ek. Ana klasöre YAZILMAZ: Benter-K'nın 2026-11→2027-01 ileri sınavının verisi değişmesin. Sınav bitince birleştirme ayrı karar.
+T268 SORU: ek kapsam, video özelliklerinin (OV+V2, tjk/g1k.py kodu aynen) piyasaya kattığını artırıyor mu? Kollar: A = ln p, ln²p; B = A + OV+V2 (yalnız ana klasör); C = A + OV+V2 (ana + ek). 5 adımlı PL, L2=50, eğitim 2024-10'dan o aya kadar, test aylık 2025-10..2026-12.
+BİRİNCİL: C − B ilk5 birikimli PL kaybı, özelliği değişen en az bir atı olan koşularda; gün kümeli bootstrap 5.000 (seed 2680), %95 GA. KARAR: üst <0 → "ek kapsam işe yarıyor" (birleştirme önerilir); aksi → "tahmine katkısı kanıtlanmadı" (veri yine toplanır). Bilgi: B−A, C−A, kazanan, tüm koşular, Antalya koşuları.
