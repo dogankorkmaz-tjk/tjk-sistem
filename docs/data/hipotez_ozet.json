@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-24T12:51",
+ "guncelleme": "2026-12-24T16:04",
  "sayim": {
   "Geçti": 20,
   "Elendi": 60,
-  "Karar belirsiz": 55,
+  "Karar belirsiz": 56,
   "Tanımlayıcı / keşif": 9,
-  "Sonuç bekleniyor": 25,
+  "Sonuç bekleniyor": 24,
   "Karma": 2,
   "Aday / ileri takipte": 17
  },
@@ -1697,10 +1697,10 @@
    "id": "T268",
    "konu": "(kullanıcı: \"video çalışmalarımızı geliştirip verimli hale getir\")",
    "tarih": "2026-12-24",
-   "durum": "Sonuç bekleniyor",
-   "ozet": "",
-   "neden": "",
-   "satir": 0
+   "durum": "Karar belirsiz",
+   "ozet": "(2026-12-24 19:05; t268_sonuc.txt): Tarama bitti: 2.311 istekten 2.026 koşu okundu (Antalya 822, Şanlıurfa 65, altı ana hipodrom 1.139), 274 koşuda şerit yok/okunamadı, 11 video yok. Kapsam (atın son 3 koşusunda video var) %77,3…",
+   "neden": "KARAR: TAHMİNE KATKISI KANITLANMADI. Kazanan: +0,0020 [+0,0005; +0,0036], yani ek veriyle hafif KÖTÜ. Antalya (501 koşu) ilk5 −0,011 [−0,026; +0,004]: yön iyi, kanıt değil. Bilgi: videonun kendisi piyasanın üstüne ilk5'te bilgi katıyor (B−A −0,0166 [−0,0205;…",
+   "satir": 3293
   }
  ]
 }

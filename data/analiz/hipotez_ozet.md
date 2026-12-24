@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-24 12:51 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-24 16:04 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 60 · Karar belirsiz: 55 · Sonuç bekleniyor: 25 · Geçti: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 60 · Karar belirsiz: 56 · Sonuç bekleniyor: 24 · Geçti: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 20
 
@@ -138,7 +138,7 @@ Toplam: Elendi: 60 · Karar belirsiz: 55 · Sonuç bekleniyor: 25 · Geçti: 20 
 | T199 | AGF'den hesaplanan 'ilk3 sürpriz' etiketi (kullanıcı: "Yap"; gerekçe: altılıda ilk ayağa kadar yalnız en yakı… | Tanımlayıcı / keşif (karar yok) | (2026-11-10 23:50; t199_sonuc.txt; 18 gün, 307 koşu, 2.874 at; AGF-etiketli 568, kapanış-etiketli 748, ortak 541; Bonf. %97,5 GA): ANA (son AGF'den etiket): kazanma %16,4 vs AGF beklentisi %16,0 → +0,4 pp [−1,7; +2,6]; vs kapanış… | KARAR: işaret (nokta>0, alt ≤0; ilk-3 de alt<0) → 'AGF etiketi çalışıyor' DEĞİL. Bilgi: ilk görülen (sabah) AGF'den etiket: kazanma +2,1 pp [−0,2; +4,5], ilk-3 +4,3 pp [+1,5; +7,3], ROI −%12,9 [−26,3; +1,9]. Kapanış etiketi (T197) +3,9 pp [+2,5; +5,3]. Koşuda… |
 | T206 | oran dilimi → | Tanımlayıcı / keşif (karar yok) ~ | (2026-11-12 03:20; t206.json; 236.480 at, 2023-06→2026-11; ödeme dosyasıyla çapraz kontrol tutarlı: 2025 0,641, 2026 0,607): kör 1 TL ganyan ROI (büyük ödemeler dahil) oran diliminde: <1,5 0,651 [0,631; 0,672]; 1,5–2 0,653; 2–3 0… | (açık karar satırı yok, son cümlelerden çıkarıldı) ) T196'daki model kuralı ROI 0,89 (−%10,9) kör tabanın (0,62) çok üstünde: modelin seçimi ~+0,27 ROI puanı değer katıyor, ama kalan fark (1,0'a ulaşmak için ~+0,11) kapanmadı. Betimleyici; karar yok. |
 
-## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 55
+## Sonuç var ama karar cümlesi ayrıştırılamadı (deftere bak) — 56
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -197,8 +197,9 @@ Toplam: Elendi: 60 · Karar belirsiz: 55 · Sonuç bekleniyor: 25 · Geçti: 20 
 | T216 | "kısa mesafede sürpriz çok, uzun mesafede favori tutar" iddiasının doğrulanması (kullanıcı: "önce gerçekten b… | Karar belirsiz | (2026-12-03 21:50; data/analiz/t216_mesafe.py, t216_sonuc.txt; 22.007 koşu, 2023-06..2026-12; betik ön kayıttan sonra değiştirilmedi): (1) Ham: sürpriz oranı (kazanan ganyan ≥10) <1400 %15,2, 1400–1799 %14,7, 1800–2199 %13,4, ≥22… | KARAR: mesafe bazlı seçim kuralı/kupon genişliği ayarı için DAYANAK YOK; mesafe yerine at sayısı belirleyici. Kupon genişliğini at sayısına göre ayarlama (zaten sürprizle birlikte genişleyen kupon yapısı) ayrı konu; yeni test onay bekliyor. |
 | T220 | (kullanıcı onayı: "onaylıdır"): (A) resmî ödemeli ROI, (B) ileriye dönük canlı doğrulama; + kâğıt üstü 'Yaban… | Karar belirsiz | (A) (2026-12-04 22:21; data/analiz/t220_roi.py, çıktı t220_sonuc.txt; resmî ödeme 43.206 koşuda bulundu; kural p×ganyan>1,10 ve ganyan<100): MODEL p1 TOPLAM 479 bahis, 35 kazanan, ROI 1,889 [1,293; 2,531]; A 152 bahis ROI 2,610 [… |  |
 | T267 | fazla kamçı → sonraki koşu (kullanıcı fikri | Karar belirsiz | (2026-12-24; t267_sonuc.txt): DAR n=147: kazanma %12,9, piyasa beklentisi %12,2; ANA-1 +0,008 [−0,047; +0,069]; ANA-2 +0,009 [−0,042; +0,057] → | KARAR: YOK (yön de eksi değil). GENİŞ n=188: −0,004 / +0,003, aynı. İlk 21 gün n=121: −0,012 [−0,067; +0,049]. SINIR: n küçük; kazanma olasılığında ~5 puandan küçük etki ayırt edilemez. Cezalandırılan = sınırı aşan binici; her atın kamçı SAYISI yok. T194 ile… |
+| T268 | (kullanıcı: "video çalışmalarımızı geliştirip verimli hale getir") | Karar belirsiz | (2026-12-24 19:05; t268_sonuc.txt): Tarama bitti: 2.311 istekten 2.026 koşu okundu (Antalya 822, Şanlıurfa 65, altı ana hipodrom 1.139), 274 koşuda şerit yok/okunamadı, 11 video yok. Kapsam (atın son 3 koşusunda video var) %77,3… | KARAR: TAHMİNE KATKISI KANITLANMADI. Kazanan: +0,0020 [+0,0005; +0,0036], yani ek veriyle hafif KÖTÜ. Antalya (501 koşu) ilk5 −0,011 [−0,026; +0,004]: yön iyi, kanıt değil. Bilgi: videonun kendisi piyasanın üstüne ilk5'te bilgi katıyor (B−A −0,0166 [−0,0205;… |
 
-## Ön kayıtlı, sonucu henüz yok — 25
+## Ön kayıtlı, sonucu henüz yok — 24
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -226,4 +227,3 @@ Toplam: Elendi: 60 · Karar belirsiz: 55 · Sonuç bekleniyor: 25 · Geçti: 20 
 | T264 | AGF terimi kuponda işe yarıyor mu? (sonuç görülmeden) | Sonuç bekleniyor |  |  |
 | T265 | sonucu görülmeden) | Sonuç bekleniyor |  |  |
 | T266 | AGF'li olasılıkla ikili değer kâğıt testi, İLERİYE DÖNÜK (kullanıcı: "Yap"; sonuç görülmeden) | Sonuç bekleniyor |  |  |
-| T268 | (kullanıcı: "video çalışmalarımızı geliştirip verimli hale getir") | Sonuç bekleniyor |  |  |
