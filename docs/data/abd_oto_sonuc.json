@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-23 22:11 UTC",
- "kayitli_kosu": 4063,
- "eslesmeyen_kosu": 2687,
+ "uretim": "2026-12-24 06:22 UTC",
+ "kayitli_kosu": 4069,
+ "eslesmeyen_kosu": 2690,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2625,
- "kosu": 1376,
+ "bahis": 2631,
+ "kosu": 1379,
  "isabet": 179,
- "roi": 0.98,
+ "roi": 0.977,
  "ga95": [
-  0.793,
-  1.182
+  0.791,
+  1.177
  ],
  "ulke": {
   "abd": {
-   "bahis": 1925,
-   "roi": 0.971
+   "bahis": 1931,
+   "roi": 0.968
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3389,
-  "kosu": 1354,
+  "bahis": 3395,
+  "kosu": 1357,
   "isabet": 325,
-  "roi": 0.683,
+  "roi": 0.682,
   "ga95": [
-   0.59,
-   0.787
+   0.589,
+   0.786
   ]
  },
  "bahis_t1": {
-  "bahis": 3449,
-  "kosu": 1342,
+  "bahis": 3455,
+  "kosu": 1345,
   "isabet": 347,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
    0.585,
-   0.807
+   0.806
   ]
  },
  "bahis_t3": {
-  "bahis": 3458,
-  "kosu": 1321,
+  "bahis": 3464,
+  "kosu": 1324,
   "isabet": 371,
-  "roi": 0.698,
+  "roi": 0.697,
   "ga95": [
-   0.612,
-   0.8
+   0.611,
+   0.799
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "BLAZING PEME",
-   "q": 0.151,
-   "g": 19.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "NABERS",
-   "q": 0.108,
-   "g": 17.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "WINDS OF FREEDOM",
-   "q": 0.084,
-   "g": 21.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "TEDDY'S TRIUMPH",
-   "q": 0.047,
-   "g": 45.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "GOOD FOCUS",
-   "q": 0.188,
-   "g": 17.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "NO ORDINARY TIGER",
-   "q": 0.084,
-   "g": 20.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Turf Paradise",
@@ -423,6 +369,60 @@
    "at": "DAME GINA MARIE",
    "q": 0.186,
    "g": 7.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "EXTREME DREAM",
+   "q": 0.066,
+   "g": 23.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "MIKA'S WAY",
+   "q": 0.05,
+   "g": 25.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "WHEN I GO",
+   "q": 0.114,
+   "g": 13.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "VERY GIFTED",
+   "q": 0.072,
+   "g": 18.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "JET SWEEP JOE",
+   "q": 0.084,
+   "g": 47.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-23",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MESCALERO",
+   "q": 0.28,
+   "g": 8.25,
    "kazandi": false
   }
  ]
