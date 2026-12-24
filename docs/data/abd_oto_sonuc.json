@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-24 21:19 UTC",
- "kayitli_kosu": 4102,
- "eslesmeyen_kosu": 2709,
+ "uretim": "2026-12-24 21:23 UTC",
+ "kayitli_kosu": 4103,
+ "eslesmeyen_kosu": 2708,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2641,
- "kosu": 1393,
+ "bahis": 2644,
+ "kosu": 1395,
  "isabet": 179,
- "roi": 0.974,
+ "roi": 0.973,
  "ga95": [
   0.778,
   1.176
  ],
  "ulke": {
   "abd": {
-   "bahis": 1941,
-   "roi": 0.963
+   "bahis": 1944,
+   "roi": 0.961
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3420,
-  "kosu": 1371,
+  "bahis": 3429,
+  "kosu": 1373,
   "isabet": 326,
-  "roi": 0.678,
+  "roi": 0.676,
   "ga95": [
-   0.582,
-   0.782
+   0.58,
+   0.781
   ]
  },
  "bahis_t1": {
   "bahis": 3481,
-  "kosu": 1359,
-  "isabet": 348,
-  "roi": 0.686,
+  "kosu": 1361,
+  "isabet": 347,
+  "roi": 0.685,
   "ga95": [
-   0.58,
-   0.8
+   0.578,
+   0.799
   ]
  },
  "bahis_t3": {
-  "bahis": 3482,
-  "kosu": 1338,
-  "isabet": 371,
+  "bahis": 3493,
+  "kosu": 1340,
+  "isabet": 372,
   "roi": 0.693,
   "ga95": [
    0.605,
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "EVOCATIVE SPARK",
-   "q": 0.095,
-   "g": 89.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "NIGHT MISSION",
-   "q": 0.123,
-   "g": 26.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "SURGEON COMMANDER",
-   "q": 0.033,
-   "g": 203.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Wolverhampton",
@@ -382,6 +355,15 @@
   },
   {
    "gun": "2026-12-24",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "HALL MONITOR",
+   "q": 0.231,
+   "g": 8.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
    "pist": "Tampa Bay Downs",
    "kosu": 2,
    "at": "NOVELLIE",
@@ -423,6 +405,24 @@
    "at": "BOWSTRING",
    "q": 0.075,
    "g": 22.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 8,
+   "at": "BELUBYU",
+   "q": 0.071,
+   "g": 23.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 8,
+   "at": "SHE'S GEORGEOUS",
+   "q": 0.087,
+   "g": 19.75,
    "kazandi": false
   }
  ]
