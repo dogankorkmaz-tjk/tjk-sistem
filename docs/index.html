@@ -2635,11 +2635,11 @@ function tuyolar(){ tuyoYukle();
 }
 // 7 Kas 2026 (Doğan: "gerçekten değerli bir şey varsa orada görünsün"): "oyna" kutusu yalnız geriye testte kanıt eşiğini geçen kurallar.
 // Şu an: sıralı ikili kombine (T169-B, +%20 [+3; +38]) ve ikili kombine yalnız ≥11 atlı koşuda (T174 doğrulama dönemi +%55 vs −%9). Canlı oran (son ~15 dk) gerekir.
-// 23 Aralık 2026: bu kutunun geçmiş kanıtı (T169-B/T174) ESKİ Benter formülüyle ölçüldü → burada bilerek pgE (AGF'siz) kullanılır
+// 24 Aralık 2026 (Doğan: "yap evet"): kutu Canlı ile aynı formülü (pg: ganyan + AGF) kullanır. T169-B/T174 geçmişi ESKİ formülündür → ekranda kanıt olarak yazılmaz.
 function ikiliKombine(h,k,L,sirali){
   const hs=hesapla(h,k); if(!hs||hs.kaynak!=='canli') return null;
   const idxs=Object.keys(hs.map).map(Number).filter(i=>hs.map[i].pg!=null); if(idxs.length<5) return null;
-  const pg=idxs.map(i=>hs.map[i].pgE!=null?hs.map[i].pgE:hs.map[i].pg), tp=pg.reduce((a,b)=>a+b,0), p=pg.map(v=>v/tp), a5=GMO('G1-S');
+  const pg=idxs.map(i=>hs.map[i].pg), tp=pg.reduce((a,b)=>a+b,0), p=pg.map(v=>v/tp), a5=GMO('G1-S');
   const W=a5.slice(0,2).map(g=>p.map(v=>Math.pow(Math.max(v,1e-9),g))), T=W.map(w=>w.reduce((a,b)=>a+b,0));
   const no=j=>k.atlar[idxs[j]].no, noj=Object.fromEntries(idxs.map((i,j)=>[k.atlar[i].no,j])), ord=p.map((v,j)=>j).sort((a,b)=>p[b]-p[a]);
   const L2=((L.hv||{})[sirali?'si':'ik']||[]); if(!L2.length) return null;
@@ -2661,15 +2661,15 @@ function degerOneri(){
   (VERI.hipodromlar||[]).forEach(h=>h.kosular.forEach(k=>{
     if(k.sonuc) return; const L=LIVE[h.id+'|'+k.kosu]; if(!L||Date.now()-L.ts>150000||(L.durum&&L.durum!=='AÇIK')) return;
     const sd=saatDuz(h,k)||k.saat;
-    try{ const r=ikiliKombine(h,k,L,true); if(r&&!r.yok) R.push({t:sd,h:`<div><b>★ ${esc(sd||'')} · ${esc(h.ad)} ${k.kosu}. koşu · sıralı ikili kombine: ${r.atlar.join(',')}</b> · ${r.n} komb.${r.ms>1?` · ${r.ms} misli`:''} = <b>${r.top} TL</b><div class="sub">Geriye test (T169-B, ~5.000 koşu): +%20 [+3; +38]. İleriye dönük doğrulanıyor.</div></div>`}); }catch(e){}
-    try{ const r=ikiliKombine(h,k,L,false); if(r&&!r.yok&&r.atSay>=11) R.push({t:sd,h:`<div><b>★ ${esc(sd||'')} · ${esc(h.ad)} ${k.kosu}. koşu · ikili kombine: ${r.atlar.join(',')}</b> · ${r.n} komb.${r.ms>1?` · ${r.ms} misli`:''} = <b>${r.top} TL</b><div class="sub">Yalnız 11+ atlı koşu: geriye test doğrulama döneminde +%55 (10 ve altı atlıda −%9, T174). İleriye dönük doğrulanıyor.</div></div>`}); }catch(e){}
+    try{ const r=ikiliKombine(h,k,L,true); if(r&&!r.yok) R.push({t:sd,h:`<div><b>★ ${esc(sd||'')} · ${esc(h.ad)} ${k.kosu}. koşu · sıralı ikili kombine: ${r.atlar.join(',')}</b> · ${r.n} komb.${r.ms>1?` · ${r.ms} misli`:''} = <b>${r.top} TL</b><div class="sub">Canlı sekmesiyle aynı hesap. Kâr kanıtı yok, kâğıt üstünde izleniyor.</div></div>`}); }catch(e){}
+    try{ const r=ikiliKombine(h,k,L,false); if(r&&!r.yok&&r.atSay>=11) R.push({t:sd,h:`<div><b>★ ${esc(sd||'')} · ${esc(h.ad)} ${k.kosu}. koşu · ikili kombine: ${r.atlar.join(',')}</b> · ${r.n} komb.${r.ms>1?` · ${r.ms} misli`:''} = <b>${r.top} TL</b><div class="sub">Canlı sekmesiyle aynı hesap, burada yalnız 11+ atlı koşular. Kâr kanıtı yok, kâğıt üstünde izleniyor.</div></div>`}); }catch(e){}
   }));
   return R.sort((a,b)=>a.t<b.t?-1:1).map(x=>x.h);
 }
 let OYNA_L=[], oynaT=null;
 function oynaCiz(){ try{ guvenCiz(); }catch(e){ console.error(e); }
   const el=$('oynaKutu'); if(!el) return; const L=degerOneri();
-  el.innerHTML='<h2>Sistemin bugün "oyna" dedikleri</h2>'+(L.length?'<div class="card">'+L.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Yalnız geriye testte kanıt eşiğini geçen kurallar, koşuya ~15 dk kala canlı oranla. Kâr garantisi yoktur.</div></div>':'<div class="card empty">Şu an değerli bahis yok. Burada yalnız geriye testte kanıtlı kurallar (sıralı ikili kombine; 11+ atlı koşuda ikili kombine) koşuya ~15 dk kala canlı oranla değer bulursa görünür.</div>')+(()=>{const T=tuyolar(); return '<h2>Jason\'ın tüyoları: bunlara dikkat</h2>'+(T.length?'<div class="card">'+T.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Jason\'ın piyasadan belirgin yüksek gördüğü atlar; liste ilk görüldüğü değerle kayıtlı kalır, güncel durum yanında yazar.'+(TUYO_TOP&&TUYO_TOP.n&&TUYO_TOP.aralik?' <b>Karne:</b> '+TUYO_TOP.n+' tüyo, '+TUYO_TOP.kazanan+' kazandı, 1 TL\'ye dönüş '+f2(TUYO_TOP.geri_donus)+' (%95 aralık '+f2(TUYO_TOP.aralik[0])+'–'+f2(TUYO_TOP.aralik[1])+')'+(TUYO_TOP.aralik[0]>1?'.':', kâr kanıtı yok.'):'')+' Tüyo bahis önerisi değil, bakılacak at demek.</div></div>':'<div class="card empty">Jason şu an piyasanın gözden kaçırdığı belirgin bir at görmüyor.</div>');})();
+  el.innerHTML='<h2>Sistemin bugün "oyna" dedikleri</h2>'+(L.length?'<div class="card">'+L.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Canlı sekmesindeki değer kuponlarıyla aynı formül (ganyan + AGF), koşuya ~15 dk kala canlı oranla. Kâr kanıtı yok.</div></div>':'<div class="card empty">Şu an değerli bahis yok. Sıralı ikili kombine ve 11+ atlı koşuda ikili kombine, koşuya ~15 dk kala canlı oranla değer bulursa burada görünür. Kâr kanıtı yok.</div>')+(()=>{const T=tuyolar(); return '<h2>Jason\'ın tüyoları: bunlara dikkat</h2>'+(T.length?'<div class="card">'+T.join('<hr style="border:0;border-top:1px solid var(--line);margin:8px 0">')+'<div style="font-size:12px;opacity:.7;margin-top:8px">Jason\'ın piyasadan belirgin yüksek gördüğü atlar; liste ilk görüldüğü değerle kayıtlı kalır, güncel durum yanında yazar.'+(TUYO_TOP&&TUYO_TOP.n&&TUYO_TOP.aralik?' <b>Karne:</b> '+TUYO_TOP.n+' tüyo, '+TUYO_TOP.kazanan+' kazandı, 1 TL\'ye dönüş '+f2(TUYO_TOP.geri_donus)+' (%95 aralık '+f2(TUYO_TOP.aralik[0])+'–'+f2(TUYO_TOP.aralik[1])+')'+(TUYO_TOP.aralik[0]>1?'.':', kâr kanıtı yok.'):'')+' Tüyo bahis önerisi değil, bakılacak at demek.</div></div>':'<div class="card empty">Jason şu an piyasanın gözden kaçırdığı belirgin bir at görmüyor.</div>');})();
 }
 oynaOzet();
 // Açıklama metinleri katlı (6 Kasım 2026, Doğan): 140+ karakterlik açıklama blokları (.bolum-not/.note/.sub) "Açıklama" altında kapalı başlar.
@@ -2686,7 +2686,7 @@ new MutationObserver(()=>{ clearTimeout(window._ktT); window._ktT=setTimeout(()=
 try{ katla(); }catch(e){}
 </script>
 <script>
-const BUILD='1793924725';   // commit öncesi otomatik güncellenir
+const BUILD='1798117254';   // commit öncesi otomatik güncellenir
 (async()=>{ try{ const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text(); const m=t.match(/^const BUILD='([^']*)'/m); if(m&&m[1]!==BUILD&&!sessionStorage.getItem('rl'+m[1])){ sessionStorage.setItem('rl'+m[1],'1'); location.reload(); } }catch(e){} })();
 </script>
 </body>

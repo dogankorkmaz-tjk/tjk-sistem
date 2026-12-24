@@ -3286,3 +3286,6 @@ BİRİNCİL: C − B ilk5 birikimli PL kaybı, özelliği değişen en az bir at
 
 ### Ekran notu 2 — 24 Aralık 2026 15:51 (Canlı)
 Doğan: "Eski formülü siler misin, kafa karıştırıyor" → Canlı'da eski formülün kuponu ve küçük yüzdesi kaldırıldı; tek kupon = geçerli formül (AGF'li; AGF eksikse eski). Kâğıt kayıtları ve ikili_agf karşılaştırması arka planda sürüyor. Bugün "oyna" kutusu eski formülle kalır (geçmiş kanıtı onunla ölçüldü).
+
+### Ekran notu 3 — 24 Aralık 2026 16:05 (Bugün "oyna" kutusu)
+Doğan onayıyla kutu Canlı ile aynı formüle (ganyan + AGF) geçti; "geriye testte kanıtlı" ifadeleri ve T169-B/T174 getirileri kaldırıldı (eski formülündü). 11+ at süzgeci sırasız ikilide korundu. Kontrol: 22–23 Aralık 30 koşu, kutu = Canlı kuponu.
