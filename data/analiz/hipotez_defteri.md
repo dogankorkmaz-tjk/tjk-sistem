@@ -3283,3 +3283,6 @@ Bulgu: (1) Antalya (kod 10) KOD listesinde yoktu; tam şerit yayında 2025-01'de
 Uygulama: tjk/video_ek.py → AYRI klasör data/video_seyir_ek. Ana klasöre YAZILMAZ: Benter-K'nın 2026-11→2027-01 ileri sınavının verisi değişmesin. Sınav bitince birleştirme ayrı karar.
 T268 SORU: ek kapsam, video özelliklerinin (OV+V2, tjk/g1k.py kodu aynen) piyasaya kattığını artırıyor mu? Kollar: A = ln p, ln²p; B = A + OV+V2 (yalnız ana klasör); C = A + OV+V2 (ana + ek). 5 adımlı PL, L2=50, eğitim 2024-10'dan o aya kadar, test aylık 2025-10..2026-12.
 BİRİNCİL: C − B ilk5 birikimli PL kaybı, özelliği değişen en az bir atı olan koşularda; gün kümeli bootstrap 5.000 (seed 2680), %95 GA. KARAR: üst <0 → "ek kapsam işe yarıyor" (birleştirme önerilir); aksi → "tahmine katkısı kanıtlanmadı" (veri yine toplanır). Bilgi: B−A, C−A, kazanan, tüm koşular, Antalya koşuları.
+
+### Ekran notu 2 — 24 Aralık 2026 15:51 (Canlı)
+Doğan: "Eski formülü siler misin, kafa karıştırıyor" → Canlı'da eski formülün kuponu ve küçük yüzdesi kaldırıldı; tek kupon = geçerli formül (AGF'li; AGF eksikse eski). Kâğıt kayıtları ve ikili_agf karşılaştırması arka planda sürüyor. Bugün "oyna" kutusu eski formülle kalır (geçmiş kanıtı onunla ölçüldü).
