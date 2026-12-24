@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-24 18:11 UTC",
- "kayitli_kosu": 4089,
+ "uretim": "2026-12-24 18:32 UTC",
+ "kayitli_kosu": 4091,
  "eslesmeyen_kosu": 2708,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2631,
- "kosu": 1381,
+ "bahis": 2633,
+ "kosu": 1383,
  "isabet": 179,
  "roi": 0.977,
  "ga95": [
-  0.791,
-  1.177
+  0.783,
+  1.179
  ],
  "ulke": {
   "abd": {
-   "bahis": 1931,
-   "roi": 0.968
+   "bahis": 1933,
+   "roi": 0.967
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3396,
-  "kosu": 1359,
+  "bahis": 3399,
+  "kosu": 1361,
   "isabet": 325,
   "roi": 0.681,
   "ga95": [
-   0.586,
+   0.585,
    0.786
   ]
  },
  "bahis_t1": {
-  "bahis": 3456,
-  "kosu": 1347,
+  "bahis": 3459,
+  "kosu": 1349,
   "isabet": 347,
-  "roi": 0.69,
+  "roi": 0.689,
   "ga95": [
-   0.584,
-   0.804
+   0.583,
+   0.803
   ]
  },
  "bahis_t3": {
-  "bahis": 3467,
-  "kosu": 1326,
+  "bahis": 3472,
+  "kosu": 1328,
   "isabet": 371,
-  "roi": 0.696,
+  "roi": 0.695,
   "ga95": [
-   0.61,
-   0.792
+   0.608,
+   0.791
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "CONRAD MEADOWS",
-   "q": 0.108,
-   "g": 11.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Turf Paradise",
-   "kosu": 8,
-   "at": "IMA MARGARITA GIRL",
-   "q": 0.157,
-   "g": 10.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Turf Paradise",
@@ -423,6 +405,24 @@
    "at": "MESCALERO",
    "q": 0.28,
    "g": 8.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 2,
+   "at": "NOVELLIE",
+   "q": 0.161,
+   "g": 10.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 2,
+   "at": "LUMINOUS SECRET",
+   "q": 0.134,
+   "g": 15.4,
    "kazandi": false
   }
  ]
