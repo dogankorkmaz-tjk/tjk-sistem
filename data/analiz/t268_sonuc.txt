@@ -1,8 +1,22 @@
-Traceback (most recent call last):
-  File "/home/runner/work/tjk-sistem/tjk-sistem/data/analiz/t268_video_ek.py", line 7, in <module>
-    from tjk.golge import _oku
-  File "/home/runner/work/tjk-sistem/tjk-sistem/tjk/golge.py", line 7, in <module>
-    from . import ortak as O
-  File "/home/runner/work/tjk-sistem/tjk-sistem/tjk/ortak.py", line 5, in <module>
-    from bs4 import BeautifulSoup
-ModuleNotFoundError: No module named 'bs4'
+at-koşu ana 91927 ek 19448
+C-B ilk5 degisen {'n': 5113, 'ort': 0.00081, 'ga95': [-0.00178, 0.00341]}
+C-B ilk5 tum {'n': 7565, 'ort': 0.00027, 'ga95': [-0.00156, 0.0021]}
+C-B ilk5 antalya {'n': 501, 'ort': -0.01107, 'ga95': [-0.02558, 0.00352]}
+C-B kazanan degisen {'n': 5113, 'ort': 0.00199, 'ga95': [0.00045, 0.00355]}
+C-B kazanan tum {'n': 7565, 'ort': 0.00151, 'ga95': [0.00042, 0.00262]}
+C-B kazanan antalya {'n': 501, 'ort': 0.00457, 'ga95': [-0.00412, 0.01284]}
+B-A ilk5 degisen {'n': 5113, 'ort': -0.01614, 'ga95': [-0.02091, -0.01137]}
+B-A ilk5 tum {'n': 7565, 'ort': -0.01655, 'ga95': [-0.02045, -0.01266]}
+B-A ilk5 antalya {'n': 501, 'ort': -0.01787, 'ga95': [-0.03324, -0.00286]}
+B-A kazanan degisen {'n': 5113, 'ort': 0.00063, 'ga95': [-0.0024, 0.00362]}
+B-A kazanan tum {'n': 7565, 'ort': -0.0001, 'ga95': [-0.00234, 0.00212]}
+B-A kazanan antalya {'n': 501, 'ort': -0.01002, 'ga95': [-0.02064, 0.00021]}
+C-A ilk5 degisen {'n': 5113, 'ort': -0.01533, 'ga95': [-0.0203, -0.01046]}
+C-A ilk5 tum {'n': 7565, 'ort': -0.01628, 'ga95': [-0.02031, -0.01223]}
+C-A ilk5 antalya {'n': 501, 'ort': -0.02894, 'ga95': [-0.04425, -0.01326]}
+C-A kazanan degisen {'n': 5113, 'ort': 0.00262, 'ga95': [-0.00035, 0.00551]}
+C-A kazanan tum {'n': 7565, 'ort': 0.00141, 'ga95': [-0.00104, 0.00388]}
+C-A kazanan antalya {'n': 501, 'ort': -0.00545, 'ga95': [-0.01536, 0.00375]}
+kapsam_% {'ana': np.float64(77.3), 'ana+ek': np.float64(81.7)}
+ek_kosu 2026
+KARAR tahmine katkısı kanıtlanmadı

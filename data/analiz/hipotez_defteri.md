@@ -3289,3 +3289,8 @@ Doğan: "Eski formülü siler misin, kafa karıştırıyor" → Canlı'da eski f
 
 ### Ekran notu 3 — 24 Aralık 2026 16:05 (Bugün "oyna" kutusu)
 Doğan onayıyla kutu Canlı ile aynı formüle (ganyan + AGF) geçti; "geriye testte kanıtlı" ifadeleri ve T169-B/T174 getirileri kaldırıldı (eski formülündü). 11+ at süzgeci sırasız ikilide korundu. Kontrol: 22–23 Aralık 30 koşu, kutu = Canlı kuponu.
+
+SONUÇ T268 (2026-12-24 19:05; t268_sonuc.txt): Tarama bitti: 2.311 istekten 2.026 koşu okundu (Antalya 822, Şanlıurfa 65, altı ana hipodrom 1.139), 274 koşuda şerit yok/okunamadı, 11 video yok. Kapsam (atın son 3 koşusunda video var) %77,3 → %81,7. İş akışındaki ilk deneme eksik paket (bs4) yüzünden sonuç üretmeden durdu; betik değiştirilmeden yerelde bir kez çalıştı.
+BİRİNCİL C−B ilk5 (özelliği değişen 5.113 koşu): +0,0008 [−0,0018; +0,0034] → KARAR: TAHMİNE KATKISI KANITLANMADI. Kazanan: +0,0020 [+0,0005; +0,0036], yani ek veriyle hafif KÖTÜ. Antalya (501 koşu) ilk5 −0,011 [−0,026; +0,004]: yön iyi, kanıt değil.
+Bilgi: videonun kendisi piyasanın üstüne ilk5'te bilgi katıyor (B−A −0,0166 [−0,0205; −0,0127]), kazananda katmıyor (−0,0001 [−0,0023; +0,0021]). Tablo önceki T142/T149 ile uyumlu.
+Uygulama: ana klasörle birleştirme YOK; toplama sürer. Canlı modeller değişmedi.
