@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-24 19:20 UTC",
- "kayitli_kosu": 4094,
- "eslesmeyen_kosu": 2709,
+ "uretim": "2026-12-24 19:47 UTC",
+ "kayitli_kosu": 4096,
+ "eslesmeyen_kosu": 2708,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2634,
- "kosu": 1385,
+ "bahis": 2638,
+ "kosu": 1388,
  "isabet": 179,
- "roi": 0.976,
+ "roi": 0.975,
  "ga95": [
-  0.782,
-  1.178
+  0.779,
+  1.176
  ],
  "ulke": {
   "abd": {
-   "bahis": 1934,
-   "roi": 0.966
+   "bahis": 1938,
+   "roi": 0.964
   },
   "birlesik-krallik": {
    "bahis": 439,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3399,
-  "kosu": 1363,
+  "bahis": 3405,
+  "kosu": 1366,
   "isabet": 325,
-  "roi": 0.681,
+  "roi": 0.68,
   "ga95": [
-   0.585,
-   0.786
+   0.584,
+   0.784
   ]
  },
  "bahis_t1": {
-  "bahis": 3459,
-  "kosu": 1351,
+  "bahis": 3464,
+  "kosu": 1354,
   "isabet": 347,
-  "roi": 0.689,
+  "roi": 0.688,
   "ga95": [
    0.583,
-   0.803
+   0.802
   ]
  },
  "bahis_t3": {
-  "bahis": 3473,
-  "kosu": 1330,
+  "bahis": 3478,
+  "kosu": 1333,
   "isabet": 371,
-  "roi": 0.695,
+  "roi": 0.694,
   "ga95": [
-   0.608,
-   0.791
+   0.606,
+   0.79
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "CHARLIE'S CHOICE",
-   "q": 0.076,
-   "g": 21.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "SIBLING RIVELRY",
-   "q": 0.129,
-   "g": 10.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "LUNELLA",
-   "q": 0.181,
-   "g": 11.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "MACARONE",
-   "q": 0.057,
-   "g": 22.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Wolverhampton",
@@ -400,6 +364,33 @@
   },
   {
    "gun": "2026-12-24",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "CONSUL DORADO",
+   "q": 0.056,
+   "g": 51.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "CHAPLIN",
+   "q": 0.164,
+   "g": 7.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Gulfstream",
+   "kosu": 5,
+   "at": "PRINCE DAVID",
+   "q": 0.043,
+   "g": 38.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
    "pist": "Tampa Bay Downs",
    "kosu": 2,
    "at": "NOVELLIE",
@@ -423,6 +414,15 @@
    "at": "BUNDALAY",
    "q": 0.175,
    "g": 8.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "CALISUE",
+   "q": 0.216,
+   "g": 8.7,
    "kazandi": false
   }
  ]
