@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-24 19:47 UTC",
- "kayitli_kosu": 4096,
+ "uretim": "2026-12-24 20:14 UTC",
+ "kayitli_kosu": 4097,
  "eslesmeyen_kosu": 2708,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2638,
- "kosu": 1388,
+ "bahis": 2639,
+ "kosu": 1389,
  "isabet": 179,
- "roi": 0.975,
+ "roi": 0.974,
  "ga95": [
   0.779,
   1.176
  ],
  "ulke": {
   "abd": {
-   "bahis": 1938,
+   "bahis": 1939,
    "roi": 0.964
   },
   "birlesik-krallik": {
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3405,
-  "kosu": 1366,
+  "bahis": 3408,
+  "kosu": 1367,
   "isabet": 325,
-  "roi": 0.68,
+  "roi": 0.679,
   "ga95": [
    0.584,
-   0.784
+   0.783
   ]
  },
  "bahis_t1": {
-  "bahis": 3464,
-  "kosu": 1354,
+  "bahis": 3467,
+  "kosu": 1355,
   "isabet": 347,
-  "roi": 0.688,
+  "roi": 0.687,
   "ga95": [
-   0.583,
+   0.582,
    0.802
   ]
  },
  "bahis_t3": {
-  "bahis": 3478,
-  "kosu": 1333,
+  "bahis": 3479,
+  "kosu": 1334,
   "isabet": 371,
   "roi": 0.694,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "GUERNSEY ANGEL",
-   "q": 0.264,
-   "g": 7.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Wolverhampton",
@@ -423,6 +414,15 @@
    "at": "CALISUE",
    "q": 0.216,
    "g": 8.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "BOWSTRING",
+   "q": 0.075,
+   "g": 22.6,
    "kazandi": false
   }
  ]
