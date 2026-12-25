@@ -1219,6 +1219,11 @@ def gece(bugun):
         print("ikili AGF kâğıt testi, yeni gün:", _IA.guncelle()[0])
     except Exception as e:
         print("ikili AGF hatası:", repr(e))
+    try:                                                # T269: canlı oranla Jason tüyosu ileri kaydı
+        from . import canli_tuyo as _CT
+        print("canlı tüyo:", _CT.yaz())
+    except Exception as e:
+        print("canlı tüyo hatası:", repr(e))
     skor()
     try:
         GL.egit()                                   # aday model: dünün sonuna kadar yeniden eğit

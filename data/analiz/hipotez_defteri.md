@@ -3294,3 +3294,16 @@ SONUÇ T268 (2026-12-24 19:05; t268_sonuc.txt): Tarama bitti: 2.311 istekten 2.0
 BİRİNCİL C−B ilk5 (özelliği değişen 5.113 koşu): +0,0008 [−0,0018; +0,0034] → KARAR: TAHMİNE KATKISI KANITLANMADI. Kazanan: +0,0020 [+0,0005; +0,0036], yani ek veriyle hafif KÖTÜ. Antalya (501 koşu) ilk5 −0,011 [−0,026; +0,004]: yön iyi, kanıt değil.
 Bilgi: videonun kendisi piyasanın üstüne ilk5'te bilgi katıyor (B−A −0,0166 [−0,0205; −0,0127]), kazananda katmıyor (−0,0001 [−0,0023; +0,0021]). Tablo önceki T142/T149 ile uyumlu.
 Uygulama: ana klasörle birleştirme YOK; toplama sürer. Canlı modeller değişmedi.
+
+## 2026-12-25 — ÖN KAYIT T269 canlı Jason tüyosu (kullanıcı: "Jason sürprizleri canlı sistemde bulabilir mi? Tüyoları sabah kilitliyoruz ya")
+Bugünkü durum: tüyo AGF ile hesaplanır, ilk görüldüğünde kilitlenir (liste gün içinde büyür, küçülmez). CANLI = aynı eşik (pj ≥ 0,06 ve pj/piyasa ≥ 1,30), piyasa = koşuya ≥2 dk kala son AÇIK canlı ganyan (data/muh), pj = modelP(p_canlı, z2, w0_aday, lp2_aday) gün dosyasındaki değerlerle.
+Gruplar: SABAH = kilitli tüyo; KORUNAN = SABAH ∩ CANLI; DÜŞEN = SABAH \ CANLI; YENİ = CANLI \ SABAH; SÜRPRİZ = CANLI ve canlı ganyan ≥ 10.
+Ölçü: kazanma − kapanış piyasa olasılığı (normalize 1/ganyan); 1 TL ganyan dönüşü (kapanış ganyanı). Gün kümeli bootstrap 10.000, seed 2690. BİRİNCİL (2, %97,5 GA): YENİ ve SÜRPRİZ, kazanma − piyasa. KARAR: GA alt > 0 → "canlıda bilgi var, ileri kayıt açılır"; aksi → "kanıt yok". Dönüş ve diğer gruplar bilgi.
+SINIR: 23 Ekim–22 Aralık z2'sinde baba/antrenör/sahip alanları canlıda boştu (23 Aralık'ta düzeltildi) → sonuç Jason'ın o günkü hâlini ölçer.
+
+SONUÇ T269 (2026-12-25; t269_sonuc.txt; 864 koşu, 67 gün, ort. 5,2 dk kala):
+- SÜRPRİZ (canlı ganyan ≥10) n=67: 11 kazandı %16,4, piyasa %7,0, fark +0,095 [%97,5 GA +0,006; +0,183]; 1 TL 2,06 [%97,5 GA 0,93; 3,24] → KARAR: canlıda bilgi var, ileri kayıt açılır. Kâr kanıtı DEĞİL (dönüş GA 1'i içeriyor).
+- YENİ n=88: +0,026 [−0,059; +0,119], 1 TL 0,82 → kanıt yok. 67 sürprizin yalnız 22'si yeni (2 kazandı).
+- Bilgi: SABAH n=398 1,04 [0,82; 1,27]; KORUNAN n=231 1,27 [0,92; 1,62], fark +0,074 [0,027; 0,122]; DÜŞEN n=167 0,73 [0,44; 1,06], fark +0,012 [−0,053; +0,082].
+Okuma: canlı oranın faydası yeni sürpriz bulmaktan çok sabah tüyosunu ELEMEK gibi görünüyor (KORUNAN/DÜŞEN ayrımı ön kayıtta birincil değildi). Sızıntı kontrolü: 13 günde koşu öncesi yayımlanan z2 ile şimdiki kayıt aynı (ort. fark ≤0,005; 21 Ekim 0,036).
+İLERİ: tjk/canli_tuyo.py → docs/data/canli_tuyo.json, 2026-12-25'ten; 100 SÜRPRİZ'de tek karar (%95 GA alt > 0).

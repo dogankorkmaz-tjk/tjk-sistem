@@ -1,0 +1,11 @@
+{'canli/sonuc_yok': 81, 'anlik_yok': 270, 'kosu': 864, 'gun_yok': 1} gün 67 2026-10-18 2026-12-24 ort dk 5.2
+tüyo ilk görülme saati payı: <10: 0.56  10-13: 0.29  13+: 0.15 n 440
+YENİ [birincil]: n 88 kazanan 18 (%20.5, piyasa %17.8) fark +0.026 [-0.059, 0.119] | 1TL 0.82 [0.314, 1.53] | ilk3 %52 | en büyük ödeme 21.75 (GA %97.5)
+SÜRPRİZ canlı g>=10 [birincil]: n 67 kazanan 11 (%16.4, piyasa %7.0) fark +0.095 [0.006, 0.183] | 1TL 2.06 [0.925, 3.235] | ilk3 %39 | en büyük ödeme 21.75 (GA %97.5)
+SABAH: n 398 kazanan 77 (%19.3, piyasa %14.6) fark +0.048 [0.013, 0.085] | 1TL 1.04 [0.822, 1.268] | ilk3 %51 | en büyük ödeme 17.05 (GA %95)
+KORUNAN: n 231 kazanan 46 (%19.9, piyasa %12.5) fark +0.074 [0.027, 0.122] | 1TL 1.27 [0.919, 1.622] | ilk3 %51 | en büyük ödeme 17.05 (GA %95)
+DÜŞEN: n 167 kazanan 31 (%18.6, piyasa %17.4) fark +0.012 [-0.053, 0.082] | 1TL 0.73 [0.44, 1.055] | ilk3 %51 | en büyük ödeme 10.7 (GA %95)
+CANLI tümü: n 319 kazanan 64 (%20.1, piyasa %14.0) fark +0.061 [0.02, 0.103] | 1TL 1.14 [0.844, 1.441] | ilk3 %51 | en büyük ödeme 21.75 (GA %95)
+SÜRPRİZ yalnız yeni: n 22 kazanan 2 (%9.1, piyasa %7.3) fark +0.018 [-0.065, 0.093] | 1TL 1.10 [0.0, 2.837] | ilk3 %41 | en büyük ödeme 21.75 (GA %95)
+Bütün atlar g>=10: n 4387 kazanan 154 (%3.5, piyasa %3.7) fark -0.002 [-0.006, 0.003] | 1TL 0.56 [0.473, 0.648] | ilk3 %15 | en büyük ödeme 58.55 (GA %95)
+Bütün atlar: n 8743 kazanan 866 (%9.9, piyasa %9.9) fark +0.000 [-0.0, 0.001] | 1TL 0.63 [0.588, 0.668] | ilk3 %30 | en büyük ödeme 58.55 (GA %95)
