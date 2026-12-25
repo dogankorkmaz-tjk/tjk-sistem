@@ -1,9 +1,9 @@
 # Hipotez özeti (otomatik üretilir, elle düzenlemeyin)
-Güncelleme: 2026-12-24 16:04 · kaynak: data/analiz/hipotez_defteri.md
+Güncelleme: 2026-12-25 09:18 · kaynak: data/analiz/hipotez_defteri.md
 
 Durumdaki "~" işareti: defterde açık "Karar:" satırı yok, son cümlelerden çıkarıldı (doğrulanmamış). Düzeltmek için data/analiz/hipotez_duzeltme.json.
 
-Toplam: Elendi: 60 · Karar belirsiz: 56 · Sonuç bekleniyor: 24 · Geçti: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
+Toplam: Elendi: 61 · Karar belirsiz: 56 · Sonuç bekleniyor: 24 · Geçti: 20 · Aday / ileri takipte: 17 · Tanımlayıcı / keşif: 9 · Karma: 2
 
 ## Geçenler (kural sağlandı) — 20
 
@@ -30,7 +30,7 @@ Toplam: Elendi: 60 · Karar belirsiz: 56 · Sonuç bekleniyor: 24 · Geçti: 20 
 | T221 | (kullanıcı: "test et geriye dönük"): yurtdışı ALTILI ve SIRALI İKİLİ kuponları, resmî ödemelerle | Geçti | (yurtdışı altılı + sıralı ikili, resmî ödemeli; data/analiz/t221_altili_sirali.py, çıktı t221_sonuc.txt; Bonferroni %97,5 GA) Betik düzeltmeleri (sonuç görülmeden, belgeli): (1) yabanci_temiz tablosu git pull ile silinmişti → yen… | KARAR: 'fark kanıtlanmadı' (M daha kötü); ROI adayı YOK. Yurtdışı altılı konusu KAPANDI (ileriye dönük izleme para olmadan sürer; sitedeki altılı kuponu kâğıt üstü ve geriye testte işe yaramadı). Teşhis: prize / Π(kazanan ganyanı) medyan 3,26 → ödeme birimi 1… |
 | T251 | (kullanıcı: "idman görüntülerini millet izliyor, demek önemli; doğru yöntemi bul") — idman videosundan KOD İL… | Geçti | (2026-12-15 20:50, 298 klip, 100 at; Actions): (a) kullanılabilir oran %18,1 (54/298) → eşik %25 GEÇMEDİ. (b) Spearman(adım sıklığı, 400/p400) = +0,424, at-kümeli bootstrap %95 GA [0,137; 0,639], 41 at → geçti. (c) ICC(1) adım sı… | KARAR (ön kayıt gereği, 'hepsi geçmeli'): ölçüt (a) geçmediği için bu yöntem T251 haliyle KAPANDI; ama ölçümün KENDİSİ okunabildiği kliplerde GEÇERLİ ve ata özgü (b, c geçti). Sorun kapsam (%18). Model/canlıda değişiklik yok. Sonraki adım ancak AYRI ön kayıtl… |
 
-## Elenenler (modele eklenmedi / kural sağlanmadı) — 60
+## Elenenler (modele eklenmedi / kural sağlanmadı) — 61
 
 | # | Konu | Durum | Sonuç ölçüsü | Karar / neden |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@ Toplam: Elendi: 60 · Karar belirsiz: 56 · Sonuç bekleniyor: 24 · Geçti: 20 
 | T217 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
 | T218 | (kullanıcı: "2 ve 3'ü test et") | Elendi | / T218 (betikler t217_alanlar.py, t218_devir7.py; çıktılar t217_sonuc.txt, t218_sonuc.txt, t218_sonuc_v1.txt) T217 (209.964 at, 21.976 koşu, 2023-06..2026-12; yürüyen test 2025-01..2026-12, 11.719 test koşusu, 24 ay; piyasa taban… | KARAR: hipotez (devirli Q > devirsiz Q) DESTEKLENMEDİ; yön TERS ve GA'sı 0'ı dışlıyor. 7'li ganyanda devir fırsatı yok; bahis kuralı yazılmaz. Sıralı 5'li bulgusuyla (devirli ≈1,0 vs devirsiz 0,66) çelişir: farklı havuz yapısı (7'li devirli havuzda ödeme, kap… |
 | T258 | – | Elendi ~ | –T265 (betikler data/analiz/t258_kesinti_agf.py, t262_sabit.py, t263_agf_sirali.py, t264_kupon.py, t265_deger_agf.py; çıktılar *_sonuc.txt) - T258 (kesintiye duyarlı temizlik; temiz koşu 22.010 → 25.351): kazanan +0,0010 [−0,0003… | (açık karar satırı yok, son cümlelerden çıkarıldı) ,5): sıralı ikili kap 0,979 → kap+agf 0,944 [0,727; 1,201]; ikili 0,906 → 1,042 [0,819; 1,283] → ölçüt SAĞLANMADI. Betimsel: ikili EV≥1,0'da fark +0,142 [+0,047; +0,236] (çoklu bakış; kanıt sayılmaz). |
+| T269 | canlı Jason tüyosu (kullanıcı: "Jason sürprizleri canlı sistemde bulabilir mi? Tüyoları sabah kilitliyoruz ya… | Elendi | (2026-12-25; t269_sonuc.txt; 864 koşu, 67 gün, ort. 5,2 dk kala): - SÜRPRİZ (canlı ganyan ≥10) n=67: 11 kazandı %16,4, piyasa %7,0, fark +0,095 [%97,5 GA +0,006; +0,183]; 1 TL 2,06 [%97,5 GA 0,93; 3,24] → | KARAR: canlıda bilgi var, ileri kayıt açılır. Kâr kanıtı DEĞİL (dönüş GA 1'i içeriyor). - YENİ n=88: +0,026 [−0,059; +0,119], 1 TL 0,82 → kanıt yok. 67 sürprizin yalnız 22'si yeni (2 kazandı). |
 
 ## Aday: ileri takipte (henüz kanıt değil) — 17
 

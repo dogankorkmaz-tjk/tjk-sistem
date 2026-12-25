@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24T16:04",
+ "guncelleme": "2026-12-25T09:18",
  "sayim": {
   "Geçti": 20,
-  "Elendi": 60,
+  "Elendi": 61,
   "Karar belirsiz": 56,
   "Tanımlayıcı / keşif": 9,
   "Sonuç bekleniyor": 24,
@@ -1701,6 +1701,15 @@
    "ozet": "(2026-12-24 19:05; t268_sonuc.txt): Tarama bitti: 2.311 istekten 2.026 koşu okundu (Antalya 822, Şanlıurfa 65, altı ana hipodrom 1.139), 274 koşuda şerit yok/okunamadı, 11 video yok. Kapsam (atın son 3 koşusunda video var) %77,3…",
    "neden": "KARAR: TAHMİNE KATKISI KANITLANMADI. Kazanan: +0,0020 [+0,0005; +0,0036], yani ek veriyle hafif KÖTÜ. Antalya (501 koşu) ilk5 −0,011 [−0,026; +0,004]: yön iyi, kanıt değil. Bilgi: videonun kendisi piyasanın üstüne ilk5'te bilgi katıyor (B−A −0,0166 [−0,0205;…",
    "satir": 3293
+  },
+  {
+   "id": "T269",
+   "konu": "canlı Jason tüyosu (kullanıcı: \"Jason sürprizleri canlı sistemde bulabilir mi? Tüyoları sabah kilitliyoruz ya…",
+   "tarih": "2026-12-25",
+   "durum": "Elendi",
+   "ozet": "(2026-12-25; t269_sonuc.txt; 864 koşu, 67 gün, ort. 5,2 dk kala): - SÜRPRİZ (canlı ganyan ≥10) n=67: 11 kazandı %16,4, piyasa %7,0, fark +0,095 [%97,5 GA +0,006; +0,183]; 1 TL 2,06 [%97,5 GA 0,93; 3,24] →",
+   "neden": "KARAR: canlıda bilgi var, ileri kayıt açılır. Kâr kanıtı DEĞİL (dönüş GA 1'i içeriyor). - YENİ n=88: +0,026 [−0,059; +0,119], 1 TL 0,82 → kanıt yok. 67 sürprizin yalnız 22'si yeni (2 kazandı).",
+   "satir": 3304
   }
  ]
 }
