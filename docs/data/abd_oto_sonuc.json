@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-26 12:17 UTC",
- "kayitli_kosu": 4127,
- "eslesmeyen_kosu": 2729,
+ "uretim": "2026-12-26 12:35 UTC",
+ "kayitli_kosu": 4132,
+ "eslesmeyen_kosu": 2733,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2646,
- "kosu": 1398,
+ "bahis": 2649,
+ "kosu": 1399,
  "isabet": 179,
- "roi": 0.972,
+ "roi": 0.971,
  "ga95": [
-  0.778,
-  1.176
+  0.769,
+  1.175
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.96
   },
   "birlesik-krallik": {
-   "bahis": 439,
-   "roi": 1.002
+   "bahis": 442,
+   "roi": 0.995
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3432,
-  "kosu": 1376,
+  "bahis": 3436,
+  "kosu": 1377,
   "isabet": 326,
-  "roi": 0.675,
+  "roi": 0.674,
   "ga95": [
    0.579,
-   0.78
+   0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 3484,
-  "kosu": 1364,
+  "bahis": 3488,
+  "kosu": 1365,
   "isabet": 347,
-  "roi": 0.684,
+  "roi": 0.683,
   "ga95": [
-   0.577,
-   0.798
+   0.575,
+   0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 3497,
-  "kosu": 1343,
+  "bahis": 3503,
+  "kosu": 1344,
   "isabet": 372,
-  "roi": 0.692,
+  "roi": 0.691,
   "ga95": [
    0.605,
-   0.788
+   0.791
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "ARTAGNAN",
-   "q": 0.215,
-   "g": 6.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "KNOWLEDGE",
-   "q": 0.26,
-   "g": 5.05,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "LITTLE JAYBEE",
-   "q": 0.233,
-   "g": 6.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-22",
    "pist": "Wolverhampton",
@@ -423,6 +396,33 @@
    "at": "DIXIE ON FIRE",
    "q": 0.192,
    "g": 16.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "CHANTER LE BLUES",
+   "q": 0.229,
+   "g": 8.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "MOULTON QUEEN",
+   "q": 0.143,
+   "g": 9.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "PHANTOM PRINCESS",
+   "q": 0.057,
+   "g": 28.75,
    "kazandi": false
   }
  ]
