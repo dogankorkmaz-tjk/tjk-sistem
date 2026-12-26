@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 21:18 UTC",
- "kayitli_kosu": 4260,
+ "uretim": "2026-12-26 21:23 UTC",
+ "kayitli_kosu": 4263,
  "eslesmeyen_kosu": 2824,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2725,
- "kosu": 1436,
- "isabet": 188,
+ "bahis": 2732,
+ "kosu": 1439,
+ "isabet": 189,
  "roi": 1.031,
  "ga95": [
   0.805,
-  1.261
+  1.258
  ],
  "ulke": {
   "abd": {
-   "bahis": 2009,
-   "roi": 1.042
+   "bahis": 2016,
+   "roi": 1.041
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3550,
-  "kosu": 1414,
-  "isabet": 338,
-  "roi": 0.717,
+  "bahis": 3555,
+  "kosu": 1417,
+  "isabet": 340,
+  "roi": 0.719,
   "ga95": [
    0.6,
-   0.846
+   0.851
   ]
  },
  "bahis_t1": {
-  "bahis": 3605,
-  "kosu": 1402,
-  "isabet": 362,
-  "roi": 0.729,
+  "bahis": 3606,
+  "kosu": 1405,
+  "isabet": 361,
+  "roi": 0.726,
   "ga95": [
    0.598,
-   0.873
+   0.866
   ]
  },
  "bahis_t3": {
-  "bahis": 3625,
-  "kosu": 1381,
-  "isabet": 386,
-  "roi": 0.732,
+  "bahis": 3633,
+  "kosu": 1384,
+  "isabet": 387,
+  "roi": 0.731,
   "ga95": [
-   0.624,
-   0.859
+   0.623,
+   0.856
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "ARRIVE ALIVE",
-   "q": 0.136,
-   "g": 9.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "CAJUN MOVIESTAR",
-   "q": 0.11,
-   "g": 13.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "REMI",
-   "q": 0.086,
-   "g": 20.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "REAUX BAN DA MAN",
-   "q": 0.128,
-   "g": 23.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "GOLD GLITTERS",
-   "q": 0.148,
-   "g": 14.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "RUBI CUBE",
-   "q": 0.065,
-   "g": 29.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "INFLAME",
-   "q": 0.094,
-   "g": 15.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Gulfstream",
@@ -198,6 +135,15 @@
    "at": "ALWAYS TRUE",
    "q": 0.11,
    "g": 16.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "LAYABOUT",
+   "q": 0.194,
+   "g": 8.0,
    "kazandi": false
   },
   {
@@ -369,6 +315,60 @@
    "at": "DORIS J",
    "q": 0.035,
    "g": 37.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "WISHES TO RICHES",
+   "q": 0.237,
+   "g": 6.8,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "KNOWN IDEA",
+   "q": 0.09,
+   "g": 17.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "JIMMY'S DAILYS",
+   "q": 0.136,
+   "g": 13.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "DECAPO",
+   "q": 0.148,
+   "g": 8.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "FIRST PEACE",
+   "q": 0.051,
+   "g": 27.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "LATER THAN PLANNED",
+   "q": 0.051,
+   "g": 32.05,
    "kazandi": false
   },
   {
