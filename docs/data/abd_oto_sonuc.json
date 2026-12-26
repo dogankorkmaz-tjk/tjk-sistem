@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 20:41 UTC",
- "kayitli_kosu": 4253,
+ "uretim": "2026-12-26 21:05 UTC",
+ "kayitli_kosu": 4255,
  "eslesmeyen_kosu": 2820,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2722,
- "kosu": 1433,
+ "bahis": 2725,
+ "kosu": 1435,
  "isabet": 188,
- "roi": 1.032,
+ "roi": 1.031,
  "ga95": [
-  0.806,
-  1.263
+  0.805,
+  1.261
  ],
  "ulke": {
   "abd": {
-   "bahis": 2006,
-   "roi": 1.043
+   "bahis": 2009,
+   "roi": 1.042
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,33 +35,33 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3548,
-  "kosu": 1411,
+  "bahis": 3550,
+  "kosu": 1413,
   "isabet": 338,
   "roi": 0.717,
   "ga95": [
    0.6,
-   0.847
+   0.846
   ]
  },
  "bahis_t1": {
-  "bahis": 3600,
-  "kosu": 1399,
-  "isabet": 360,
-  "roi": 0.726,
+  "bahis": 3605,
+  "kosu": 1401,
+  "isabet": 362,
+  "roi": 0.729,
   "ga95": [
    0.598,
-   0.866
+   0.873
   ]
  },
  "bahis_t3": {
-  "bahis": 3622,
-  "kosu": 1378,
-  "isabet": 385,
-  "roi": 0.731,
+  "bahis": 3624,
+  "kosu": 1380,
+  "isabet": 386,
+  "roi": 0.732,
   "ga95": [
-   0.623,
-   0.856
+   0.624,
+   0.859
   ]
  },
  "bahisler": [
@@ -69,36 +69,36 @@
    "gun": "2026-12-26",
    "pist": "Fair Grounds",
    "kosu": 3,
-   "at": "MO REVIEWS",
-   "q": 0.09,
-   "g": 17.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "GUIDE ME HOME",
-   "q": 0.074,
-   "g": 19.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "KUTTAWA",
-   "q": 0.163,
-   "g": 9.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Fair Grounds",
-   "kosu": 3,
    "at": "ARRIVE ALIVE",
    "q": 0.136,
    "g": 9.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "CAJUN MOVIESTAR",
+   "q": 0.11,
+   "g": 13.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "REMI",
+   "q": 0.086,
+   "g": 20.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "REAUX BAN DA MAN",
+   "q": 0.128,
+   "g": 23.2,
    "kazandi": false
   },
   {
