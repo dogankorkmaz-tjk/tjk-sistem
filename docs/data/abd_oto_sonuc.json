@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 16:27 UTC",
- "kayitli_kosu": 4198,
+ "uretim": "2026-12-26 16:45 UTC",
+ "kayitli_kosu": 4199,
  "eslesmeyen_kosu": 2787,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2661,
- "kosu": 1411,
+ "bahis": 2664,
+ "kosu": 1412,
  "isabet": 180,
- "roi": 0.971,
+ "roi": 0.97,
  "ga95": [
-  0.772,
-  1.175
+  0.77,
+  1.173
  ],
  "ulke": {
   "abd": {
-   "bahis": 1946,
-   "roi": 0.96
+   "bahis": 1949,
+   "roi": 0.959
   },
   "birlesik-krallik": {
    "bahis": 454,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 3466,
-  "kosu": 1389,
+  "kosu": 1390,
   "isabet": 329,
   "roi": 0.675,
   "ga95": [
@@ -45,53 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3520,
-  "kosu": 1377,
-  "isabet": 351,
-  "roi": 0.684,
+  "bahis": 3521,
+  "kosu": 1378,
+  "isabet": 352,
+  "roi": 0.685,
   "ga95": [
-   0.576,
+   0.578,
    0.801
   ]
  },
  "bahis_t3": {
   "bahis": 3536,
-  "kosu": 1356,
-  "isabet": 375,
-  "roi": 0.69,
+  "kosu": 1357,
+  "isabet": 376,
+  "roi": 0.691,
   "ga95": [
-   0.605,
-   0.789
+   0.606,
+   0.79
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 8,
-   "at": "IL CAVALLINO",
-   "q": 0.114,
-   "g": 12.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 8,
-   "at": "TIFOSI",
-   "q": 0.227,
-   "g": 7.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 8,
-   "at": "GLOBES",
-   "q": 0.177,
-   "g": 12.9,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-23",
    "pist": "Tampa Bay Downs",
@@ -288,6 +261,33 @@
    "at": "DIXIE ON FIRE",
    "q": 0.192,
    "g": 16.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "MISCHIEF CLICK",
+   "q": 0.025,
+   "g": 61.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "CUYLLE",
+   "q": 0.037,
+   "g": 43.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "OUR WARRIOR",
+   "q": 0.07,
+   "g": 18.05,
    "kazandi": false
   },
   {
