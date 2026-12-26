@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 19:37 UTC",
- "kayitli_kosu": 4231,
- "eslesmeyen_kosu": 2807,
+ "uretim": "2026-12-26 20:04 UTC",
+ "kayitli_kosu": 4239,
+ "eslesmeyen_kosu": 2812,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2697,
- "kosu": 1424,
- "isabet": 186,
- "roi": 0.993,
+ "bahis": 2703,
+ "kosu": 1427,
+ "isabet": 187,
+ "roi": 1.02,
  "ga95": [
-  0.788,
-  1.196
+  0.8,
+  1.242
  ],
  "ulke": {
   "abd": {
-   "bahis": 1981,
-   "roi": 0.99
+   "bahis": 1987,
+   "roi": 1.027
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3514,
-  "kosu": 1402,
-  "isabet": 334,
-  "roi": 0.683,
+  "bahis": 3533,
+  "kosu": 1405,
+  "isabet": 336,
+  "roi": 0.703,
   "ga95": [
-   0.588,
-   0.787
+   0.597,
+   0.822
   ]
  },
  "bahis_t1": {
-  "bahis": 3575,
-  "kosu": 1390,
-  "isabet": 357,
-  "roi": 0.691,
+  "bahis": 3586,
+  "kosu": 1393,
+  "isabet": 358,
+  "roi": 0.711,
   "ga95": [
-   0.583,
-   0.806
+   0.596,
+   0.837
   ]
  },
  "bahis_t3": {
-  "bahis": 3598,
-  "kosu": 1369,
-  "isabet": 381,
-  "roi": 0.696,
+  "bahis": 3604,
+  "kosu": 1372,
+  "isabet": 382,
+  "roi": 0.717,
   "ga95": [
-   0.61,
-   0.792
+   0.621,
+   0.827
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "SPIRIT OF ST LOUIS",
-   "q": 0.157,
-   "g": 8.1,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "BANKINGONIT",
-   "q": 0.112,
-   "g": 12.9,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "CITY OF FURY",
-   "q": 0.262,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "GOINBACKTOKHALI",
-   "q": 0.037,
-   "g": 65.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "SOUTHSIDE SAMURAI",
-   "q": 0.06,
-   "g": 32.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "VINTAGE VELOCITY",
-   "q": 0.06,
-   "g": 53.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Belmont Park",
@@ -154,6 +100,42 @@
    "q": 0.071,
    "g": 56.35,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "MONARCH'S GOLD",
+   "q": 0.102,
+   "g": 20.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "SIDEARM",
+   "q": 0.071,
+   "g": 19.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "OCEAN ATLANTIQUE",
+   "q": 0.044,
+   "g": 32.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "KIGALI",
+   "q": 0.044,
+   "g": 80.75,
+   "kazandi": true
   },
   {
    "gun": "2026-12-26",
@@ -369,6 +351,24 @@
    "at": "AIR CASTLE",
    "q": 0.14,
    "g": 14.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "COURU",
+   "q": 0.025,
+   "g": 70.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 3,
+   "at": "MISS QUE SERA",
+   "q": 0.086,
+   "g": 18.3,
    "kazandi": false
   },
   {
