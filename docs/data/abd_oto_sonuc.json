@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 18:35 UTC",
- "kayitli_kosu": 4218,
- "eslesmeyen_kosu": 2798,
+ "uretim": "2026-12-26 18:53 UTC",
+ "kayitli_kosu": 4223,
+ "eslesmeyen_kosu": 2802,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2674,
- "kosu": 1420,
+ "bahis": 2677,
+ "kosu": 1421,
  "isabet": 183,
- "roi": 0.977,
+ "roi": 0.976,
  "ga95": [
-  0.779,
-  1.179
+  0.778,
+  1.178
  ],
  "ulke": {
   "abd": {
-   "bahis": 1958,
-   "roi": 0.968
+   "bahis": 1961,
+   "roi": 0.967
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3496,
-  "kosu": 1398,
+  "bahis": 3499,
+  "kosu": 1399,
   "isabet": 332,
-  "roi": 0.674,
+  "roi": 0.673,
   "ga95": [
    0.579,
    0.778
   ]
  },
  "bahis_t1": {
-  "bahis": 3556,
-  "kosu": 1386,
+  "bahis": 3559,
+  "kosu": 1387,
   "isabet": 355,
   "roi": 0.682,
   "ga95": [
@@ -55,43 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3576,
-  "kosu": 1365,
+  "bahis": 3579,
+  "kosu": 1366,
   "isabet": 379,
   "roi": 0.688,
   "ga95": [
-   0.603,
+   0.602,
    0.786
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-24",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "HARRY O",
-   "q": 0.111,
-   "g": 16.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-24",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "SCOTTISH LASS",
-   "q": 0.14,
-   "g": 9.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-24",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "HALL MONITOR",
-   "q": 0.231,
-   "g": 8.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-24",
    "pist": "Tampa Bay Downs",
@@ -280,6 +253,33 @@
    "q": 0.157,
    "g": 8.1,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "GOLD GLITTERS",
+   "q": 0.148,
+   "g": 14.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "RUBI CUBE",
+   "q": 0.065,
+   "g": 29.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "INFLAME",
+   "q": 0.094,
+   "g": 15.6,
+   "kazandi": false
   },
   {
    "gun": "2026-12-26",
