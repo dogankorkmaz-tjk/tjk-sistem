@@ -5,13 +5,25 @@
   "n": 0
  },
  "yeni": {
-  "n": 0
+  "n": 1,
+  "kazanan": 0,
+  "piyasa": 0.1696,
+  "fark": -0.1696,
+  "donus": 0.0
  },
  "korunan": {
-  "n": 0
+  "n": 2,
+  "kazanan": 0,
+  "piyasa": 0.2247,
+  "fark": -0.2247,
+  "donus": 0.0
  },
  "dusen": {
-  "n": 0
+  "n": 3,
+  "kazanan": 2,
+  "piyasa": 0.2369,
+  "fark": 0.4298,
+  "donus": 1.883
  },
  "karar": null
 }
