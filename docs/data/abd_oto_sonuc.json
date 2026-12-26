@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-26 16:10 UTC",
- "kayitli_kosu": 4195,
- "eslesmeyen_kosu": 2786,
+ "uretim": "2026-12-26 16:27 UTC",
+ "kayitli_kosu": 4198,
+ "eslesmeyen_kosu": 2787,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2658,
- "kosu": 1409,
- "isabet": 179,
- "roi": 0.967,
+ "bahis": 2661,
+ "kosu": 1411,
+ "isabet": 180,
+ "roi": 0.971,
  "ga95": [
-  0.765,
-  1.168
+  0.772,
+  1.175
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.96
   },
   "birlesik-krallik": {
-   "bahis": 451,
-   "roi": 0.976
+   "bahis": 454,
+   "roi": 0.999
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3464,
-  "kosu": 1387,
-  "isabet": 328,
-  "roi": 0.671,
+  "bahis": 3466,
+  "kosu": 1389,
+  "isabet": 329,
+  "roi": 0.675,
   "ga95": [
-   0.575,
-   0.778
+   0.579,
+   0.781
   ]
  },
  "bahis_t1": {
-  "bahis": 3518,
-  "kosu": 1375,
-  "isabet": 350,
-  "roi": 0.68,
+  "bahis": 3520,
+  "kosu": 1377,
+  "isabet": 351,
+  "roi": 0.684,
   "ga95": [
-   0.573,
-   0.798
+   0.576,
+   0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 3532,
-  "kosu": 1354,
-  "isabet": 374,
-  "roi": 0.687,
+  "bahis": 3536,
+  "kosu": 1356,
+  "isabet": 375,
+  "roi": 0.69,
   "ga95": [
-   0.6,
-   0.786
+   0.605,
+   0.789
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "BURN INDY BURN",
-   "q": 0.175,
-   "g": 7.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "IKIGAI",
-   "q": 0.097,
-   "g": 20.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 7,
-   "at": "CHARLIE'S BEAUTY",
-   "q": 0.199,
-   "g": 8.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-23",
    "pist": "Tampa Bay Downs",
@@ -400,6 +373,15 @@
   },
   {
    "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 9,
+   "at": "APPIER",
+   "q": 0.232,
+   "g": 5.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
    "pist": "Wolverhampton",
    "kosu": 2,
    "at": "ROGUE IMPERIAL",
@@ -423,6 +405,24 @@
    "at": "CUBAN CLOUD",
    "q": 0.313,
    "g": 6.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "DAZZLING HAZE",
+   "q": 0.112,
+   "g": 13.4,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "ADDARELLA",
+   "q": 0.053,
+   "g": 26.05,
    "kazandi": false
   }
  ]
