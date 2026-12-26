@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-26 14:15 UTC",
- "kayitli_kosu": 4162,
- "eslesmeyen_kosu": 2759,
+ "uretim": "2026-12-26 14:42 UTC",
+ "kayitli_kosu": 4168,
+ "eslesmeyen_kosu": 2764,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2650,
- "kosu": 1403,
+ "bahis": 2654,
+ "kosu": 1404,
  "isabet": 179,
- "roi": 0.97,
+ "roi": 0.969,
  "ga95": [
-  0.769,
-  1.175
+  0.767,
+  1.171
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.96
   },
   "birlesik-krallik": {
-   "bahis": 443,
-   "roi": 0.993
+   "bahis": 447,
+   "roi": 0.984
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3444,
-  "kosu": 1381,
+  "bahis": 3449,
+  "kosu": 1382,
   "isabet": 327,
-  "roi": 0.674,
+  "roi": 0.673,
   "ga95": [
-   0.579,
-   0.78
+   0.577,
+   0.779
   ]
  },
  "bahis_t1": {
-  "bahis": 3497,
-  "kosu": 1369,
-  "isabet": 349,
-  "roi": 0.683,
+  "bahis": 3501,
+  "kosu": 1370,
+  "isabet": 348,
+  "roi": 0.682,
   "ga95": [
-   0.576,
+   0.574,
    0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 3513,
-  "kosu": 1348,
+  "bahis": 3519,
+  "kosu": 1349,
   "isabet": 374,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
-   0.605,
-   0.79
+   0.603,
+   0.789
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-23",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "O SUGAR SUGAR",
-   "q": 0.225,
-   "g": 6.05,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 4,
-   "at": "JUANSINMIEDO",
-   "q": 0.053,
-   "g": 43.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "LA RODADA",
-   "q": 0.069,
-   "g": 29.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "BONITA BREEZE",
-   "q": 0.047,
-   "g": 49.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-23",
    "pist": "Tampa Bay Downs",
@@ -423,6 +387,42 @@
    "at": "PERFECT SUPERNOVA",
    "q": 0.095,
    "g": 15.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "GHOSTWRITER",
+   "q": 0.115,
+   "g": 14.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "OLD HARROVIAN",
+   "q": 0.123,
+   "g": 10.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "TYRRHENIAN SEA",
+   "q": 0.102,
+   "g": 23.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "WISE PRINCE",
+   "q": 0.058,
+   "g": 24.2,
    "kazandi": false
   }
  ]
