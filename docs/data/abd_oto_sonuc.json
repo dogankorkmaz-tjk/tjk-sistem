@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 17:45 UTC",
- "kayitli_kosu": 4209,
- "eslesmeyen_kosu": 2793,
+ "uretim": "2026-12-26 17:57 UTC",
+ "kayitli_kosu": 4212,
+ "eslesmeyen_kosu": 2794,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2670,
- "kosu": 1416,
- "isabet": 181,
- "roi": 0.971,
+ "bahis": 2672,
+ "kosu": 1418,
+ "isabet": 182,
+ "roi": 0.975,
  "ga95": [
-  0.772,
-  1.173
+  0.776,
+  1.177
  ],
  "ulke": {
   "abd": {
-   "bahis": 1954,
-   "roi": 0.96
+   "bahis": 1956,
+   "roi": 0.965
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3481,
-  "kosu": 1394,
-  "isabet": 331,
-  "roi": 0.673,
+  "bahis": 3494,
+  "kosu": 1396,
+  "isabet": 332,
+  "roi": 0.674,
   "ga95": [
    0.579,
-   0.778
+   0.779
   ]
  },
  "bahis_t1": {
-  "bahis": 3537,
-  "kosu": 1382,
-  "isabet": 353,
-  "roi": 0.682,
+  "bahis": 3546,
+  "kosu": 1384,
+  "isabet": 354,
+  "roi": 0.683,
   "ga95": [
-   0.576,
-   0.799
+   0.577,
+   0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 3550,
-  "kosu": 1361,
-  "isabet": 377,
-  "roi": 0.689,
+  "bahis": 3560,
+  "kosu": 1363,
+  "isabet": 378,
+  "roi": 0.69,
   "ga95": [
-   0.603,
-   0.787
+   0.605,
+   0.788
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-23",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "MESCALERO",
-   "q": 0.28,
-   "g": 8.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-24",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "CONSUL DORADO",
-   "q": 0.056,
-   "g": 51.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-24",
    "pist": "Gulfstream",
@@ -279,6 +261,24 @@
    "at": "ODENKIRK",
    "q": 0.382,
    "g": 3.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "OUTLAW ANNIE",
+   "q": 0.172,
+   "g": 12.15,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "NEW FLAME",
+   "q": 0.059,
+   "g": 39.8,
    "kazandi": false
   },
   {
