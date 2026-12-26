@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 19:11 UTC",
- "kayitli_kosu": 4227,
- "eslesmeyen_kosu": 2804,
+ "uretim": "2026-12-26 19:37 UTC",
+ "kayitli_kosu": 4231,
+ "eslesmeyen_kosu": 2807,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2692,
- "kosu": 1423,
- "isabet": 185,
- "roi": 0.983,
+ "bahis": 2697,
+ "kosu": 1424,
+ "isabet": 186,
+ "roi": 0.993,
  "ga95": [
-  0.782,
-  1.183
+  0.788,
+  1.196
  ],
  "ulke": {
   "abd": {
-   "bahis": 1976,
-   "roi": 0.977
+   "bahis": 1981,
+   "roi": 0.99
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3508,
-  "kosu": 1401,
-  "isabet": 333,
-  "roi": 0.675,
+  "bahis": 3514,
+  "kosu": 1402,
+  "isabet": 334,
+  "roi": 0.683,
   "ga95": [
-   0.58,
-   0.779
+   0.588,
+   0.787
   ]
  },
  "bahis_t1": {
-  "bahis": 3569,
-  "kosu": 1389,
-  "isabet": 356,
-  "roi": 0.684,
+  "bahis": 3575,
+  "kosu": 1390,
+  "isabet": 357,
+  "roi": 0.691,
   "ga95": [
-   0.578,
-   0.8
+   0.583,
+   0.806
   ]
  },
  "bahis_t3": {
-  "bahis": 3591,
-  "kosu": 1368,
-  "isabet": 380,
-  "roi": 0.689,
+  "bahis": 3598,
+  "kosu": 1369,
+  "isabet": 381,
+  "roi": 0.696,
   "ga95": [
-   0.605,
-   0.786
+   0.61,
+   0.792
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "FULLCUP",
-   "q": 0.14,
-   "g": 10.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "ODENKIRK",
-   "q": 0.382,
-   "g": 3.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "OUTLAW ANNIE",
-   "q": 0.172,
-   "g": 12.15,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "NEW FLAME",
-   "q": 0.059,
-   "g": 39.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "YO DADDY",
-   "q": 0.196,
-   "g": 6.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Belmont Park",
@@ -369,6 +324,51 @@
    "at": "APPIER",
    "q": 0.232,
    "g": 5.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "CHARMIT",
+   "q": 0.22,
+   "g": 7.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "NOT FOR EVERYONE",
+   "q": 0.171,
+   "g": 17.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "SWEET ZIP",
+   "q": 0.048,
+   "g": 36.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "MYRNA",
+   "q": 0.085,
+   "g": 30.6,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "AIR CASTLE",
+   "q": 0.14,
+   "g": 14.0,
    "kazandi": false
   },
   {
