@@ -1,13 +1,13 @@
 {
- "uretim": "2026-12-26 12:35 UTC",
- "kayitli_kosu": 4132,
- "eslesmeyen_kosu": 2733,
+ "uretim": "2026-12-26 12:53 UTC",
+ "kayitli_kosu": 4138,
+ "eslesmeyen_kosu": 2738,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2649,
- "kosu": 1399,
+ "bahis": 2650,
+ "kosu": 1400,
  "isabet": 179,
- "roi": 0.971,
+ "roi": 0.97,
  "ga95": [
   0.769,
   1.175
@@ -18,8 +18,8 @@
    "roi": 0.96
   },
   "birlesik-krallik": {
-   "bahis": 442,
-   "roi": 0.995
+   "bahis": 443,
+   "roi": 0.993
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3436,
-  "kosu": 1377,
+  "bahis": 3441,
+  "kosu": 1378,
   "isabet": 326,
-  "roi": 0.674,
+  "roi": 0.673,
   "ga95": [
-   0.579,
-   0.781
+   0.577,
+   0.78
   ]
  },
  "bahis_t1": {
-  "bahis": 3488,
-  "kosu": 1365,
+  "bahis": 3493,
+  "kosu": 1366,
   "isabet": 347,
-  "roi": 0.683,
+  "roi": 0.682,
   "ga95": [
-   0.575,
+   0.574,
    0.801
   ]
  },
  "bahis_t3": {
-  "bahis": 3503,
-  "kosu": 1344,
+  "bahis": 3509,
+  "kosu": 1345,
   "isabet": 372,
-  "roi": 0.691,
+  "roi": 0.69,
   "ga95": [
-   0.605,
-   0.791
+   0.603,
+   0.789
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-22",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "ENJOY THE NIGHT",
-   "q": 0.058,
-   "g": 24.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-23",
    "pist": "Mahoning Valley",
@@ -423,6 +414,15 @@
    "at": "PHANTOM PRINCESS",
    "q": 0.057,
    "g": 28.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "PERFECT SUPERNOVA",
+   "q": 0.095,
+   "g": 15.3,
    "kazandi": false
   }
  ]
