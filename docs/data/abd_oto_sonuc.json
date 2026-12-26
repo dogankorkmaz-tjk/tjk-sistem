@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-26 20:36 UTC",
- "kayitli_kosu": 4252,
- "eslesmeyen_kosu": 2821,
+ "uretim": "2026-12-26 20:41 UTC",
+ "kayitli_kosu": 4253,
+ "eslesmeyen_kosu": 2820,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2719,
- "kosu": 1431,
+ "bahis": 2722,
+ "kosu": 1433,
  "isabet": 188,
- "roi": 1.033,
+ "roi": 1.032,
  "ga95": [
-  0.807,
-  1.266
+  0.806,
+  1.263
  ],
  "ulke": {
   "abd": {
-   "bahis": 2003,
-   "roi": 1.045
+   "bahis": 2006,
+   "roi": 1.043
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3543,
-  "kosu": 1409,
-  "isabet": 337,
-  "roi": 0.715,
+  "bahis": 3548,
+  "kosu": 1411,
+  "isabet": 338,
+  "roi": 0.717,
   "ga95": [
    0.6,
-   0.844
+   0.847
   ]
  },
  "bahis_t1": {
-  "bahis": 3595,
-  "kosu": 1397,
-  "isabet": 359,
-  "roi": 0.724,
+  "bahis": 3600,
+  "kosu": 1399,
+  "isabet": 360,
+  "roi": 0.726,
   "ga95": [
    0.598,
-   0.863
+   0.866
   ]
  },
  "bahis_t3": {
-  "bahis": 3615,
-  "kosu": 1376,
-  "isabet": 384,
-  "roi": 0.73,
+  "bahis": 3622,
+  "kosu": 1378,
+  "isabet": 385,
+  "roi": 0.731,
   "ga95": [
    0.623,
-   0.854
+   0.856
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 8,
-   "at": "B YUTIFUL CARLY",
-   "q": 0.07,
-   "g": 19.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 8,
-   "at": "LEGACY LADY",
-   "q": 0.025,
-   "g": 61.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Belmont Park",
-   "kosu": 8,
-   "at": "PLUM ISLAND",
-   "q": 0.059,
-   "g": 36.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Fair Grounds",
@@ -208,6 +181,24 @@
    "q": 0.203,
    "g": 21.05,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "LAS OLAS",
+   "q": 0.048,
+   "g": 30.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Gulfstream",
+   "kosu": 7,
+   "at": "ALWAYS TRUE",
+   "q": 0.11,
+   "g": 16.1,
+   "kazandi": false
   },
   {
    "gun": "2026-12-26",
@@ -369,6 +360,15 @@
    "at": "TENNESSEE LAMB",
    "q": 0.051,
    "g": 31.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "DORIS J",
+   "q": 0.035,
+   "g": 37.15,
    "kazandi": false
   },
   {
