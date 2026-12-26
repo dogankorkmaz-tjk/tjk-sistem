@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-26 15:15 UTC",
- "kayitli_kosu": 4182,
- "eslesmeyen_kosu": 2776,
+ "uretim": "2026-12-26 15:42 UTC",
+ "kayitli_kosu": 4187,
+ "eslesmeyen_kosu": 2779,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2656,
- "kosu": 1406,
+ "bahis": 2658,
+ "kosu": 1408,
  "isabet": 179,
- "roi": 0.968,
+ "roi": 0.967,
  "ga95": [
-  0.766,
-  1.17
+  0.765,
+  1.168
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 0.96
   },
   "birlesik-krallik": {
-   "bahis": 449,
-   "roi": 0.98
+   "bahis": 451,
+   "roi": 0.976
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3457,
-  "kosu": 1384,
+  "bahis": 3460,
+  "kosu": 1386,
   "isabet": 328,
-  "roi": 0.673,
+  "roi": 0.672,
   "ga95": [
-   0.577,
+   0.576,
    0.778
   ]
  },
  "bahis_t1": {
-  "bahis": 3510,
-  "kosu": 1372,
+  "bahis": 3514,
+  "kosu": 1374,
   "isabet": 350,
-  "roi": 0.682,
+  "roi": 0.681,
   "ga95": [
-   0.574,
-   0.8
+   0.573,
+   0.799
   ]
  },
  "bahis_t3": {
-  "bahis": 3524,
-  "kosu": 1351,
+  "bahis": 3528,
+  "kosu": 1353,
   "isabet": 374,
-  "roi": 0.689,
+  "roi": 0.688,
   "ga95": [
-   0.603,
-   0.788
+   0.602,
+   0.787
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "MS BRIGHTSIDE",
-   "q": 0.036,
-   "g": 86.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-23",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "TAKE DAT",
-   "q": 0.036,
-   "g": 54.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-23",
    "pist": "Tampa Bay Downs",
@@ -423,6 +405,24 @@
    "at": "ROGUE IMPERIAL",
    "q": 0.196,
    "g": 8.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "BETTER YET",
+   "q": 0.24,
+   "g": 6.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "CUBAN CLOUD",
+   "q": 0.313,
+   "g": 6.4,
    "kazandi": false
   }
  ]
