@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 21:39 UTC",
- "kayitli_kosu": 4422,
+ "uretim": "2026-12-27 21:55 UTC",
+ "kayitli_kosu": 4425,
  "eslesmeyen_kosu": 2925,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2867,
- "kosu": 1497,
- "isabet": 200,
- "roi": 1.055,
+ "bahis": 2880,
+ "kosu": 1500,
+ "isabet": 201,
+ "roi": 1.054,
  "ga95": [
   0.839,
-  1.277
+  1.273
  ],
  "ulke": {
   "abd": {
-   "bahis": 2132,
-   "roi": 1.077
+   "bahis": 2145,
+   "roi": 1.076
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3702,
-  "kosu": 1475,
-  "isabet": 355,
-  "roi": 0.749,
+  "bahis": 3706,
+  "kosu": 1478,
+  "isabet": 356,
+  "roi": 0.751,
   "ga95": [
-   0.621,
-   0.892
+   0.622,
+   0.896
   ]
  },
  "bahis_t1": {
-  "bahis": 3755,
-  "kosu": 1463,
-  "isabet": 376,
-  "roi": 0.756,
+  "bahis": 3759,
+  "kosu": 1466,
+  "isabet": 377,
+  "roi": 0.758,
   "ga95": [
    0.622,
-   0.908
+   0.91
   ]
  },
  "bahis_t3": {
-  "bahis": 3785,
-  "kosu": 1442,
-  "isabet": 402,
-  "roi": 0.753,
+  "bahis": 3789,
+  "kosu": 1445,
+  "isabet": 403,
+  "roi": 0.755,
   "ga95": [
-   0.635,
-   0.883
+   0.637,
+   0.886
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "QUADRATIC FORMULA",
-   "q": 0.09,
-   "g": 41.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "LUCKY COCO",
-   "q": 0.026,
-   "g": 82.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "ALBALI",
-   "q": 0.026,
-   "g": 65.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 7,
-   "at": "AIR KISS",
-   "q": 0.162,
-   "g": 11.0,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 8,
-   "at": "G Q WORTHY",
-   "q": 0.074,
-   "g": 23.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "CAJUN STOOPS",
-   "q": 0.087,
-   "g": 50.75,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "CRYPTO CORY",
-   "q": 0.074,
-   "g": 35.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "DO YA WANNA DANCE",
-   "q": 0.06,
-   "g": 125.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "MUMAYAZ",
-   "q": 0.274,
-   "g": 4.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Oaklawn Park",
@@ -247,11 +166,92 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "CLAMPETT",
+   "q": 0.24,
+   "g": 9.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "SHIPSATIONAL",
+   "q": 0.168,
+   "g": 13.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "KONTEEKEE",
+   "q": 0.04,
+   "g": 34.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Santa Anita",
    "kosu": 3,
    "at": "GIGGLE GIGGLE",
    "q": 0.063,
    "g": 53.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "MAXIFY",
+   "q": 0.196,
+   "g": 6.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "DANG SON",
+   "q": 0.037,
+   "g": 126.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "HAUNTED HOUSE",
+   "q": 0.025,
+   "g": 98.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "GALLANT JACK",
+   "q": 0.112,
+   "g": 20.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "CHARACTER",
+   "q": 0.157,
+   "g": 15.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 4,
+   "at": "FLIGHT CLUB",
+   "q": 0.037,
+   "g": 73.4,
    "kazandi": false
   },
   {
