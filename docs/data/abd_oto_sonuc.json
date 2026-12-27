@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 18:08 UTC",
- "kayitli_kosu": 4361,
- "eslesmeyen_kosu": 2893,
+ "uretim": "2026-12-27 18:36 UTC",
+ "kayitli_kosu": 4366,
+ "eslesmeyen_kosu": 2897,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2796,
- "kosu": 1468,
- "isabet": 193,
- "roi": 1.034,
+ "bahis": 2798,
+ "kosu": 1469,
+ "isabet": 194,
+ "roi": 1.038,
  "ga95": [
-  0.817,
-  1.263
+  0.821,
+  1.265
  ],
  "ulke": {
   "abd": {
-   "bahis": 2061,
-   "roi": 1.049
+   "bahis": 2063,
+   "roi": 1.055
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3630,
-  "kosu": 1446,
-  "isabet": 346,
-  "roi": 0.727,
+  "bahis": 3632,
+  "kosu": 1447,
+  "isabet": 347,
+  "roi": 0.73,
   "ga95": [
-   0.605,
-   0.867
+   0.607,
+   0.871
   ]
  },
  "bahis_t1": {
-  "bahis": 3681,
-  "kosu": 1434,
-  "isabet": 367,
-  "roi": 0.734,
+  "bahis": 3683,
+  "kosu": 1435,
+  "isabet": 368,
+  "roi": 0.737,
   "ga95": [
-   0.599,
-   0.881
+   0.603,
+   0.886
   ]
  },
  "bahis_t3": {
-  "bahis": 3717,
-  "kosu": 1413,
-  "isabet": 393,
-  "roi": 0.737,
+  "bahis": 3719,
+  "kosu": 1414,
+  "isabet": 394,
+  "roi": 0.74,
   "ga95": [
-   0.62,
-   0.867
+   0.623,
+   0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "STASHU",
-   "q": 0.048,
-   "g": 56.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "PRIME POWER",
-   "q": 0.223,
-   "g": 5.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Turfway Park",
@@ -252,6 +234,24 @@
    "at": "PAM PAM",
    "q": 0.131,
    "g": 12.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "PEPPA PEPPA",
+   "q": 0.132,
+   "g": 13.4,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 3,
+   "at": "TAKE ON THE JEWELS",
+   "q": 0.038,
+   "g": 34.55,
    "kazandi": false
   },
   {
