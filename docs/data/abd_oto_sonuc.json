@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-27 14:20 UTC",
- "kayitli_kosu": 4316,
- "eslesmeyen_kosu": 2860,
+ "uretim": "2026-12-27 14:47 UTC",
+ "kayitli_kosu": 4323,
+ "eslesmeyen_kosu": 2866,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2765,
- "kosu": 1456,
+ "bahis": 2768,
+ "kosu": 1457,
  "isabet": 191,
- "roi": 1.035,
+ "roi": 1.034,
  "ga95": [
-  0.81,
-  1.261
+  0.815,
+  1.263
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.046
   },
   "birlesik-krallik": {
-   "bahis": 455,
-   "roi": 0.996
+   "bahis": 458,
+   "roi": 0.99
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3585,
-  "kosu": 1434,
+  "bahis": 3586,
+  "kosu": 1435,
   "isabet": 342,
   "roi": 0.727,
   "ga95": [
-   0.601,
+   0.603,
    0.869
   ]
  },
  "bahis_t1": {
-  "bahis": 3634,
-  "kosu": 1422,
+  "bahis": 3638,
+  "kosu": 1423,
   "isabet": 363,
   "roi": 0.734,
   "ga95": [
-   0.6,
-   0.885
+   0.597,
+   0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 3665,
-  "kosu": 1401,
+  "bahis": 3668,
+  "kosu": 1402,
   "isabet": 389,
-  "roi": 0.739,
+  "roi": 0.738,
   "ga95": [
-   0.624,
-   0.872
+   0.62,
+   0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "WISE PRINCE",
-   "q": 0.058,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 7,
-   "at": "AQUA BEAR",
-   "q": 0.234,
-   "g": 5.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 9,
-   "at": "APPIER",
-   "q": 0.232,
-   "g": 5.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Oaklawn Park",
@@ -423,6 +396,33 @@
    "at": "WITCH HUNTER",
    "q": 0.176,
    "g": 9.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "ANNIE SIOUX",
+   "q": 0.056,
+   "g": 23.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "COORAMOOK",
+   "q": 0.049,
+   "g": 34.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 1,
+   "at": "MR TONY",
+   "q": 0.076,
+   "g": 20.75,
    "kazandi": false
   }
  ]
