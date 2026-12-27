@@ -1,13 +1,13 @@
 {
- "uretim": "2026-12-27 17:05 UTC",
- "kayitli_kosu": 4347,
- "eslesmeyen_kosu": 2885,
+ "uretim": "2026-12-27 17:22 UTC",
+ "kayitli_kosu": 4352,
+ "eslesmeyen_kosu": 2889,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2783,
- "kosu": 1462,
+ "bahis": 2786,
+ "kosu": 1463,
  "isabet": 192,
- "roi": 1.035,
+ "roi": 1.034,
  "ga95": [
   0.817,
   1.263
@@ -18,8 +18,8 @@
    "roi": 1.053
   },
   "birlesik-krallik": {
-   "bahis": 467,
-   "roi": 0.971
+   "bahis": 470,
+   "roi": 0.965
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3606,
-  "kosu": 1440,
-  "isabet": 344,
-  "roi": 0.73,
+  "bahis": 3612,
+  "kosu": 1441,
+  "isabet": 345,
+  "roi": 0.729,
   "ga95": [
    0.606,
-   0.871
+   0.87
   ]
  },
  "bahis_t1": {
-  "bahis": 3656,
-  "kosu": 1428,
-  "isabet": 365,
+  "bahis": 3663,
+  "kosu": 1429,
+  "isabet": 366,
   "roi": 0.736,
   "ga95": [
-   0.602,
-   0.886
+   0.601,
+   0.885
   ]
  },
  "bahis_t3": {
-  "bahis": 3689,
-  "kosu": 1407,
-  "isabet": 391,
+  "bahis": 3695,
+  "kosu": 1408,
+  "isabet": 392,
   "roi": 0.74,
   "ga95": [
-   0.622,
+   0.621,
    0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 5,
-   "at": "FIRST PEACE",
-   "q": 0.051,
-   "g": 27.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 5,
-   "at": "LATER THAN PLANNED",
-   "q": 0.051,
-   "g": 32.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 6,
-   "at": "WHERE LUCK LIVES",
-   "q": 0.087,
-   "g": 14.8,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-26",
    "pist": "Santa Anita",
@@ -423,6 +396,33 @@
    "at": "FRANK STAMPER",
    "q": 0.154,
    "g": 15.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "FOOLS RUSH IN",
+   "q": 0.04,
+   "g": 47.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "CLASINA",
+   "q": 0.04,
+   "g": 64.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "SCENARIO",
+   "q": 0.065,
+   "g": 77.2,
    "kazandi": false
   }
  ]
