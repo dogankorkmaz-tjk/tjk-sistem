@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 19:09 UTC",
- "kayitli_kosu": 4378,
- "eslesmeyen_kosu": 2904,
+ "uretim": "2026-12-27 19:27 UTC",
+ "kayitli_kosu": 4384,
+ "eslesmeyen_kosu": 2908,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2812,
- "kosu": 1474,
+ "bahis": 2815,
+ "kosu": 1476,
  "isabet": 194,
- "roi": 1.032,
+ "roi": 1.031,
  "ga95": [
   0.817,
-  1.259
+  1.257
  ],
  "ulke": {
   "abd": {
-   "bahis": 2077,
-   "roi": 1.048
+   "bahis": 2080,
+   "roi": 1.046
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3646,
-  "kosu": 1452,
+  "bahis": 3650,
+  "kosu": 1454,
   "isabet": 347,
-  "roi": 0.728,
+  "roi": 0.727,
   "ga95": [
-   0.606,
-   0.866
+   0.605,
+   0.865
   ]
  },
  "bahis_t1": {
-  "bahis": 3700,
-  "kosu": 1440,
+  "bahis": 3704,
+  "kosu": 1442,
   "isabet": 369,
   "roi": 0.734,
   "ga95": [
    0.601,
-   0.881
+   0.88
   ]
  },
  "bahis_t3": {
-  "bahis": 3730,
-  "kosu": 1419,
+  "bahis": 3735,
+  "kosu": 1421,
   "isabet": 394,
-  "roi": 0.738,
+  "roi": 0.737,
   "ga95": [
    0.621,
-   0.867
+   0.866
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "Y'ALLREADYFORTHIS",
-   "q": 0.07,
-   "g": 30.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "MISS MARENGA",
-   "q": 0.037,
-   "g": 39.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "KAT STORMY",
-   "q": 0.14,
-   "g": 12.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Belmont Park",
@@ -252,6 +225,33 @@
    "at": "START TAPPIN",
    "q": 0.052,
    "g": 34.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "JANIES GOTTA RUN",
+   "q": 0.038,
+   "g": 46.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "MOTIVATED MOMMA",
+   "q": 0.062,
+   "g": 58.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 5,
+   "at": "LYRICAL JEWEL",
+   "q": 0.05,
+   "g": 83.8,
    "kazandi": false
   },
   {
