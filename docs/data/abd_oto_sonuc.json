@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 20:05 UTC",
- "kayitli_kosu": 4392,
- "eslesmeyen_kosu": 2911,
+ "uretim": "2026-12-27 20:25 UTC",
+ "kayitli_kosu": 4400,
+ "eslesmeyen_kosu": 2914,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2830,
- "kosu": 1481,
- "isabet": 196,
- "roi": 1.047,
+ "bahis": 2842,
+ "kosu": 1486,
+ "isabet": 198,
+ "roi": 1.052,
  "ga95": [
-  0.834,
-  1.271
+  0.837,
+  1.274
  ],
  "ulke": {
   "abd": {
-   "bahis": 2095,
-   "roi": 1.068
+   "bahis": 2107,
+   "roi": 1.073
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3661,
-  "kosu": 1459,
-  "isabet": 348,
-  "roi": 0.739,
+  "bahis": 3674,
+  "kosu": 1464,
+  "isabet": 349,
+  "roi": 0.74,
   "ga95": [
-   0.614,
+   0.615,
    0.88
   ]
  },
  "bahis_t1": {
-  "bahis": 3714,
-  "kosu": 1447,
-  "isabet": 370,
-  "roi": 0.745,
+  "bahis": 3726,
+  "kosu": 1452,
+  "isabet": 372,
+  "roi": 0.749,
   "ga95": [
-   0.613,
-   0.895
+   0.617,
+   0.899
   ]
  },
  "bahis_t3": {
-  "bahis": 3745,
-  "kosu": 1426,
-  "isabet": 396,
-  "roi": 0.75,
+  "bahis": 3754,
+  "kosu": 1431,
+  "isabet": 397,
+  "roi": 0.752,
   "ga95": [
-   0.632,
-   0.881
+   0.634,
+   0.883
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "PESO IN MY POCKET",
-   "q": 0.098,
-   "g": 17.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "SPIRIT OF JAMAICA",
-   "q": 0.056,
-   "g": 39.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "AMERICAN POPSTAR",
-   "q": 0.043,
-   "g": 32.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "WON FOR LOU",
-   "q": 0.049,
-   "g": 58.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "NIC'S BRO",
-   "q": 0.087,
-   "g": 15.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Gulfstream",
@@ -202,6 +157,42 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "QUADRATIC FORMULA",
+   "q": 0.09,
+   "g": 41.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "LUCKY COCO",
+   "q": 0.026,
+   "g": 82.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "ALBALI",
+   "q": 0.026,
+   "g": 65.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 7,
+   "at": "AIR KISS",
+   "q": 0.162,
+   "g": 11.0,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Oaklawn Park",
    "kosu": 3,
    "at": "CAJUN STOOPS",
@@ -252,6 +243,15 @@
    "at": "CHIEF BUCKEYE",
    "q": 0.031,
    "g": 49.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 4,
+   "at": "BARBRATINA",
+   "q": 0.038,
+   "g": 66.2,
    "kazandi": false
   },
   {
