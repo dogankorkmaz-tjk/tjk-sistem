@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 21:20 UTC",
- "kayitli_kosu": 4414,
- "eslesmeyen_kosu": 2921,
+ "uretim": "2026-12-27 21:24 UTC",
+ "kayitli_kosu": 4419,
+ "eslesmeyen_kosu": 2923,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2856,
- "kosu": 1493,
+ "bahis": 2863,
+ "kosu": 1496,
  "isabet": 199,
- "roi": 1.054,
+ "roi": 1.052,
  "ga95": [
-  0.838,
-  1.278
+  0.837,
+  1.272
  ],
  "ulke": {
   "abd": {
-   "bahis": 2121,
-   "roi": 1.077
+   "bahis": 2128,
+   "roi": 1.074
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3693,
-  "kosu": 1471,
+  "bahis": 3696,
+  "kosu": 1474,
   "isabet": 354,
   "roi": 0.747,
   "ga95": [
    0.62,
-   0.891
+   0.889
   ]
  },
  "bahis_t1": {
-  "bahis": 3750,
-  "kosu": 1459,
+  "bahis": 3754,
+  "kosu": 1462,
   "isabet": 375,
-  "roi": 0.753,
+  "roi": 0.752,
   "ga95": [
-   0.62,
-   0.904
+   0.619,
+   0.903
   ]
  },
  "bahis_t3": {
-  "bahis": 3779,
-  "kosu": 1438,
+  "bahis": 3783,
+  "kosu": 1441,
   "isabet": 401,
-  "roi": 0.751,
+  "roi": 0.75,
   "ga95": [
    0.633,
-   0.88
+   0.879
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 4,
-   "at": "CHOWSER",
-   "q": 0.14,
-   "g": 9.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 4,
-   "at": "ENZO",
-   "q": 0.12,
-   "g": 11.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 4,
-   "at": "START TAPPIN",
-   "q": 0.052,
-   "g": 34.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "JANIES GOTTA RUN",
-   "q": 0.038,
-   "g": 46.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "MOTIVATED MOMMA",
-   "q": 0.062,
-   "g": 58.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 5,
-   "at": "LYRICAL JEWEL",
-   "q": 0.05,
-   "g": 83.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Laurel Park",
@@ -252,6 +198,60 @@
    "at": "DEVIL'S MISCHIEF",
    "q": 0.022,
    "g": 118.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "JACKIE PAPER",
+   "q": 0.038,
+   "g": 32.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "BOSS' DEED",
+   "q": 0.05,
+   "g": 25.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "MILITANT",
+   "q": 0.115,
+   "g": 35.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "SWAGING",
+   "q": 0.073,
+   "g": 35.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "ADMIRAL HALL",
+   "q": 0.146,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 3,
+   "at": "GIGGLE GIGGLE",
+   "q": 0.063,
+   "g": 53.7,
    "kazandi": false
   },
   {
