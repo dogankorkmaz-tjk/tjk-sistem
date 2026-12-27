@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-27 17:49 UTC",
- "kayitli_kosu": 4356,
- "eslesmeyen_kosu": 2891,
+ "uretim": "2026-12-27 18:08 UTC",
+ "kayitli_kosu": 4361,
+ "eslesmeyen_kosu": 2893,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2790,
- "kosu": 1465,
- "isabet": 192,
- "roi": 1.032,
+ "bahis": 2796,
+ "kosu": 1468,
+ "isabet": 193,
+ "roi": 1.034,
  "ga95": [
-  0.815,
-  1.262
+  0.817,
+  1.263
  ],
  "ulke": {
   "abd": {
-   "bahis": 2057,
-   "roi": 1.052
+   "bahis": 2061,
+   "roi": 1.049
   },
   "birlesik-krallik": {
-   "bahis": 472,
-   "roi": 0.961
+   "bahis": 474,
+   "roi": 0.978
   },
   "fransa": {
    "bahis": 99,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3621,
-  "kosu": 1443,
+  "bahis": 3630,
+  "kosu": 1446,
   "isabet": 346,
-  "roi": 0.729,
+  "roi": 0.727,
   "ga95": [
-   0.606,
-   0.87
+   0.605,
+   0.867
   ]
  },
  "bahis_t1": {
-  "bahis": 3673,
-  "kosu": 1431,
+  "bahis": 3681,
+  "kosu": 1434,
   "isabet": 367,
-  "roi": 0.735,
+  "roi": 0.734,
   "ga95": [
-   0.601,
-   0.883
+   0.599,
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 3708,
-  "kosu": 1410,
+  "bahis": 3717,
+  "kosu": 1413,
   "isabet": 393,
-  "roi": 0.739,
+  "roi": 0.737,
   "ga95": [
-   0.621,
-   0.869
+   0.62,
+   0.867
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 10,
-   "at": "ROCKIES BALBOA",
-   "q": 0.026,
-   "g": 49.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "SUGOI",
-   "q": 0.231,
-   "g": 5.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "BY LA RINA",
-   "q": 0.193,
-   "g": 9.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "UNA MADIBA",
-   "q": 0.025,
-   "g": 52.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "ROMALA",
-   "q": 0.059,
-   "g": 26.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "MUIR WOODS",
-   "q": 0.144,
-   "g": 9.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Turfway Park",
@@ -274,6 +220,42 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "MISS MARENGA",
+   "q": 0.037,
+   "g": 39.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "KAT STORMY",
+   "q": 0.14,
+   "g": 12.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "EXTRAVAGANT",
+   "q": 0.11,
+   "g": 16.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 2,
+   "at": "PAM PAM",
+   "q": 0.131,
+   "g": 12.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "ANNIE SIOUX",
@@ -423,6 +405,24 @@
    "at": "VIKING GLORY",
    "q": 0.043,
    "g": 34.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "COSMIC CLARETS",
+   "q": 0.188,
+   "g": 10.15,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "COOL DOC BOY",
+   "q": 0.065,
+   "g": 23.05,
    "kazandi": false
   }
  ]
