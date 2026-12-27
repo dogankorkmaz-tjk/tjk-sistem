@@ -1,13 +1,13 @@
 {
- "uretim": "2026-12-27 14:47 UTC",
- "kayitli_kosu": 4323,
- "eslesmeyen_kosu": 2866,
+ "uretim": "2026-12-27 15:13 UTC",
+ "kayitli_kosu": 4329,
+ "eslesmeyen_kosu": 2871,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2768,
- "kosu": 1457,
+ "bahis": 2769,
+ "kosu": 1458,
  "isabet": 191,
- "roi": 1.034,
+ "roi": 1.033,
  "ga95": [
   0.815,
   1.263
@@ -18,8 +18,8 @@
    "roi": 1.046
   },
   "birlesik-krallik": {
-   "bahis": 458,
-   "roi": 0.99
+   "bahis": 459,
+   "roi": 0.988
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3586,
-  "kosu": 1435,
+  "bahis": 3590,
+  "kosu": 1436,
   "isabet": 342,
-  "roi": 0.727,
+  "roi": 0.726,
   "ga95": [
-   0.603,
-   0.869
+   0.602,
+   0.867
   ]
  },
  "bahis_t1": {
-  "bahis": 3638,
-  "kosu": 1423,
+  "bahis": 3642,
+  "kosu": 1424,
   "isabet": 363,
-  "roi": 0.734,
+  "roi": 0.733,
   "ga95": [
-   0.597,
-   0.883
+   0.596,
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 3668,
-  "kosu": 1402,
+  "bahis": 3672,
+  "kosu": 1403,
   "isabet": 389,
-  "roi": 0.738,
+  "roi": 0.737,
   "ga95": [
-   0.62,
-   0.87
+   0.619,
+   0.868
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Oaklawn Park",
-   "kosu": 2,
-   "at": "CHARMIT",
-   "q": 0.22,
-   "g": 7.2,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Oaklawn Park",
@@ -423,6 +414,15 @@
    "at": "MR TONY",
    "q": 0.076,
    "g": 20.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 2,
+   "at": "STARLIGHT MUSIC",
+   "q": 0.058,
+   "g": 33.35,
    "kazandi": false
   }
  ]
