@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 20:25 UTC",
- "kayitli_kosu": 4400,
- "eslesmeyen_kosu": 2914,
+ "uretim": "2026-12-27 20:41 UTC",
+ "kayitli_kosu": 4406,
+ "eslesmeyen_kosu": 2917,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2842,
- "kosu": 1486,
+ "bahis": 2846,
+ "kosu": 1489,
  "isabet": 198,
- "roi": 1.052,
+ "roi": 1.05,
  "ga95": [
   0.837,
-  1.274
+  1.272
  ],
  "ulke": {
   "abd": {
-   "bahis": 2107,
-   "roi": 1.073
+   "bahis": 2111,
+   "roi": 1.071
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3674,
-  "kosu": 1464,
-  "isabet": 349,
-  "roi": 0.74,
+  "bahis": 3682,
+  "kosu": 1467,
+  "isabet": 353,
+  "roi": 0.743,
   "ga95": [
-   0.615,
-   0.88
+   0.618,
+   0.885
   ]
  },
  "bahis_t1": {
-  "bahis": 3726,
-  "kosu": 1452,
-  "isabet": 372,
-  "roi": 0.749,
+  "bahis": 3737,
+  "kosu": 1455,
+  "isabet": 374,
+  "roi": 0.75,
   "ga95": [
-   0.617,
-   0.899
+   0.618,
+   0.9
   ]
  },
  "bahis_t3": {
-  "bahis": 3754,
-  "kosu": 1431,
-  "isabet": 397,
+  "bahis": 3772,
+  "kosu": 1434,
+  "isabet": 401,
   "roi": 0.752,
   "ga95": [
-   0.634,
+   0.635,
    0.883
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "NIAGARA SKYLINE",
-   "q": 0.112,
-   "g": 15.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Laurel Park",
@@ -190,6 +181,15 @@
    "q": 0.162,
    "g": 11.0,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 8,
+   "at": "G Q WORTHY",
+   "q": 0.074,
+   "g": 23.95,
+   "kazandi": false
   },
   {
    "gun": "2026-12-27",
