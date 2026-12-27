@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 20:41 UTC",
- "kayitli_kosu": 4406,
- "eslesmeyen_kosu": 2917,
+ "uretim": "2026-12-27 20:55 UTC",
+ "kayitli_kosu": 4409,
+ "eslesmeyen_kosu": 2918,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2846,
- "kosu": 1489,
+ "bahis": 2852,
+ "kosu": 1491,
  "isabet": 198,
- "roi": 1.05,
+ "roi": 1.048,
  "ga95": [
-  0.837,
-  1.272
+  0.835,
+  1.27
  ],
  "ulke": {
   "abd": {
-   "bahis": 2111,
-   "roi": 1.071
+   "bahis": 2117,
+   "roi": 1.068
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3682,
-  "kosu": 1467,
-  "isabet": 353,
-  "roi": 0.743,
+  "bahis": 3686,
+  "kosu": 1469,
+  "isabet": 351,
+  "roi": 0.741,
   "ga95": [
-   0.618,
-   0.885
+   0.616,
+   0.881
   ]
  },
  "bahis_t1": {
-  "bahis": 3737,
-  "kosu": 1455,
-  "isabet": 374,
-  "roi": 0.75,
+  "bahis": 3738,
+  "kosu": 1457,
+  "isabet": 373,
+  "roi": 0.748,
   "ga95": [
-   0.618,
-   0.9
+   0.617,
+   0.897
   ]
  },
  "bahis_t3": {
-  "bahis": 3772,
-  "kosu": 1434,
-  "isabet": 401,
-  "roi": 0.752,
+  "bahis": 3764,
+  "kosu": 1436,
+  "isabet": 398,
+  "roi": 0.751,
   "ga95": [
-   0.635,
-   0.883
+   0.633,
+   0.882
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 2,
-   "at": "PAM PAM",
-   "q": 0.131,
-   "g": 12.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "PEPPA PEPPA",
-   "q": 0.132,
-   "g": 13.4,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Laurel Park",
-   "kosu": 3,
-   "at": "TAKE ON THE JEWELS",
-   "q": 0.038,
-   "g": 34.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Laurel Park",
@@ -252,6 +225,33 @@
    "at": "BARBRATINA",
    "q": 0.038,
    "g": 66.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "GA MO TAK",
+   "q": 0.043,
+   "g": 44.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "MYRA'S BOY",
+   "q": 0.198,
+   "g": 9.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "DEVIL'S MISCHIEF",
+   "q": 0.022,
+   "g": 118.45,
    "kazandi": false
   },
   {
