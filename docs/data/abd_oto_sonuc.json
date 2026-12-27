@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 18:36 UTC",
- "kayitli_kosu": 4366,
- "eslesmeyen_kosu": 2897,
+ "uretim": "2026-12-27 18:52 UTC",
+ "kayitli_kosu": 4373,
+ "eslesmeyen_kosu": 2901,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2798,
- "kosu": 1469,
+ "bahis": 2807,
+ "kosu": 1472,
  "isabet": 194,
- "roi": 1.038,
+ "roi": 1.034,
  "ga95": [
-  0.821,
-  1.265
+  0.82,
+  1.263
  ],
  "ulke": {
   "abd": {
-   "bahis": 2063,
-   "roi": 1.055
+   "bahis": 2072,
+   "roi": 1.05
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3632,
-  "kosu": 1447,
-  "isabet": 347,
-  "roi": 0.73,
+  "bahis": 3643,
+  "kosu": 1450,
+  "isabet": 348,
+  "roi": 0.729,
   "ga95": [
    0.607,
-   0.871
+   0.868
   ]
  },
  "bahis_t1": {
-  "bahis": 3683,
-  "kosu": 1435,
-  "isabet": 368,
-  "roi": 0.737,
+  "bahis": 3699,
+  "kosu": 1438,
+  "isabet": 370,
+  "roi": 0.736,
   "ga95": [
-   0.603,
-   0.886
+   0.602,
+   0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 3719,
-  "kosu": 1414,
-  "isabet": 394,
-  "roi": 0.74,
+  "bahis": 3732,
+  "kosu": 1417,
+  "isabet": 395,
+  "roi": 0.739,
   "ga95": [
-   0.623,
-   0.87
+   0.622,
+   0.868
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Turfway Park",
-   "kosu": 3,
-   "at": "OH PLEASE",
-   "q": 0.091,
-   "g": 56.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "ROGUE IMPERIAL",
-   "q": 0.196,
-   "g": 8.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "BETTER YET",
-   "q": 0.24,
-   "g": 6.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "CUBAN CLOUD",
-   "q": 0.313,
-   "g": 6.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "DAZZLING HAZE",
-   "q": 0.112,
-   "g": 13.4,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "ADDARELLA",
-   "q": 0.053,
-   "g": 26.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "WITCH HUNTER",
-   "q": 0.176,
-   "g": 9.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "NEW MOON",
-   "q": 0.086,
-   "g": 18.8,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "THEORIZE",
-   "q": 0.048,
-   "g": 45.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Belmont Park",
@@ -229,6 +148,60 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "BILLY WHITE SHOES",
+   "q": 0.035,
+   "g": 51.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "YOHEDA MONEY MAKER",
+   "q": 0.035,
+   "g": 39.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "LAUREL VALLEY",
+   "q": 0.207,
+   "g": 9.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "WHITBY",
+   "q": 0.066,
+   "g": 25.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "SPIRIT OF JAMAICA",
+   "q": 0.056,
+   "g": 39.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "AMERICAN POPSTAR",
+   "q": 0.043,
+   "g": 32.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Laurel Park",
    "kosu": 2,
    "at": "PAM PAM",
@@ -252,6 +225,33 @@
    "at": "TAKE ON THE JEWELS",
    "q": 0.038,
    "g": 34.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 4,
+   "at": "CHOWSER",
+   "q": 0.14,
+   "g": 9.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 4,
+   "at": "ENZO",
+   "q": 0.12,
+   "g": 11.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Laurel Park",
+   "kosu": 4,
+   "at": "START TAPPIN",
+   "q": 0.052,
+   "g": 34.5,
    "kazandi": false
   },
   {
