@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-27 15:13 UTC",
- "kayitli_kosu": 4329,
- "eslesmeyen_kosu": 2871,
+ "uretim": "2026-12-27 15:40 UTC",
+ "kayitli_kosu": 4334,
+ "eslesmeyen_kosu": 2875,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2769,
- "kosu": 1458,
+ "bahis": 2771,
+ "kosu": 1459,
  "isabet": 191,
- "roi": 1.033,
+ "roi": 1.032,
  "ga95": [
-  0.815,
+  0.814,
   1.263
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 1.046
   },
   "birlesik-krallik": {
-   "bahis": 459,
-   "roi": 0.988
+   "bahis": 461,
+   "roi": 0.984
   },
   "fransa": {
    "bahis": 99,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3590,
-  "kosu": 1436,
-  "isabet": 342,
+  "bahis": 3597,
+  "kosu": 1437,
+  "isabet": 343,
   "roi": 0.726,
   "ga95": [
    0.602,
@@ -45,9 +45,9 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3642,
-  "kosu": 1424,
-  "isabet": 363,
+  "bahis": 3649,
+  "kosu": 1425,
+  "isabet": 364,
   "roi": 0.733,
   "ga95": [
    0.596,
@@ -55,9 +55,9 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3672,
-  "kosu": 1403,
-  "isabet": 389,
+  "bahis": 3679,
+  "kosu": 1404,
+  "isabet": 390,
   "roi": 0.737,
   "ga95": [
    0.619,
@@ -65,24 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Oaklawn Park",
-   "kosu": 2,
-   "at": "NOT FOR EVERYONE",
-   "q": 0.171,
-   "g": 17.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Oaklawn Park",
-   "kosu": 2,
-   "at": "SWEET ZIP",
-   "q": 0.048,
-   "g": 36.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Oaklawn Park",
@@ -423,6 +405,24 @@
    "at": "STARLIGHT MUSIC",
    "q": 0.058,
    "g": 33.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "CORDUROY",
+   "q": 0.025,
+   "g": 52.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "AKRIVOS",
+   "q": 0.065,
+   "g": 20.7,
    "kazandi": false
   }
  ]
