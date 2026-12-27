@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-27 17:22 UTC",
- "kayitli_kosu": 4352,
- "eslesmeyen_kosu": 2889,
+ "uretim": "2026-12-27 17:49 UTC",
+ "kayitli_kosu": 4356,
+ "eslesmeyen_kosu": 2891,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2786,
- "kosu": 1463,
+ "bahis": 2790,
+ "kosu": 1465,
  "isabet": 192,
- "roi": 1.034,
+ "roi": 1.032,
  "ga95": [
-  0.817,
-  1.263
+  0.815,
+  1.262
  ],
  "ulke": {
   "abd": {
-   "bahis": 2055,
-   "roi": 1.053
+   "bahis": 2057,
+   "roi": 1.052
   },
   "birlesik-krallik": {
-   "bahis": 470,
-   "roi": 0.965
+   "bahis": 472,
+   "roi": 0.961
   },
   "fransa": {
    "bahis": 99,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3612,
-  "kosu": 1441,
-  "isabet": 345,
+  "bahis": 3621,
+  "kosu": 1443,
+  "isabet": 346,
   "roi": 0.729,
   "ga95": [
    0.606,
@@ -45,62 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3663,
-  "kosu": 1429,
-  "isabet": 366,
-  "roi": 0.736,
+  "bahis": 3673,
+  "kosu": 1431,
+  "isabet": 367,
+  "roi": 0.735,
   "ga95": [
    0.601,
-   0.885
+   0.883
   ]
  },
  "bahis_t3": {
-  "bahis": 3695,
-  "kosu": 1408,
-  "isabet": 392,
-  "roi": 0.74,
+  "bahis": 3708,
+  "kosu": 1410,
+  "isabet": 393,
+  "roi": 0.739,
   "ga95": [
    0.621,
-   0.871
+   0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 6,
-   "at": "MASHALLAH",
-   "q": 0.195,
-   "g": 6.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 6,
-   "at": "KINZLEE'SCHARISMA",
-   "q": 0.025,
-   "g": 72.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 6,
-   "at": "SOMERSET WEST",
-   "q": 0.111,
-   "g": 18.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Santa Anita",
-   "kosu": 7,
-   "at": "ON THE WHIM",
-   "q": 0.262,
-   "g": 6.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Santa Anita",
@@ -292,6 +256,24 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "HAUNTRESS",
+   "q": 0.025,
+   "g": 61.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "Y'ALLREADYFORTHIS",
+   "q": 0.07,
+   "g": 30.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Wolverhampton",
    "kosu": 1,
    "at": "ANNIE SIOUX",
@@ -423,6 +405,24 @@
    "at": "SCENARIO",
    "q": 0.065,
    "g": 77.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "DAONETHATGOTAWAY",
+   "q": 0.053,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "VIKING GLORY",
+   "q": 0.043,
+   "g": 34.45,
    "kazandi": false
   }
  ]
