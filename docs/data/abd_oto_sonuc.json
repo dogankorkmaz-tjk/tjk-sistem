@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 18:52 UTC",
- "kayitli_kosu": 4373,
- "eslesmeyen_kosu": 2901,
+ "uretim": "2026-12-27 19:09 UTC",
+ "kayitli_kosu": 4378,
+ "eslesmeyen_kosu": 2904,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2807,
- "kosu": 1472,
+ "bahis": 2812,
+ "kosu": 1474,
  "isabet": 194,
- "roi": 1.034,
+ "roi": 1.032,
  "ga95": [
-  0.82,
-  1.263
+  0.817,
+  1.259
  ],
  "ulke": {
   "abd": {
-   "bahis": 2072,
-   "roi": 1.05
+   "bahis": 2077,
+   "roi": 1.048
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3643,
-  "kosu": 1450,
-  "isabet": 348,
-  "roi": 0.729,
+  "bahis": 3646,
+  "kosu": 1452,
+  "isabet": 347,
+  "roi": 0.728,
   "ga95": [
-   0.607,
-   0.868
+   0.606,
+   0.866
   ]
  },
  "bahis_t1": {
-  "bahis": 3699,
-  "kosu": 1438,
-  "isabet": 370,
-  "roi": 0.736,
+  "bahis": 3700,
+  "kosu": 1440,
+  "isabet": 369,
+  "roi": 0.734,
   "ga95": [
-   0.602,
-   0.883
+   0.601,
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 3732,
-  "kosu": 1417,
-  "isabet": 395,
-  "roi": 0.739,
+  "bahis": 3730,
+  "kosu": 1419,
+  "isabet": 394,
+  "roi": 0.738,
   "ga95": [
-   0.622,
-   0.868
+   0.621,
+   0.867
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "MENDEE",
-   "q": 0.172,
-   "g": 22.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "LET DEM HAVE IT",
-   "q": 0.025,
-   "g": 92.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "SERENIQUE",
-   "q": 0.086,
-   "g": 18.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "FULL OF TACT",
-   "q": 0.129,
-   "g": 10.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "HAUNTRESS",
-   "q": 0.025,
-   "g": 61.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Belmont Park",
@@ -180,6 +135,51 @@
    "at": "WHITBY",
    "q": 0.066,
    "g": 25.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "SOLO SAINT",
+   "q": 0.03,
+   "g": 47.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "NAME YOUR MARTINI",
+   "q": 0.058,
+   "g": 79.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "J BUCK",
+   "q": 0.102,
+   "g": 25.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "INSTAGRAND SLAMM",
+   "q": 0.065,
+   "g": 34.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "SHELLIEHASMONEY",
+   "q": 0.187,
+   "g": 16.55,
    "kazandi": false
   },
   {
