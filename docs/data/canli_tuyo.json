@@ -2,7 +2,11 @@
  "bas": "2026-12-25",
  "hedef": 100,
  "surpriz": {
-  "n": 0
+  "n": 2,
+  "kazanan": 0,
+  "piyasa": 0.0677,
+  "fark": -0.0677,
+  "donus": 0.0
  },
  "yeni": {
   "n": 1,
@@ -12,18 +16,18 @@
   "donus": 0.0
  },
  "korunan": {
-  "n": 2,
-  "kazanan": 0,
-  "piyasa": 0.2247,
-  "fark": -0.2247,
-  "donus": 0.0
+  "n": 9,
+  "kazanan": 1,
+  "piyasa": 0.1463,
+  "fark": -0.0352,
+  "donus": 0.433
  },
  "dusen": {
-  "n": 3,
+  "n": 6,
   "kazanan": 2,
-  "piyasa": 0.2369,
-  "fark": 0.4298,
-  "donus": 1.883
+  "piyasa": 0.2156,
+  "fark": 0.1177,
+  "donus": 0.942
  },
  "karar": null
 }

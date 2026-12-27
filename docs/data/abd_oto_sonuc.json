@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 00:02 UTC",
- "kayitli_kosu": 4286,
- "eslesmeyen_kosu": 2832,
+ "uretim": "2026-12-27 06:20 UTC",
+ "kayitli_kosu": 4287,
+ "eslesmeyen_kosu": 2831,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2760,
- "kosu": 1454,
+ "bahis": 2765,
+ "kosu": 1456,
  "isabet": 191,
- "roi": 1.037,
+ "roi": 1.035,
  "ga95": [
   0.81,
-  1.265
+  1.261
  ],
  "ulke": {
   "abd": {
-   "bahis": 2044,
-   "roi": 1.049
+   "bahis": 2049,
+   "roi": 1.046
   },
   "birlesik-krallik": {
    "bahis": 455,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3581,
-  "kosu": 1432,
+  "bahis": 3585,
+  "kosu": 1434,
   "isabet": 342,
-  "roi": 0.728,
+  "roi": 0.727,
   "ga95": [
    0.601,
-   0.872
+   0.869
   ]
  },
  "bahis_t1": {
-  "bahis": 3630,
-  "kosu": 1420,
+  "bahis": 3634,
+  "kosu": 1422,
   "isabet": 363,
-  "roi": 0.735,
+  "roi": 0.734,
   "ga95": [
    0.6,
-   0.888
+   0.885
   ]
  },
  "bahis_t3": {
-  "bahis": 3662,
-  "kosu": 1399,
+  "bahis": 3665,
+  "kosu": 1401,
   "isabet": 389,
   "roi": 0.739,
   "ga95": [
-   0.625,
-   0.874
+   0.624,
+   0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 2,
-   "at": "PHANTOM PRINCESS",
-   "q": 0.057,
-   "g": 28.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "PERFECT SUPERNOVA",
-   "q": 0.095,
-   "g": 15.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "GHOSTWRITER",
-   "q": 0.115,
-   "g": 14.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "OLD HARROVIAN",
-   "q": 0.123,
-   "g": 10.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-26",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "TYRRHENIAN SEA",
-   "q": 0.102,
-   "g": 23.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-26",
    "pist": "Lingfield",
@@ -337,6 +292,15 @@
   },
   {
    "gun": "2026-12-26",
+   "pist": "Santa Anita",
+   "kosu": 10,
+   "at": "ROCKIES BALBOA",
+   "q": 0.026,
+   "g": 49.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
    "pist": "Turfway Park",
    "kosu": 1,
    "at": "SUGOI",
@@ -369,6 +333,42 @@
    "at": "ROMALA",
    "q": 0.059,
    "g": 26.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "MUIR WOODS",
+   "q": 0.144,
+   "g": 9.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "STASHU",
+   "q": 0.048,
+   "g": 56.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "PRIME POWER",
+   "q": 0.223,
+   "g": 5.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-26",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "OH PLEASE",
+   "q": 0.091,
+   "g": 56.25,
    "kazandi": false
   },
   {
