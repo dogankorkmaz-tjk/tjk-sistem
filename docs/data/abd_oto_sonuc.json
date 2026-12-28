@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-28 17:22 UTC",
- "kayitli_kosu": 4501,
- "eslesmeyen_kosu": 2988,
+ "uretim": "2026-12-28 17:50 UTC",
+ "kayitli_kosu": 4504,
+ "eslesmeyen_kosu": 2989,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2910,
- "kosu": 1513,
+ "bahis": 2911,
+ "kosu": 1515,
  "isabet": 203,
  "roi": 1.054,
  "ga95": [
   0.844,
-  1.267
+  1.266
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 491,
-   "roi": 0.944
+   "bahis": 492,
+   "roi": 0.942
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3757,
-  "kosu": 1491,
+  "bahis": 3761,
+  "kosu": 1493,
   "isabet": 360,
-  "roi": 0.747,
+  "roi": 0.746,
   "ga95": [
-   0.614,
-   0.885
+   0.613,
+   0.884
   ]
  },
  "bahis_t1": {
-  "bahis": 3802,
-  "kosu": 1479,
+  "bahis": 3806,
+  "kosu": 1481,
   "isabet": 381,
-  "roi": 0.756,
+  "roi": 0.755,
   "ga95": [
-   0.622,
-   0.904
+   0.621,
+   0.903
   ]
  },
  "bahis_t3": {
-  "bahis": 3829,
-  "kosu": 1458,
+  "bahis": 3835,
+  "kosu": 1460,
   "isabet": 407,
-  "roi": 0.753,
+  "roi": 0.752,
   "ga95": [
-   0.641,
-   0.881
+   0.64,
+   0.88
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 4,
-   "at": "CHARACTER",
-   "q": 0.157,
-   "g": 15.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Santa Anita",
@@ -423,6 +414,15 @@
    "at": "AL MUQDAD",
    "q": 0.108,
    "g": 15.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 7,
+   "at": "TARBAT NESS",
+   "q": 0.332,
+   "g": 6.85,
    "kazandi": false
   }
  ]
