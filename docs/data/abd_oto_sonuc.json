@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-28 16:18 UTC",
- "kayitli_kosu": 4496,
+ "uretim": "2026-12-28 16:40 UTC",
+ "kayitli_kosu": 4497,
  "eslesmeyen_kosu": 2985,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2903,
- "kosu": 1511,
+ "bahis": 2909,
+ "kosu": 1512,
  "isabet": 203,
- "roi": 1.057,
+ "roi": 1.054,
  "ga95": [
-  0.847,
-  1.271
+  0.844,
+  1.268
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 484,
-   "roi": 0.958
+   "bahis": 490,
+   "roi": 0.946
   },
   "fransa": {
    "bahis": 99,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3741,
-  "kosu": 1489,
-  "isabet": 359,
-  "roi": 0.747,
+  "bahis": 3751,
+  "kosu": 1490,
+  "isabet": 360,
+  "roi": 0.746,
   "ga95": [
-   0.614,
-   0.886
+   0.612,
+   0.884
   ]
  },
  "bahis_t1": {
-  "bahis": 3786,
-  "kosu": 1477,
-  "isabet": 380,
-  "roi": 0.756,
+  "bahis": 3797,
+  "kosu": 1478,
+  "isabet": 381,
+  "roi": 0.754,
   "ga95": [
-   0.622,
-   0.904
+   0.62,
+   0.902
   ]
  },
  "bahis_t3": {
-  "bahis": 3812,
-  "kosu": 1456,
-  "isabet": 405,
-  "roi": 0.753,
+  "bahis": 3822,
+  "kosu": 1457,
+  "isabet": 406,
+  "roi": 0.752,
   "ga95": [
-   0.64,
-   0.881
+   0.638,
+   0.88
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "MISS CHOCOLATTE",
-   "q": 0.121,
-   "g": 18.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 9,
-   "at": "LIKE A DIAMOND",
-   "q": 0.104,
-   "g": 20.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 3,
-   "at": "GIGGLE GIGGLE",
-   "q": 0.063,
-   "g": 53.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 4,
-   "at": "MAXIFY",
-   "q": 0.196,
-   "g": 6.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 4,
-   "at": "DANG SON",
-   "q": 0.037,
-   "g": 126.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 4,
-   "at": "HAUNTED HOUSE",
-   "q": 0.025,
-   "g": 98.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Santa Anita",
@@ -423,6 +369,60 @@
    "at": "MIDYAN",
    "q": 0.065,
    "g": 88.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "GOOD BYE GIRL",
+   "q": 0.05,
+   "g": 39.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "JALAPENO GAL",
+   "q": 0.132,
+   "g": 11.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "RUBY PUNCH",
+   "q": 0.057,
+   "g": 40.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "KISS OF LIFE",
+   "q": 0.214,
+   "g": 7.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "MISS MMMMM",
+   "q": 0.107,
+   "g": 18.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "SAXY LASS",
+   "q": 0.033,
+   "g": 58.05,
    "kazandi": false
   }
  ]
