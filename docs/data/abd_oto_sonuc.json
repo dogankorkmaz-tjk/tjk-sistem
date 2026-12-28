@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-28 18:50 UTC",
- "kayitli_kosu": 4512,
- "eslesmeyen_kosu": 2994,
+ "uretim": "2026-12-28 19:07 UTC",
+ "kayitli_kosu": 4515,
+ "eslesmeyen_kosu": 2995,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2913,
- "kosu": 1518,
- "isabet": 203,
- "roi": 1.053,
+ "bahis": 2922,
+ "kosu": 1520,
+ "isabet": 204,
+ "roi": 1.052,
  "ga95": [
-  0.843,
+  0.842,
   1.266
  ],
  "ulke": {
   "abd": {
-   "bahis": 2160,
-   "roi": 1.083
+   "bahis": 2169,
+   "roi": 1.082
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3764,
-  "kosu": 1496,
+  "bahis": 3765,
+  "kosu": 1498,
   "isabet": 360,
-  "roi": 0.746,
+  "roi": 0.745,
   "ga95": [
-   0.613,
+   0.612,
    0.883
   ]
  },
  "bahis_t1": {
-  "bahis": 3811,
-  "kosu": 1484,
+  "bahis": 3812,
+  "kosu": 1486,
   "isabet": 381,
   "roi": 0.754,
   "ga95": [
@@ -55,97 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3839,
-  "kosu": 1463,
+  "bahis": 3840,
+  "kosu": 1465,
   "isabet": 408,
   "roi": 0.752,
   "ga95": [
-   0.64,
+   0.639,
    0.88
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 5,
-   "at": "STRIKE IT SOLO",
-   "q": 0.382,
-   "g": 4.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "ANNIE SIOUX",
-   "q": 0.056,
-   "g": 23.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "COORAMOOK",
-   "q": 0.049,
-   "g": 34.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 1,
-   "at": "MR TONY",
-   "q": 0.076,
-   "g": 20.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 2,
-   "at": "STARLIGHT MUSIC",
-   "q": 0.058,
-   "g": 33.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "CORDUROY",
-   "q": 0.025,
-   "g": 52.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "AKRIVOS",
-   "q": 0.065,
-   "g": 20.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "CONSORTIUM",
-   "q": 0.074,
-   "g": 26.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 4,
-   "at": "SEA THE DIFFERENCE",
-   "q": 0.031,
-   "g": 49.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Wolverhampton",
@@ -247,6 +166,51 @@
   },
   {
    "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "MISS SHANE",
+   "q": 0.091,
+   "g": 38.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "BULLETPROOF BESS",
+   "q": 0.272,
+   "g": 6.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "MY ROYAL PRINCESS",
+   "q": 0.063,
+   "g": 67.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "PEACE OF JUSTICE",
+   "q": 0.136,
+   "g": 12.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 1,
+   "at": "SHOW RESPECT",
+   "q": 0.148,
+   "g": 22.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
    "pist": "Mahoning Valley",
    "kosu": 2,
    "at": "IMMIGRANT SON",
@@ -261,6 +225,42 @@
    "at": "TIMESATAPPIN",
    "q": 0.049,
    "g": 30.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "CAMPAIGN MISCHIEF",
+   "q": 0.117,
+   "g": 14.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "GLITTER QUEEN",
+   "q": 0.091,
+   "g": 19.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "CODE NAME MAISIE",
+   "q": 0.075,
+   "g": 18.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "HIGHER WISH",
+   "q": 0.182,
+   "g": 23.65,
    "kazandi": false
   },
   {
