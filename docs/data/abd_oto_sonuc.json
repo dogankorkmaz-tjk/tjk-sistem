@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-28 14:25 UTC",
- "kayitli_kosu": 4472,
- "eslesmeyen_kosu": 2964,
+ "uretim": "2026-12-28 14:42 UTC",
+ "kayitli_kosu": 4478,
+ "eslesmeyen_kosu": 2969,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2897,
- "kosu": 1508,
+ "bahis": 2900,
+ "kosu": 1509,
  "isabet": 203,
- "roi": 1.059,
+ "roi": 1.058,
  "ga95": [
   0.847,
-  1.275
+  1.272
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 478,
-   "roi": 0.97
+   "bahis": 481,
+   "roi": 0.964
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3726,
-  "kosu": 1486,
-  "isabet": 357,
-  "roi": 0.75,
+  "bahis": 3731,
+  "kosu": 1487,
+  "isabet": 358,
+  "roi": 0.749,
   "ga95": [
-   0.616,
+   0.615,
    0.888
   ]
  },
  "bahis_t1": {
-  "bahis": 3773,
-  "kosu": 1474,
+  "bahis": 3777,
+  "kosu": 1475,
   "isabet": 379,
   "roi": 0.758,
   "ga95": [
-   0.625,
+   0.623,
    0.905
   ]
  },
  "bahis_t3": {
-  "bahis": 3797,
-  "kosu": 1453,
-  "isabet": 403,
-  "roi": 0.756,
+  "bahis": 3802,
+  "kosu": 1454,
+  "isabet": 404,
+  "roi": 0.755,
   "ga95": [
    0.643,
-   0.885
+   0.884
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "ADMIRAL HALL",
-   "q": 0.146,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "CLAMPETT",
-   "q": 0.24,
-   "g": 9.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 7,
-   "at": "SHIPSATIONAL",
-   "q": 0.168,
-   "g": 13.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Oaklawn Park",
@@ -423,6 +396,33 @@
    "at": "EIGHTY EIGHT",
    "q": 0.355,
    "g": 5.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "BASSENTHWAITE",
+   "q": 0.052,
+   "g": 36.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "TOOLATETONEGOTIATE",
+   "q": 0.195,
+   "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "ALLIGATOR ALLEY",
+   "q": 0.159,
+   "g": 8.7,
    "kazandi": false
   }
  ]
