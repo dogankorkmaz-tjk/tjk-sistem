@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-28 20:38 UTC",
- "kayitli_kosu": 4525,
- "eslesmeyen_kosu": 3000,
+ "uretim": "2026-12-28 21:03 UTC",
+ "kayitli_kosu": 4526,
+ "eslesmeyen_kosu": 2999,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2933,
- "kosu": 1525,
+ "bahis": 2935,
+ "kosu": 1527,
  "isabet": 205,
- "roi": 1.059,
+ "roi": 1.058,
  "ga95": [
   0.849,
   1.271
  ],
  "ulke": {
   "abd": {
-   "bahis": 2180,
-   "roi": 1.091
+   "bahis": 2182,
+   "roi": 1.09
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3777,
-  "kosu": 1503,
+  "bahis": 3779,
+  "kosu": 1505,
   "isabet": 362,
   "roi": 0.745,
   "ga95": [
-   0.613,
+   0.612,
    0.882
   ]
  },
  "bahis_t1": {
-  "bahis": 3821,
-  "kosu": 1491,
+  "bahis": 3824,
+  "kosu": 1493,
   "isabet": 384,
-  "roi": 0.755,
+  "roi": 0.754,
   "ga95": [
-   0.622,
+   0.621,
    0.902
   ]
  },
  "bahis_t3": {
-  "bahis": 3853,
-  "kosu": 1470,
+  "bahis": 3855,
+  "kosu": 1472,
   "isabet": 411,
   "roi": 0.759,
   "ga95": [
    0.649,
-   0.888
+   0.887
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "MISS SHANE",
-   "q": 0.091,
-   "g": 38.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "BULLETPROOF BESS",
-   "q": 0.272,
-   "g": 6.5,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -153,6 +135,24 @@
    "at": "SELAH BREEZE",
    "q": 0.124,
    "g": 55.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "BRITTANY'S DREAM",
+   "q": 0.149,
+   "g": 12.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 4,
+   "at": "Z Z'S PRINCE",
+   "q": 0.091,
+   "g": 43.0,
    "kazandi": false
   },
   {
