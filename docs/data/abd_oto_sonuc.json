@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-28 18:29 UTC",
- "kayitli_kosu": 4510,
- "eslesmeyen_kosu": 2993,
+ "uretim": "2026-12-28 18:50 UTC",
+ "kayitli_kosu": 4512,
+ "eslesmeyen_kosu": 2994,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2912,
- "kosu": 1517,
+ "bahis": 2913,
+ "kosu": 1518,
  "isabet": 203,
  "roi": 1.053,
  "ga95": [
@@ -14,8 +14,8 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2159,
-   "roi": 1.084
+   "bahis": 2160,
+   "roi": 1.083
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3762,
-  "kosu": 1495,
+  "bahis": 3764,
+  "kosu": 1496,
   "isabet": 360,
   "roi": 0.746,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3809,
-  "kosu": 1483,
+  "bahis": 3811,
+  "kosu": 1484,
   "isabet": 381,
   "roi": 0.754,
   "ga95": [
@@ -55,8 +55,8 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3836,
-  "kosu": 1462,
+  "bahis": 3839,
+  "kosu": 1463,
   "isabet": 408,
   "roi": 0.752,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Santa Anita",
-   "kosu": 5,
-   "at": "COLONEL SLADE",
-   "q": 0.12,
-   "g": 30.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Santa Anita",
@@ -261,6 +252,15 @@
    "at": "IMMIGRANT SON",
    "q": 0.267,
    "g": 15.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "TIMESATAPPIN",
+   "q": 0.049,
+   "g": 30.5,
    "kazandi": false
   },
   {
