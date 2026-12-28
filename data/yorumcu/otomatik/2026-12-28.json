@@ -1,0 +1,214 @@
+{
+ "tarih": "2026-12-28",
+ "kuponlar": {
+  "fenomen-tilki|bursa|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "HOLD ON TO LIFE",
+   "altili": "Bursa II. Altılı Ganyan",
+   "hip": "bursa",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     4,
+     1,
+     2,
+     3,
+     10,
+     9,
+     5,
+     7,
+     11,
+     8,
+     12
+    ],
+    [
+     4,
+     1,
+     6,
+     10,
+     2,
+     3,
+     11,
+     5,
+     8,
+     7,
+     9
+    ],
+    [
+     2,
+     3,
+     7,
+     1,
+     6,
+     5,
+     8,
+     4
+    ],
+    [
+     1,
+     3,
+     8,
+     6,
+     4,
+     7,
+     2,
+     5
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "ilk_gorulme": "21:12:34"
+  },
+  "editorun-kuponu|bursa|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "SİRENE",
+   "altili": "Bursa II. Altılı Ganyan",
+   "hip": "bursa",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     4,
+     1,
+     2,
+     3,
+     10,
+     9,
+     11,
+     7,
+     5,
+     8,
+     12
+    ],
+    [
+     1,
+     4,
+     6,
+     10,
+     3,
+     2,
+     11,
+     8,
+     5,
+     7,
+     9
+    ],
+    [
+     2,
+     7,
+     3,
+     1,
+     8,
+     6,
+     5,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     7,
+     8,
+     6,
+     1,
+     4,
+     2,
+     10,
+     5,
+     11,
+     9,
+     3
+    ],
+    [
+     7
+    ]
+   ],
+   "ilk_gorulme": "21:12:34"
+  },
+  "hipodrom-guzeli|bursa|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "ROSİCAN",
+   "altili": "Bursa II. Altılı Ganyan",
+   "hip": "bursa",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     4
+    ],
+    [
+     1,
+     4,
+     6,
+     10,
+     2,
+     3,
+     11,
+     5,
+     8,
+     7,
+     9
+    ],
+    [
+     2,
+     3,
+     7,
+     1,
+     6,
+     8,
+     5,
+     4
+    ],
+    [
+     1,
+     3,
+     6,
+     8,
+     4,
+     7,
+     2,
+     5
+    ],
+    [
+     7,
+     8,
+     2,
+     1,
+     6,
+     4,
+     5,
+     10,
+     11,
+     9,
+     3
+    ],
+    [
+     9
+    ]
+   ],
+   "ilk_gorulme": "21:12:34"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|bursa|6": {
+   "ad": "SPRINTMASTER",
+   "at": "THE KING SIAYER",
+   "hip": "bursa",
+   "kosu": 6,
+   "ilk_gorulme": "21:12:34"
+  },
+  "BEYGİRBOOSTER|bursa|9": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "CANASİLİM",
+   "hip": "bursa",
+   "kosu": 9,
+   "ilk_gorulme": "21:12:34"
+  }
+ },
+ "degisiklik": []
+}
