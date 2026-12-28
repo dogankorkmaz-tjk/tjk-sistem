@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-27 22:00 UTC",
- "kayitli_kosu": 4427,
- "eslesmeyen_kosu": 2927,
+ "uretim": "2026-12-28 01:28 UTC",
+ "kayitli_kosu": 4436,
+ "eslesmeyen_kosu": 2929,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2880,
- "kosu": 1500,
- "isabet": 201,
- "roi": 1.054,
+ "bahis": 2893,
+ "kosu": 1507,
+ "isabet": 203,
+ "roi": 1.06,
  "ga95": [
-  0.839,
-  1.273
+  0.842,
+  1.282
  ],
  "ulke": {
   "abd": {
-   "bahis": 2145,
-   "roi": 1.076
+   "bahis": 2158,
+   "roi": 1.084
   },
   "birlesik-krallik": {
    "bahis": 474,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3706,
-  "kosu": 1478,
-  "isabet": 354,
-  "roi": 0.749,
+  "bahis": 3718,
+  "kosu": 1485,
+  "isabet": 359,
+  "roi": 0.753,
   "ga95": [
-   0.621,
-   0.892
+   0.622,
+   0.898
   ]
  },
  "bahis_t1": {
-  "bahis": 3753,
-  "kosu": 1466,
-  "isabet": 376,
-  "roi": 0.758,
+  "bahis": 3771,
+  "kosu": 1473,
+  "isabet": 380,
+  "roi": 0.76,
   "ga95": [
-   0.622,
-   0.911
+   0.623,
+   0.913
   ]
  },
  "bahis_t3": {
-  "bahis": 3774,
-  "kosu": 1445,
-  "isabet": 400,
-  "roi": 0.755,
+  "bahis": 3801,
+  "kosu": 1452,
+  "isabet": 406,
+  "roi": 0.757,
   "ga95": [
    0.637,
-   0.887
+   0.888
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "MOWINS",
-   "q": 0.213,
-   "g": 28.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 3,
-   "at": "CHIEF BUCKEYE",
-   "q": 0.031,
-   "g": 49.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 4,
-   "at": "BARBRATINA",
-   "q": 0.038,
-   "g": 66.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "GA MO TAK",
-   "q": 0.043,
-   "g": 44.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "MYRA'S BOY",
-   "q": 0.198,
-   "g": 9.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 5,
-   "at": "DEVIL'S MISCHIEF",
-   "q": 0.022,
-   "g": 118.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Oaklawn Park",
@@ -193,6 +139,42 @@
   },
   {
    "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "SASSY KATIE",
+   "q": 0.177,
+   "g": 14.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 8,
+   "at": "ENSORCELL",
+   "q": 0.061,
+   "g": 21.95,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "MISS CHOCOLATTE",
+   "q": 0.121,
+   "g": 18.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "LIKE A DIAMOND",
+   "q": 0.104,
+   "g": 20.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
    "pist": "Santa Anita",
    "kosu": 3,
    "at": "GIGGLE GIGGLE",
@@ -252,6 +234,24 @@
    "at": "FLIGHT CLUB",
    "q": 0.037,
    "g": 73.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "COLONEL SLADE",
+   "q": 0.12,
+   "g": 30.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-27",
+   "pist": "Santa Anita",
+   "kosu": 5,
+   "at": "STRIKE IT SOLO",
+   "q": 0.382,
+   "g": 4.2,
    "kazandi": false
   },
   {
