@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-28 21:03 UTC",
- "kayitli_kosu": 4526,
+ "uretim": "2026-12-28 21:29 UTC",
+ "kayitli_kosu": 4527,
  "eslesmeyen_kosu": 2999,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2935,
- "kosu": 1527,
+ "bahis": 2937,
+ "kosu": 1528,
  "isabet": 205,
- "roi": 1.058,
+ "roi": 1.057,
  "ga95": [
-  0.849,
-  1.271
+  0.848,
+  1.27
  ],
  "ulke": {
   "abd": {
-   "bahis": 2182,
-   "roi": 1.09
+   "bahis": 2184,
+   "roi": 1.089
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3779,
-  "kosu": 1505,
+  "bahis": 3781,
+  "kosu": 1506,
   "isabet": 362,
-  "roi": 0.745,
+  "roi": 0.744,
   "ga95": [
-   0.612,
+   0.611,
    0.882
   ]
  },
  "bahis_t1": {
-  "bahis": 3824,
-  "kosu": 1493,
+  "bahis": 3827,
+  "kosu": 1494,
   "isabet": 384,
-  "roi": 0.754,
+  "roi": 0.753,
   "ga95": [
-   0.621,
+   0.62,
    0.902
   ]
  },
  "bahis_t3": {
-  "bahis": 3855,
-  "kosu": 1472,
+  "bahis": 3861,
+  "kosu": 1473,
   "isabet": 411,
-  "roi": 0.759,
+  "roi": 0.758,
   "ga95": [
-   0.649,
-   0.887
+   0.647,
+   0.885
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "MY ROYAL PRINCESS",
-   "q": 0.063,
-   "g": 67.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "PEACE OF JUSTICE",
-   "q": 0.136,
-   "g": 12.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -153,6 +135,24 @@
    "at": "Z Z'S PRINCE",
    "q": 0.091,
    "g": 43.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "MALTESE WARRIOR",
+   "q": 0.086,
+   "g": 24.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 5,
+   "at": "SWOOSHHESGONE",
+   "q": 0.086,
+   "g": 17.65,
    "kazandi": false
   },
   {
