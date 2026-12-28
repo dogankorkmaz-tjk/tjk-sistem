@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-28 20:10 UTC",
- "kayitli_kosu": 4522,
+ "uretim": "2026-12-28 20:38 UTC",
+ "kayitli_kosu": 4525,
  "eslesmeyen_kosu": 3000,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2926,
- "kosu": 1522,
+ "bahis": 2933,
+ "kosu": 1525,
  "isabet": 205,
- "roi": 1.061,
+ "roi": 1.059,
  "ga95": [
-  0.851,
-  1.275
+  0.849,
+  1.271
  ],
  "ulke": {
   "abd": {
-   "bahis": 2173,
-   "roi": 1.094
+   "bahis": 2180,
+   "roi": 1.091
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,29 +35,29 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3767,
-  "kosu": 1500,
-  "isabet": 361,
-  "roi": 0.746,
+  "bahis": 3777,
+  "kosu": 1503,
+  "isabet": 362,
+  "roi": 0.745,
   "ga95": [
    0.613,
-   0.883
+   0.882
   ]
  },
  "bahis_t1": {
-  "bahis": 3812,
-  "kosu": 1488,
-  "isabet": 383,
+  "bahis": 3821,
+  "kosu": 1491,
+  "isabet": 384,
   "roi": 0.755,
   "ga95": [
    0.622,
-   0.903
+   0.902
   ]
  },
  "bahis_t3": {
-  "bahis": 3844,
-  "kosu": 1467,
-  "isabet": 410,
+  "bahis": 3853,
+  "kosu": 1470,
+  "isabet": 411,
   "roi": 0.759,
   "ga95": [
    0.649,
@@ -65,69 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "FOOLS RUSH IN",
-   "q": 0.04,
-   "g": 47.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "CLASINA",
-   "q": 0.04,
-   "g": 64.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "SCENARIO",
-   "q": 0.065,
-   "g": 77.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "DAONETHATGOTAWAY",
-   "q": 0.053,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "VIKING GLORY",
-   "q": 0.043,
-   "g": 34.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "COSMIC CLARETS",
-   "q": 0.188,
-   "g": 10.15,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "COOL DOC BOY",
-   "q": 0.065,
-   "g": 23.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -171,6 +108,51 @@
    "at": "SHOW RESPECT",
    "q": 0.148,
    "g": 22.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "FAST JOKER",
+   "q": 0.088,
+   "g": 17.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "VAN GINKEL",
+   "q": 0.176,
+   "g": 7.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 2,
+   "at": "DAY MAN",
+   "q": 0.113,
+   "g": 16.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "BOURBON AND BETH",
+   "q": 0.194,
+   "g": 6.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 3,
+   "at": "SELAH BREEZE",
+   "q": 0.124,
+   "g": 55.15,
    "kazandi": false
   },
   {
@@ -261,6 +243,24 @@
    "at": "GO JOE WON",
    "q": 0.106,
    "g": 12.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 7,
+   "at": "JACOBI",
+   "q": 0.055,
+   "g": 24.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Mahoning Valley",
+   "kosu": 7,
+   "at": "STRIKE PLATE",
+   "q": 0.072,
+   "g": 34.35,
    "kazandi": false
   },
   {
