@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-28 13:56 UTC",
- "kayitli_kosu": 4469,
- "eslesmeyen_kosu": 2962,
+ "uretim": "2026-12-28 14:25 UTC",
+ "kayitli_kosu": 4472,
+ "eslesmeyen_kosu": 2964,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2893,
- "kosu": 1507,
+ "bahis": 2897,
+ "kosu": 1508,
  "isabet": 203,
- "roi": 1.06,
+ "roi": 1.059,
  "ga95": [
-  0.842,
-  1.282
+  0.847,
+  1.275
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 474,
-   "roi": 0.978
+   "bahis": 478,
+   "roi": 0.97
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3718,
-  "kosu": 1485,
+  "bahis": 3726,
+  "kosu": 1486,
   "isabet": 357,
-  "roi": 0.751,
+  "roi": 0.75,
   "ga95": [
-   0.622,
-   0.896
+   0.616,
+   0.888
   ]
  },
  "bahis_t1": {
-  "bahis": 3765,
-  "kosu": 1473,
+  "bahis": 3773,
+  "kosu": 1474,
   "isabet": 379,
-  "roi": 0.76,
+  "roi": 0.758,
   "ga95": [
-   0.623,
-   0.913
+   0.625,
+   0.905
   ]
  },
  "bahis_t3": {
-  "bahis": 3789,
-  "kosu": 1452,
+  "bahis": 3797,
+  "kosu": 1453,
   "isabet": 403,
-  "roi": 0.757,
+  "roi": 0.756,
   "ga95": [
-   0.637,
-   0.889
+   0.643,
+   0.885
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "JACKIE PAPER",
-   "q": 0.038,
-   "g": 32.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "BOSS' DEED",
-   "q": 0.05,
-   "g": 25.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "MILITANT",
-   "q": 0.115,
-   "g": 35.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-27",
-   "pist": "Oaklawn Park",
-   "kosu": 6,
-   "at": "SWAGING",
-   "q": 0.073,
-   "g": 35.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-27",
    "pist": "Oaklawn Park",
@@ -423,6 +387,42 @@
    "at": "COOL DOC BOY",
    "q": 0.065,
    "g": 23.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "SAAHIR",
+   "q": 0.073,
+   "g": 54.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "TRUMPH",
+   "q": 0.016,
+   "g": 132.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "IMOLA",
+   "q": 0.024,
+   "g": 105.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Southwell",
+   "kosu": 1,
+   "at": "EIGHTY EIGHT",
+   "q": 0.355,
+   "g": 5.8,
    "kazandi": false
   }
  ]
