@@ -1,22 +1,22 @@
 {
  "tarih": "2026-12-29",
- "zaman": "2026-12-29 10:31 TR",
+ "zaman": "2026-12-29 10:40 TR",
  "genel": "uyari",
  "kontroller": [
   {
    "ad": "veri: sonuclar",
    "durum": "ok",
-   "detay": "son gün 2026-12-27 (2 gün önce)"
+   "detay": "son gün 2026-12-28 (1 gün önce)"
   },
   {
    "ad": "veri: temiz",
    "durum": "ok",
-   "detay": "son gün 2026-12-27 (2 gün önce)"
+   "detay": "son gün 2026-12-28 (1 gün önce)"
   },
   {
    "ad": "veri: program",
    "durum": "ok",
-   "detay": "son gün 2026-12-27 (2 gün önce)"
+   "detay": "son gün 2026-12-28 (1 gün önce)"
   },
   {
    "ad": "veri: odeme",
@@ -26,7 +26,7 @@
   {
    "ad": "veri: agf",
    "durum": "ok",
-   "detay": "son gün 2026-12-27 (2 gün önce)"
+   "detay": "son gün 2026-12-28 (1 gün önce)"
   },
   {
    "ad": "veri: galop",
@@ -41,17 +41,17 @@
   {
    "ad": "Jason eğitimi",
    "durum": "ok",
-   "detay": "2026-12-27 (2 gün önce)"
+   "detay": "2026-12-28 (1 gün önce)"
   },
   {
    "ad": "Benter eğitimi",
    "durum": "ok",
-   "detay": "2026-12-28 (1 gün önce)"
+   "detay": "2026-12-29 (0 gün önce)"
   },
   {
    "ad": "piyasasız model eğitimi",
    "durum": "ok",
-   "detay": "2026-12-28 (1 gün önce)"
+   "detay": "2026-12-29 (0 gün önce)"
   },
   {
    "ad": "piyasasız model galop",
@@ -61,7 +61,7 @@
   {
    "ad": "Benter-K (gölge) eğitimi",
    "durum": "ok",
-   "detay": "2026-12-28 (1 gün önce)"
+   "detay": "2026-12-29 (0 gün önce)"
   },
   {
    "ad": "Jason puanı (z2)",
