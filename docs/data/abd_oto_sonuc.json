@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-29 18:22 UTC",
- "kayitli_kosu": 4594,
- "eslesmeyen_kosu": 3058,
+ "uretim": "2026-12-29 18:52 UTC",
+ "kayitli_kosu": 4596,
+ "eslesmeyen_kosu": 3059,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2942,
- "kosu": 1536,
+ "bahis": 2945,
+ "kosu": 1537,
  "isabet": 205,
- "roi": 1.055,
+ "roi": 1.054,
  "ga95": [
   0.84,
   1.272
  ],
  "ulke": {
   "abd": {
-   "bahis": 2187,
-   "roi": 1.087
+   "bahis": 2190,
+   "roi": 1.086
   },
   "birlesik-krallik": {
    "bahis": 494,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3802,
-  "kosu": 1514,
-  "isabet": 363,
-  "roi": 0.741,
+  "bahis": 3804,
+  "kosu": 1515,
+  "isabet": 364,
+  "roi": 0.742,
   "ga95": [
-   0.613,
-   0.885
+   0.614,
+   0.886
   ]
  },
  "bahis_t1": {
-  "bahis": 3852,
-  "kosu": 1502,
-  "isabet": 386,
-  "roi": 0.75,
+  "bahis": 3854,
+  "kosu": 1503,
+  "isabet": 387,
+  "roi": 0.751,
   "ga95": [
-   0.611,
-   0.893
+   0.612,
+   0.894
   ]
  },
  "bahis_t3": {
-  "bahis": 3883,
-  "kosu": 1481,
-  "isabet": 412,
-  "roi": 0.754,
+  "bahis": 3885,
+  "kosu": 1482,
+  "isabet": 413,
+  "roi": 0.755,
   "ga95": [
-   0.639,
+   0.642,
    0.878
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "SELAH BREEZE",
-   "q": 0.124,
-   "g": 55.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "BRITTANY'S DREAM",
-   "q": 0.149,
-   "g": 12.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 4,
-   "at": "Z Z'S PRINCE",
-   "q": 0.091,
-   "g": 43.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -405,6 +378,33 @@
    "at": "A OK",
    "q": 0.228,
    "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "WATCH THE LAW",
+   "q": 0.072,
+   "g": 27.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "J J VALENTIN",
+   "q": 0.159,
+   "g": 9.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "AIR CHARGER",
+   "q": 0.114,
+   "g": 17.95,
    "kazandi": false
   },
   {
