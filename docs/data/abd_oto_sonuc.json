@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-29 20:07 UTC",
- "kayitli_kosu": 4604,
+ "uretim": "2026-12-29 20:28 UTC",
+ "kayitli_kosu": 4605,
  "eslesmeyen_kosu": 3061,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2956,
- "kosu": 1543,
- "isabet": 205,
- "roi": 1.05,
+ "bahis": 2958,
+ "kosu": 1544,
+ "isabet": 206,
+ "roi": 1.053,
  "ga95": [
-  0.836,
-  1.266
+  0.84,
+  1.27
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 501,
-   "roi": 0.925
+   "bahis": 503,
+   "roi": 0.944
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3826,
-  "kosu": 1521,
-  "isabet": 365,
+  "bahis": 3822,
+  "kosu": 1522,
+  "isabet": 364,
   "roi": 0.739,
   "ga95": [
    0.61,
-   0.881
+   0.882
   ]
  },
  "bahis_t1": {
-  "bahis": 3875,
-  "kosu": 1509,
-  "isabet": 387,
-  "roi": 0.747,
+  "bahis": 3873,
+  "kosu": 1510,
+  "isabet": 388,
+  "roi": 0.748,
   "ga95": [
    0.61,
-   0.89
+   0.891
   ]
  },
  "bahis_t3": {
-  "bahis": 3906,
-  "kosu": 1488,
-  "isabet": 416,
-  "roi": 0.753,
+  "bahis": 3905,
+  "kosu": 1489,
+  "isabet": 413,
+  "roi": 0.751,
   "ga95": [
-   0.639,
-   0.876
+   0.636,
+   0.875
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "RUNNINGFORJOY",
-   "q": 0.173,
-   "g": 8.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "GO JOE WON",
-   "q": 0.106,
-   "g": 12.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Mahoning Valley",
@@ -423,6 +405,24 @@
    "at": "WASHINGTON HEIR",
    "q": 0.146,
    "g": 14.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "MOONLIT SURF",
+   "q": 0.127,
+   "g": 11.25,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 7,
+   "at": "PRIMA BAILARINA",
+   "q": 0.148,
+   "g": 22.6,
    "kazandi": false
   }
  ]
