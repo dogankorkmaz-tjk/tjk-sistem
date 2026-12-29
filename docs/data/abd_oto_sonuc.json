@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-29 20:41 UTC",
+ "uretim": "2026-12-29 20:59 UTC",
  "kayitli_kosu": 4608,
- "eslesmeyen_kosu": 3063,
+ "eslesmeyen_kosu": 3061,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2959,
- "kosu": 1545,
+ "bahis": 2962,
+ "kosu": 1547,
  "isabet": 207,
- "roi": 1.055,
+ "roi": 1.054,
  "ga95": [
-  0.842,
-  1.272
+  0.841,
+  1.27
  ],
  "ulke": {
   "abd": {
-   "bahis": 2195,
+   "bahis": 2196,
    "roi": 1.086
   },
   "birlesik-krallik": {
-   "bahis": 503,
-   "roi": 0.944
+   "bahis": 505,
+   "roi": 0.94
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3827,
-  "kosu": 1523,
+  "bahis": 3830,
+  "kosu": 1525,
   "isabet": 365,
-  "roi": 0.739,
+  "roi": 0.738,
   "ga95": [
-   0.61,
-   0.881
+   0.609,
+   0.88
   ]
  },
  "bahis_t1": {
-  "bahis": 3877,
-  "kosu": 1511,
+  "bahis": 3880,
+  "kosu": 1513,
   "isabet": 387,
-  "roi": 0.747,
+  "roi": 0.746,
   "ga95": [
    0.609,
    0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 3908,
-  "kosu": 1490,
+  "bahis": 3912,
+  "kosu": 1492,
   "isabet": 416,
-  "roi": 0.753,
+  "roi": 0.752,
   "ga95": [
-   0.638,
+   0.637,
    0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "STRIKE PLATE",
-   "q": 0.072,
-   "g": 34.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 1,
-   "at": "SAAHIR",
-   "q": 0.073,
-   "g": 54.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 1,
-   "at": "TRUMPH",
-   "q": 0.016,
-   "g": 132.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Southwell",
@@ -328,6 +301,15 @@
   },
   {
    "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 8,
+   "at": "HARPERS HOT WIRE",
+   "q": 0.039,
+   "g": 34.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
    "pist": "Wolverhampton",
    "kosu": 3,
    "at": "GO GO GIRL",
@@ -423,6 +405,24 @@
    "at": "PRIMA BAILARINA",
    "q": 0.148,
    "g": 22.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "EPICTETUS",
+   "q": 0.194,
+   "g": 7.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 8,
+   "at": "MR NUGGET",
+   "q": 0.177,
+   "g": 8.45,
    "kazandi": false
   }
  ]
