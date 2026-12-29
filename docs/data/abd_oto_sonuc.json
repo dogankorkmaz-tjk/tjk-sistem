@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-28 22:02 UTC",
- "kayitli_kosu": 4529,
- "eslesmeyen_kosu": 3000,
+ "uretim": "2026-12-29 03:25 UTC",
+ "kayitli_kosu": 4530,
+ "eslesmeyen_kosu": 2999,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2937,
- "kosu": 1529,
+ "bahis": 2938,
+ "kosu": 1531,
  "isabet": 205,
  "roi": 1.057,
  "ga95": [
   0.848,
-  1.27
+  1.269
  ],
  "ulke": {
   "abd": {
-   "bahis": 2184,
-   "roi": 1.089
+   "bahis": 2185,
+   "roi": 1.088
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3780,
-  "kosu": 1507,
+  "bahis": 3782,
+  "kosu": 1509,
   "isabet": 362,
-  "roi": 0.745,
+  "roi": 0.744,
   "ga95": [
-   0.612,
+   0.611,
    0.882
   ]
  },
  "bahis_t1": {
-  "bahis": 3829,
-  "kosu": 1495,
+  "bahis": 3831,
+  "kosu": 1497,
   "isabet": 384,
   "roi": 0.753,
   "ga95": [
@@ -55,8 +55,8 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3863,
-  "kosu": 1474,
+  "bahis": 3865,
+  "kosu": 1476,
   "isabet": 411,
   "roi": 0.757,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 1,
-   "at": "SHOW RESPECT",
-   "q": 0.148,
-   "g": 22.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -153,6 +144,15 @@
    "at": "SWOOSHHESGONE",
    "q": 0.086,
    "g": 17.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-28",
+   "pist": "Fair Grounds",
+   "kosu": 7,
+   "at": "BLAME THROWER",
+   "q": 0.061,
+   "g": 20.6,
    "kazandi": false
   },
   {
