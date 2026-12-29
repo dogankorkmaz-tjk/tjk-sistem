@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-29 20:28 UTC",
- "kayitli_kosu": 4605,
- "eslesmeyen_kosu": 3061,
+ "uretim": "2026-12-29 20:32 UTC",
+ "kayitli_kosu": 4608,
+ "eslesmeyen_kosu": 3063,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2958,
- "kosu": 1544,
- "isabet": 206,
- "roi": 1.053,
+ "bahis": 2959,
+ "kosu": 1545,
+ "isabet": 207,
+ "roi": 1.055,
  "ga95": [
-  0.84,
-  1.27
+  0.842,
+  1.272
  ],
  "ulke": {
   "abd": {
-   "bahis": 2194,
-   "roi": 1.084
+   "bahis": 2195,
+   "roi": 1.086
   },
   "birlesik-krallik": {
    "bahis": 503,
@@ -36,7 +36,7 @@
  },
  "bahis_ani": {
   "bahis": 3822,
-  "kosu": 1522,
+  "kosu": 1523,
   "isabet": 364,
   "roi": 0.739,
   "ga95": [
@@ -46,7 +46,7 @@
  },
  "bahis_t1": {
   "bahis": 3873,
-  "kosu": 1510,
+  "kosu": 1511,
   "isabet": 388,
   "roi": 0.748,
   "ga95": [
@@ -55,8 +55,8 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3905,
-  "kosu": 1489,
+  "bahis": 3906,
+  "kosu": 1490,
   "isabet": 413,
   "roi": 0.751,
   "ga95": [
@@ -65,15 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "JACOBI",
-   "q": 0.055,
-   "g": 24.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Mahoning Valley",
@@ -325,6 +316,15 @@
    "q": 0.115,
    "g": 25.85,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 7,
+   "at": "CAPTAIN CARNEY",
+   "q": 0.226,
+   "g": 6.6,
+   "kazandi": true
   },
   {
    "gun": "2026-12-29",
