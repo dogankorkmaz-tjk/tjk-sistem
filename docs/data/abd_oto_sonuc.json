@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-29 18:04 UTC",
- "kayitli_kosu": 4592,
- "eslesmeyen_kosu": 3057,
+ "uretim": "2026-12-29 18:22 UTC",
+ "kayitli_kosu": 4594,
+ "eslesmeyen_kosu": 3058,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2940,
- "kosu": 1535,
+ "bahis": 2942,
+ "kosu": 1536,
  "isabet": 205,
- "roi": 1.056,
+ "roi": 1.055,
  "ga95": [
-  0.841,
-  1.273
+  0.84,
+  1.272
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.087
   },
   "birlesik-krallik": {
-   "bahis": 492,
-   "roi": 0.942
+   "bahis": 494,
+   "roi": 0.938
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3794,
-  "kosu": 1513,
+  "bahis": 3802,
+  "kosu": 1514,
   "isabet": 363,
-  "roi": 0.743,
+  "roi": 0.741,
   "ga95": [
-   0.614,
-   0.887
+   0.613,
+   0.885
   ]
  },
  "bahis_t1": {
-  "bahis": 3844,
-  "kosu": 1501,
+  "bahis": 3852,
+  "kosu": 1502,
   "isabet": 386,
-  "roi": 0.752,
+  "roi": 0.75,
   "ga95": [
-   0.612,
-   0.895
+   0.611,
+   0.893
   ]
  },
  "bahis_t3": {
-  "bahis": 3875,
-  "kosu": 1480,
+  "bahis": 3883,
+  "kosu": 1481,
   "isabet": 412,
-  "roi": 0.756,
+  "roi": 0.754,
   "ga95": [
-   0.642,
-   0.879
+   0.639,
+   0.878
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "DAY MAN",
-   "q": 0.113,
-   "g": 16.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 3,
-   "at": "BOURBON AND BETH",
-   "q": 0.194,
-   "g": 6.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -423,6 +405,24 @@
    "at": "A OK",
    "q": 0.228,
    "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "GO GO GIRL",
+   "q": 0.166,
+   "g": 7.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 3,
+   "at": "ROMEO GUEST",
+   "q": 0.061,
+   "g": 28.85,
    "kazandi": false
   }
  ]
