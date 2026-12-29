@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-29 19:31 UTC",
- "kayitli_kosu": 4600,
+ "uretim": "2026-12-29 19:49 UTC",
+ "kayitli_kosu": 4602,
  "eslesmeyen_kosu": 3060,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2950,
- "kosu": 1540,
+ "bahis": 2955,
+ "kosu": 1542,
  "isabet": 205,
- "roi": 1.052,
+ "roi": 1.051,
  "ga95": [
-  0.839,
-  1.27
+  0.837,
+  1.267
  ],
  "ulke": {
   "abd": {
-   "bahis": 2190,
-   "roi": 1.086
+   "bahis": 2193,
+   "roi": 1.084
   },
   "birlesik-krallik": {
-   "bahis": 499,
-   "roi": 0.929
+   "bahis": 501,
+   "roi": 0.925
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3815,
-  "kosu": 1518,
+  "bahis": 3817,
+  "kosu": 1520,
   "isabet": 364,
   "roi": 0.74,
   "ga95": [
    0.612,
-   0.884
+   0.883
   ]
  },
  "bahis_t1": {
-  "bahis": 3864,
-  "kosu": 1506,
-  "isabet": 386,
+  "bahis": 3868,
+  "kosu": 1508,
+  "isabet": 388,
   "roi": 0.749,
   "ga95": [
-   0.61,
-   0.891
+   0.611,
+   0.892
   ]
  },
  "bahis_t3": {
-  "bahis": 3896,
-  "kosu": 1485,
-  "isabet": 414,
-  "roi": 0.754,
+  "bahis": 3900,
+  "kosu": 1487,
+  "isabet": 413,
+  "roi": 0.752,
   "ga95": [
-   0.639,
-   0.877
+   0.637,
+   0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "CAMPAIGN MISCHIEF",
-   "q": 0.117,
-   "g": 14.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "GLITTER QUEEN",
-   "q": 0.091,
-   "g": 19.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "CODE NAME MAISIE",
-   "q": 0.075,
-   "g": 18.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "HIGHER WISH",
-   "q": 0.182,
-   "g": 23.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "AMY'S STAR",
-   "q": 0.048,
-   "g": 31.05,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-28",
    "pist": "Mahoning Valley",
@@ -364,6 +319,33 @@
   },
   {
    "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "MY DOMINATOR",
+   "q": 0.049,
+   "g": 40.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "FAST TALKIN MAN",
+   "q": 0.037,
+   "g": 37.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "ELUSIVE D'ORO",
+   "q": 0.112,
+   "g": 11.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
    "pist": "Wolverhampton",
    "kosu": 3,
    "at": "GO GO GIRL",
@@ -423,6 +405,24 @@
    "at": "DIVINE CONCERTO",
    "q": 0.204,
    "g": 9.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "BURABACK",
+   "q": 0.058,
+   "g": 21.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 6,
+   "at": "WASHINGTON HEIR",
+   "q": 0.146,
+   "g": 14.05,
    "kazandi": false
   }
  ]
