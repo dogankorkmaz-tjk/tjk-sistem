@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-29 21:30 UTC",
- "kayitli_kosu": 4609,
+ "uretim": "2026-12-29 21:35 UTC",
+ "kayitli_kosu": 4610,
  "eslesmeyen_kosu": 3062,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2962,
- "kosu": 1547,
+ "bahis": 2965,
+ "kosu": 1548,
  "isabet": 207,
- "roi": 1.054,
+ "roi": 1.053,
  "ga95": [
-  0.841,
-  1.27
+  0.84,
+  1.269
  ],
  "ulke": {
   "abd": {
-   "bahis": 2196,
-   "roi": 1.086
+   "bahis": 2199,
+   "roi": 1.084
   },
   "birlesik-krallik": {
    "bahis": 505,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3825,
-  "kosu": 1525,
+  "bahis": 3827,
+  "kosu": 1526,
   "isabet": 364,
   "roi": 0.738,
   "ga95": [
    0.609,
-   0.881
+   0.88
   ]
  },
  "bahis_t1": {
-  "bahis": 3876,
-  "kosu": 1513,
-  "isabet": 388,
-  "roi": 0.748,
+  "bahis": 3881,
+  "kosu": 1514,
+  "isabet": 389,
+  "roi": 0.747,
   "ga95": [
    0.61,
-   0.89
+   0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 3910,
-  "kosu": 1492,
+  "bahis": 3912,
+  "kosu": 1493,
   "isabet": 413,
   "roi": 0.75,
   "ga95": [
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 1,
-   "at": "IMOLA",
-   "q": 0.024,
-   "g": 105.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 1,
-   "at": "EIGHTY EIGHT",
-   "q": 0.355,
-   "g": 5.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 2,
-   "at": "BASSENTHWAITE",
-   "q": 0.052,
-   "g": 36.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Southwell",
@@ -306,6 +279,33 @@
    "at": "HARPERS HOT WIRE",
    "q": 0.039,
    "g": 34.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "MISCHIEVOUSHOLIDAY",
+   "q": 0.112,
+   "g": 38.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "DRAW THE FOUL",
+   "q": 0.131,
+   "g": 10.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 3,
+   "at": "DEPUTY'S DANCER",
+   "q": 0.071,
+   "g": 50.95,
    "kazandi": false
   },
   {
