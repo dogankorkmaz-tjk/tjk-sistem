@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-29 21:35 UTC",
+ "uretim": "2026-12-29 21:40 UTC",
  "kayitli_kosu": 4610,
- "eslesmeyen_kosu": 3062,
+ "eslesmeyen_kosu": 3061,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2965,
- "kosu": 1548,
+ "bahis": 2966,
+ "kosu": 1549,
  "isabet": 207,
  "roi": 1.053,
  "ga95": [
@@ -14,7 +14,7 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2199,
+   "bahis": 2200,
    "roi": 1.084
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3827,
-  "kosu": 1526,
+  "bahis": 3830,
+  "kosu": 1527,
   "isabet": 364,
-  "roi": 0.738,
+  "roi": 0.737,
   "ga95": [
-   0.609,
+   0.608,
    0.88
   ]
  },
  "bahis_t1": {
-  "bahis": 3881,
-  "kosu": 1514,
-  "isabet": 389,
-  "roi": 0.747,
+  "bahis": 3884,
+  "kosu": 1515,
+  "isabet": 390,
+  "roi": 0.748,
   "ga95": [
    0.61,
    0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 3912,
-  "kosu": 1493,
-  "isabet": 413,
-  "roi": 0.75,
+  "bahis": 3914,
+  "kosu": 1494,
+  "isabet": 414,
+  "roi": 0.751,
   "ga95": [
    0.636,
-   0.874
+   0.875
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 2,
-   "at": "TOOLATETONEGOTIATE",
-   "q": 0.195,
-   "g": 7.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Southwell",
@@ -306,6 +297,15 @@
    "at": "DEPUTY'S DANCER",
    "q": 0.071,
    "g": 50.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 4,
+   "at": "T'S HEATER",
+   "q": 0.087,
+   "g": 18.4,
    "kazandi": false
   },
   {
