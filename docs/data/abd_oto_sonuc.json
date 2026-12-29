@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-29 19:10 UTC",
- "kayitli_kosu": 4599,
+ "uretim": "2026-12-29 19:31 UTC",
+ "kayitli_kosu": 4600,
  "eslesmeyen_kosu": 3060,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2945,
- "kosu": 1539,
+ "bahis": 2950,
+ "kosu": 1540,
  "isabet": 205,
- "roi": 1.054,
+ "roi": 1.052,
  "ga95": [
-  0.84,
-  1.272
+  0.839,
+  1.27
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.086
   },
   "birlesik-krallik": {
-   "bahis": 494,
-   "roi": 0.938
+   "bahis": 499,
+   "roi": 0.929
   },
   "fransa": {
    "bahis": 99,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3805,
-  "kosu": 1517,
+  "bahis": 3815,
+  "kosu": 1518,
   "isabet": 364,
-  "roi": 0.742,
+  "roi": 0.74,
   "ga95": [
-   0.614,
-   0.886
+   0.612,
+   0.884
   ]
  },
  "bahis_t1": {
-  "bahis": 3858,
-  "kosu": 1505,
-  "isabet": 387,
-  "roi": 0.75,
+  "bahis": 3864,
+  "kosu": 1506,
+  "isabet": 386,
+  "roi": 0.749,
   "ga95": [
-   0.612,
-   0.893
+   0.61,
+   0.891
   ]
  },
  "bahis_t3": {
-  "bahis": 3888,
-  "kosu": 1484,
-  "isabet": 413,
-  "roi": 0.755,
+  "bahis": 3896,
+  "kosu": 1485,
+  "isabet": 414,
+  "roi": 0.754,
   "ga95": [
-   0.64,
-   0.878
+   0.639,
+   0.877
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 5,
-   "at": "MALTESE WARRIOR",
-   "q": 0.086,
-   "g": 24.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 5,
-   "at": "SWOOSHHESGONE",
-   "q": 0.086,
-   "g": 17.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 7,
-   "at": "BLAME THROWER",
-   "q": 0.061,
-   "g": 20.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "IMMIGRANT SON",
-   "q": 0.267,
-   "g": 15.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "TIMESATAPPIN",
-   "q": 0.049,
-   "g": 30.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Mahoning Valley",
@@ -423,6 +378,51 @@
    "at": "ROMEO GUEST",
    "q": 0.061,
    "g": 28.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "ORFILIA",
+   "q": 0.116,
+   "g": 15.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "PERCY SHAW",
+   "q": 0.048,
+   "g": 32.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "MAGICAL LIFE",
+   "q": 0.148,
+   "g": 8.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "TALORA",
+   "q": 0.048,
+   "g": 39.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Wolverhampton",
+   "kosu": 5,
+   "at": "DIVINE CONCERTO",
+   "q": 0.204,
+   "g": 9.9,
    "kazandi": false
   }
  ]
