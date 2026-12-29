@@ -1,11 +1,11 @@
 {
- "uretim": "2026-12-29 17:45 UTC",
- "kayitli_kosu": 4590,
+ "uretim": "2026-12-29 18:04 UTC",
+ "kayitli_kosu": 4592,
  "eslesmeyen_kosu": 3057,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2939,
- "kosu": 1533,
+ "bahis": 2940,
+ "kosu": 1535,
  "isabet": 205,
  "roi": 1.056,
  "ga95": [
@@ -14,8 +14,8 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2186,
-   "roi": 1.088
+   "bahis": 2187,
+   "roi": 1.087
   },
   "birlesik-krallik": {
    "bahis": 492,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3789,
-  "kosu": 1511,
-  "isabet": 362,
+  "bahis": 3794,
+  "kosu": 1513,
+  "isabet": 363,
   "roi": 0.743,
   "ga95": [
    0.614,
@@ -45,35 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3838,
-  "kosu": 1499,
-  "isabet": 384,
-  "roi": 0.751,
+  "bahis": 3844,
+  "kosu": 1501,
+  "isabet": 386,
+  "roi": 0.752,
   "ga95": [
    0.612,
    0.895
   ]
  },
  "bahis_t3": {
-  "bahis": 3870,
-  "kosu": 1478,
-  "isabet": 411,
+  "bahis": 3875,
+  "kosu": 1480,
+  "isabet": 412,
   "roi": 0.756,
   "ga95": [
    0.642,
-   0.88
+   0.879
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Fair Grounds",
-   "kosu": 2,
-   "at": "VAN GINKEL",
-   "q": 0.176,
-   "g": 7.8,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Fair Grounds",
@@ -423,6 +414,15 @@
    "at": "JASSAI",
    "q": 0.144,
    "g": 12.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "A OK",
+   "q": 0.228,
+   "g": 7.3,
    "kazandi": false
   }
  ]
