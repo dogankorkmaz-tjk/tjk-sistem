@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-29 22:02 UTC",
- "kayitli_kosu": 4611,
+ "uretim": "2026-12-29 23:20 UTC",
+ "kayitli_kosu": 4614,
  "eslesmeyen_kosu": 3062,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2966,
- "kosu": 1549,
- "isabet": 207,
- "roi": 1.053,
+ "bahis": 2972,
+ "kosu": 1552,
+ "isabet": 209,
+ "roi": 1.061,
  "ga95": [
-  0.84,
-  1.269
+  0.851,
+  1.274
  ],
  "ulke": {
   "abd": {
-   "bahis": 2200,
-   "roi": 1.084
+   "bahis": 2206,
+   "roi": 1.095
   },
   "birlesik-krallik": {
    "bahis": 505,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3830,
-  "kosu": 1527,
-  "isabet": 364,
-  "roi": 0.737,
+  "bahis": 3839,
+  "kosu": 1530,
+  "isabet": 365,
+  "roi": 0.741,
   "ga95": [
-   0.608,
-   0.88
+   0.614,
+   0.884
   ]
  },
  "bahis_t1": {
-  "bahis": 3884,
-  "kosu": 1515,
-  "isabet": 390,
-  "roi": 0.748,
+  "bahis": 3894,
+  "kosu": 1518,
+  "isabet": 391,
+  "roi": 0.752,
   "ga95": [
-   0.61,
-   0.89
+   0.614,
+   0.893
   ]
  },
  "bahis_t3": {
-  "bahis": 3914,
-  "kosu": 1494,
-  "isabet": 414,
-  "roi": 0.751,
+  "bahis": 3924,
+  "kosu": 1497,
+  "isabet": 415,
+  "roi": 0.755,
   "ga95": [
-   0.636,
-   0.875
+   0.642,
+   0.877
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 2,
-   "at": "ALLIGATOR ALLEY",
-   "q": 0.159,
-   "g": 8.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 3,
-   "at": "AFIF",
-   "q": 0.106,
-   "g": 12.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 4,
-   "at": "NOBLE WAY",
-   "q": 0.093,
-   "g": 28.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 4,
-   "at": "MIDYAN",
-   "q": 0.065,
-   "g": 88.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 5,
-   "at": "GOOD BYE GIRL",
-   "q": 0.05,
-   "g": 39.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 5,
-   "at": "JALAPENO GAL",
-   "q": 0.132,
-   "g": 11.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Southwell",
@@ -306,6 +252,60 @@
    "at": "T'S HEATER",
    "q": 0.087,
    "g": 18.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "KIDINTHECANDYSTORE",
+   "q": 0.068,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "DESERT MOON",
+   "q": 0.084,
+   "g": 30.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 5,
+   "at": "MY MAN HUEY",
+   "q": 0.188,
+   "g": 10.2,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 6,
+   "at": "H'RAY FOR BOMBAY",
+   "q": 0.098,
+   "g": 19.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 6,
+   "at": "BEECHWOOD'S BEST",
+   "q": 0.147,
+   "g": 21.5,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-29",
+   "pist": "Turf Paradise",
+   "kosu": 7,
+   "at": "BIG NOTION",
+   "q": 0.104,
+   "g": 18.15,
    "kazandi": false
   },
   {
