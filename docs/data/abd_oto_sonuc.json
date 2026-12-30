@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-30 18:38 UTC",
- "kayitli_kosu": 4670,
+ "uretim": "2026-12-30 18:56 UTC",
+ "kayitli_kosu": 4672,
  "eslesmeyen_kosu": 3107,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3001,
- "kosu": 1563,
+ "bahis": 3004,
+ "kosu": 1565,
  "isabet": 209,
- "roi": 1.051,
+ "roi": 1.05,
  "ga95": [
   0.844,
-  1.256
+  1.255
  ],
  "ulke": {
   "abd": {
-   "bahis": 2215,
-   "roi": 1.091
+   "bahis": 2216,
+   "roi": 1.09
   },
   "birlesik-krallik": {
-   "bahis": 525,
-   "roi": 0.904
+   "bahis": 527,
+   "roi": 0.901
   },
   "fransa": {
    "bahis": 99,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3880,
-  "kosu": 1541,
+  "bahis": 3879,
+  "kosu": 1543,
   "isabet": 367,
   "roi": 0.735,
   "ga95": [
    0.605,
-   0.874
+   0.875
   ]
  },
  "bahis_t1": {
   "bahis": 3932,
-  "kosu": 1529,
+  "kosu": 1531,
   "isabet": 390,
   "roi": 0.744,
   "ga95": [
@@ -55,43 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3958,
-  "kosu": 1508,
+  "bahis": 3962,
+  "kosu": 1510,
   "isabet": 419,
-  "roi": 0.751,
+  "roi": 0.75,
   "ga95": [
-   0.637,
-   0.877
+   0.636,
+   0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "ROMEO GUEST",
-   "q": 0.061,
-   "g": 28.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "ORFILIA",
-   "q": 0.116,
-   "g": 15.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "PERCY SHAW",
-   "q": 0.048,
-   "g": 32.75,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-29",
    "pist": "Wolverhampton",
@@ -409,6 +382,24 @@
   },
   {
    "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "PARODA DIVA",
+   "q": 0.333,
+   "g": 4.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "EAGLE THUNDER",
+   "q": 0.08,
+   "g": 26.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
    "kosu": 2,
    "at": "LA FROST",
@@ -423,6 +414,15 @@
    "at": "ELSTON GUNNN",
    "q": 0.038,
    "g": 44.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 3,
+   "at": "RIDETHELIGHTNING",
+   "q": 0.138,
+   "g": 10.2,
    "kazandi": false
   }
  ]
