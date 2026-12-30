@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 18:17 UTC",
- "kayitli_kosu": 4669,
+ "uretim": "2026-12-30 18:38 UTC",
+ "kayitli_kosu": 4670,
  "eslesmeyen_kosu": 3107,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2998,
- "kosu": 1562,
+ "bahis": 3001,
+ "kosu": 1563,
  "isabet": 209,
- "roi": 1.052,
+ "roi": 1.051,
  "ga95": [
-  0.845,
-  1.257
+  0.844,
+  1.256
  ],
  "ulke": {
   "abd": {
-   "bahis": 2212,
-   "roi": 1.092
+   "bahis": 2215,
+   "roi": 1.091
   },
   "birlesik-krallik": {
    "bahis": 525,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3879,
-  "kosu": 1540,
+  "bahis": 3880,
+  "kosu": 1541,
   "isabet": 367,
   "roi": 0.735,
   "ga95": [
    0.605,
-   0.875
+   0.874
   ]
  },
  "bahis_t1": {
-  "bahis": 3931,
-  "kosu": 1528,
+  "bahis": 3932,
+  "kosu": 1529,
   "isabet": 390,
   "roi": 0.744,
   "ga95": [
    0.608,
-   0.89
+   0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 3957,
-  "kosu": 1507,
+  "bahis": 3958,
+  "kosu": 1508,
   "isabet": 419,
   "roi": 0.751,
   "ga95": [
@@ -65,33 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 7,
-   "at": "BIG NOTION",
-   "q": 0.104,
-   "g": 18.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 8,
-   "at": "I'M TELLING MOM",
-   "q": 0.148,
-   "g": 8.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 3,
-   "at": "GO GO GIRL",
-   "q": 0.166,
-   "g": 7.9,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-29",
    "pist": "Wolverhampton",
@@ -225,6 +198,33 @@
    "at": "LESOTHO",
    "q": 0.088,
    "g": 33.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "CHIRON",
+   "q": 0.049,
+   "g": 35.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "MOREAU",
+   "q": 0.303,
+   "g": 4.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 3,
+   "at": "CARNIVAL ROCK",
+   "q": 0.061,
+   "g": 42.0,
    "kazandi": false
   },
   {
