@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-30 19:14 UTC",
- "kayitli_kosu": 4675,
+ "uretim": "2026-12-30 19:31 UTC",
+ "kayitli_kosu": 4676,
  "eslesmeyen_kosu": 3108,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3006,
- "kosu": 1567,
+ "bahis": 3014,
+ "kosu": 1568,
  "isabet": 209,
- "roi": 1.049,
+ "roi": 1.047,
  "ga95": [
-  0.844,
-  1.254
+  0.841,
+  1.252
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.089
   },
   "birlesik-krallik": {
-   "bahis": 527,
-   "roi": 0.901
+   "bahis": 535,
+   "roi": 0.887
   },
   "fransa": {
    "bahis": 99,
@@ -35,108 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3883,
-  "kosu": 1545,
+  "bahis": 3890,
+  "kosu": 1546,
   "isabet": 367,
-  "roi": 0.734,
+  "roi": 0.733,
   "ga95": [
-   0.604,
-   0.874
+   0.603,
+   0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 3937,
-  "kosu": 1533,
+  "bahis": 3941,
+  "kosu": 1534,
   "isabet": 390,
-  "roi": 0.743,
+  "roi": 0.742,
   "ga95": [
    0.607,
-   0.889
+   0.888
   ]
  },
  "bahis_t3": {
-  "bahis": 3968,
-  "kosu": 1512,
+  "bahis": 3974,
+  "kosu": 1513,
   "isabet": 419,
-  "roi": 0.749,
+  "roi": 0.748,
   "ga95": [
-   0.635,
-   0.875
+   0.634,
+   0.874
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "DIVINE CONCERTO",
-   "q": 0.204,
-   "g": 9.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "BURABACK",
-   "q": 0.058,
-   "g": 21.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 6,
-   "at": "WASHINGTON HEIR",
-   "q": 0.146,
-   "g": 14.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "MOONLIT SURF",
-   "q": 0.127,
-   "g": 11.25,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 7,
-   "at": "PRIMA BAILARINA",
-   "q": 0.148,
-   "g": 22.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "EPICTETUS",
-   "q": 0.194,
-   "g": 7.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 8,
-   "at": "MR NUGGET",
-   "q": 0.177,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "WATCH ME DADDY",
-   "q": 0.061,
-   "g": 24.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Mahoning Valley",
@@ -387,6 +315,78 @@
    "at": "EAGLE THUNDER",
    "q": 0.08,
    "g": 26.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "KATS BOB",
+   "q": 0.088,
+   "g": 14.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "YORKSHIRE GLORY",
+   "q": 0.023,
+   "g": 56.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "ORMOLULU",
+   "q": 0.038,
+   "g": 34.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "JUDGMENT CALL",
+   "q": 0.023,
+   "g": 55.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "JUSTMYLUCK",
+   "q": 0.159,
+   "g": 8.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "MATTICE",
+   "q": 0.038,
+   "g": 39.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "TACTICAL BLITZ",
+   "q": 0.038,
+   "g": 35.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 8,
+   "at": "DICKO THE LEGEND",
+   "q": 0.053,
+   "g": 49.65,
    "kazandi": false
   },
   {
