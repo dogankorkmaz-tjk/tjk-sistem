@@ -16,18 +16,18 @@
   "donus": 0.0
  },
  "korunan": {
-  "n": 14,
+  "n": 15,
   "kazanan": 1,
-  "piyasa": 0.1356,
-  "fark": -0.0642,
-  "donus": 0.279
+  "piyasa": 0.1323,
+  "fark": -0.0656,
+  "donus": 0.26
  },
  "dusen": {
-  "n": 8,
-  "kazanan": 3,
-  "piyasa": 0.2014,
-  "fark": 0.1736,
-  "donus": 1.35
+  "n": 16,
+  "kazanan": 4,
+  "piyasa": 0.1849,
+  "fark": 0.0651,
+  "donus": 0.788
  },
  "karar": null
 }
