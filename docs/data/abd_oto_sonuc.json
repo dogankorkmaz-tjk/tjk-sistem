@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 20:54 UTC",
- "kayitli_kosu": 4685,
+ "uretim": "2026-12-30 20:59 UTC",
+ "kayitli_kosu": 4686,
  "eslesmeyen_kosu": 3111,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3022,
- "kosu": 1574,
+ "bahis": 3023,
+ "kosu": 1575,
  "isabet": 211,
- "roi": 1.05,
+ "roi": 1.049,
  "ga95": [
   0.844,
   1.254
  ],
  "ulke": {
   "abd": {
-   "bahis": 2226,
-   "roi": 1.094
+   "bahis": 2227,
+   "roi": 1.093
   },
   "birlesik-krallik": {
    "bahis": 535,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3916,
-  "kosu": 1552,
+  "bahis": 3917,
+  "kosu": 1553,
   "isabet": 369,
   "roi": 0.729,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3969,
-  "kosu": 1540,
+  "bahis": 3971,
+  "kosu": 1541,
   "isabet": 392,
   "roi": 0.738,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 3994,
-  "kosu": 1519,
+  "bahis": 3996,
+  "kosu": 1520,
   "isabet": 424,
   "roi": 0.752,
   "ga95": [
    0.639,
-   0.877
+   0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "VECCHI",
-   "q": 0.084,
-   "g": 40.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Mahoning Valley",
@@ -90,6 +81,15 @@
    "at": "SWAYBACK MOBIL",
    "q": 0.141,
    "g": 9.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 8,
+   "at": "BE HERE",
+   "q": 0.081,
+   "g": 17.45,
    "kazandi": false
   },
   {
