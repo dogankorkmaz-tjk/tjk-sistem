@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 19:31 UTC",
- "kayitli_kosu": 4676,
+ "uretim": "2026-12-30 19:59 UTC",
+ "kayitli_kosu": 4678,
  "eslesmeyen_kosu": 3108,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3014,
- "kosu": 1568,
- "isabet": 209,
- "roi": 1.047,
+ "bahis": 3019,
+ "kosu": 1570,
+ "isabet": 210,
+ "roi": 1.049,
  "ga95": [
-  0.841,
-  1.252
+  0.844,
+  1.253
  ],
  "ulke": {
   "abd": {
-   "bahis": 2218,
-   "roi": 1.089
+   "bahis": 2223,
+   "roi": 1.093
   },
   "birlesik-krallik": {
    "bahis": 535,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3890,
-  "kosu": 1546,
-  "isabet": 367,
-  "roi": 0.733,
+  "bahis": 3907,
+  "kosu": 1548,
+  "isabet": 368,
+  "roi": 0.73,
   "ga95": [
-   0.603,
-   0.872
+   0.601,
+   0.87
   ]
  },
  "bahis_t1": {
-  "bahis": 3941,
-  "kosu": 1534,
-  "isabet": 390,
-  "roi": 0.742,
+  "bahis": 3960,
+  "kosu": 1536,
+  "isabet": 391,
+  "roi": 0.739,
   "ga95": [
-   0.607,
-   0.888
+   0.604,
+   0.885
   ]
  },
  "bahis_t3": {
-  "bahis": 3974,
-  "kosu": 1513,
-  "isabet": 419,
-  "roi": 0.748,
+  "bahis": 3984,
+  "kosu": 1515,
+  "isabet": 422,
+  "roi": 0.752,
   "ga95": [
-   0.634,
-   0.874
+   0.638,
+   0.877
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "SHES A STORM",
-   "q": 0.113,
-   "g": 11.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "LESOTHO",
-   "q": 0.088,
-   "g": 33.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "CHIRON",
-   "q": 0.049,
-   "g": 35.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "MOREAU",
-   "q": 0.303,
-   "g": 4.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "CARNIVAL ROCK",
-   "q": 0.061,
-   "g": 42.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Mahoning Valley",
@@ -117,6 +72,33 @@
    "at": "THE SHOE LADY",
    "q": 0.071,
    "g": 29.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "RUNAWAY POWER",
+   "q": 0.108,
+   "g": 18.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "MY VALENTINO",
+   "q": 0.069,
+   "g": 24.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 5,
+   "at": "VECCHI",
+   "q": 0.084,
+   "g": 40.5,
    "kazandi": false
   },
   {
@@ -423,6 +405,24 @@
    "at": "HOT GAMER",
    "q": 0.098,
    "g": 15.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "HARD TO SAY NO",
+   "q": 0.24,
+   "g": 12.8,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 5,
+   "at": "MR RIGATONI",
+   "q": 0.107,
+   "g": 15.85,
    "kazandi": false
   }
  ]
