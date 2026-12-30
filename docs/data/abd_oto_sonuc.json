@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 19:59 UTC",
- "kayitli_kosu": 4678,
- "eslesmeyen_kosu": 3108,
+ "uretim": "2026-12-30 20:17 UTC",
+ "kayitli_kosu": 4681,
+ "eslesmeyen_kosu": 3110,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3019,
- "kosu": 1570,
+ "bahis": 3021,
+ "kosu": 1571,
  "isabet": 210,
- "roi": 1.049,
+ "roi": 1.048,
  "ga95": [
   0.844,
   1.253
  ],
  "ulke": {
   "abd": {
-   "bahis": 2223,
-   "roi": 1.093
+   "bahis": 2225,
+   "roi": 1.092
   },
   "birlesik-krallik": {
    "bahis": 535,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3907,
-  "kosu": 1548,
-  "isabet": 368,
-  "roi": 0.73,
+  "bahis": 3902,
+  "kosu": 1549,
+  "isabet": 367,
+  "roi": 0.731,
   "ga95": [
    0.601,
-   0.87
+   0.871
   ]
  },
  "bahis_t1": {
-  "bahis": 3960,
-  "kosu": 1536,
-  "isabet": 391,
+  "bahis": 3956,
+  "kosu": 1537,
+  "isabet": 390,
   "roi": 0.739,
   "ga95": [
    0.604,
-   0.885
+   0.886
   ]
  },
  "bahis_t3": {
-  "bahis": 3984,
-  "kosu": 1515,
-  "isabet": 422,
-  "roi": 0.752,
+  "bahis": 3989,
+  "kosu": 1516,
+  "isabet": 419,
+  "roi": 0.745,
   "ga95": [
-   0.638,
-   0.877
+   0.63,
+   0.874
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 4,
-   "at": "THE SHOE LADY",
-   "q": 0.071,
-   "g": 29.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "RUNAWAY POWER",
-   "q": 0.108,
-   "g": 18.85,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Mahoning Valley",
@@ -99,6 +81,24 @@
    "at": "VECCHI",
    "q": 0.084,
    "g": 40.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "REDDEN",
+   "q": 0.071,
+   "g": 18.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 6,
+   "at": "SWAYBACK MOBIL",
+   "q": 0.141,
+   "g": 9.85,
    "kazandi": false
   },
   {
