@@ -1,13 +1,13 @@
 {
- "uretim": "2026-12-30 16:10 UTC",
- "kayitli_kosu": 4655,
+ "uretim": "2026-12-30 16:28 UTC",
+ "kayitli_kosu": 4656,
  "eslesmeyen_kosu": 3101,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2974,
- "kosu": 1554,
+ "bahis": 2976,
+ "kosu": 1555,
  "isabet": 209,
- "roi": 1.061,
+ "roi": 1.06,
  "ga95": [
   0.852,
   1.267
@@ -18,8 +18,8 @@
    "roi": 1.095
   },
   "birlesik-krallik": {
-   "bahis": 506,
-   "roi": 0.938
+   "bahis": 508,
+   "roi": 0.935
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3850,
-  "kosu": 1532,
+  "bahis": 3853,
+  "kosu": 1533,
   "isabet": 367,
   "roi": 0.74,
   "ga95": [
    0.611,
-   0.881
+   0.88
   ]
  },
  "bahis_t1": {
-  "bahis": 3901,
-  "kosu": 1520,
+  "bahis": 3904,
+  "kosu": 1521,
   "isabet": 390,
-  "roi": 0.75,
+  "roi": 0.749,
   "ga95": [
    0.613,
    0.895
   ]
  },
  "bahis_t3": {
-  "bahis": 3931,
-  "kosu": 1499,
+  "bahis": 3933,
+  "kosu": 1500,
   "isabet": 419,
   "roi": 0.756,
   "ga95": [
-   0.642,
+   0.641,
    0.881
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 5,
-   "at": "MISS MMMMM",
-   "q": 0.107,
-   "g": 18.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 5,
-   "at": "SAXY LASS",
-   "q": 0.033,
-   "g": 58.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-28",
    "pist": "Southwell",
@@ -423,6 +405,24 @@
    "at": "CLANSMAN",
    "q": 0.261,
    "g": 7.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "FRIENDLY FORCE",
+   "q": 0.258,
+   "g": 6.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "MAD JACK",
+   "q": 0.032,
+   "g": 46.2,
    "kazandi": false
   }
  ]
