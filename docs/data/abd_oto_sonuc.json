@@ -1,25 +1,25 @@
 {
- "uretim": "2026-12-30 17:59 UTC",
- "kayitli_kosu": 4666,
+ "uretim": "2026-12-30 18:17 UTC",
+ "kayitli_kosu": 4669,
  "eslesmeyen_kosu": 3107,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2988,
- "kosu": 1559,
+ "bahis": 2998,
+ "kosu": 1562,
  "isabet": 209,
- "roi": 1.056,
+ "roi": 1.052,
  "ga95": [
-  0.848,
-  1.26
+  0.845,
+  1.257
  ],
  "ulke": {
   "abd": {
-   "bahis": 2207,
-   "roi": 1.095
+   "bahis": 2212,
+   "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 520,
-   "roi": 0.913
+   "bahis": 525,
+   "roi": 0.904
   },
   "fransa": {
    "bahis": 99,
@@ -35,126 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3868,
-  "kosu": 1537,
+  "bahis": 3879,
+  "kosu": 1540,
   "isabet": 367,
-  "roi": 0.737,
+  "roi": 0.735,
   "ga95": [
-   0.607,
-   0.876
+   0.605,
+   0.875
   ]
  },
  "bahis_t1": {
-  "bahis": 3922,
-  "kosu": 1525,
+  "bahis": 3931,
+  "kosu": 1528,
   "isabet": 390,
-  "roi": 0.746,
+  "roi": 0.744,
   "ga95": [
-   0.61,
+   0.608,
    0.89
   ]
  },
  "bahis_t3": {
-  "bahis": 3951,
-  "kosu": 1504,
+  "bahis": 3957,
+  "kosu": 1507,
   "isabet": 419,
-  "roi": 0.752,
+  "roi": 0.751,
   "ga95": [
-   0.638,
-   0.878
+   0.637,
+   0.877
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "HARPERS HOT WIRE",
-   "q": 0.039,
-   "g": 34.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "MISCHIEVOUSHOLIDAY",
-   "q": 0.112,
-   "g": 38.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "DRAW THE FOUL",
-   "q": 0.131,
-   "g": 10.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 3,
-   "at": "DEPUTY'S DANCER",
-   "q": 0.071,
-   "g": 50.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 4,
-   "at": "T'S HEATER",
-   "q": 0.087,
-   "g": 18.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 5,
-   "at": "KIDINTHECANDYSTORE",
-   "q": 0.068,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 5,
-   "at": "DESERT MOON",
-   "q": 0.084,
-   "g": 30.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 5,
-   "at": "MY MAN HUEY",
-   "q": 0.188,
-   "g": 10.2,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 6,
-   "at": "H'RAY FOR BOMBAY",
-   "q": 0.098,
-   "g": 19.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Turf Paradise",
-   "kosu": 6,
-   "at": "BEECHWOOD'S BEST",
-   "q": 0.147,
-   "g": 21.5,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-29",
    "pist": "Turf Paradise",
@@ -292,6 +202,33 @@
   },
   {
    "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "WATCH ME DADDY",
+   "q": 0.061,
+   "g": 24.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "SHES A STORM",
+   "q": 0.113,
+   "g": 11.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 2,
+   "at": "LESOTHO",
+   "q": 0.088,
+   "g": 33.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "CLANSMAN",
@@ -423,6 +360,69 @@
    "at": "SAECULAMATION",
    "q": 0.206,
    "g": 14.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "ELECTRIC AVENUE",
+   "q": 0.055,
+   "g": 33.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "BRAVE EMPIRE",
+   "q": 0.103,
+   "g": 25.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "SANDITON",
+   "q": 0.118,
+   "g": 19.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "PALLAS LORD",
+   "q": 0.11,
+   "g": 17.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "MARCELLO SI",
+   "q": 0.039,
+   "g": 42.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 2,
+   "at": "LA FROST",
+   "q": 0.161,
+   "g": 15.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 2,
+   "at": "ELSTON GUNNN",
+   "q": 0.038,
+   "g": 44.1,
    "kazandi": false
   }
  ]
