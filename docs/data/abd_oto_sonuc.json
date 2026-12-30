@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-30 16:28 UTC",
- "kayitli_kosu": 4656,
- "eslesmeyen_kosu": 3101,
+ "uretim": "2026-12-30 16:52 UTC",
+ "kayitli_kosu": 4658,
+ "eslesmeyen_kosu": 3102,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2976,
- "kosu": 1555,
+ "bahis": 2979,
+ "kosu": 1556,
  "isabet": 209,
- "roi": 1.06,
+ "roi": 1.059,
  "ga95": [
-  0.852,
-  1.267
+  0.85,
+  1.264
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.095
   },
   "birlesik-krallik": {
-   "bahis": 508,
-   "roi": 0.935
+   "bahis": 511,
+   "roi": 0.929
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3853,
-  "kosu": 1533,
+  "bahis": 3855,
+  "kosu": 1534,
   "isabet": 367,
-  "roi": 0.74,
+  "roi": 0.739,
   "ga95": [
-   0.611,
-   0.88
+   0.61,
+   0.879
   ]
  },
  "bahis_t1": {
-  "bahis": 3904,
-  "kosu": 1521,
+  "bahis": 3906,
+  "kosu": 1522,
   "isabet": 390,
   "roi": 0.749,
   "ga95": [
-   0.613,
-   0.895
+   0.612,
+   0.894
   ]
  },
  "bahis_t3": {
-  "bahis": 3933,
-  "kosu": 1500,
+  "bahis": 3936,
+  "kosu": 1501,
   "isabet": 419,
-  "roi": 0.756,
+  "roi": 0.755,
   "ga95": [
    0.641,
-   0.881
+   0.88
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 6,
-   "at": "AL MUQDAD",
-   "q": 0.108,
-   "g": 15.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-28",
-   "pist": "Southwell",
-   "kosu": 7,
-   "at": "TARBAT NESS",
-   "q": 0.332,
-   "g": 6.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 1,
-   "at": "JASSAI",
-   "q": 0.144,
-   "g": 12.95,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-29",
    "pist": "Mahoning Valley",
@@ -423,6 +396,33 @@
    "at": "MAD JACK",
    "q": 0.032,
    "g": 46.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "ACHROMAT",
+   "q": 0.259,
+   "g": 5.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "ARCELLA",
+   "q": 0.494,
+   "g": 2.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "KALYRA",
+   "q": 0.082,
+   "g": 23.35,
    "kazandi": false
   }
  ]
