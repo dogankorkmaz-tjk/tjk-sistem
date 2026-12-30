@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 18:56 UTC",
- "kayitli_kosu": 4672,
- "eslesmeyen_kosu": 3107,
+ "uretim": "2026-12-30 19:14 UTC",
+ "kayitli_kosu": 4675,
+ "eslesmeyen_kosu": 3108,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3004,
- "kosu": 1565,
+ "bahis": 3006,
+ "kosu": 1567,
  "isabet": 209,
- "roi": 1.05,
+ "roi": 1.049,
  "ga95": [
   0.844,
-  1.255
+  1.254
  ],
  "ulke": {
   "abd": {
-   "bahis": 2216,
-   "roi": 1.09
+   "bahis": 2218,
+   "roi": 1.089
   },
   "birlesik-krallik": {
    "bahis": 527,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3879,
-  "kosu": 1543,
+  "bahis": 3883,
+  "kosu": 1545,
   "isabet": 367,
-  "roi": 0.735,
+  "roi": 0.734,
   "ga95": [
-   0.605,
-   0.875
+   0.604,
+   0.874
   ]
  },
  "bahis_t1": {
-  "bahis": 3932,
-  "kosu": 1531,
+  "bahis": 3937,
+  "kosu": 1533,
   "isabet": 390,
-  "roi": 0.744,
+  "roi": 0.743,
   "ga95": [
-   0.608,
+   0.607,
    0.889
   ]
  },
  "bahis_t3": {
-  "bahis": 3962,
-  "kosu": 1510,
+  "bahis": 3968,
+  "kosu": 1512,
   "isabet": 419,
-  "roi": 0.75,
+  "roi": 0.749,
   "ga95": [
-   0.636,
-   0.876
+   0.635,
+   0.875
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "MAGICAL LIFE",
-   "q": 0.148,
-   "g": 8.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Wolverhampton",
-   "kosu": 5,
-   "at": "TALORA",
-   "q": 0.048,
-   "g": 39.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-29",
    "pist": "Wolverhampton",
@@ -198,6 +180,15 @@
    "at": "CARNIVAL ROCK",
    "q": 0.061,
    "g": 42.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Mahoning Valley",
+   "kosu": 4,
+   "at": "THE SHOE LADY",
+   "q": 0.071,
+   "g": 29.95,
    "kazandi": false
   },
   {
@@ -423,6 +414,15 @@
    "at": "RIDETHELIGHTNING",
    "q": 0.138,
    "g": 10.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 4,
+   "at": "HOT GAMER",
+   "q": 0.098,
+   "g": 15.15,
    "kazandi": false
   }
  ]
