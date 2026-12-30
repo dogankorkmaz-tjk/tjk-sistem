@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-30 21:55 UTC",
- "kayitli_kosu": 4689,
+ "uretim": "2026-12-30 21:59 UTC",
+ "kayitli_kosu": 4690,
  "eslesmeyen_kosu": 3113,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3023,
- "kosu": 1576,
- "isabet": 211,
+ "bahis": 3028,
+ "kosu": 1577,
+ "isabet": 212,
  "roi": 1.049,
  "ga95": [
   0.844,
-  1.254
+  1.253
  ],
  "ulke": {
   "abd": {
-   "bahis": 2227,
-   "roi": 1.093
+   "bahis": 2232,
+   "roi": 1.092
   },
   "birlesik-krallik": {
    "bahis": 535,
@@ -35,81 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3914,
-  "kosu": 1554,
+  "bahis": 3926,
+  "kosu": 1555,
   "isabet": 371,
-  "roi": 0.733,
+  "roi": 0.729,
   "ga95": [
-   0.604,
-   0.872
+   0.601,
+   0.87
   ]
  },
  "bahis_t1": {
-  "bahis": 3969,
-  "kosu": 1542,
-  "isabet": 393,
-  "roi": 0.741,
+  "bahis": 3981,
+  "kosu": 1543,
+  "isabet": 394,
+  "roi": 0.738,
   "ga95": [
-   0.606,
-   0.886
+   0.603,
+   0.884
   ]
  },
  "bahis_t3": {
-  "bahis": 4000,
-  "kosu": 1521,
-  "isabet": 421,
-  "roi": 0.745,
+  "bahis": 4001,
+  "kosu": 1522,
+  "isabet": 425,
+  "roi": 0.752,
   "ga95": [
-   0.63,
-   0.874
+   0.639,
+   0.876
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "REDDEN",
-   "q": 0.071,
-   "g": 18.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "SWAYBACK MOBIL",
-   "q": 0.141,
-   "g": 9.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Mahoning Valley",
-   "kosu": 8,
-   "at": "BE HERE",
-   "q": 0.081,
-   "g": 17.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "CLANSMAN",
-   "q": 0.261,
-   "g": 7.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 2,
-   "at": "FRIENDLY FORCE",
-   "q": 0.258,
-   "g": 6.05,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -424,6 +379,51 @@
    "q": 0.231,
    "g": 5.55,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "HENDRICKSON",
+   "q": 0.023,
+   "g": 70.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "JAMALAMADINGDONG",
+   "q": 0.508,
+   "g": 3.1,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "RUSTY PISTOL",
+   "q": 0.031,
+   "g": 51.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "GATORS REIGN",
+   "q": 0.023,
+   "g": 58.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Tampa Bay Downs",
+   "kosu": 9,
+   "at": "BEACH BEAMER",
+   "q": 0.047,
+   "g": 30.9,
+   "kazandi": false
   }
  ]
 }
