@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-30 17:10 UTC",
- "kayitli_kosu": 4661,
- "eslesmeyen_kosu": 3105,
+ "uretim": "2026-12-30 17:31 UTC",
+ "kayitli_kosu": 4663,
+ "eslesmeyen_kosu": 3106,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2979,
- "kosu": 1556,
+ "bahis": 2985,
+ "kosu": 1557,
  "isabet": 209,
- "roi": 1.059,
+ "roi": 1.057,
  "ga95": [
-  0.85,
-  1.264
+  0.849,
+  1.261
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.095
   },
   "birlesik-krallik": {
-   "bahis": 511,
-   "roi": 0.929
+   "bahis": 517,
+   "roi": 0.918
   },
   "fransa": {
    "bahis": 99,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3855,
-  "kosu": 1534,
+  "bahis": 3865,
+  "kosu": 1535,
   "isabet": 367,
-  "roi": 0.739,
+  "roi": 0.738,
   "ga95": [
-   0.61,
-   0.879
+   0.608,
+   0.877
   ]
  },
  "bahis_t1": {
-  "bahis": 3906,
-  "kosu": 1522,
+  "bahis": 3916,
+  "kosu": 1523,
   "isabet": 390,
-  "roi": 0.749,
+  "roi": 0.747,
   "ga95": [
-   0.612,
-   0.894
+   0.611,
+   0.891
   ]
  },
  "bahis_t3": {
-  "bahis": 3936,
-  "kosu": 1501,
+  "bahis": 3946,
+  "kosu": 1502,
   "isabet": 419,
-  "roi": 0.755,
+  "roi": 0.753,
   "ga95": [
-   0.641,
-   0.88
+   0.639,
+   0.879
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 2,
-   "at": "A OK",
-   "q": 0.228,
-   "g": 7.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "WATCH THE LAW",
-   "q": 0.072,
-   "g": 27.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "J J VALENTIN",
-   "q": 0.159,
-   "g": 9.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 3,
-   "at": "AIR CHARGER",
-   "q": 0.114,
-   "g": 17.95,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "MY DOMINATOR",
-   "q": 0.049,
-   "g": 40.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "FAST TALKIN MAN",
-   "q": 0.037,
-   "g": 37.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-29",
    "pist": "Mahoning Valley",
@@ -423,6 +369,60 @@
    "at": "KALYRA",
    "q": 0.082,
    "g": 23.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "BOWFELL",
+   "q": 0.1,
+   "g": 14.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "FLOWSTATE",
+   "q": 0.214,
+   "g": 8.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "PACKETOFBISCUITS",
+   "q": 0.178,
+   "g": 17.8,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "ABRUZZO MIA",
+   "q": 0.024,
+   "g": 77.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "HASSANIYA",
+   "q": 0.038,
+   "g": 57.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "JKR COBBLER",
+   "q": 0.062,
+   "g": 54.15,
    "kazandi": false
   }
  ]
