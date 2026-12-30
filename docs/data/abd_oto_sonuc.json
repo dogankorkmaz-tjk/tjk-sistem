@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-30 17:31 UTC",
- "kayitli_kosu": 4663,
- "eslesmeyen_kosu": 3106,
+ "uretim": "2026-12-30 17:59 UTC",
+ "kayitli_kosu": 4666,
+ "eslesmeyen_kosu": 3107,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 2985,
- "kosu": 1557,
+ "bahis": 2988,
+ "kosu": 1559,
  "isabet": 209,
- "roi": 1.057,
+ "roi": 1.056,
  "ga95": [
-  0.849,
-  1.261
+  0.848,
+  1.26
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.095
   },
   "birlesik-krallik": {
-   "bahis": 517,
-   "roi": 0.918
+   "bahis": 520,
+   "roi": 0.913
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3865,
-  "kosu": 1535,
+  "bahis": 3868,
+  "kosu": 1537,
   "isabet": 367,
-  "roi": 0.738,
+  "roi": 0.737,
   "ga95": [
-   0.608,
-   0.877
+   0.607,
+   0.876
   ]
  },
  "bahis_t1": {
-  "bahis": 3916,
-  "kosu": 1523,
+  "bahis": 3922,
+  "kosu": 1525,
   "isabet": 390,
-  "roi": 0.747,
+  "roi": 0.746,
   "ga95": [
-   0.611,
-   0.891
+   0.61,
+   0.89
   ]
  },
  "bahis_t3": {
-  "bahis": 3946,
-  "kosu": 1502,
+  "bahis": 3951,
+  "kosu": 1504,
   "isabet": 419,
-  "roi": 0.753,
+  "roi": 0.752,
   "ga95": [
-   0.639,
-   0.879
+   0.638,
+   0.878
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 5,
-   "at": "ELUSIVE D'ORO",
-   "q": 0.112,
-   "g": 11.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 6,
-   "at": "FOURDATESFORHOCO",
-   "q": 0.115,
-   "g": 25.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-29",
-   "pist": "Mahoning Valley",
-   "kosu": 7,
-   "at": "CAPTAIN CARNEY",
-   "q": 0.226,
-   "g": 6.6,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-29",
    "pist": "Mahoning Valley",
@@ -423,6 +396,33 @@
    "at": "JKR COBBLER",
    "q": 0.062,
    "g": 54.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "BOBBY JOE LEG",
+   "q": 0.063,
+   "g": 33.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "JOUD",
+   "q": 0.092,
+   "g": 15.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "SAECULAMATION",
+   "q": 0.206,
+   "g": 14.9,
    "kazandi": false
   }
  ]
