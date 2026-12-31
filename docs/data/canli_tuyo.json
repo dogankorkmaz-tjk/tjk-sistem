@@ -9,25 +9,25 @@
   "donus": 0.0
  },
  "yeni": {
-  "n": 4,
+  "n": 5,
   "kazanan": 0,
-  "piyasa": 0.1373,
-  "fark": -0.1373,
+  "piyasa": 0.1918,
+  "fark": -0.1918,
   "donus": 0.0
  },
  "korunan": {
-  "n": 15,
+  "n": 19,
   "kazanan": 1,
-  "piyasa": 0.1323,
-  "fark": -0.0656,
-  "donus": 0.26
+  "piyasa": 0.1373,
+  "fark": -0.0847,
+  "donus": 0.205
  },
  "dusen": {
-  "n": 16,
+  "n": 19,
   "kazanan": 4,
-  "piyasa": 0.1849,
-  "fark": 0.0651,
-  "donus": 0.788
+  "piyasa": 0.1796,
+  "fark": 0.031,
+  "donus": 0.663
  },
  "karar": null
 }
