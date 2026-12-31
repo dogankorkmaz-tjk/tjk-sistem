@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 11:25 UTC",
- "kayitli_kosu": 4696,
- "eslesmeyen_kosu": 3116,
+ "uretim": "2026-12-31 11:45 UTC",
+ "kayitli_kosu": 4698,
+ "eslesmeyen_kosu": 3117,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3037,
- "kosu": 1580,
+ "bahis": 3042,
+ "kosu": 1581,
  "isabet": 213,
- "roi": 1.049,
+ "roi": 1.047,
  "ga95": [
-  0.844,
-  1.252
+  0.839,
+  1.255
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 535,
-   "roi": 0.887
+   "bahis": 540,
+   "roi": 0.879
   },
   "fransa": {
    "bahis": 99,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3940,
-  "kosu": 1558,
+  "bahis": 3944,
+  "kosu": 1559,
   "isabet": 371,
-  "roi": 0.727,
+  "roi": 0.726,
   "ga95": [
-   0.6,
-   0.868
+   0.596,
+   0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 3995,
-  "kosu": 1546,
+  "bahis": 3999,
+  "kosu": 1547,
   "isabet": 394,
   "roi": 0.735,
   "ga95": [
-   0.599,
-   0.881
+   0.602,
+   0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4016,
-  "kosu": 1525,
+  "bahis": 4017,
+  "kosu": 1526,
   "isabet": 425,
   "roi": 0.749,
   "ga95": [
@@ -65,51 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "JKR COBBLER",
-   "q": 0.062,
-   "g": 54.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "BOBBY JOE LEG",
-   "q": 0.063,
-   "g": 33.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "JOUD",
-   "q": 0.092,
-   "g": 15.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "SAECULAMATION",
-   "q": 0.206,
-   "g": 14.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "ELECTRIC AVENUE",
-   "q": 0.055,
-   "g": 33.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -423,6 +378,51 @@
    "at": "BLUE OPAL",
    "q": 0.036,
    "g": 51.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "CHAPMAN'S PEAK",
+   "q": 0.184,
+   "g": 7.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "THISCOULDBEFUN",
+   "q": 0.038,
+   "g": 44.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "ERNIE MCCREW",
+   "q": 0.133,
+   "g": 13.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "PIMENTEL",
+   "q": 0.114,
+   "g": 12.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 1,
+   "at": "AMBER HONEY",
+   "q": 0.023,
+   "g": 56.65,
    "kazandi": false
   }
  ]
