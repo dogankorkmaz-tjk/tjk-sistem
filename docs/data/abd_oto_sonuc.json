@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 11:45 UTC",
- "kayitli_kosu": 4698,
- "eslesmeyen_kosu": 3117,
+ "uretim": "2026-12-31 12:05 UTC",
+ "kayitli_kosu": 4701,
+ "eslesmeyen_kosu": 3119,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3042,
- "kosu": 1581,
+ "bahis": 3044,
+ "kosu": 1582,
  "isabet": 213,
- "roi": 1.047,
+ "roi": 1.046,
  "ga95": [
-  0.839,
-  1.255
+  0.838,
+  1.254
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 540,
-   "roi": 0.879
+   "bahis": 542,
+   "roi": 0.876
   },
   "fransa": {
    "bahis": 99,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3944,
-  "kosu": 1559,
+  "bahis": 3946,
+  "kosu": 1560,
   "isabet": 371,
   "roi": 0.726,
   "ga95": [
@@ -45,44 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 3999,
-  "kosu": 1547,
+  "bahis": 4001,
+  "kosu": 1548,
   "isabet": 394,
-  "roi": 0.735,
+  "roi": 0.734,
   "ga95": [
-   0.602,
+   0.601,
    0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4017,
-  "kosu": 1526,
+  "bahis": 4020,
+  "kosu": 1527,
   "isabet": 425,
-  "roi": 0.749,
+  "roi": 0.748,
   "ga95": [
-   0.636,
-   0.874
+   0.635,
+   0.873
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "BRAVE EMPIRE",
-   "q": 0.103,
-   "g": 25.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "SANDITON",
-   "q": 0.118,
-   "g": 19.7,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -423,6 +405,24 @@
    "at": "AMBER HONEY",
    "q": 0.023,
    "g": 56.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "POTTERS LIBERTY",
+   "q": 0.05,
+   "g": 53.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "ON THE QUEUE TEE",
+   "q": 0.211,
+   "g": 9.3,
    "kazandi": false
   }
  ]
