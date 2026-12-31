@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 17:33 UTC",
- "kayitli_kosu": 4744,
+ "uretim": "2026-12-31 18:02 UTC",
+ "kayitli_kosu": 4745,
  "eslesmeyen_kosu": 3153,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3061,
- "kosu": 1591,
+ "bahis": 3063,
+ "kosu": 1592,
  "isabet": 214,
- "roi": 1.043,
+ "roi": 1.042,
  "ga95": [
-  0.835,
+  0.834,
   1.25
  ],
  "ulke": {
   "abd": {
-   "bahis": 2244,
-   "roi": 1.091
+   "bahis": 2246,
+   "roi": 1.09
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3978,
-  "kosu": 1569,
+  "bahis": 3979,
+  "kosu": 1570,
   "isabet": 373,
   "roi": 0.723,
   "ga95": [
@@ -45,44 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4034,
-  "kosu": 1557,
+  "bahis": 4036,
+  "kosu": 1558,
   "isabet": 397,
   "roi": 0.732,
   "ga95": [
-   0.6,
+   0.599,
    0.879
   ]
  },
  "bahis_t3": {
-  "bahis": 4060,
-  "kosu": 1536,
+  "bahis": 4062,
+  "kosu": 1537,
   "isabet": 429,
-  "roi": 0.747,
+  "roi": 0.746,
   "ga95": [
    0.634,
    0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "MR RIGATONI",
-   "q": 0.107,
-   "g": 15.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 6,
-   "at": "BAXTER",
-   "q": 0.231,
-   "g": 5.55,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
@@ -234,6 +216,24 @@
    "at": "FORTUITOUS BOUNCE",
    "q": 0.089,
    "g": 17.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "RAINBOW LIGHTNING",
+   "q": 0.18,
+   "g": 24.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 1,
+   "at": "ZACARRA",
+   "q": 0.074,
+   "g": 19.9,
    "kazandi": false
   },
   {
