@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 19:53 UTC",
+ "uretim": "2026-12-31 20:09 UTC",
  "kayitli_kosu": 4757,
- "eslesmeyen_kosu": 3157,
+ "eslesmeyen_kosu": 3155,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3084,
- "kosu": 1600,
+ "bahis": 3088,
+ "kosu": 1602,
  "isabet": 217,
- "roi": 1.049,
+ "roi": 1.048,
  "ga95": [
-  0.845,
-  1.255
+  0.843,
+  1.252
  ],
  "ulke": {
   "abd": {
-   "bahis": 2267,
-   "roi": 1.099
+   "bahis": 2271,
+   "roi": 1.097
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3998,
-  "kosu": 1578,
+  "bahis": 4001,
+  "kosu": 1580,
   "isabet": 377,
-  "roi": 0.728,
+  "roi": 0.727,
   "ga95": [
    0.599,
    0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 4050,
-  "kosu": 1566,
+  "bahis": 4055,
+  "kosu": 1568,
   "isabet": 399,
-  "roi": 0.73,
+  "roi": 0.729,
   "ga95": [
    0.597,
-   0.876
+   0.874
   ]
  },
  "bahis_t3": {
-  "bahis": 4078,
-  "kosu": 1545,
+  "bahis": 4080,
+  "kosu": 1547,
   "isabet": 431,
   "roi": 0.748,
   "ga95": [
    0.637,
-   0.871
+   0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "WALTZING HOME",
-   "q": 0.169,
-   "g": 11.65,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "PROMISED VOW",
-   "q": 0.058,
-   "g": 33.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "CLAIM THE THRONE",
-   "q": 0.127,
-   "g": 14.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "HIDDEN PRESENCE",
-   "q": 0.184,
-   "g": 7.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Belmont Park",
@@ -162,6 +126,24 @@
    "at": "I'M A GUNNER",
    "q": 0.07,
    "g": 28.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "TWOHONESTMISCHIEF",
+   "q": 0.045,
+   "g": 38.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 7,
+   "at": "DREAM DANCER",
+   "q": 0.134,
+   "g": 9.4,
    "kazandi": false
   },
   {
@@ -234,6 +216,24 @@
    "at": "CARIBOU",
    "q": 0.126,
    "g": 15.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 6,
+   "at": "BRENNA",
+   "q": 0.285,
+   "g": 4.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 6,
+   "at": "RANCH LIFE",
+   "q": 0.177,
+   "g": 8.8,
    "kazandi": false
   },
   {
