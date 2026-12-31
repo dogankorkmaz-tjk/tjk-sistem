@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 15:36 UTC",
- "kayitli_kosu": 4737,
- "eslesmeyen_kosu": 3150,
+ "uretim": "2026-12-31 15:56 UTC",
+ "kayitli_kosu": 4739,
+ "eslesmeyen_kosu": 3151,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3056,
- "kosu": 1587,
+ "bahis": 3058,
+ "kosu": 1588,
  "isabet": 214,
  "roi": 1.044,
  "ga95": [
   0.836,
-  1.252
+  1.251
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 554,
-   "roi": 0.868
+   "bahis": 556,
+   "roi": 0.865
   },
   "fransa": {
    "bahis": 99,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3966,
-  "kosu": 1565,
-  "isabet": 371,
+  "bahis": 3969,
+  "kosu": 1566,
+  "isabet": 372,
   "roi": 0.722,
   "ga95": [
    0.594,
@@ -45,9 +45,9 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4021,
-  "kosu": 1553,
-  "isabet": 394,
+  "bahis": 4024,
+  "kosu": 1554,
+  "isabet": 395,
   "roi": 0.731,
   "ga95": [
    0.597,
@@ -55,9 +55,9 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4044,
-  "kosu": 1532,
-  "isabet": 426,
+  "bahis": 4047,
+  "kosu": 1533,
+  "isabet": 427,
   "roi": 0.745,
   "ga95": [
    0.633,
@@ -65,24 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 2,
-   "at": "LA FROST",
-   "q": 0.161,
-   "g": 15.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 2,
-   "at": "ELSTON GUNNN",
-   "q": 0.038,
-   "g": 44.1,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
@@ -423,6 +405,24 @@
    "at": "GIORGIO M",
    "q": 0.127,
    "g": 11.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "VELVET VEGA",
+   "q": 0.145,
+   "g": 13.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "BIRTHDAY ANGEL",
+   "q": 0.067,
+   "g": 18.75,
    "kazandi": false
   }
  ]
