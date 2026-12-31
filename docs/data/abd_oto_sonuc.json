@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 17:10 UTC",
- "kayitli_kosu": 4742,
- "eslesmeyen_kosu": 3152,
+ "uretim": "2026-12-31 17:33 UTC",
+ "kayitli_kosu": 4744,
+ "eslesmeyen_kosu": 3153,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3059,
- "kosu": 1590,
+ "bahis": 3061,
+ "kosu": 1591,
  "isabet": 214,
  "roi": 1.043,
  "ga95": [
-  0.836,
+  0.835,
   1.25
  ],
  "ulke": {
   "abd": {
-   "bahis": 2242,
-   "roi": 1.092
+   "bahis": 2244,
+   "roi": 1.091
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3975,
-  "kosu": 1568,
+  "bahis": 3978,
+  "kosu": 1569,
   "isabet": 373,
-  "roi": 0.724,
+  "roi": 0.723,
   "ga95": [
    0.595,
-   0.869
+   0.868
   ]
  },
  "bahis_t1": {
-  "bahis": 4031,
-  "kosu": 1556,
+  "bahis": 4034,
+  "kosu": 1557,
   "isabet": 397,
-  "roi": 0.733,
+  "roi": 0.732,
   "ga95": [
    0.6,
-   0.88
+   0.879
   ]
  },
  "bahis_t3": {
-  "bahis": 4057,
-  "kosu": 1535,
+  "bahis": 4060,
+  "kosu": 1536,
   "isabet": 429,
   "roi": 0.747,
   "ga95": [
-   0.635,
-   0.871
+   0.634,
+   0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 4,
-   "at": "HOT GAMER",
-   "q": 0.098,
-   "g": 15.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 5,
-   "at": "HARD TO SAY NO",
-   "q": 0.24,
-   "g": 12.8,
-   "kazandi": true
-  },
   {
    "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
@@ -234,6 +216,24 @@
    "at": "MESHACH",
    "q": 0.054,
    "g": 63.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "TIME TO CELEBRATE",
+   "q": 0.134,
+   "g": 12.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "FORTUITOUS BOUNCE",
+   "q": 0.089,
+   "g": 17.1,
    "kazandi": false
   },
   {
