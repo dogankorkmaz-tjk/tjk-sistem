@@ -1,0 +1,187 @@
+{
+ "tarih": "2026-12-31",
+ "kuponlar": {
+  "fenomen-tilki|izmir|2": {
+   "ad": "FENOMEN TİLKİ",
+   "slug": "fenomen-tilki",
+   "atad": "PRENSES BOTANİC",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     1
+    ],
+    [
+     3,
+     1,
+     5,
+     4,
+     2,
+     6,
+     7,
+     8
+    ],
+    [
+     6,
+     1,
+     4,
+     2,
+     3,
+     5,
+     8,
+     7
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     6,
+     4,
+     5
+    ],
+    [
+     3,
+     8,
+     9,
+     4,
+     13,
+     7,
+     15,
+     11,
+     2,
+     16
+    ]
+   ],
+   "ilk_gorulme": "18:46:32"
+  },
+  "editorun-kuponu|izmir|2": {
+   "ad": "EDİTÖRÜN KUPONU",
+   "slug": "editorun-kuponu",
+   "atad": "DAUGHTER OF GODDES",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     6,
+     4,
+     3,
+     2,
+     5,
+     7,
+     8
+    ],
+    [
+     4,
+     3,
+     1,
+     2,
+     5,
+     6
+    ],
+    [
+     3,
+     2,
+     1,
+     6,
+     4,
+     5
+    ],
+    [
+     8,
+     9,
+     13,
+     3,
+     4,
+     7,
+     11,
+     15,
+     2,
+     16
+    ]
+   ],
+   "ilk_gorulme": "18:46:32"
+  },
+  "hipodrom-guzeli|izmir|2": {
+   "ad": "HİPODROM GÜZELİ",
+   "slug": "hipodrom-guzeli",
+   "atad": "TAM PAKET",
+   "altili": "İzmir II. Altılı Ganyan",
+   "hip": "izmir",
+   "altili_no": 2,
+   "ayaklar": [
+    [
+     3
+    ],
+    [
+     1,
+     3,
+     5,
+     4,
+     2,
+     6,
+     7,
+     8
+    ],
+    [
+     6,
+     1,
+     2,
+     4,
+     8,
+     3,
+     7,
+     5
+    ],
+    [
+     4,
+     3,
+     2,
+     1,
+     5,
+     6
+    ],
+    [
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    [
+     3
+    ]
+   ],
+   "ilk_gorulme": "18:46:32"
+  }
+ },
+ "yz": {
+  "SPRINTMASTER|izmir|4": {
+   "ad": "SPRINTMASTER",
+   "at": "MUFASA",
+   "hip": "izmir",
+   "kosu": 4,
+   "ilk_gorulme": "18:46:32"
+  },
+  "BEYGİRBOOSTER|izmir|6": {
+   "ad": "BEYGİRBOOSTER",
+   "at": "GOLD MONEY",
+   "hip": "izmir",
+   "kosu": 6,
+   "ilk_gorulme": "18:46:32"
+  }
+ },
+ "degisiklik": []
+}
