@@ -1,7 +1,7 @@
 {
  "tarih": "2026-12-31",
- "zaman": "2026-12-31 10:20 TR",
- "genel": "uyari",
+ "zaman": "2026-12-31 10:52 TR",
+ "genel": "ok",
  "kontroller": [
   {
    "ad": "veri: sonuclar",
@@ -31,7 +31,7 @@
   {
    "ad": "veri: galop",
    "durum": "ok",
-   "detay": "son gün 2026-12-29 (2 gün önce)"
+   "detay": "son gün 2026-12-30 (1 gün önce)"
   },
   {
    "ad": "atyarisi arşivi (dün)",
@@ -81,7 +81,7 @@
   {
    "ad": "Benter-K gölge puanı (zk6)",
    "durum": "ok",
-   "detay": "kapsam %99 (AGF'si gelmiş başlamamış koşulardaki atlar)"
+   "detay": "kapsam %100 (AGF'si gelmiş başlamamış koşulardaki atlar)"
   },
   {
    "ad": "Benter sıra üstelleri (a_g1)",
