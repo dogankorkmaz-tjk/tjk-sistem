@@ -1,15 +1,15 @@
 {
- "uretim": "2026-12-31 14:41 UTC",
- "kayitli_kosu": 4727,
- "eslesmeyen_kosu": 3141,
+ "uretim": "2026-12-31 14:57 UTC",
+ "kayitli_kosu": 4731,
+ "eslesmeyen_kosu": 3144,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3054,
- "kosu": 1586,
+ "bahis": 3056,
+ "kosu": 1587,
  "isabet": 214,
- "roi": 1.045,
+ "roi": 1.044,
  "ga95": [
-  0.837,
+  0.836,
   1.252
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 552,
-   "roi": 0.871
+   "bahis": 554,
+   "roi": 0.868
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3960,
-  "kosu": 1564,
+  "bahis": 3965,
+  "kosu": 1565,
   "isabet": 371,
-  "roi": 0.723,
+  "roi": 0.722,
   "ga95": [
    0.594,
    0.868
   ]
  },
  "bahis_t1": {
-  "bahis": 4015,
-  "kosu": 1552,
+  "bahis": 4020,
+  "kosu": 1553,
   "isabet": 394,
-  "roi": 0.732,
+  "roi": 0.731,
   "ga95": [
-   0.598,
-   0.879
+   0.597,
+   0.878
   ]
  },
  "bahis_t3": {
-  "bahis": 4039,
-  "kosu": 1531,
+  "bahis": 4044,
+  "kosu": 1532,
   "isabet": 426,
-  "roi": 0.746,
+  "roi": 0.745,
   "ga95": [
-   0.634,
-   0.871
+   0.633,
+   0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "TACTICAL BLITZ",
-   "q": 0.038,
-   "g": 35.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "DICKO THE LEGEND",
-   "q": 0.053,
-   "g": 49.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
@@ -423,6 +405,24 @@
    "at": "TIZEYE",
    "q": 0.024,
    "g": 53.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "NIGHT STORM",
+   "q": 0.148,
+   "g": 10.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 7,
+   "at": "GIORGIO M",
+   "q": 0.127,
+   "g": 11.0,
    "kazandi": false
   }
  ]
