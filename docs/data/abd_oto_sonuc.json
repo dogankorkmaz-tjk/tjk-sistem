@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 18:53 UTC",
- "kayitli_kosu": 4749,
- "eslesmeyen_kosu": 3153,
+ "uretim": "2026-12-31 19:20 UTC",
+ "kayitli_kosu": 4752,
+ "eslesmeyen_kosu": 3154,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3071,
- "kosu": 1596,
- "isabet": 216,
- "roi": 1.048,
+ "bahis": 3078,
+ "kosu": 1598,
+ "isabet": 217,
+ "roi": 1.051,
  "ga95": [
-  0.843,
-  1.254
+  0.846,
+  1.256
  ],
  "ulke": {
   "abd": {
-   "bahis": 2254,
-   "roi": 1.098
+   "bahis": 2261,
+   "roi": 1.102
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,99 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3989,
-  "kosu": 1574,
+  "bahis": 3991,
+  "kosu": 1576,
   "isabet": 374,
   "roi": 0.722,
   "ga95": [
    0.594,
-   0.866
+   0.865
   ]
  },
  "bahis_t1": {
-  "bahis": 4044,
-  "kosu": 1562,
-  "isabet": 398,
-  "roi": 0.731,
+  "bahis": 4048,
+  "kosu": 1564,
+  "isabet": 400,
+  "roi": 0.735,
   "ga95": [
-   0.599,
-   0.877
+   0.604,
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 4069,
-  "kosu": 1541,
-  "isabet": 430,
-  "roi": 0.745,
+  "bahis": 4072,
+  "kosu": 1543,
+  "isabet": 431,
+  "roi": 0.749,
   "ga95": [
-   0.634,
-   0.868
+   0.638,
+   0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "SIR VINCENT",
-   "q": 0.079,
-   "g": 20.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "ALTIMETER",
-   "q": 0.079,
-   "g": 23.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "PHARAOH'S FAVORITE",
-   "q": 0.025,
-   "g": 77.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "LA HEROICA",
-   "q": 0.025,
-   "g": 58.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "WILDWOOD ADIOS",
-   "q": 0.085,
-   "g": 22.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 2,
-   "at": "BLUE OPAL",
-   "q": 0.036,
-   "g": 51.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "MESHACH",
-   "q": 0.054,
-   "g": 63.3,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Belmont Park",
@@ -211,6 +148,51 @@
   },
   {
    "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "HIDDEN PRESENCE",
+   "q": 0.184,
+   "g": 7.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "VINO FRIZZANTE",
+   "q": 0.166,
+   "g": 16.85,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "IMMIGRATION LAW",
+   "q": 0.092,
+   "g": 16.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "ROSE LISA",
+   "q": 0.064,
+   "g": 19.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "PISTOL LIZ ABLAZEN",
+   "q": 0.04,
+   "g": 33.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "RAINBOW LIGHTNING",
@@ -234,6 +216,24 @@
    "at": "RIYAH AL NIL",
    "q": 0.158,
    "g": 8.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "ELSIE'S SMILE",
+   "q": 0.201,
+   "g": 7.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "THE PACKAGE",
+   "q": 0.164,
+   "g": 12.6,
    "kazandi": false
   },
   {
