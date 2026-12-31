@@ -1,20 +1,20 @@
 {
- "uretim": "2026-12-30 23:09 UTC",
- "kayitli_kosu": 4693,
+ "uretim": "2026-12-31 06:24 UTC",
+ "kayitli_kosu": 4696,
  "eslesmeyen_kosu": 3116,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3028,
- "kosu": 1577,
- "isabet": 212,
+ "bahis": 3037,
+ "kosu": 1580,
+ "isabet": 213,
  "roi": 1.049,
  "ga95": [
   0.844,
-  1.253
+  1.252
  ],
  "ulke": {
   "abd": {
-   "bahis": 2232,
+   "bahis": 2241,
    "roi": 1.092
   },
   "birlesik-krallik": {
@@ -35,117 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3926,
-  "kosu": 1555,
+  "bahis": 3940,
+  "kosu": 1558,
   "isabet": 371,
-  "roi": 0.729,
+  "roi": 0.727,
   "ga95": [
-   0.601,
-   0.87
+   0.6,
+   0.868
   ]
  },
  "bahis_t1": {
-  "bahis": 3981,
-  "kosu": 1543,
+  "bahis": 3995,
+  "kosu": 1546,
   "isabet": 394,
-  "roi": 0.738,
+  "roi": 0.735,
   "ga95": [
-   0.603,
-   0.884
+   0.599,
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 4001,
-  "kosu": 1522,
+  "bahis": 4016,
+  "kosu": 1525,
   "isabet": 425,
-  "roi": 0.752,
+  "roi": 0.749,
   "ga95": [
-   0.639,
-   0.876
+   0.636,
+   0.874
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 2,
-   "at": "MAD JACK",
-   "q": 0.032,
-   "g": 46.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "ACHROMAT",
-   "q": 0.259,
-   "g": 5.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "ARCELLA",
-   "q": 0.494,
-   "g": 2.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "KALYRA",
-   "q": 0.082,
-   "g": 23.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "BOWFELL",
-   "q": 0.1,
-   "g": 14.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "FLOWSTATE",
-   "q": 0.214,
-   "g": 8.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "PACKETOFBISCUITS",
-   "q": 0.178,
-   "g": 17.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "ABRUZZO MIA",
-   "q": 0.024,
-   "g": 77.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "HASSANIYA",
-   "q": 0.038,
-   "g": 57.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -423,6 +342,87 @@
    "at": "BEACH BEAMER",
    "q": 0.047,
    "g": 30.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "LEPER KING",
+   "q": 0.028,
+   "g": 169.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "HANK'S TUNE",
+   "q": 0.146,
+   "g": 9.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "DEVILS GARDEN",
+   "q": 0.067,
+   "g": 34.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "SIR VINCENT",
+   "q": 0.079,
+   "g": 20.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "ALTIMETER",
+   "q": 0.079,
+   "g": 23.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "PHARAOH'S FAVORITE",
+   "q": 0.025,
+   "g": 77.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "LA HEROICA",
+   "q": 0.025,
+   "g": 58.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "WILDWOOD ADIOS",
+   "q": 0.085,
+   "g": 22.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "BLUE OPAL",
+   "q": 0.036,
+   "g": 51.35,
    "kazandi": false
   }
  ]
