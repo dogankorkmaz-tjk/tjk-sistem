@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 13:03 UTC",
- "kayitli_kosu": 4711,
- "eslesmeyen_kosu": 3128,
+ "uretim": "2026-12-31 13:22 UTC",
+ "kayitli_kosu": 4715,
+ "eslesmeyen_kosu": 3131,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3045,
- "kosu": 1583,
+ "bahis": 3049,
+ "kosu": 1584,
  "isabet": 214,
- "roi": 1.048,
+ "roi": 1.047,
  "ga95": [
-  0.84,
-  1.255
+  0.839,
+  1.254
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 543,
-   "roi": 0.885
+   "bahis": 547,
+   "roi": 0.879
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3947,
-  "kosu": 1561,
+  "bahis": 3954,
+  "kosu": 1562,
   "isabet": 371,
-  "roi": 0.725,
+  "roi": 0.724,
   "ga95": [
-   0.596,
-   0.872
+   0.595,
+   0.871
   ]
  },
  "bahis_t1": {
-  "bahis": 4002,
-  "kosu": 1549,
+  "bahis": 4009,
+  "kosu": 1550,
   "isabet": 394,
-  "roi": 0.734,
+  "roi": 0.733,
   "ga95": [
-   0.601,
-   0.882
+   0.599,
+   0.88
   ]
  },
  "bahis_t3": {
-  "bahis": 4023,
-  "kosu": 1528,
+  "bahis": 4031,
+  "kosu": 1529,
   "isabet": 426,
-  "roi": 0.749,
+  "roi": 0.748,
   "ga95": [
-   0.637,
-   0.874
+   0.635,
+   0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "MARCELLO SI",
-   "q": 0.039,
-   "g": 42.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "PARODA DIVA",
-   "q": 0.333,
-   "g": 4.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "EAGLE THUNDER",
-   "q": 0.08,
-   "g": 26.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "KATS BOB",
-   "q": 0.088,
-   "g": 14.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -424,6 +388,42 @@
    "q": 0.22,
    "g": 5.9,
    "kazandi": true
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 4,
+   "at": "BIRKACRE BROW",
+   "q": 0.1,
+   "g": 30.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 4,
+   "at": "ENAMORED",
+   "q": 0.065,
+   "g": 20.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 4,
+   "at": "BELLATINA",
+   "q": 0.05,
+   "g": 37.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 4,
+   "at": "NAVAL COP",
+   "q": 0.077,
+   "g": 25.25,
+   "kazandi": false
   }
  ]
 }
