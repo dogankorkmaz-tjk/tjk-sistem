@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 14:20 UTC",
- "kayitli_kosu": 4722,
- "eslesmeyen_kosu": 3137,
+ "uretim": "2026-12-31 14:41 UTC",
+ "kayitli_kosu": 4727,
+ "eslesmeyen_kosu": 3141,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3050,
- "kosu": 1585,
+ "bahis": 3054,
+ "kosu": 1586,
  "isabet": 214,
- "roi": 1.046,
+ "roi": 1.045,
  "ga95": [
-  0.838,
-  1.253
+  0.837,
+  1.252
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 548,
-   "roi": 0.877
+   "bahis": 552,
+   "roi": 0.871
   },
   "fransa": {
    "bahis": 99,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3959,
-  "kosu": 1563,
+  "bahis": 3960,
+  "kosu": 1564,
   "isabet": 371,
   "roi": 0.723,
   "ga95": [
-   0.595,
+   0.594,
    0.868
   ]
  },
  "bahis_t1": {
-  "bahis": 4014,
-  "kosu": 1551,
+  "bahis": 4015,
+  "kosu": 1552,
   "isabet": 394,
   "roi": 0.732,
   "ga95": [
@@ -55,52 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4036,
-  "kosu": 1530,
+  "bahis": 4039,
+  "kosu": 1531,
   "isabet": 426,
-  "roi": 0.747,
+  "roi": 0.746,
   "ga95": [
    0.634,
    0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "ORMOLULU",
-   "q": 0.038,
-   "g": 34.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "JUDGMENT CALL",
-   "q": 0.023,
-   "g": 55.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "JUSTMYLUCK",
-   "q": 0.159,
-   "g": 8.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 8,
-   "at": "MATTICE",
-   "q": 0.038,
-   "g": 39.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -423,6 +387,42 @@
    "at": "PITCAIRN ISLAND",
    "q": 0.05,
    "g": 28.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "BLUE RUSSIAN",
+   "q": 0.04,
+   "g": 43.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "MACAU",
+   "q": 0.192,
+   "g": 6.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "SOUTHBOUND AGAIN",
+   "q": 0.032,
+   "g": 51.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "TIZEYE",
+   "q": 0.024,
+   "g": 53.75,
    "kazandi": false
   }
  ]
