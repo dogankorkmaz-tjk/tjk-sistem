@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 18:02 UTC",
- "kayitli_kosu": 4745,
+ "uretim": "2026-12-31 18:23 UTC",
+ "kayitli_kosu": 4747,
  "eslesmeyen_kosu": 3153,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3063,
- "kosu": 1592,
- "isabet": 214,
- "roi": 1.042,
+ "bahis": 3067,
+ "kosu": 1594,
+ "isabet": 215,
+ "roi": 1.046,
  "ga95": [
-  0.834,
-  1.25
+  0.839,
+  1.252
  ],
  "ulke": {
   "abd": {
-   "bahis": 2246,
-   "roi": 1.09
+   "bahis": 2250,
+   "roi": 1.095
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3979,
-  "kosu": 1570,
-  "isabet": 373,
+  "bahis": 3985,
+  "kosu": 1572,
+  "isabet": 374,
   "roi": 0.723,
   "ga95": [
    0.595,
@@ -45,62 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4036,
-  "kosu": 1558,
-  "isabet": 397,
+  "bahis": 4040,
+  "kosu": 1560,
+  "isabet": 398,
   "roi": 0.732,
   "ga95": [
    0.599,
-   0.879
+   0.878
   ]
  },
  "bahis_t3": {
-  "bahis": 4062,
-  "kosu": 1537,
-  "isabet": 429,
+  "bahis": 4065,
+  "kosu": 1539,
+  "isabet": 430,
   "roi": 0.746,
   "ga95": [
    0.634,
-   0.87
+   0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "HENDRICKSON",
-   "q": 0.023,
-   "g": 70.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "JAMALAMADINGDONG",
-   "q": 0.508,
-   "g": 3.1,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "RUSTY PISTOL",
-   "q": 0.031,
-   "g": 51.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "GATORS REIGN",
-   "q": 0.023,
-   "g": 58.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Tampa Bay Downs",
@@ -216,6 +180,42 @@
    "at": "FORTUITOUS BOUNCE",
    "q": 0.089,
    "g": 17.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "BRESLAU",
+   "q": 0.216,
+   "g": 14.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "AMBERJACK",
+   "q": 0.047,
+   "g": 27.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "TOXIC GRAY",
+   "q": 0.084,
+   "g": 16.2,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "MISCHIEVOUS ANGEL",
+   "q": 0.058,
+   "g": 28.5,
    "kazandi": false
   },
   {
