@@ -1,16 +1,16 @@
 {
- "uretim": "2026-12-31 12:27 UTC",
- "kayitli_kosu": 4704,
- "eslesmeyen_kosu": 3122,
+ "uretim": "2026-12-31 12:44 UTC",
+ "kayitli_kosu": 4707,
+ "eslesmeyen_kosu": 3124,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3044,
- "kosu": 1582,
- "isabet": 213,
- "roi": 1.046,
+ "bahis": 3045,
+ "kosu": 1583,
+ "isabet": 214,
+ "roi": 1.048,
  "ga95": [
-  0.838,
-  1.254
+  0.84,
+  1.255
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.092
   },
   "birlesik-krallik": {
-   "bahis": 542,
-   "roi": 0.876
+   "bahis": 543,
+   "roi": 0.885
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3946,
-  "kosu": 1560,
-  "isabet": 371,
-  "roi": 0.726,
+  "bahis": 3949,
+  "kosu": 1561,
+  "isabet": 372,
+  "roi": 0.727,
   "ga95": [
-   0.596,
+   0.597,
    0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 4003,
-  "kosu": 1548,
-  "isabet": 394,
-  "roi": 0.734,
+  "bahis": 4006,
+  "kosu": 1549,
+  "isabet": 395,
+  "roi": 0.735,
   "ga95": [
-   0.6,
+   0.602,
    0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4021,
-  "kosu": 1527,
-  "isabet": 425,
-  "roi": 0.748,
+  "bahis": 4024,
+  "kosu": 1528,
+  "isabet": 426,
+  "roi": 0.749,
   "ga95": [
-   0.635,
-   0.873
+   0.637,
+   0.874
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "PALLAS LORD",
-   "q": 0.11,
-   "g": 17.0,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Newcastle",
@@ -424,6 +415,15 @@
    "q": 0.211,
    "g": 9.3,
    "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Lingfield",
+   "kosu": 3,
+   "at": "COMBUSTION",
+   "q": 0.22,
+   "g": 5.9,
+   "kazandi": true
   }
  ]
 }
