@@ -1,21 +1,21 @@
 {
- "uretim": "2026-12-31 18:23 UTC",
- "kayitli_kosu": 4747,
- "eslesmeyen_kosu": 3153,
+ "uretim": "2026-12-31 18:32 UTC",
+ "kayitli_kosu": 4748,
+ "eslesmeyen_kosu": 3152,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3067,
- "kosu": 1594,
- "isabet": 215,
- "roi": 1.046,
+ "bahis": 3071,
+ "kosu": 1596,
+ "isabet": 216,
+ "roi": 1.048,
  "ga95": [
-  0.839,
-  1.252
+  0.843,
+  1.254
  ],
  "ulke": {
   "abd": {
-   "bahis": 2250,
-   "roi": 1.095
+   "bahis": 2254,
+   "roi": 1.098
   },
   "birlesik-krallik": {
    "bahis": 556,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 3985,
-  "kosu": 1572,
+  "bahis": 3989,
+  "kosu": 1574,
   "isabet": 374,
-  "roi": 0.723,
+  "roi": 0.722,
   "ga95": [
-   0.595,
-   0.868
+   0.594,
+   0.866
   ]
  },
  "bahis_t1": {
-  "bahis": 4040,
-  "kosu": 1560,
+  "bahis": 4044,
+  "kosu": 1562,
   "isabet": 398,
-  "roi": 0.732,
+  "roi": 0.731,
   "ga95": [
    0.599,
-   0.878
+   0.877
   ]
  },
  "bahis_t3": {
-  "bahis": 4065,
-  "kosu": 1539,
+  "bahis": 4069,
+  "kosu": 1541,
   "isabet": 430,
-  "roi": 0.746,
+  "roi": 0.745,
   "ga95": [
    0.634,
-   0.869
+   0.868
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-30",
-   "pist": "Tampa Bay Downs",
-   "kosu": 9,
-   "at": "BEACH BEAMER",
-   "q": 0.047,
-   "g": 30.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "LEPER KING",
-   "q": 0.028,
-   "g": 169.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "HANK'S TUNE",
-   "q": 0.146,
-   "g": 9.65,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-30",
-   "pist": "Turfway Park",
-   "kosu": 1,
-   "at": "DEVILS GARDEN",
-   "q": 0.067,
-   "g": 34.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-30",
    "pist": "Turfway Park",
@@ -220,6 +184,33 @@
   },
   {
    "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "WALTZING HOME",
+   "q": 0.169,
+   "g": 11.65,
+   "kazandi": true
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "PROMISED VOW",
+   "q": 0.058,
+   "g": 33.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Belmont Park",
+   "kosu": 4,
+   "at": "CLAIM THE THRONE",
+   "q": 0.127,
+   "g": 14.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
    "pist": "Gulfstream",
    "kosu": 1,
    "at": "RAINBOW LIGHTNING",
@@ -234,6 +225,15 @@
    "at": "ZACARRA",
    "q": 0.074,
    "g": 19.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "pist": "Gulfstream",
+   "kosu": 3,
+   "at": "RIYAH AL NIL",
+   "q": 0.158,
+   "g": 8.9,
    "kazandi": false
   },
   {
