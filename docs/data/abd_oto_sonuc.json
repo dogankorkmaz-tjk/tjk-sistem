@@ -1,25 +1,25 @@
 {
- "uretim": "2027-01-01 17:26 UTC",
- "kayitli_kosu": 4843,
+ "uretim": "2027-01-01 17:50 UTC",
+ "kayitli_kosu": 4845,
  "eslesmeyen_kosu": 3227,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3109,
- "kosu": 1616,
+ "bahis": 3112,
+ "kosu": 1618,
  "isabet": 219,
- "roi": 1.058,
+ "roi": 1.057,
  "ga95": [
-  0.859,
-  1.262
+  0.858,
+  1.261
  ],
  "ulke": {
   "abd": {
-   "bahis": 2272,
-   "roi": 1.097
+   "bahis": 2274,
+   "roi": 1.096
   },
   "birlesik-krallik": {
-   "bahis": 576,
-   "roi": 0.928
+   "bahis": 577,
+   "roi": 0.926
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4048,
-  "kosu": 1594,
+  "bahis": 4054,
+  "kosu": 1596,
   "isabet": 382,
-  "roi": 0.73,
+  "roi": 0.729,
   "ga95": [
-   0.605,
-   0.874
+   0.604,
+   0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 4102,
-  "kosu": 1582,
-  "isabet": 404,
-  "roi": 0.733,
+  "bahis": 4113,
+  "kosu": 1584,
+  "isabet": 406,
+  "roi": 0.732,
   "ga95": [
    0.601,
-   0.88
+   0.879
   ]
  },
  "bahis_t3": {
-  "bahis": 4136,
-  "kosu": 1561,
-  "isabet": 437,
+  "bahis": 4145,
+  "kosu": 1563,
+  "isabet": 439,
   "roi": 0.75,
   "ga95": [
-   0.643,
+   0.644,
    0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "ERNIE MCCREW",
-   "q": 0.133,
-   "g": 13.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "PIMENTEL",
-   "q": 0.114,
-   "g": 12.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "AMBER HONEY",
-   "q": 0.023,
-   "g": 56.65,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Lingfield",
@@ -247,6 +220,24 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "LAKE WORTH",
+   "q": 0.052,
+   "g": 28.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 2,
+   "at": "JET MIST",
+   "q": 0.168,
+   "g": 10.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "TITIAN",
@@ -333,6 +324,15 @@
    "at": "TRAIS FLUORS",
    "q": 0.107,
    "g": 12.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 7,
+   "at": "POWERNAP",
+   "q": 0.05,
+   "g": 67.55,
    "kazandi": false
   },
   {
