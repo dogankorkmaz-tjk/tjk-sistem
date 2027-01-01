@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-01 15:50 UTC",
- "kayitli_kosu": 4835,
+ "uretim": "2027-01-01 16:19 UTC",
+ "kayitli_kosu": 4836,
  "eslesmeyen_kosu": 3225,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3097,
- "kosu": 1610,
- "isabet": 218,
- "roi": 1.054,
+ "bahis": 3101,
+ "kosu": 1611,
+ "isabet": 219,
+ "roi": 1.061,
  "ga95": [
-  0.852,
-  1.256
+  0.86,
+  1.267
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 565,
-   "roi": 0.899
+   "bahis": 569,
+   "roi": 0.939
   },
   "fransa": {
    "bahis": 99,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4031,
-  "kosu": 1588,
+  "bahis": 4034,
+  "kosu": 1589,
   "isabet": 381,
   "roi": 0.731,
   "ga95": [
    0.605,
-   0.876
+   0.875
   ]
  },
  "bahis_t1": {
-  "bahis": 4085,
-  "kosu": 1576,
+  "bahis": 4087,
+  "kosu": 1577,
   "isabet": 403,
-  "roi": 0.734,
+  "roi": 0.733,
   "ga95": [
    0.602,
    0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 4120,
-  "kosu": 1555,
+  "bahis": 4122,
+  "kosu": 1556,
   "isabet": 436,
-  "roi": 0.751,
+  "roi": 0.75,
   "ga95": [
-   0.644,
+   0.643,
    0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "RAINBOW LIGHTNING",
-   "q": 0.18,
-   "g": 24.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 1,
-   "at": "ZACARRA",
-   "q": 0.074,
-   "g": 19.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "RIYAH AL NIL",
-   "q": 0.158,
-   "g": 8.9,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "ELSIE'S SMILE",
-   "q": 0.201,
-   "g": 7.45,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Gulfstream",
@@ -424,6 +388,42 @@
    "q": 0.177,
    "g": 8.85,
    "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "CAVALLO BAY",
+   "q": 0.044,
+   "g": 35.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "YORKSHIRE",
+   "q": 0.141,
+   "g": 9.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "WALSINGHAM",
+   "q": 0.07,
+   "g": 30.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 5,
+   "at": "DAPPER GUEST",
+   "q": 0.07,
+   "g": 26.4,
+   "kazandi": true
   }
  ]
 }
