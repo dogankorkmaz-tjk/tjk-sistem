@@ -1,13 +1,13 @@
 {
- "uretim": "2027-01-01 16:19 UTC",
- "kayitli_kosu": 4836,
- "eslesmeyen_kosu": 3225,
+ "uretim": "2027-01-01 16:47 UTC",
+ "kayitli_kosu": 4838,
+ "eslesmeyen_kosu": 3226,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3101,
- "kosu": 1611,
+ "bahis": 3102,
+ "kosu": 1612,
  "isabet": 219,
- "roi": 1.061,
+ "roi": 1.06,
  "ga95": [
   0.86,
   1.267
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 569,
-   "roi": 0.939
+   "bahis": 570,
+   "roi": 0.937
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4034,
-  "kosu": 1589,
-  "isabet": 381,
-  "roi": 0.731,
+  "bahis": 4039,
+  "kosu": 1590,
+  "isabet": 382,
+  "roi": 0.732,
   "ga95": [
-   0.605,
-   0.875
+   0.606,
+   0.876
   ]
  },
  "bahis_t1": {
-  "bahis": 4087,
-  "kosu": 1577,
-  "isabet": 403,
-  "roi": 0.733,
+  "bahis": 4093,
+  "kosu": 1578,
+  "isabet": 404,
+  "roi": 0.734,
   "ga95": [
-   0.602,
-   0.881
+   0.603,
+   0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4122,
-  "kosu": 1556,
-  "isabet": 436,
-  "roi": 0.75,
+  "bahis": 4129,
+  "kosu": 1557,
+  "isabet": 437,
+  "roi": 0.751,
   "ga95": [
-   0.643,
+   0.645,
    0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "THE PACKAGE",
-   "q": 0.164,
-   "g": 12.6,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Gulfstream",
@@ -369,6 +360,15 @@
    "at": "SUGAR BABY",
    "q": 0.111,
    "g": 12.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 5,
+   "at": "DRAGONFLAME",
+   "q": 0.282,
+   "g": 5.05,
    "kazandi": false
   },
   {
