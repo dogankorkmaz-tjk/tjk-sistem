@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 19:03 UTC",
- "kayitli_kosu": 4854,
- "eslesmeyen_kosu": 3230,
+ "uretim": "2027-01-01 19:31 UTC",
+ "kayitli_kosu": 4857,
+ "eslesmeyen_kosu": 3231,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3128,
- "kosu": 1624,
+ "bahis": 3134,
+ "kosu": 1626,
  "isabet": 220,
- "roi": 1.058,
+ "roi": 1.056,
  "ga95": [
-  0.86,
-  1.262
+  0.858,
+  1.256
  ],
  "ulke": {
   "abd": {
-   "bahis": 2290,
-   "roi": 1.097
+   "bahis": 2296,
+   "roi": 1.094
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4064,
-  "kosu": 1602,
-  "isabet": 383,
-  "roi": 0.728,
+  "bahis": 4075,
+  "kosu": 1604,
+  "isabet": 382,
+  "roi": 0.726,
   "ga95": [
-   0.603,
-   0.87
+   0.602,
+   0.866
   ]
  },
  "bahis_t1": {
-  "bahis": 4123,
-  "kosu": 1590,
+  "bahis": 4133,
+  "kosu": 1592,
   "isabet": 406,
-  "roi": 0.731,
+  "roi": 0.729,
   "ga95": [
-   0.6,
-   0.877
+   0.598,
+   0.874
   ]
  },
  "bahis_t3": {
-  "bahis": 4160,
-  "kosu": 1569,
+  "bahis": 4170,
+  "kosu": 1571,
   "isabet": 439,
-  "roi": 0.747,
+  "roi": 0.745,
   "ga95": [
-   0.641,
-   0.867
+   0.639,
+   0.865
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 1,
-   "at": "GOLDEN EMBER",
-   "q": 0.279,
-   "g": 5.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "LAKE WORTH",
-   "q": 0.052,
-   "g": 28.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 2,
-   "at": "JET MIST",
-   "q": 0.168,
-   "g": 10.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "SIN NOMBRE",
-   "q": 0.071,
-   "g": 20.75,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "TENEBRIS",
-   "q": 0.157,
-   "g": 15.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 3,
-   "at": "DISARMED",
-   "q": 0.087,
-   "g": 20.7,
-   "kazandi": true
-  },
   {
    "gun": "2027-01-01",
    "pist": "Belmont Park",
@@ -238,6 +184,33 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "FROSTY BELLE",
+   "q": 0.222,
+   "g": 6.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "DILLY DALLY",
+   "q": 0.111,
+   "g": 20.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 4,
+   "at": "COQUETA BLUE",
+   "q": 0.086,
+   "g": 17.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "TITIAN",
@@ -333,6 +306,33 @@
    "at": "POWERNAP",
    "q": 0.05,
    "g": 67.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "SUMMERTIMEE",
+   "q": 0.024,
+   "g": 74.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "LADY OF SKY",
+   "q": 0.035,
+   "g": 40.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 2,
+   "at": "THAT'S OUR VISION",
+   "q": 0.024,
+   "g": 103.05,
    "kazandi": false
   },
   {
