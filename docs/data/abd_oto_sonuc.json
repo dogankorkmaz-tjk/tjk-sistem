@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-01 14:36 UTC",
- "kayitli_kosu": 4814,
- "eslesmeyen_kosu": 3209,
+ "uretim": "2027-01-01 15:04 UTC",
+ "kayitli_kosu": 4820,
+ "eslesmeyen_kosu": 3214,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3090,
- "kosu": 1605,
- "isabet": 217,
- "roi": 1.047,
+ "bahis": 3093,
+ "kosu": 1606,
+ "isabet": 218,
+ "roi": 1.055,
  "ga95": [
-  0.842,
-  1.25
+  0.853,
+  1.259
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 558,
-   "roi": 0.861
+   "bahis": 561,
+   "roi": 0.905
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4009,
-  "kosu": 1583,
-  "isabet": 379,
-  "roi": 0.728,
+  "bahis": 4019,
+  "kosu": 1584,
+  "isabet": 380,
+  "roi": 0.733,
   "ga95": [
-   0.602,
-   0.872
+   0.606,
+   0.878
   ]
  },
  "bahis_t1": {
-  "bahis": 4063,
-  "kosu": 1571,
-  "isabet": 401,
-  "roi": 0.73,
+  "bahis": 4073,
+  "kosu": 1572,
+  "isabet": 402,
+  "roi": 0.735,
   "ga95": [
-   0.597,
-   0.879
+   0.603,
+   0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4093,
-  "kosu": 1550,
-  "isabet": 434,
-  "roi": 0.748,
+  "bahis": 4104,
+  "kosu": 1551,
+  "isabet": 435,
+  "roi": 0.753,
   "ga95": [
-   0.64,
-   0.87
+   0.646,
+   0.875
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "ROSE LISA",
-   "q": 0.064,
-   "g": 19.65,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "PISTOL LIZ ABLAZEN",
-   "q": 0.04,
-   "g": 33.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "ALL CYLINDERS",
-   "q": 0.171,
-   "g": 12.25,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Belmont Park",
@@ -415,6 +388,33 @@
    "q": 0.124,
    "g": 14.2,
    "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "HABARI",
+   "q": 0.2,
+   "g": 10.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "PRINCE ACHILLE",
+   "q": 0.16,
+   "g": 13.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 2,
+   "at": "EAGLES DREAM",
+   "q": 0.053,
+   "g": 27.15,
+   "kazandi": true
   },
   {
    "gun": "2027-01-01",
