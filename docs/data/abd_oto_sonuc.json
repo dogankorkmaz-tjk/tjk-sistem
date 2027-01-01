@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-01 13:57 UTC",
- "kayitli_kosu": 4805,
- "eslesmeyen_kosu": 3202,
+ "uretim": "2027-01-01 14:16 UTC",
+ "kayitli_kosu": 4808,
+ "eslesmeyen_kosu": 3203,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3088,
- "kosu": 1603,
+ "bahis": 3090,
+ "kosu": 1605,
  "isabet": 217,
- "roi": 1.048,
+ "roi": 1.047,
  "ga95": [
-  0.843,
-  1.252
+  0.842,
+  1.25
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 556,
-   "roi": 0.865
+   "bahis": 558,
+   "roi": 0.861
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4001,
-  "kosu": 1581,
-  "isabet": 377,
-  "roi": 0.727,
+  "bahis": 4009,
+  "kosu": 1583,
+  "isabet": 379,
+  "roi": 0.728,
   "ga95": [
-   0.599,
+   0.602,
    0.872
   ]
  },
  "bahis_t1": {
-  "bahis": 4055,
-  "kosu": 1569,
-  "isabet": 399,
-  "roi": 0.729,
+  "bahis": 4063,
+  "kosu": 1571,
+  "isabet": 401,
+  "roi": 0.73,
   "ga95": [
    0.597,
-   0.874
+   0.879
   ]
  },
  "bahis_t3": {
-  "bahis": 4085,
-  "kosu": 1548,
-  "isabet": 432,
+  "bahis": 4093,
+  "kosu": 1550,
+  "isabet": 434,
   "roi": 0.748,
   "ga95": [
-   0.639,
+   0.64,
    0.87
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "VINO FRIZZANTE",
-   "q": 0.166,
-   "g": 16.85,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 5,
-   "at": "IMMIGRATION LAW",
-   "q": 0.092,
-   "g": 16.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Belmont Park",
@@ -423,6 +405,24 @@
    "at": "BIRTHDAY ANGEL",
    "q": 0.067,
    "g": 18.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 1,
+   "at": "TITIAN",
+   "q": 0.124,
+   "g": 14.2,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 2,
+   "at": "DARN HOT DAME",
+   "q": 0.326,
+   "g": 6.3,
    "kazandi": false
   }
  ]
