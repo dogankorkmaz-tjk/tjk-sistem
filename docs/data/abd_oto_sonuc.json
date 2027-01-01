@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 22:13 UTC",
- "kayitli_kosu": 4882,
- "eslesmeyen_kosu": 3239,
+ "uretim": "2027-01-01 23:36 UTC",
+ "kayitli_kosu": 4888,
+ "eslesmeyen_kosu": 3240,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3164,
- "kosu": 1643,
- "isabet": 221,
- "roi": 1.049,
+ "bahis": 3170,
+ "kosu": 1648,
+ "isabet": 222,
+ "roi": 1.05,
  "ga95": [
-  0.851,
-  1.246
+  0.853,
+  1.247
  ],
  "ulke": {
   "abd": {
-   "bahis": 2326,
-   "roi": 1.084
+   "bahis": 2332,
+   "roi": 1.085
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4125,
-  "kosu": 1621,
-  "isabet": 385,
-  "roi": 0.721,
+  "bahis": 4139,
+  "kosu": 1626,
+  "isabet": 388,
+  "roi": 0.723,
   "ga95": [
-   0.598,
-   0.861
+   0.601,
+   0.863
   ]
  },
  "bahis_t1": {
-  "bahis": 4180,
-  "kosu": 1609,
-  "isabet": 412,
-  "roi": 0.727,
+  "bahis": 4193,
+  "kosu": 1614,
+  "isabet": 415,
+  "roi": 0.73,
   "ga95": [
-   0.598,
-   0.871
+   0.601,
+   0.874
   ]
  },
  "bahis_t3": {
-  "bahis": 4221,
-  "kosu": 1588,
-  "isabet": 444,
-  "roi": 0.742,
+  "bahis": 4236,
+  "kosu": 1593,
+  "isabet": 447,
+  "roi": 0.744,
   "ga95": [
-   0.635,
+   0.639,
    0.862
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "FROSTY BELLE",
-   "q": 0.222,
-   "g": 6.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "DILLY DALLY",
-   "q": 0.111,
-   "g": 20.5,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 4,
-   "at": "COQUETA BLUE",
-   "q": 0.086,
-   "g": 17.9,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -337,6 +310,15 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 9,
+   "at": "AMERICAN PROMISE",
+   "q": 0.044,
+   "g": 31.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Southwell",
    "kosu": 2,
    "at": "DARN HOT DAME",
@@ -423,6 +405,24 @@
    "at": "VEBLEN GOOD",
    "q": 0.075,
    "g": 23.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "HIGH CLASS BROAD",
+   "q": 0.165,
+   "g": 8.35,
+   "kazandi": true
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 1,
+   "at": "THE ADVANTAGE",
+   "q": 0.082,
+   "g": 16.65,
    "kazandi": false
   }
  ]
