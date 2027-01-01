@@ -1,11 +1,11 @@
 {
- "uretim": "2027-01-01 21:03 UTC",
- "kayitli_kosu": 4874,
- "eslesmeyen_kosu": 3237,
+ "uretim": "2027-01-01 21:17 UTC",
+ "kayitli_kosu": 4876,
+ "eslesmeyen_kosu": 3238,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3152,
- "kosu": 1637,
+ "bahis": 3153,
+ "kosu": 1638,
  "isabet": 220,
  "roi": 1.05,
  "ga95": [
@@ -14,8 +14,8 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2314,
-   "roi": 1.086
+   "bahis": 2315,
+   "roi": 1.085
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4112,
-  "kosu": 1615,
+  "bahis": 4113,
+  "kosu": 1616,
   "isabet": 387,
   "roi": 0.723,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4173,
-  "kosu": 1603,
+  "bahis": 4174,
+  "kosu": 1604,
   "isabet": 411,
   "roi": 0.727,
   "ga95": [
@@ -55,25 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4207,
-  "kosu": 1582,
+  "bahis": 4208,
+  "kosu": 1583,
   "isabet": 444,
   "roi": 0.744,
   "ga95": [
-   0.639,
+   0.638,
    0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "LA LEAL",
-   "q": 0.201,
-   "g": 9.4,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -153,6 +144,15 @@
    "at": "ETON",
    "q": 0.086,
    "g": 15.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 8,
+   "at": "ROSWELL",
+   "q": 0.186,
+   "g": 9.0,
    "kazandi": false
   },
   {
