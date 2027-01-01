@@ -1,11 +1,11 @@
 {
- "uretim": "2027-01-01 21:44 UTC",
+ "uretim": "2027-01-01 22:09 UTC",
  "kayitli_kosu": 4881,
- "eslesmeyen_kosu": 3240,
+ "eslesmeyen_kosu": 3239,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3158,
- "kosu": 1641,
+ "bahis": 3159,
+ "kosu": 1642,
  "isabet": 221,
  "roi": 1.051,
  "ga95": [
@@ -14,8 +14,8 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2320,
-   "roi": 1.087
+   "bahis": 2321,
+   "roi": 1.086
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4119,
-  "kosu": 1619,
+  "bahis": 4121,
+  "kosu": 1620,
   "isabet": 385,
   "roi": 0.722,
   "ga95": [
@@ -45,35 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4171,
-  "kosu": 1607,
+  "bahis": 4173,
+  "kosu": 1608,
   "isabet": 412,
   "roi": 0.729,
   "ga95": [
-   0.6,
-   0.874
+   0.599,
+   0.873
   ]
  },
  "bahis_t3": {
-  "bahis": 4211,
-  "kosu": 1586,
+  "bahis": 4215,
+  "kosu": 1587,
   "isabet": 444,
   "roi": 0.743,
   "ga95": [
-   0.638,
+   0.637,
    0.862
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 3,
-   "at": "LAWLER",
-   "q": 0.039,
-   "g": 51.6,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -333,6 +324,15 @@
    "at": "CLEVER HEIST",
    "q": 0.068,
    "g": 24.45,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 7,
+   "at": "BANNED FOR LIFE",
+   "q": 0.081,
+   "g": 20.9,
    "kazandi": false
   },
   {
