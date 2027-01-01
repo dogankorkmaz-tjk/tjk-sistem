@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-01 15:32 UTC",
- "kayitli_kosu": 4828,
- "eslesmeyen_kosu": 3220,
+ "uretim": "2027-01-01 15:50 UTC",
+ "kayitli_kosu": 4835,
+ "eslesmeyen_kosu": 3225,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3096,
- "kosu": 1608,
+ "bahis": 3097,
+ "kosu": 1610,
  "isabet": 218,
  "roi": 1.054,
  "ga95": [
   0.852,
-  1.257
+  1.256
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 564,
-   "roi": 0.9
+   "bahis": 565,
+   "roi": 0.899
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4028,
-  "kosu": 1586,
+  "bahis": 4031,
+  "kosu": 1588,
   "isabet": 381,
-  "roi": 0.732,
+  "roi": 0.731,
   "ga95": [
-   0.606,
-   0.877
+   0.605,
+   0.876
   ]
  },
  "bahis_t1": {
-  "bahis": 4079,
-  "kosu": 1574,
-  "isabet": 402,
+  "bahis": 4085,
+  "kosu": 1576,
+  "isabet": 403,
   "roi": 0.734,
   "ga95": [
    0.602,
-   0.882
+   0.881
   ]
  },
  "bahis_t3": {
-  "bahis": 4100,
-  "kosu": 1553,
-  "isabet": 434,
-  "roi": 0.752,
+  "bahis": 4120,
+  "kosu": 1555,
+  "isabet": 436,
+  "roi": 0.751,
   "ga95": [
-   0.645,
-   0.874
+   0.644,
+   0.872
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "DREAM DANCER",
-   "q": 0.134,
-   "g": 9.4,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Gulfstream",
@@ -405,6 +396,15 @@
    "at": "BLOWING UP A STORM",
    "q": 0.203,
    "g": 9.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 4,
+   "at": "SUGAR BABY",
+   "q": 0.111,
+   "g": 12.6,
    "kazandi": false
   },
   {
