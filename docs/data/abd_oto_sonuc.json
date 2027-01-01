@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 18:41 UTC",
- "kayitli_kosu": 4851,
- "eslesmeyen_kosu": 3228,
+ "uretim": "2027-01-01 19:03 UTC",
+ "kayitli_kosu": 4854,
+ "eslesmeyen_kosu": 3230,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3126,
- "kosu": 1623,
+ "bahis": 3128,
+ "kosu": 1624,
  "isabet": 220,
- "roi": 1.059,
+ "roi": 1.058,
  "ga95": [
   0.86,
   1.262
  ],
  "ulke": {
   "abd": {
-   "bahis": 2288,
-   "roi": 1.098
+   "bahis": 2290,
+   "roi": 1.097
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,8 +35,8 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4063,
-  "kosu": 1601,
+  "bahis": 4064,
+  "kosu": 1602,
   "isabet": 383,
   "roi": 0.728,
   "ga95": [
@@ -45,8 +45,8 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4122,
-  "kosu": 1589,
+  "bahis": 4123,
+  "kosu": 1590,
   "isabet": 406,
   "roi": 0.731,
   "ga95": [
@@ -55,34 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4159,
-  "kosu": 1568,
+  "bahis": 4160,
+  "kosu": 1569,
   "isabet": 439,
   "roi": 0.747,
   "ga95": [
    0.641,
-   0.868
+   0.867
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "VELVET VEGA",
-   "q": 0.145,
-   "g": 13.45,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 8,
-   "at": "BIRTHDAY ANGEL",
-   "q": 0.067,
-   "g": 18.75,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Belmont Park",
@@ -180,6 +162,24 @@
    "at": "DANZEL'S HONOUR",
    "q": 0.039,
    "g": 58.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "EMERGENCY NINE",
+   "q": 0.113,
+   "g": 11.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 5,
+   "at": "MAXISURE",
+   "q": 0.043,
+   "g": 44.0,
    "kazandi": false
   },
   {
