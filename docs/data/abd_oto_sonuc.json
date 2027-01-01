@@ -1,25 +1,25 @@
 {
- "uretim": "2027-01-01 16:47 UTC",
- "kayitli_kosu": 4838,
+ "uretim": "2027-01-01 17:08 UTC",
+ "kayitli_kosu": 4841,
  "eslesmeyen_kosu": 3226,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3102,
- "kosu": 1612,
+ "bahis": 3108,
+ "kosu": 1615,
  "isabet": 219,
- "roi": 1.06,
+ "roi": 1.058,
  "ga95": [
-  0.86,
-  1.267
+  0.859,
+  1.263
  ],
  "ulke": {
   "abd": {
-   "bahis": 2271,
+   "bahis": 2272,
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 570,
-   "roi": 0.937
+   "bahis": 575,
+   "roi": 0.929
   },
   "fransa": {
    "bahis": 99,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4039,
-  "kosu": 1590,
+  "bahis": 4048,
+  "kosu": 1593,
   "isabet": 382,
-  "roi": 0.732,
+  "roi": 0.73,
   "ga95": [
-   0.606,
-   0.876
+   0.605,
+   0.874
   ]
  },
  "bahis_t1": {
-  "bahis": 4093,
-  "kosu": 1578,
+  "bahis": 4102,
+  "kosu": 1581,
   "isabet": 404,
-  "roi": 0.734,
+  "roi": 0.733,
   "ga95": [
-   0.603,
-   0.882
+   0.601,
+   0.88
   ]
  },
  "bahis_t3": {
-  "bahis": 4129,
-  "kosu": 1557,
+  "bahis": 4136,
+  "kosu": 1560,
   "isabet": 437,
-  "roi": 0.751,
+  "roi": 0.75,
   "ga95": [
-   0.645,
-   0.872
+   0.643,
+   0.871
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "DON'TCALLMEHONEY",
-   "q": 0.068,
-   "g": 23.15,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "ROCCAROSSO ROCKET",
-   "q": 0.042,
-   "g": 41.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 5,
-   "at": "CARIBOU",
-   "q": 0.126,
-   "g": 15.7,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "BRENNA",
-   "q": 0.285,
-   "g": 4.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "RANCH LIFE",
-   "q": 0.177,
-   "g": 8.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 1,
-   "at": "CHAPMAN'S PEAK",
-   "q": 0.184,
-   "g": 7.5,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Lingfield",
@@ -301,6 +247,15 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 1,
+   "at": "GOLDEN EMBER",
+   "q": 0.279,
+   "g": 5.05,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Newcastle",
    "kosu": 1,
    "at": "TITIAN",
@@ -373,6 +328,24 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "BOSOM PALS",
+   "q": 0.047,
+   "g": 38.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 6,
+   "at": "TRAIS FLUORS",
+   "q": 0.107,
+   "g": 12.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Southwell",
    "kosu": 2,
    "at": "DARN HOT DAME",
@@ -424,6 +397,33 @@
    "q": 0.07,
    "g": 26.4,
    "kazandi": true
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "ARTAGNAN",
+   "q": 0.177,
+   "g": 11.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "SEA COOKIE",
+   "q": 0.038,
+   "g": 39.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 6,
+   "at": "IRISH NECTAR",
+   "q": 0.094,
+   "g": 18.4,
+   "kazandi": false
   }
  ]
 }
