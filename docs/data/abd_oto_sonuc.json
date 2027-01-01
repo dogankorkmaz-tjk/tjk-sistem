@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 17:50 UTC",
- "kayitli_kosu": 4845,
+ "uretim": "2027-01-01 18:06 UTC",
+ "kayitli_kosu": 4847,
  "eslesmeyen_kosu": 3227,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3112,
- "kosu": 1618,
- "isabet": 219,
- "roi": 1.057,
+ "bahis": 3116,
+ "kosu": 1620,
+ "isabet": 220,
+ "roi": 1.062,
  "ga95": [
-  0.858,
-  1.261
+  0.863,
+  1.267
  ],
  "ulke": {
   "abd": {
-   "bahis": 2274,
-   "roi": 1.096
+   "bahis": 2278,
+   "roi": 1.103
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,72 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4054,
-  "kosu": 1596,
+  "bahis": 4059,
+  "kosu": 1598,
   "isabet": 382,
-  "roi": 0.729,
+  "roi": 0.728,
   "ga95": [
    0.604,
-   0.872
-  ]
- },
- "bahis_t1": {
-  "bahis": 4113,
-  "kosu": 1584,
-  "isabet": 406,
-  "roi": 0.732,
-  "ga95": [
-   0.601,
-   0.879
-  ]
- },
- "bahis_t3": {
-  "bahis": 4145,
-  "kosu": 1563,
-  "isabet": 439,
-  "roi": 0.75,
-  "ga95": [
-   0.644,
    0.871
   ]
  },
+ "bahis_t1": {
+  "bahis": 4118,
+  "kosu": 1586,
+  "isabet": 406,
+  "roi": 0.731,
+  "ga95": [
+   0.6,
+   0.878
+  ]
+ },
+ "bahis_t3": {
+  "bahis": 4150,
+  "kosu": 1565,
+  "isabet": 439,
+  "roi": 0.749,
+  "ga95": [
+   0.643,
+   0.87
+  ]
+ },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 2,
-   "at": "POTTERS LIBERTY",
-   "q": 0.05,
-   "g": 53.35,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 2,
-   "at": "ON THE QUEUE TEE",
-   "q": 0.211,
-   "g": 9.3,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 3,
-   "at": "COMBUSTION",
-   "q": 0.22,
-   "g": 5.9,
-   "kazandi": true
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "BIRKACRE BROW",
-   "q": 0.1,
-   "g": 30.35,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Lingfield",
@@ -234,6 +198,42 @@
    "at": "JET MIST",
    "q": 0.168,
    "g": 10.35,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "SIN NOMBRE",
+   "q": 0.071,
+   "g": 20.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "TENEBRIS",
+   "q": 0.157,
+   "g": 15.55,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "DISARMED",
+   "q": 0.087,
+   "g": 20.7,
+   "kazandi": true
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Belmont Park",
+   "kosu": 3,
+   "at": "PRINCE OF TRUTH",
+   "q": 0.174,
+   "g": 13.95,
    "kazandi": false
   },
   {
