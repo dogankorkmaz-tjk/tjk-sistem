@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 21:17 UTC",
- "kayitli_kosu": 4876,
+ "uretim": "2027-01-01 21:22 UTC",
+ "kayitli_kosu": 4878,
  "eslesmeyen_kosu": 3238,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3153,
- "kosu": 1638,
- "isabet": 220,
- "roi": 1.05,
+ "bahis": 3157,
+ "kosu": 1640,
+ "isabet": 221,
+ "roi": 1.051,
  "ga95": [
-  0.852,
+  0.853,
   1.25
  ],
  "ulke": {
   "abd": {
-   "bahis": 2315,
-   "roi": 1.085
+   "bahis": 2319,
+   "roi": 1.087
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4113,
-  "kosu": 1616,
-  "isabet": 387,
-  "roi": 0.723,
+  "bahis": 4118,
+  "kosu": 1618,
+  "isabet": 385,
+  "roi": 0.722,
   "ga95": [
-   0.6,
-   0.863
+   0.599,
+   0.862
   ]
  },
  "bahis_t1": {
-  "bahis": 4174,
-  "kosu": 1604,
+  "bahis": 4170,
+  "kosu": 1606,
   "isabet": 411,
-  "roi": 0.727,
+  "roi": 0.728,
   "ga95": [
    0.598,
-   0.871
+   0.872
   ]
  },
  "bahis_t3": {
-  "bahis": 4208,
-  "kosu": 1583,
+  "bahis": 4211,
+  "kosu": 1585,
   "isabet": 444,
   "roi": 0.744,
   "ga95": [
@@ -65,24 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "HEARTWIRED",
-   "q": 0.182,
-   "g": 11.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "SOUL SILENT",
-   "q": 0.091,
-   "g": 42.85,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -333,6 +315,24 @@
    "at": "CASTLE RUN",
    "q": 0.205,
    "g": 10.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "GHOST WISH",
+   "q": 0.042,
+   "g": 69.7,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 6,
+   "at": "CLEVER HEIST",
+   "q": 0.068,
+   "g": 24.45,
    "kazandi": false
   },
   {
