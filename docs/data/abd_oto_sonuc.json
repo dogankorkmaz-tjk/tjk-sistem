@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 20:42 UTC",
+ "uretim": "2027-01-01 20:58 UTC",
  "kayitli_kosu": 4872,
- "eslesmeyen_kosu": 3237,
+ "eslesmeyen_kosu": 3235,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3148,
- "kosu": 1635,
+ "bahis": 3152,
+ "kosu": 1637,
  "isabet": 220,
- "roi": 1.052,
+ "roi": 1.05,
  "ga95": [
-  0.853,
+  0.852,
   1.25
  ],
  "ulke": {
   "abd": {
-   "bahis": 2310,
-   "roi": 1.088
+   "bahis": 2314,
+   "roi": 1.086
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,65 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4104,
-  "kosu": 1613,
-  "isabet": 385,
-  "roi": 0.722,
+  "bahis": 4111,
+  "kosu": 1615,
+  "isabet": 384,
+  "roi": 0.721,
   "ga95": [
    0.597,
    0.862
   ]
  },
  "bahis_t1": {
-  "bahis": 4161,
-  "kosu": 1601,
-  "isabet": 409,
-  "roi": 0.727,
+  "bahis": 4166,
+  "kosu": 1603,
+  "isabet": 411,
+  "roi": 0.729,
   "ga95": [
-   0.598,
-   0.872
+   0.599,
+   0.873
   ]
  },
  "bahis_t3": {
-  "bahis": 4198,
-  "kosu": 1580,
-  "isabet": 442,
-  "roi": 0.744,
+  "bahis": 4206,
+  "kosu": 1582,
+  "isabet": 444,
+  "roi": 0.745,
   "ga95": [
-   0.638,
-   0.863
-  ]
- },
- "bahis_t1": {
-  "bahis": 4165,
-  "kosu": 1601,
-  "isabet": 409,
-  "roi": 0.727,
-  "ga95": [
-   0.597,
-   0.871
-  ]
- },
- "bahis_t3": {
-  "bahis": 4199,
-  "kosu": 1580,
-  "isabet": 442,
-  "roi": 0.744,
-  "ga95": [
-   0.638,
-   0.863
+   0.639,
+   0.864
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "GUERRERA",
-   "q": 0.143,
-   "g": 17.5,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -353,6 +324,15 @@
    "at": "HALFWAY JOKING",
    "q": 0.13,
    "g": 22.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Oaklawn Park",
+   "kosu": 5,
+   "at": "CASTLE RUN",
+   "q": 0.205,
+   "g": 10.3,
    "kazandi": false
   },
   {
