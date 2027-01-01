@@ -1,11 +1,11 @@
 {
- "uretim": "2027-01-01 19:51 UTC",
- "kayitli_kosu": 4862,
- "eslesmeyen_kosu": 3233,
+ "uretim": "2027-01-01 20:10 UTC",
+ "kayitli_kosu": 4865,
+ "eslesmeyen_kosu": 3234,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3138,
- "kosu": 1629,
+ "bahis": 3139,
+ "kosu": 1631,
  "isabet": 220,
  "roi": 1.055,
  "ga95": [
@@ -14,7 +14,7 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2300,
+   "bahis": 2301,
    "roi": 1.092
   },
   "birlesik-krallik": {
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4088,
-  "kosu": 1607,
+  "bahis": 4091,
+  "kosu": 1609,
   "isabet": 385,
   "roi": 0.725,
   "ga95": [
-   0.602,
-   0.866
+   0.601,
+   0.865
   ]
  },
  "bahis_t1": {
-  "bahis": 4151,
-  "kosu": 1595,
+  "bahis": 4154,
+  "kosu": 1597,
   "isabet": 408,
   "roi": 0.727,
   "ga95": [
    0.597,
-   0.872
+   0.871
   ]
  },
  "bahis_t3": {
-  "bahis": 4185,
-  "kosu": 1574,
+  "bahis": 4188,
+  "kosu": 1576,
   "isabet": 441,
   "roi": 0.744,
   "ga95": [
    0.638,
-   0.864
+   0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Belmont Park",
-   "kosu": 4,
-   "at": "DANZEL'S HONOUR",
-   "q": 0.039,
-   "g": 58.3,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Belmont Park",
@@ -198,6 +189,15 @@
    "at": "COQUETA BLUE",
    "q": 0.086,
    "g": 17.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 6,
+   "at": "SALTWATER COWBOY",
+   "q": 0.242,
+   "g": 6.6,
    "kazandi": false
   },
   {
