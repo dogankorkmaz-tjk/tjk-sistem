@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 18:06 UTC",
- "kayitli_kosu": 4847,
- "eslesmeyen_kosu": 3227,
+ "uretim": "2027-01-01 18:23 UTC",
+ "kayitli_kosu": 4850,
+ "eslesmeyen_kosu": 3229,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3116,
- "kosu": 1620,
+ "bahis": 3121,
+ "kosu": 1621,
  "isabet": 220,
- "roi": 1.062,
+ "roi": 1.061,
  "ga95": [
-  0.863,
-  1.267
+  0.862,
+  1.265
  ],
  "ulke": {
   "abd": {
-   "bahis": 2278,
-   "roi": 1.103
+   "bahis": 2283,
+   "roi": 1.101
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4059,
-  "kosu": 1598,
+  "bahis": 4061,
+  "kosu": 1599,
   "isabet": 382,
   "roi": 0.728,
   "ga95": [
-   0.604,
+   0.603,
    0.871
   ]
  },
  "bahis_t1": {
-  "bahis": 4118,
-  "kosu": 1586,
+  "bahis": 4119,
+  "kosu": 1587,
   "isabet": 406,
   "roi": 0.731,
   "ga95": [
@@ -55,61 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4150,
-  "kosu": 1565,
+  "bahis": 4152,
+  "kosu": 1566,
   "isabet": 439,
   "roi": 0.749,
   "ga95": [
-   0.643,
-   0.87
+   0.642,
+   0.869
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "ENAMORED",
-   "q": 0.065,
-   "g": 20.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "BELLATINA",
-   "q": 0.05,
-   "g": 37.1,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 4,
-   "at": "NAVAL COP",
-   "q": 0.077,
-   "g": 25.25,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 5,
-   "at": "PITCAIRN ISLAND",
-   "q": 0.05,
-   "g": 28.85,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Lingfield",
-   "kosu": 6,
-   "at": "BLUE RUSSIAN",
-   "q": 0.04,
-   "g": 43.15,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Lingfield",
@@ -234,6 +189,51 @@
    "at": "PRINCE OF TRUTH",
    "q": 0.174,
    "g": 13.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "GUERRERA",
+   "q": 0.143,
+   "g": 17.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "LA LEAL",
+   "q": 0.201,
+   "g": 9.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "HEARTWIRED",
+   "q": 0.182,
+   "g": 11.1,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "SOUL SILENT",
+   "q": 0.091,
+   "g": 42.85,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 2,
+   "at": "AYSIA PRINCESS",
+   "q": 0.048,
+   "g": 37.7,
    "kazandi": false
   },
   {
