@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-01 15:04 UTC",
- "kayitli_kosu": 4820,
- "eslesmeyen_kosu": 3214,
+ "uretim": "2027-01-01 15:32 UTC",
+ "kayitli_kosu": 4828,
+ "eslesmeyen_kosu": 3220,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3093,
- "kosu": 1606,
+ "bahis": 3096,
+ "kosu": 1608,
  "isabet": 218,
- "roi": 1.055,
+ "roi": 1.054,
  "ga95": [
-  0.853,
-  1.259
+  0.852,
+  1.257
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.097
   },
   "birlesik-krallik": {
-   "bahis": 561,
-   "roi": 0.905
+   "bahis": 564,
+   "roi": 0.9
   },
   "fransa": {
    "bahis": 99,
@@ -35,63 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4019,
-  "kosu": 1584,
-  "isabet": 380,
-  "roi": 0.733,
+  "bahis": 4028,
+  "kosu": 1586,
+  "isabet": 381,
+  "roi": 0.732,
   "ga95": [
    0.606,
-   0.878
+   0.877
   ]
  },
  "bahis_t1": {
-  "bahis": 4073,
-  "kosu": 1572,
+  "bahis": 4079,
+  "kosu": 1574,
   "isabet": 402,
-  "roi": 0.735,
+  "roi": 0.734,
   "ga95": [
-   0.603,
+   0.602,
    0.882
   ]
  },
  "bahis_t3": {
-  "bahis": 4104,
-  "kosu": 1551,
-  "isabet": 435,
-  "roi": 0.753,
+  "bahis": 4100,
+  "kosu": 1553,
+  "isabet": 434,
+  "roi": 0.752,
   "ga95": [
-   0.646,
-   0.875
+   0.645,
+   0.874
   ]
  },
  "bahisler": [
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "OXFORD STREET",
-   "q": 0.086,
-   "g": 30.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 6,
-   "at": "I'M A GUNNER",
-   "q": 0.07,
-   "g": 28.4,
-   "kazandi": false
-  },
-  {
-   "gun": "2026-12-31",
-   "pist": "Belmont Park",
-   "kosu": 7,
-   "at": "TWOHONESTMISCHIEF",
-   "q": 0.045,
-   "g": 38.55,
-   "kazandi": false
-  },
   {
    "gun": "2026-12-31",
    "pist": "Belmont Park",
@@ -418,11 +391,38 @@
   },
   {
    "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "MECCA'S SYMPHONY",
+   "q": 0.06,
+   "g": 25.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Newcastle",
+   "kosu": 3,
+   "at": "BLOWING UP A STORM",
+   "q": 0.203,
+   "g": 9.6,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
    "pist": "Southwell",
    "kosu": 2,
    "at": "DARN HOT DAME",
    "q": 0.326,
    "g": 6.3,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Southwell",
+   "kosu": 3,
+   "at": "KING CASPER",
+   "q": 0.177,
+   "g": 8.85,
    "kazandi": false
   }
  ]
