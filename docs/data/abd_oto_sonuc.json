@@ -1,11 +1,11 @@
 {
- "uretim": "2027-01-01 21:35 UTC",
- "kayitli_kosu": 4878,
- "eslesmeyen_kosu": 3238,
+ "uretim": "2027-01-01 21:40 UTC",
+ "kayitli_kosu": 4880,
+ "eslesmeyen_kosu": 3239,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3157,
- "kosu": 1640,
+ "bahis": 3158,
+ "kosu": 1641,
  "isabet": 221,
  "roi": 1.051,
  "ga95": [
@@ -14,7 +14,7 @@
  ],
  "ulke": {
   "abd": {
-   "bahis": 2319,
+   "bahis": 2320,
    "roi": 1.087
   },
   "birlesik-krallik": {
@@ -35,9 +35,9 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4118,
-  "kosu": 1618,
-  "isabet": 385,
+  "bahis": 4117,
+  "kosu": 1619,
+  "isabet": 387,
   "roi": 0.722,
   "ga95": [
    0.599,
@@ -45,35 +45,26 @@
   ]
  },
  "bahis_t1": {
-  "bahis": 4170,
-  "kosu": 1606,
+  "bahis": 4179,
+  "kosu": 1607,
   "isabet": 411,
-  "roi": 0.728,
+  "roi": 0.726,
   "ga95": [
-   0.598,
-   0.872
+   0.597,
+   0.87
   ]
  },
  "bahis_t3": {
-  "bahis": 4211,
-  "kosu": 1585,
+  "bahis": 4212,
+  "kosu": 1586,
   "isabet": 444,
-  "roi": 0.744,
+  "roi": 0.743,
   "ga95": [
    0.638,
-   0.863
+   0.862
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 2,
-   "at": "AYSIA PRINCESS",
-   "q": 0.048,
-   "g": 37.7,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Gulfstream",
@@ -135,6 +126,15 @@
    "at": "ROSWELL",
    "q": 0.186,
    "g": 9.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Gulfstream",
+   "kosu": 9,
+   "at": "COCO ABARRIO",
+   "q": 0.143,
+   "g": 11.8,
    "kazandi": false
   },
   {
