@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-02 14:38 UTC",
- "kayitli_kosu": 4930,
- "eslesmeyen_kosu": 3273,
+ "uretim": "2027-01-02 14:54 UTC",
+ "kayitli_kosu": 4934,
+ "eslesmeyen_kosu": 3276,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3186,
- "kosu": 1657,
+ "bahis": 3188,
+ "kosu": 1658,
  "isabet": 222,
  "roi": 1.044,
  "ga95": [
   0.845,
-  1.24
+  1.239
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.08
   },
   "birlesik-krallik": {
-   "bahis": 582,
-   "roi": 0.918
+   "bahis": 584,
+   "roi": 0.915
   },
   "fransa": {
    "bahis": 99,
@@ -35,18 +35,18 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4171,
-  "kosu": 1635,
+  "bahis": 4174,
+  "kosu": 1636,
   "isabet": 389,
-  "roi": 0.721,
+  "roi": 0.72,
   "ga95": [
-   0.599,
+   0.598,
    0.849
   ]
  },
  "bahis_t1": {
   "bahis": 4224,
-  "kosu": 1623,
+  "kosu": 1624,
   "isabet": 416,
   "roi": 0.727,
   "ga95": [
@@ -55,34 +55,16 @@
   ]
  },
  "bahis_t3": {
-  "bahis": 4268,
-  "kosu": 1602,
+  "bahis": 4273,
+  "kosu": 1603,
   "isabet": 449,
-  "roi": 0.742,
+  "roi": 0.741,
   "ga95": [
-   0.639,
-   0.862
+   0.638,
+   0.86
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 5,
-   "at": "DRAGONFLAME",
-   "q": 0.282,
-   "g": 5.05,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 6,
-   "at": "BOSOM PALS",
-   "q": 0.047,
-   "g": 38.55,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Newcastle",
@@ -423,6 +405,24 @@
    "at": "LAKERS",
    "q": 0.054,
    "g": 69.4,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "FLIGHT PLAN",
+   "q": 0.056,
+   "g": 22.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 6,
+   "at": "BROADWAY ACT",
+   "q": 0.056,
+   "g": 24.55,
    "kazandi": false
   }
  ]
