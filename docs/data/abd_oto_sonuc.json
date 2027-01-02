@@ -1,21 +1,21 @@
 {
- "uretim": "2027-01-01 23:36 UTC",
- "kayitli_kosu": 4888,
- "eslesmeyen_kosu": 3240,
+ "uretim": "2027-01-02 06:24 UTC",
+ "kayitli_kosu": 4891,
+ "eslesmeyen_kosu": 3239,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3170,
- "kosu": 1648,
+ "bahis": 3181,
+ "kosu": 1652,
  "isabet": 222,
- "roi": 1.05,
+ "roi": 1.046,
  "ga95": [
-  0.853,
-  1.247
+  0.849,
+  1.244
  ],
  "ulke": {
   "abd": {
-   "bahis": 2332,
-   "roi": 1.085
+   "bahis": 2343,
+   "roi": 1.08
   },
   "birlesik-krallik": {
    "bahis": 577,
@@ -35,90 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4139,
-  "kosu": 1626,
-  "isabet": 388,
-  "roi": 0.723,
+  "bahis": 4153,
+  "kosu": 1630,
+  "isabet": 389,
+  "roi": 0.724,
   "ga95": [
-   0.601,
-   0.863
+   0.603,
+   0.862
   ]
  },
  "bahis_t1": {
-  "bahis": 4193,
-  "kosu": 1614,
-  "isabet": 415,
+  "bahis": 4208,
+  "kosu": 1618,
+  "isabet": 416,
   "roi": 0.73,
   "ga95": [
-   0.601,
-   0.874
+   0.602,
+   0.873
   ]
  },
  "bahis_t3": {
-  "bahis": 4236,
-  "kosu": 1593,
-  "isabet": 447,
+  "bahis": 4251,
+  "kosu": 1597,
+  "isabet": 448,
   "roi": 0.744,
   "ga95": [
-   0.639,
+   0.64,
    0.862
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 6,
-   "at": "SALTWATER COWBOY",
-   "q": 0.242,
-   "g": 6.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 7,
-   "at": "ETON",
-   "q": 0.086,
-   "g": 15.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 8,
-   "at": "ROSWELL",
-   "q": 0.186,
-   "g": 9.0,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Gulfstream",
-   "kosu": 9,
-   "at": "COCO ABARRIO",
-   "q": 0.143,
-   "g": 11.8,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 1,
-   "at": "TITIAN",
-   "q": 0.124,
-   "g": 14.2,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 2,
-   "at": "HABARI",
-   "q": 0.2,
-   "g": 10.6,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Newcastle",
@@ -423,6 +369,60 @@
    "at": "THE ADVANTAGE",
    "q": 0.082,
    "g": 16.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "UNION CAIT",
+   "q": 0.104,
+   "g": 20.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "MOST AMAZING",
+   "q": 0.059,
+   "g": 72.95,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "CITY OF LIFE",
+   "q": 0.072,
+   "g": 29.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "MOM'S SPAGHETTI",
+   "q": 0.072,
+   "g": 18.5,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 2,
+   "at": "LANNISTER",
+   "q": 0.045,
+   "g": 32.9,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-01",
+   "pist": "Turfway Park",
+   "kosu": 3,
+   "at": "FEELING GRAND",
+   "q": 0.178,
+   "g": 10.1,
    "kazandi": false
   }
  ]
