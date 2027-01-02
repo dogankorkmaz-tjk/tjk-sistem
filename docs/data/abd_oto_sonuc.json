@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-02 15:42 UTC",
- "kayitli_kosu": 4945,
- "eslesmeyen_kosu": 3286,
+ "uretim": "2027-01-02 16:02 UTC",
+ "kayitli_kosu": 4949,
+ "eslesmeyen_kosu": 3289,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3189,
- "kosu": 1659,
+ "bahis": 3191,
+ "kosu": 1660,
  "isabet": 222,
  "roi": 1.043,
  "ga95": [
-  0.844,
-  1.239
+  0.843,
+  1.238
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.08
   },
   "birlesik-krallik": {
-   "bahis": 585,
-   "roi": 0.913
+   "bahis": 587,
+   "roi": 0.91
   },
   "fransa": {
    "bahis": 99,
@@ -35,28 +35,28 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4175,
-  "kosu": 1637,
+  "bahis": 4177,
+  "kosu": 1638,
   "isabet": 390,
-  "roi": 0.721,
+  "roi": 0.72,
   "ga95": [
-   0.6,
+   0.599,
    0.849
   ]
  },
  "bahis_t1": {
-  "bahis": 4225,
-  "kosu": 1625,
+  "bahis": 4226,
+  "kosu": 1626,
   "isabet": 417,
   "roi": 0.728,
   "ga95": [
-   0.601,
+   0.6,
    0.864
   ]
  },
  "bahis_t3": {
   "bahis": 4275,
-  "kosu": 1604,
+  "kosu": 1605,
   "isabet": 450,
   "roi": 0.742,
   "ga95": [
@@ -65,24 +65,6 @@
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 7,
-   "at": "POWERNAP",
-   "q": 0.05,
-   "g": 67.55,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Oaklawn Park",
-   "kosu": 2,
-   "at": "SUMMERTIMEE",
-   "q": 0.024,
-   "g": 74.7,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Oaklawn Park",
@@ -423,6 +405,24 @@
    "at": "DREAM VEGA",
    "q": 0.107,
    "g": 12.25,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "WYLD BILL",
+   "q": 0.104,
+   "g": 17.15,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 8,
+   "at": "THE GLEN ROVERS",
+   "q": 0.04,
+   "g": 32.35,
    "kazandi": false
   }
  ]
