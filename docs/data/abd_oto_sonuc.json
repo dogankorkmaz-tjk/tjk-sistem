@@ -1,15 +1,15 @@
 {
- "uretim": "2027-01-02 12:21 UTC",
- "kayitli_kosu": 4900,
- "eslesmeyen_kosu": 3247,
+ "uretim": "2027-01-02 12:42 UTC",
+ "kayitli_kosu": 4904,
+ "eslesmeyen_kosu": 3250,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3182,
- "kosu": 1653,
+ "bahis": 3183,
+ "kosu": 1654,
  "isabet": 222,
- "roi": 1.046,
+ "roi": 1.045,
  "ga95": [
-  0.847,
+  0.846,
   1.242
  ],
  "ulke": {
@@ -18,8 +18,8 @@
    "roi": 1.08
   },
   "birlesik-krallik": {
-   "bahis": 578,
-   "roi": 0.924
+   "bahis": 579,
+   "roi": 0.923
   },
   "fransa": {
    "bahis": 99,
@@ -35,45 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4159,
-  "kosu": 1631,
+  "bahis": 4163,
+  "kosu": 1632,
   "isabet": 389,
-  "roi": 0.723,
+  "roi": 0.722,
   "ga95": [
-   0.601,
-   0.852
+   0.6,
+   0.851
   ]
  },
  "bahis_t1": {
-  "bahis": 4214,
-  "kosu": 1619,
+  "bahis": 4218,
+  "kosu": 1620,
   "isabet": 416,
-  "roi": 0.729,
+  "roi": 0.728,
   "ga95": [
-   0.602,
-   0.865
+   0.601,
+   0.864
   ]
  },
  "bahis_t3": {
-  "bahis": 4257,
-  "kosu": 1598,
+  "bahis": 4258,
+  "kosu": 1599,
   "isabet": 448,
   "roi": 0.743,
   "ga95": [
-   0.64,
+   0.639,
    0.863
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 2,
-   "at": "EAGLES DREAM",
-   "q": 0.053,
-   "g": 27.15,
-   "kazandi": true
-  },
   {
    "gun": "2027-01-01",
    "pist": "Newcastle",
@@ -423,6 +414,15 @@
    "at": "LETMEBETHEBOSS",
    "q": 0.074,
    "g": 38.65,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 2,
+   "at": "LE FLEUR PRINCESS",
+   "q": 0.048,
+   "g": 39.15,
    "kazandi": false
   }
  ]
