@@ -1,16 +1,16 @@
 {
- "uretim": "2027-01-02 13:40 UTC",
- "kayitli_kosu": 4914,
- "eslesmeyen_kosu": 3259,
+ "uretim": "2027-01-02 14:19 UTC",
+ "kayitli_kosu": 4924,
+ "eslesmeyen_kosu": 3267,
  "kural": "q x TJK kapanış ganyanı > 1.25, 1 TL ganyan",
  "durdurma": "300 bahiste ROI GA alt sınırı < 1 ise ABD/İng/İrl testi kapanır (hipotez_defteri 18 Ekim)",
- "bahis": 3184,
- "kosu": 1655,
+ "bahis": 3186,
+ "kosu": 1657,
  "isabet": 222,
- "roi": 1.045,
+ "roi": 1.044,
  "ga95": [
-  0.846,
-  1.241
+  0.845,
+  1.24
  ],
  "ulke": {
   "abd": {
@@ -18,8 +18,8 @@
    "roi": 1.08
   },
   "birlesik-krallik": {
-   "bahis": 580,
-   "roi": 0.921
+   "bahis": 582,
+   "roi": 0.918
   },
   "fransa": {
    "bahis": 99,
@@ -35,54 +35,36 @@
   }
  },
  "bahis_ani": {
-  "bahis": 4166,
-  "kosu": 1633,
+  "bahis": 4171,
+  "kosu": 1635,
   "isabet": 389,
-  "roi": 0.722,
+  "roi": 0.721,
   "ga95": [
-   0.6,
-   0.851
+   0.599,
+   0.849
   ]
  },
  "bahis_t1": {
-  "bahis": 4219,
-  "kosu": 1621,
+  "bahis": 4224,
+  "kosu": 1623,
   "isabet": 416,
-  "roi": 0.728,
+  "roi": 0.727,
   "ga95": [
-   0.601,
+   0.6,
    0.864
   ]
  },
  "bahis_t3": {
-  "bahis": 4261,
-  "kosu": 1600,
+  "bahis": 4269,
+  "kosu": 1602,
   "isabet": 449,
-  "roi": 0.744,
+  "roi": 0.742,
   "ga95": [
-   0.64,
-   0.863
+   0.639,
+   0.862
   ]
  },
  "bahisler": [
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 3,
-   "at": "BLOWING UP A STORM",
-   "q": 0.203,
-   "g": 9.6,
-   "kazandi": false
-  },
-  {
-   "gun": "2027-01-01",
-   "pist": "Newcastle",
-   "kosu": 4,
-   "at": "SUGAR BABY",
-   "q": 0.111,
-   "g": 12.6,
-   "kazandi": false
-  },
   {
    "gun": "2027-01-01",
    "pist": "Newcastle",
@@ -423,6 +405,24 @@
    "at": "BELGRAVIAN",
    "q": 0.075,
    "g": 18.75,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 5,
+   "at": "SO DARN HOT",
+   "q": 0.084,
+   "g": 26.0,
+   "kazandi": false
+  },
+  {
+   "gun": "2027-01-02",
+   "pist": "Lingfield",
+   "kosu": 5,
+   "at": "LAKERS",
+   "q": 0.054,
+   "g": 69.4,
    "kazandi": false
   }
  ]
